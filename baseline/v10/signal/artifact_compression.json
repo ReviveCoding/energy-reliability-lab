@@ -1,0 +1,34 @@
+[
+  {
+    "path": "development/training_cases.json",
+    "sha256": "aae6c8e0cbc816e2040c44170f66ddf853d3173cd3d695352cf2e4ed1dab2906",
+    "gzip_path": "development/training_cases.json.gz",
+    "gzip_sha256": "22706900ac99befffe8ff161943f2a53fbbae095cedcd9409fc98112a70dba7b",
+    "original_bytes": 54987274,
+    "compressed_bytes": 3267336
+  },
+  {
+    "path": "development/selection_cases.json",
+    "sha256": "215d2634b88f5078a36ce1013f972f1f2372c8d997d73bb93e4770e9cdf1bf62",
+    "gzip_path": "development/selection_cases.json.gz",
+    "gzip_sha256": "04aa6145905294ebd6aa0bde041f6022d95f3766aba2710f41867d1328e380ba",
+    "original_bytes": 13746635,
+    "compressed_bytes": 817756
+  },
+  {
+    "path": "debug_99963003/evaluation_cases.json",
+    "sha256": "d3cbbce0564b3231089d65ff63a275fffe0d34b82fd1e81d5fc17fad315e3573",
+    "gzip_path": "debug_99963003/evaluation_cases.json.gz",
+    "gzip_sha256": "8a147b51129538fa9c8a926630d31a73d9ad83585036d07af10245d909451454",
+    "original_bytes": 859049,
+    "compressed_bytes": 51314
+  },
+  {
+    "path": "results/evaluation_cases.json",
+    "sha256": "2ebbf9c2f877cca097858c3a071bcbf13b1210d0c603ad5b085200de3ad391d2",
+    "gzip_path": "results/evaluation_cases.json.gz",
+    "gzip_sha256": "0a53df72bf67635f3987a0e4a23d4eed15d9b8a5210a4fa319fa76769c0f7354",
+    "original_bytes": 13744184,
+    "compressed_bytes": 816890
+  }
+]

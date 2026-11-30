@@ -1,0 +1,20 @@
+{
+  "baseline_source_modified": false,
+  "changed_reference_grid_only": {
+    "budgets": [
+      0.5
+    ],
+    "policies": [
+      "anchor_monitor_horizon"
+    ],
+    "prices": [
+      0.02
+    ]
+  },
+  "exact_decision_hash_match": true,
+  "maximum_absolute_numeric_difference": 1.1102230246251565e-16,
+  "original": "baseline/v12/deviceguard/methods.py::study_seed",
+  "passed": true,
+  "response_condition_cells": 15,
+  "seed": 14200103
+}

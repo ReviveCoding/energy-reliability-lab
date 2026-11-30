@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "source_lock_verified": 41,
+  "development_final_seeds_disjoint": true,
+  "raw": {
+    "rows_recomputed": 1920,
+    "target_observations_in_cases": 95904,
+    "max_absolute_errors": {
+      "mean_interval_score": 1.3322676295501878e-15,
+      "mean_width": 8.881784197001252e-16,
+      "lower_tail_penalty": 2.220446049250313e-16,
+      "upper_tail_penalty": 4.440892098500626e-16,
+      "coverage": 0.0,
+      "lower_miss_rate": 9.71445146547012e-17,
+      "upper_miss_rate": 9.71445146547012e-17,
+      "n_test": 0.0,
+      "n_missing_targets": 0.0,
+      "active_fraction": 8.326672684688674e-17,
+      "mean_strength": 8.326672684688674e-17
+    }
+  },
+  "statistics": {
+    "primary_rows": 10,
+    "seed_pairs_each": 16,
+    "family_sizes": [
+      5,
+      5
+    ],
+    "maximum_statistic_error": 4.440892098500626e-16,
+    "decision_recomputed": true
+  },
+  "clocks": {
+    "optimizer_rows": 16000,
+    "optimizer_failures": 0,
+    "gate_log_rows": 11372,
+    "first_settled_fit": 231,
+    "first_gate_eligible_clock": 302,
+    "matured_outcomes_only": true,
+    "fitted_objective_not_worse_than_zero": true
+  },
+  "replay": {
+    "first_final_seed": 1310103,
+    "arrays_compared": 190,
+    "maximum_absolute_array_error": 0.0,
+    "metrics_optimizer_and_gate_logs_reproduced": true
+  },
+  "limitations": [
+    "fixed external targets reused",
+    "seed uncertainty is not household uncertainty",
+    "no formal coverage, risk, noninferiority or regret guarantee"
+  ]
+}

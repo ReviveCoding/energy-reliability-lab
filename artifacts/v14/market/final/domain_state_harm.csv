@@ -1,0 +1,17 @@
+scope,domain,state,candidate,reference,candidate_loss,reference_loss,harm_fraction,passes
+domain,DE_KN_residential5,,selected_policy,v11_input,0.1060542044625331,0.1061888213781783,-0.0012677126829176988,True
+domain,DE_KN_residential6,,selected_policy,v11_input,0.13171104671461928,0.13133097628693707,0.0028939892051955685,True
+domain_state,DE_KN_residential5,0.0,selected_policy,v11_input,0.10516494330559675,0.10531939288087064,-0.001466487520001003,True
+domain_state,DE_KN_residential5,1.0,selected_policy,v11_input,0.1119696129842188,0.11225539189611032,-0.00254579229615981,True
+domain_state,DE_KN_residential5,2.0,selected_policy,v11_input,0.11340070374453871,0.11315914981760607,0.002134638933943833,True
+domain_state,DE_KN_residential6,0.0,selected_policy,v11_input,0.1307951336577997,0.1304101956610338,0.00295174771278206,True
+domain_state,DE_KN_residential6,1.0,selected_policy,v11_input,0.13694763653875783,0.13715597439466962,-0.0015189849135721634,True
+domain_state,DE_KN_residential6,2.0,selected_policy,v11_input,0.13991848219321415,0.13916164039060167,0.005438580635354517,True
+domain,DE_KN_residential5,,selected_policy,residual_endpoint,0.1060542044625331,0.10617401879594625,-0.0011284713037322813,True
+domain,DE_KN_residential6,,selected_policy,residual_endpoint,0.13171104671461928,0.13054794732309674,0.008909365603765096,True
+domain_state,DE_KN_residential5,0.0,selected_policy,residual_endpoint,0.10516494330559675,0.1052753299741217,-0.0010485521019224509,True
+domain_state,DE_KN_residential5,1.0,selected_policy,residual_endpoint,0.1119696129842188,0.11320426760781692,-0.010906431795269733,True
+domain_state,DE_KN_residential5,2.0,selected_policy,residual_endpoint,0.11340070374453871,0.11280927499139065,0.0052427316210763575,True
+domain_state,DE_KN_residential6,0.0,selected_policy,residual_endpoint,0.1307951336577997,0.12966219834287787,0.008737591444546666,True
+domain_state,DE_KN_residential6,1.0,selected_policy,residual_endpoint,0.13694763653875783,0.13642019671731304,0.0038662883805815618,True
+domain_state,DE_KN_residential6,2.0,selected_policy,residual_endpoint,0.13991848219321415,0.1378790605028765,0.01479138081518272,False

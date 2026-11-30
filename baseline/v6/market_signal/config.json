@@ -1,0 +1,250 @@
+{
+  "version": "6.0",
+  "seeds": [
+    11103,
+    11159,
+    11211,
+    11267,
+    11321,
+    11373,
+    11433,
+    11489
+  ],
+  "offsets": {
+    "market": 610000000,
+    "offline": 630000000,
+    "sentinel": 640000000,
+    "timeline": 650000000
+  },
+  "market": {
+    "hidden_units": 8,
+    "warmup_checkpoints": [
+      6400,
+      12800,
+      25600,
+      51200
+    ],
+    "candidate_steps": 160,
+    "batch_size": 256,
+    "learning_rate": 0.025,
+    "auxiliary_loss_weight": 0.5,
+    "weight_decay": 0.0001,
+    "path_probabilities": [
+      0.85,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "ridge_penalties": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "moment_prior_origins": 64,
+    "moment_block_size": 48,
+    "moment_se_multiplier": 1.28,
+    "gamma_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "synthetic_rows": 7200,
+    "horizon_steps": 6,
+    "outage_period_steps": 288,
+    "outage_start": 48,
+    "outage_end": 144,
+    "oof_fraction_cuts": [
+      0.4,
+      0.7,
+      1.0
+    ],
+    "horizon_purge": 5
+  },
+  "offline": {
+    "contexts": 4,
+    "target_bins": 4,
+    "release_events": 3,
+    "fit_episodes": 1600,
+    "contract_episodes": 320,
+    "tune_episodes": 320,
+    "select_episodes": 640,
+    "test_episodes": 1600,
+    "smoothing_candidates": [
+      0.01,
+      0.1,
+      1.0,
+      5.0,
+      20.0
+    ],
+    "generative_shrinkage_candidates": [
+      0.1,
+      1.0,
+      5.0,
+      20.0,
+      50.0
+    ],
+    "dependent_event_probability": 0.65,
+    "history_prior_count": 64.0,
+    "projection_tolerance": 1e-11,
+    "history_fit_fraction": 0.5
+  },
+  "sentinel": {
+    "contexts": 4,
+    "target_bins": 4,
+    "release_events": 3,
+    "fit_episodes": 1600,
+    "stream_episodes": 640,
+    "event1_delay": 1,
+    "event2_delay": 4,
+    "target_delay": 24,
+    "forgetting_factor": 0.995,
+    "pseudocount": 1.0,
+    "shift_fraction": 0.5,
+    "projection_tolerance": 1e-10,
+    "pending_prior_count": 64.0,
+    "inverse_ridge": 0.01,
+    "singular_threshold": 0.06,
+    "prior_l1_cap": 0.2,
+    "confidence_global_delta": 0.05,
+    "check_every": 8,
+    "law_window": 1600,
+    "gate_alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "practical_margin": 1e-06,
+    "operators": [
+      "weak_original",
+      "strong_control"
+    ],
+    "historical_per_class": [
+      128,
+      2048
+    ],
+    "event_budgets": [
+      8,
+      128,
+      2048
+    ],
+    "current_label_budgets": [
+      0,
+      32,
+      128,
+      512,
+      2048
+    ],
+    "test_samples": 4096,
+    "risk_delta": 0.05,
+    "identification_delta": 0.05,
+    "candidate_shrinks": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "smoothing": 1.0,
+    "minimum_gain": 1e-06,
+    "forecast_batch_size": 1024
+  },
+  "timeline": {
+    "contexts": 4,
+    "target_bins": 4,
+    "release_events": 3,
+    "fit_episodes": 1600,
+    "stream_episodes": 640,
+    "event1_delay": 1,
+    "event2_delay": 4,
+    "target_delay": 24,
+    "forgetting_factor": 0.995,
+    "pseudocount": 1.0,
+    "shift_fraction": 0.5,
+    "projection_tolerance": 1e-10,
+    "pending_prior_count": 64.0,
+    "inverse_ridge": 0.01,
+    "singular_threshold": 0.06,
+    "prior_l1_cap": 0.2,
+    "confidence_global_delta": 0.05,
+    "check_every": 8,
+    "law_window": 1600,
+    "gate_alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "practical_margin": 1e-06,
+    "operators": [
+      "weak_original",
+      "strong_control"
+    ],
+    "historical_per_class": [
+      2048
+    ],
+    "event_budgets": [
+      8,
+      128,
+      2048
+    ],
+    "current_label_budgets": [
+      0,
+      32,
+      128,
+      512,
+      2048
+    ],
+    "test_samples": 4096,
+    "risk_delta": 0.05,
+    "identification_delta": 0.05,
+    "candidate_shrinks": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "smoothing": 1.0,
+    "minimum_gain": 1e-06,
+    "sentinel_rates": [
+      1,
+      8
+    ],
+    "label_delays": [
+      4,
+      24
+    ],
+    "event_delay": 4,
+    "unlabeled_rate": 8,
+    "check_times": [
+      4,
+      8,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "forecast_batch_size": 1024
+  }
+}

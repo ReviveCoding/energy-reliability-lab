@@ -1,0 +1,17 @@
+domain,state,reference,relative_harm
+DE_KN_residential3,all,v11_input,-0.01209443922464859
+DE_KN_residential4,all,v11_input,-0.04014319862227256
+DE_KN_residential3,0,v11_input,-0.011344396861619366
+DE_KN_residential3,1,v11_input,-0.018451546136792785
+DE_KN_residential3,2,v11_input,-0.016268270934432838
+DE_KN_residential4,0,v11_input,-0.03891296836601488
+DE_KN_residential4,1,v11_input,-0.06108759684810072
+DE_KN_residential4,2,v11_input,-0.03813724783996608
+DE_KN_residential3,all,residual_endpoint,-0.0012757695331799823
+DE_KN_residential4,all,residual_endpoint,-0.029896201188265303
+DE_KN_residential3,0,residual_endpoint,-0.0019872256755256723
+DE_KN_residential3,1,residual_endpoint,0.006715952705948602
+DE_KN_residential3,2,residual_endpoint,0.0013133409241139482
+DE_KN_residential4,0,residual_endpoint,-0.027033719010307045
+DE_KN_residential4,1,residual_endpoint,-0.04802770110064636
+DE_KN_residential4,2,residual_endpoint,-0.0497885507658784

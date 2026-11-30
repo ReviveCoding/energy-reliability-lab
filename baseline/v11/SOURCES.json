@@ -1,0 +1,130 @@
+[
+  {
+    "id": "cost_acquisition",
+    "title": "Towards Cost Sensitive Decision Making",
+    "url": "https://proceedings.mlr.press/v258/li25h.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "active_measurement",
+    "title": "Learning-To-Measure: In-Context Active Feature Acquisition",
+    "url": "https://proceedings.mlr.press/v306/kobayashi26a.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "risk_monitoring",
+    "title": "On Continuous Monitoring of Risk Violations under Unknown Shift",
+    "url": "https://proceedings.mlr.press/v286/timans25a.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "mixture",
+    "title": "Mixture-of-Linear-Experts for Long-term Time Series Forecasting",
+    "url": "https://proceedings.mlr.press/v238/ni24a.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "batch",
+    "title": "Adaptive Batch Sizes for Active Learning: A Probabilistic Numerics Approach",
+    "url": "https://proceedings.mlr.press/v238/adachi24b.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "altt",
+    "title": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+    "url": "https://proceedings.mlr.press/v267/zecchin25a.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "multifidelity",
+    "title": "Optimal Model Management for Multifidelity Monte Carlo Estimation",
+    "url": "https://dspace.mit.edu/entities/publication/f104683d-44c4-40ec-bd06-47502c5c0bfd",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "proper_score",
+    "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+    "url": "https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "online_quantile",
+    "title": "Online Conformal Prediction via Online Optimization",
+    "url": "https://proceedings.mlr.press/v267/areces25a.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "selection_bias",
+    "title": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+    "url": "https://www.jmlr.org/papers/v11/cawley10a.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "household_data",
+    "title": "Individual Household Electric Power Consumption",
+    "url": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "stopping",
+    "title": "Hitting the target: stopping active learning at the cost-based optimum",
+    "url": "https://link.springer.com/article/10.1007/s10994-022-06253-1",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "confidence_sequences",
+    "title": "Time-uniform, nonparametric, nonasymptotic confidence sequences",
+    "url": "https://arxiv.org/abs/1810.08240",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "simultaneous_inference",
+    "title": "Simultaneous Inference Using Multiple Marginal Models",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/pst.2428",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "t_intervals",
+    "title": "NIST Confidence Limits for the Mean",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  },
+  {
+    "id": "quantile_implementation",
+    "title": "HistGradientBoostingRegressor official documentation",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html",
+    "accessed_date": "2026-11-27",
+    "source_kind": "primary paper,author repository,official dataset,or official documentation",
+    "performance_numbers_source": "v11 experiment only, not this reference"
+  }
+]

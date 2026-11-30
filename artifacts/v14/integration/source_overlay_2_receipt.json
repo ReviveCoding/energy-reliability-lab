@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "project": "market",
+      "remote_commit": "2617d3838d020b938700fa0f8483ab23be5f2452",
+      "local_commit": "39d6d90083b989cdf7289995b643049277539cd2",
+      "file_count": 152,
+      "all_transferred_git_blobs_sha256_verified": true,
+      "clean": true
+    },
+    {
+      "project": "twin",
+      "remote_commit": "73019b880b178367346ca81edec5d2acc3aa48b5",
+      "local_commit": "c707bdf7f87fa850b63aeca88b981dfebe963636",
+      "file_count": 82,
+      "all_transferred_git_blobs_sha256_verified": true,
+      "clean": true
+    }
+  ],
+  "packet_sha256": "6b974e2797b17f61a385a07ebda156e61716e4d5ad9c2acf073e62434bd78870"
+}

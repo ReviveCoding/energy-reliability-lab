@@ -1,0 +1,13 @@
+test_closed_anchor_never_reopens (device_portability_contracts.ContractTests.test_closed_anchor_never_reopens) ... ok
+test_future_payloads_do_not_change_earlier_choices (device_portability_contracts.ContractTests.test_future_payloads_do_not_change_earlier_choices) ... ok
+test_posterior_only_changes_on_given_rows (device_portability_contracts.ContractTests.test_posterior_only_changes_on_given_rows) ... ok
+test_query_overlap_unique_labels_and_total_cap (device_portability_contracts.ContractTests.test_query_overlap_unique_labels_and_total_cap) ... ok
+test_strict_maturity_boundary (device_portability_contracts.ContractTests.test_strict_maturity_boundary) ... ok
+test_unpurchased_payloads_do_not_affect_policy (device_portability_contracts.ContractTests.test_unpurchased_payloads_do_not_affect_policy) ... ok
+test_unsupported_safe_exactly_matches_original (device_portability_contracts.ContractTests.test_unsupported_safe_exactly_matches_original) ... ok
+test_value_decomposition_matches_normal_integral (device_portability_contracts.ContractTests.test_value_decomposition_matches_normal_integral) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.039s
+
+OK

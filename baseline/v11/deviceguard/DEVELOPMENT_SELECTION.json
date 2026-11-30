@@ -1,0 +1,37 @@
+{
+  "selected_gain_prior": "source_score",
+  "selected_ridge": 10.0,
+  "se_multiplier": 0.0,
+  "development_seeds": [
+    70103,
+    70240,
+    70377,
+    70514
+  ],
+  "selection_seeds_untouched": [
+    75103,
+    75240,
+    75377,
+    75514
+  ],
+  "final_seeds_untouched": [
+    81103,
+    81240,
+    81377,
+    81514,
+    81651,
+    81788,
+    81925,
+    82062,
+    82199,
+    82336,
+    82473,
+    82610,
+    82747,
+    82884,
+    83021,
+    83158
+  ],
+  "selection_criterion": "2fold household-heldout exact paired gain MSE across5conditions3responses; never final labels",
+  "reason_added_prior": "Initial debug found absolute gain regression can discard useful original ranking; residual-to-source-score prior added before selection/final. Initial code/results retained."
+}

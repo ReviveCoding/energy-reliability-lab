@@ -1,0 +1,109 @@
+  case=rho_0.95 calendar=600 seconds=1.40
+  case=DE_KN_residential5 calendar=8760 seconds=20.75
+  case=DE_KN_residential6 calendar=8760 seconds=20.02
+development seed=18201062 seconds=45.15 metrics=150
+{
+  "selected_method": "ew_eta0p1",
+  "kind": "ew",
+  "rate": 0.1,
+  "development_eligible": false,
+  "scores": [
+    {
+      "method": "ew_eta0p03",
+      "controlled_score_ratio": 0.9996742847354148,
+      "controlled_lower_tail_penalty_ratio": 0.9963119781180161,
+      "controlled_upper_tail_penalty_ratio": 0.9994582526946963,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9995983797057976,
+      "external_score_ratio": 0.9305456390180947,
+      "external_lower_tail_penalty_ratio": 0.598184185098577,
+      "external_upper_tail_penalty_ratio": 1.0269281094466831,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.929312991802386,
+      "objective": 0.9651099618767547,
+      "eligible": false
+    },
+    {
+      "method": "fixed_share_eta0p03",
+      "controlled_score_ratio": 0.9997052587877923,
+      "controlled_lower_tail_penalty_ratio": 0.9966364535410623,
+      "controlled_upper_tail_penalty_ratio": 0.9994342372168518,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.999636571984088,
+      "external_score_ratio": 0.9523528508403049,
+      "external_lower_tail_penalty_ratio": 0.712017566865425,
+      "external_upper_tail_penalty_ratio": 1.0142693713142683,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9515072289827593,
+      "objective": 0.9760290548140486,
+      "eligible": false
+    },
+    {
+      "method": "optimistic_eta0p03",
+      "controlled_score_ratio": 0.999719155662525,
+      "controlled_lower_tail_penalty_ratio": 0.9968426065152558,
+      "controlled_upper_tail_penalty_ratio": 0.9992822312824869,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9996537074012007,
+      "external_score_ratio": 0.9491612449313246,
+      "external_lower_tail_penalty_ratio": 0.6930351513806442,
+      "external_upper_tail_penalty_ratio": 1.0148433170231514,
+      "external_first120_ratio": 0.9999999999999999,
+      "external_later_ratio": 0.948258979774759,
+      "objective": 0.9744402002969248,
+      "eligible": false
+    },
+    {
+      "method": "ew_eta0p1",
+      "controlled_score_ratio": 0.9995531785029349,
+      "controlled_lower_tail_penalty_ratio": 0.9948310010261406,
+      "controlled_upper_tail_penalty_ratio": 0.9995782577374155,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9994490507488625,
+      "external_score_ratio": 0.929694354745535,
+      "external_lower_tail_penalty_ratio": 0.5950167846140553,
+      "external_upper_tail_penalty_ratio": 1.0293499921692695,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9284465992893427,
+      "objective": 0.964623766624235,
+      "eligible": false
+    },
+    {
+      "method": "fixed_share_eta0p1",
+      "controlled_score_ratio": 0.9996307903622601,
+      "controlled_lower_tail_penalty_ratio": 0.9957527221981818,
+      "controlled_upper_tail_penalty_ratio": 0.9994843032099758,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9995447493579391,
+      "external_score_ratio": 0.9387995214382318,
+      "external_lower_tail_penalty_ratio": 0.6323194016592225,
+      "external_upper_tail_penalty_ratio": 1.0219362876873255,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9377133607071746,
+      "objective": 0.969215155900246,
+      "eligible": false
+    },
+    {
+      "method": "optimistic_eta0p1",
+      "controlled_score_ratio": 0.9996830662203479,
+      "controlled_lower_tail_penalty_ratio": 0.9964954705857206,
+      "controlled_upper_tail_penalty_ratio": 0.9989575860575197,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9996092076372635,
+      "external_score_ratio": 0.9361763355171346,
+      "external_lower_tail_penalty_ratio": 0.6175046327485566,
+      "external_upper_tail_penalty_ratio": 1.0225473182981,
+      "external_first120_ratio": 0.9999999999999999,
+      "external_later_ratio": 0.9350436195694403,
+      "objective": 0.9679297008687413,
+      "eligible": false
+    }
+  ],
+  "development_results_sha256": "d05f03ffe7a258ebd1dd666eacce0e55ec8b660f8f93ac126072b486bfe56fe8",
+  "selected_utc": "2026-11-30T11:43:47.563152+00:00",
+  "final_target_values_read": false,
+  "final_seeds_evaluated": false,
+  "default_until_all_gates_pass": "latent_direct",
+  "rule": "minimum eligible equal-track macro relative score; diagnostic minimum if none eligible"
+}
+

@@ -1,0 +1,13 @@
+  case=DE_KN_residential5 calendar=8760 seconds=21.79
+  case=DE_KN_residential6 calendar=8760 seconds=21.71
+development seed=18200377 seconds=48.13 metrics=150
+  case=rho_0 calendar=600 seconds=1.92
+  case=rho_0.8 calendar=600 seconds=1.25
+  case=rho_0.95 calendar=600 seconds=1.27
+  case=DE_KN_residential5 calendar=8760 seconds=20.15
+  case=DE_KN_residential6 calendar=8760 seconds=23.07
+development seed=18200514 seconds=48.01 metrics=150
+  case=rho_0 calendar=600 seconds=1.26
+  case=rho_0.8 calendar=600 seconds=1.64
+  case=rho_0.95 calendar=600 seconds=1.76
+

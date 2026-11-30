@@ -1,0 +1,61 @@
+{
+  "automatic_maintenance_scope": "Disabled only for these commands; no persistent Git configuration changed",
+  "completed_utc": "2026-11-30T16:04:13.850915+00:00",
+  "git_connectivity_output": "",
+  "git_connectivity_passed": true,
+  "initial_windows_contract_receipt": "portability/WINDOWS_PORTABILITY_VERIFICATION.json",
+  "integration_commit": "1f448f197ebc4bf7e8d621b5a4f8c28afddf536a",
+  "linux_support_commit": "7bf958fc0e8493804b15351c0f619d4fae26f27b",
+  "maintenance_observation": "Earlier automatic geometric-repack reported a multi-pack-index permission warning; commit succeeded and read-only connectivity verification passed",
+  "parent_integration_commit": "339a3f0de303fd4d45f8ec06166076b3ab54ce88",
+  "passed": true,
+  "prior_branch_refs_unchanged": true,
+  "prior_tracked_files_unchanged": 1167,
+  "projects": {
+    "device": {
+      "files_checked": 38,
+      "linux_commit": "dbc56be99fb93a8cff83ccb1ce0c12cce4c5e2d4",
+      "windows_commit": "ccd7e712877fa4cc382a5cfae601915a8fa20d6a"
+    },
+    "market": {
+      "files_checked": 213,
+      "linux_commit": "c3f98a013a27333801cb541987dfc7feb99ce592",
+      "windows_commit": "b944f3104558abbfd59f3f802281c6cf94289317"
+    },
+    "physical": {
+      "files_checked": 62,
+      "linux_commit": "61f15a6fa69066a27cded66cfb2c0a5f5b0682af",
+      "windows_commit": "47061d1e5414bd511a806a01df71e8708be4942e"
+    },
+    "signal": {
+      "files_checked": 25,
+      "linux_commit": "cc50c3d316e57338fd1a9a38143d886ea4380386",
+      "windows_commit": "9a212ab44a584488dedb289ed9498291c2503e85"
+    },
+    "twin": {
+      "files_checked": 63,
+      "linux_commit": "8075de1d54665a72eab464d71ecb39db5f36ff32",
+      "windows_commit": "6123e4f64d0099edbac96e7e19e8b5f5dd2fd02c"
+    }
+  },
+  "raw_evidence": "Complete separately delivered raw ZIPs; not copied into these Windows worktrees",
+  "support_files": {
+    ".gitattributes": "34267287edeff2e11a3c3f0fac2fed50152d163cd45224327171aafe3e5ae09f",
+    "docs/V15_FINAL_REPORT_KO.md": "10beb05d7265a13569e7828a5e630b60f00ce88769512ff040afc91e2608ae2d",
+    "docs/V15_REPORT_CORRECTIONS.md": "863ec45d4c0ac9b2a6f61568b4cd8a88d78c9de878883ebf12438ed529b88f83",
+    "portability/v15/PORTABILITY_AMENDMENT.md": "65f75b2bbce432aac4e743420c6c077a6f113c4495d02eb780e87e5810ab1665",
+    "portability/v15/market_test_adapter.py": "2f734c20b32b0c72d0c264a8c7f37f796700c0c65528b4822aca513a7d09f149",
+    "portability/v15/physical_test_adapter.py": "cb7db79bfe34447367b3b64b9b4d5491a735d1baa38b327cd2b4ff371f8495ec",
+    "scripts/apply_v15_remote_packet.py": "122dbe923178b889ec69c8c0cabdc26e80d0e0225d57d32910f3e09b836cc9de",
+    "scripts/build_v15_remote_packet.py": "0de36827f8c9a7701efef01dbbfc0271b0b5e862db76ce2a9fcaf8d3aa70c0d4",
+    "scripts/collect_v15_windows.py": "381b56bf765c09d674dae5fec8cbafd72c0967b90cef6ad581f6682147fb9c3b",
+    "scripts/finalize_v15_windows_delivery.py": "73e67fe5b2e5582b299c59898cbc4391af386b544dd3ab7e7fcad822fcc13a6f",
+    "scripts/package_v15_raw.py": "2251aea0fca8d7f5cd6f220240af293c14796ff8250b09873f970471113f549c",
+    "scripts/package_v15_source.py": "841ad268531456c2e77f903e5a34a743b5b30f4a02b96f0102a34cf9be0cf6ab",
+    "scripts/verify_v15_artifacts.py": "98ee6b38acac50d64fe57bce2c17d0179266259bfdd19ea811f56e393c8ae4cf",
+    "scripts/verify_v15_integrated.py": "34da8ee893464e527efacb312faf6c20de628666863b3192d93063466a551c35",
+    "scripts/verify_v15_windows.py": "7bb1795ddea78403c7851dccc8cb0c535acefce6fa62b0e228f2d42cd66d211f",
+    "v15/REPRODUCE.md": "b3c74a410fe4640359d239633b193419478f9961ea42cccbe31b861b5bdef131"
+  },
+  "windows_contract_receipt": "portability_v2/WINDOWS_PORTABILITY_VERIFICATION.json"
+}

@@ -1,0 +1,96 @@
+{
+  "project": "MarketForge-QTR-Energy",
+  "version": "v14",
+  "upstream_offset": 1210000000,
+  "development_domains": [
+    1,
+    2,
+    3
+  ],
+  "selection_domains": [
+    1,
+    2,
+    3
+  ],
+  "path_probabilities": [
+    0.85,
+    0.05,
+    0.05,
+    0.05
+  ],
+  "experts": [
+    "legacy_full",
+    "v11_input",
+    "residual_endpoint",
+    "residual_recent"
+  ],
+  "eta_candidates": [
+    0.02,
+    0.1
+  ],
+  "share": 0.01,
+  "state_pool_prior_origins": 64,
+  "anchor_floor": 0.2,
+  "prior": [
+    0.45,
+    0.35,
+    0.15,
+    0.05
+  ],
+  "recent_bias_window": 32,
+  "recent_bias_clip_in_gate_mae": 1,
+  "update_loss_clip": 10,
+  "selection_rule": [
+    "max domain/state excess harm above 1% vs v11_input",
+    "equal-seed equal-domain mean MAE ratio vs v11_input",
+    "fixed candidate order"
+  ],
+  "primary_pairs": [
+    [
+      "selected_policy",
+      "v11_input"
+    ],
+    [
+      "selected_policy",
+      "residual_endpoint"
+    ]
+  ],
+  "independent_unit": "computational seed, domains averaged within seed; household count reported separately",
+  "development_units": "Tetouan source power units, physical scale unspecified",
+  "external_units": "kWh per next hour from observed cumulative-meter increments",
+  "promotion": {
+    "mean_improvement_fraction_vs_v11": 0.005,
+    "raw_residual_harm_fraction_max": 0.001,
+    "holm_alpha": 0.05,
+    "domain_state_harm_fraction_max": 0.01
+  },
+  "external": {
+    "source": "OPSD household_data 2020-04-15",
+    "status": "fresh-site calendar/quality adapter preregistered; not yet scored",
+    "sites_reserved": [
+      "DE_KN_residential5",
+      "DE_KN_residential6"
+    ],
+    "publisher_imputed_targets_allowed": false,
+    "source_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "boundary_contract": "external_contract.json"
+  },
+  "v13_exact_replay": "pending original source; v12_global_guard is the included callable comparator and is not labeled v13",
+  "post_final_tuning": false,
+  "statistics": {
+    "seed_aggregation": "equal arithmetic mean of native MAE over the two sites; seeds paired before contrasts",
+    "point_estimate": "mean paired candidate-minus-reference loss; percent improvement is ratio of mean seed losses",
+    "confidence_interval": "pointwise two-sided Student t 95% on paired seed differences",
+    "tests": "two-sided paired t, Holm over two primary contrasts; exact two-sided sign test excludes exact ties",
+    "promotion_significance": "both primary Holm adjusted paired t p-values < 0.05, with practical gates independently required",
+    "domain_state_harm_reference": [
+      "v11_input",
+      "residual_endpoint"
+    ],
+    "harm_aggregation": "ratio of candidate/reference arithmetic mean loss across seeds within each domain and each domain/state",
+    "external_domain_count": 2,
+    "computational_seed_count": 16,
+    "population_scope": "two convenience sites; seed inference is conditional on these sites, not 16 independent households",
+    "cross_project_population_dependence": "TwinResolve-Interval may use the same two newly reserved sites; its results do not add independent population replication"
+  }
+}

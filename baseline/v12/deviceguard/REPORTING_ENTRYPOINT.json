@@ -1,0 +1,14 @@
+{
+  "wrapper": "review/entrypoint.py",
+  "wrapper_sha256": "ee48ec27439f0a59a4b3793b6d47355b31d41d76112987329719223d236233f2",
+  "original_locked_files_unchanged": {
+    "run.py": true,
+    "verify_replay.py": true,
+    "build_report.py": true
+  },
+  "reason": "Explicit v12 runner binding prevents inherited v2 run module name collision. No original source or final lock modified.",
+  "commands": [
+    "python v12/deviceguard/review/entrypoint.py verify_replay.py",
+    "python v12/deviceguard/review/entrypoint.py build_report.py"
+  ]
+}

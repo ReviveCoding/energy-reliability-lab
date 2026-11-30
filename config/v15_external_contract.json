@@ -1,0 +1,47 @@
+{
+  "version": "v15",
+  "source": "Open Power System Data household_data release 2020-04-15",
+  "publisher_url": "https://data.open-power-system-data.org/household_data/2020-04-15/",
+  "license": "CC-BY-4.0",
+  "csv_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "candidate_sites": [
+    "DE_KN_residential1",
+    "DE_KN_residential2",
+    "DE_KN_residential3",
+    "DE_KN_residential4"
+  ],
+  "excluded_previously_evaluated_sites": [
+    "DE_KN_residential5",
+    "DE_KN_residential6"
+  ],
+  "train_start": "2016-01-01T00:00:00Z",
+  "train_stop": "2016-07-01T00:00:00Z",
+  "development_start": "2016-07-01T00:00:00Z",
+  "development_stop": "2017-01-01T00:00:00Z",
+  "final_start": "2017-01-01T00:00:00Z",
+  "final_stop": "2017-07-01T00:00:00Z",
+  "minimum_valid_targets_per_partition": 1000,
+  "minimum_valid_targets_per_final_half": 1000,
+  "minimum_twin_calibration_valid": 128,
+  "twin_calibration_clock_hours": 600,
+  "twin_warmup_clock_hours": 24,
+  "twin_base_model_training_stop": "2016-06-05 00:00:00+00:00",
+  "quality_rule": "Include all previously unused candidate households meeting registered count and calibration criteria; no predictive performance used",
+  "target": "difference of consecutive clean cumulative grid_import kWh endpoints",
+  "target_fill": false,
+  "exclude_interpolated_endpoints": true,
+  "exclude_negative_resets": true,
+  "clock_compression": false,
+  "native_availability_hours": 1,
+  "simulated_publication_history": true,
+  "prediction_performance_seen": false,
+  "development_selection_target_reuse": "Same permitted 2016H2 observed population, disjoint stochastic seeds; seed count is not population count",
+  "final_evaluation_interpretation": "2017H1 temporal holdout in newly introduced households after past-data fitting; not zero-shot unseen-household prediction",
+  "half_split_rule": "integer midpoint of complete final calendar, independently of target validity",
+  "datapackage_sha256": "93500241f4bb19f84f2668b100f53ec531e0c7dcbfa5d8759425c1375d588670",
+  "selected_sites": [
+    "DE_KN_residential3",
+    "DE_KN_residential4"
+  ],
+  "independent_households": 2
+}

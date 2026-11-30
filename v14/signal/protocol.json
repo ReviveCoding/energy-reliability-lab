@@ -1,0 +1,263 @@
+{
+  "version": "14.0",
+  "project": "ENERGY SignalForge-QX-Acquire",
+  "sentinel": {
+    "contexts": 4,
+    "target_bins": 4,
+    "release_events": 3,
+    "fit_episodes": 1600,
+    "stream_episodes": 640,
+    "event1_delay": 1,
+    "event2_delay": 4,
+    "target_delay": 24,
+    "forgetting_factor": 0.995,
+    "pseudocount": 1.0,
+    "shift_fraction": 0.5,
+    "projection_tolerance": 1e-10,
+    "pending_prior_count": 64.0,
+    "inverse_ridge": 0.01,
+    "singular_threshold": 0.06,
+    "prior_l1_cap": 0.2,
+    "confidence_global_delta": 0.05,
+    "check_every": 8,
+    "law_window": 1600,
+    "gate_alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "practical_margin": 1e-06,
+    "operators": [
+      "weak_original",
+      "strong_control"
+    ],
+    "historical_per_class": [
+      2048
+    ],
+    "event_budgets": [
+      2048
+    ],
+    "current_label_budgets": [
+      0,
+      32,
+      128,
+      512,
+      2048
+    ],
+    "test_samples": 4096,
+    "risk_delta": 0.05,
+    "identification_delta": 0.05,
+    "candidate_shrinks": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "smoothing": 1.0,
+    "minimum_gain": 1e-06,
+    "forecast_batch_size": 1024,
+    "policy_caps": [
+      512,
+      2048
+    ],
+    "partial_law_fraction": 0.5,
+    "combined_law_fraction": 0.5,
+    "practical_improvement_nats": 0.01
+  },
+  "offset": 2640000000,
+  "debug_seed": 999125103,
+  "budgets": [
+    0,
+    32,
+    128,
+    512,
+    2048
+  ],
+  "caps": [
+    512
+  ],
+  "delays": [
+    0,
+    24,
+    96
+  ],
+  "price": 0.1,
+  "horizon": 1024,
+  "estimated_p0_labels": 256,
+  "references": [
+    "https://proceedings.mlr.press/v238/adachi24b.html",
+    "https://proceedings.mlr.press/v97/laroche19a.html",
+    "https://www.jmlr.org/papers/v11/cawley10a.html"
+  ],
+  "theory": "Frozen v9 independent betting, same eight candidates and five looks, risk_delta .05 per policy episode. Even fitting and odd audit for current-fitted candidates; all-prefix audit for fixed p0_only/spectral. No arbitrary current-label reuse. Upper bound guarantees risk against baseline, not cost.",
+  "training": "Empirical rollout bank from preserved historical training trajectories plus v14 development. New v14 selection seeds used only to choose expected/CVaR and baseline fallback. No final tuning.",
+  "statistical_contract": "Paired n16 seed means; three within-delay Holm3 families. Practical mean improvement .01 at delays0/96; max cell harm .02; weak-prior wrong-stop and stable/full-law acquisition checks. Conditional synthetic evidence only.",
+  "stopping": "At most four paid registered prefixes0,32,128,512; same certificate delta allocated across original eight candidates x five looks including unused2048. No new certification looks. Complete policy choice at n0, optional policy choice after32. Direct batches skip service at intermediate prefixes.",
+  "latency": "Immutable original certified snapshot is served while awaiting every paid batch. Baseline service and latency ablations are retained separately.",
+  "cost": "J=episode-average expected conditional log loss +.1*current_labels/1024. Historical8192channel labels and independent256p0 bank recorded separately and not charged as newly purchased per policy. Supervised fixed has no historical bank requirement. Otherprices are frozen-policy repricing, not retraining.",
+  "scope": "New-seed conditional synthetic evidence within finite36-outcome family only. No external real-data validation, universal/global optimality, total-cost or market-value claim.",
+  "active_budgets": [
+    0,
+    32,
+    128,
+    512
+  ],
+  "practical_margin": 0.01,
+  "implementation": "Candidate-aware empirical finite Bellman rollout with paid-prefix-only observations, fixed original certificates and same complete-plan topology.",
+  "created_utc": "2026-11-30T11:29:01.132122+00:00",
+  "reused_training_files": [
+    "v10/signal/development/training_cases.json.gz",
+    "v11/signal/development/fresh_training_cases.json.gz"
+  ],
+  "training_partition": "Empirical trajectory bank uses all historical development seeds plus eight v14 development seeds. The inner rollout excludes the entire queried training seed when constructing an outer probe32 response. Final and selection seeds never train the model.",
+  "inner_options": [
+    "anchor",
+    "stop",
+    "jump128",
+    "jump512"
+  ],
+  "outer_options": [
+    "anchor",
+    "stop",
+    "jump128",
+    "jump512",
+    "probe32"
+  ],
+  "primary_families": [
+    {
+      "delay": 0,
+      "candidate": "voi_safe",
+      "references": [
+        "v12",
+        "fixed_certified",
+        "fixed_supervised"
+      ],
+      "correction": "Holm3 within delay",
+      "independent_unit": "seed mean over ten operator/world cells",
+      "practical_margin_vs_v12": 0.01
+    },
+    {
+      "delay": 24,
+      "candidate": "voi_safe",
+      "references": [
+        "v12",
+        "fixed_certified",
+        "fixed_supervised"
+      ],
+      "correction": "Holm3 within delay",
+      "independent_unit": "seed mean over ten operator/world cells",
+      "practical_margin_vs_v12": 0.01
+    },
+    {
+      "delay": 96,
+      "candidate": "voi_safe",
+      "references": [
+        "v12",
+        "fixed_certified",
+        "fixed_supervised"
+      ],
+      "correction": "Holm3 within delay",
+      "independent_unit": "seed mean over ten operator/world cells",
+      "practical_margin_vs_v12": 0.01
+    }
+  ],
+  "selection": "Per delay choose lowest selection macro J between expected and CVaR, ties CVaR; safe policy enabled only if mean below v12 and maximum mean cell harm <=.02; otherwise exact v12.",
+  "calibration_scope": "The support distance limit is a development-observation 95th percentile with each entire queried development seed excluded from its neighbor search. It is a heuristic support rule, not a statistical risk or cost certificate.",
+  "output_methods": [
+    "v12",
+    "frozen_v10",
+    "early_anchor",
+    "refit_v9",
+    "v11_combined",
+    "fixed_certified",
+    "fixed_supervised",
+    "no_query",
+    "v12_no_early",
+    "v12_latency_blind",
+    "v12_guard0",
+    "v12_no_probe",
+    "voi_expected",
+    "voi_cvar",
+    "voi_safe"
+  ],
+  "seed_splits": {
+    "development": [
+      16200103,
+      16200240,
+      16200377,
+      16200514,
+      16200651,
+      16200788,
+      16200925,
+      16201062
+    ],
+    "selection": [
+      16300103,
+      16300240,
+      16300377,
+      16300514,
+      16300651,
+      16300788,
+      16300925,
+      16301062
+    ],
+    "final": [
+      16400103,
+      16400240,
+      16400377,
+      16400514,
+      16400651,
+      16400788,
+      16400925,
+      16401062,
+      16401199,
+      16401336,
+      16401473,
+      16401610,
+      16401747,
+      16401884,
+      16402021,
+      16402158
+    ]
+  },
+  "candidate_set": [
+    "v12",
+    "frozen_v10",
+    "early_anchor",
+    "refit_v9",
+    "v11_combined",
+    "fixed_certified",
+    "fixed_supervised",
+    "no_query",
+    "v12_no_early",
+    "v12_latency_blind",
+    "v12_guard0",
+    "v12_no_probe",
+    "voi_expected",
+    "voi_cvar",
+    "voi_safe"
+  ],
+  "new_algorithm": {
+    "neighbors": 32,
+    "minimum_distinct_training_seeds": 8,
+    "cvar_alpha": 0.8,
+    "support_distance_quantile": 0.95,
+    "initial_options": [
+      "stop",
+      "jump128",
+      "jump512",
+      "probe32"
+    ],
+    "inner_options": [
+      "stop",
+      "jump128",
+      "jump512"
+    ],
+    "training_truth_is_response_only": true,
+    "runtime_world_label": false,
+    "final_once": true
+  },
+  "baseline_model_contract": "Original v12 residual calibration and guard configuration are read only from preserved baseline model files.",
+  "value_decomposition": "Three additive offline responses: same-candidate fitting gain, already-certified candidate selection gain, and switching gain unlocked by newly certified status. The last two are an operational attribution, not uniquely identified causal effects."
+}

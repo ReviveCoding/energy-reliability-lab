@@ -1,0 +1,191 @@
+{
+  "baseline_protocol_sha256": "63c39d87455e9f75407646c580106a763c480d3bb3cae1afb3507791d635becf",
+  "command": [
+    "v14/twin/run.py",
+    "smoke"
+  ],
+  "config": {
+    "alpha": 0.2,
+    "bias_prior_mass": 64,
+    "bias_window": 128,
+    "calibration_minimum": 64,
+    "calibration_window": 256,
+    "candidate_kinds": [
+      "ew",
+      "fixed_share",
+      "optimistic"
+    ],
+    "controlled_calibration_n": 600,
+    "controlled_test_n": 600,
+    "created_utc": "2026-11-27T09:38:50.944194+00:00",
+    "debug_seed": 13990103,
+    "development_gate_multipliers": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "development_seeds": [
+      1300103,
+      1300240,
+      1300377,
+      1300514
+    ],
+    "direct_floor": 0.5,
+    "exclude_initial_scored": 120,
+    "external_years": [
+      2017,
+      2018
+    ],
+    "final_seeds": [
+      1310103,
+      1310240,
+      1310377,
+      1310514,
+      1310651,
+      1310788,
+      1310925,
+      1311062,
+      1311199,
+      1311336,
+      1311473,
+      1311610,
+      1311747,
+      1311884,
+      1312021,
+      1312158
+    ],
+    "fixed_share": 0.01,
+    "gate_block_size": 24,
+    "gate_margin_fraction": 0.0025,
+    "gate_minimum": 48,
+    "gate_strengths": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "gate_windows": [
+      48,
+      144
+    ],
+    "hypotheses": [
+      "Discarding early filter-transient residuals can reduce stale calibration bias.",
+      "A two-window delayed prequential gate can retain direct forecasts when realized interval-score gains are absent.",
+      "Conditional features are compared at the same penalty .1, same gate threshold and same history."
+    ],
+    "information_contract": "Only original issued quantiles, scale and lag2 release feature; each target enters fitting and gate only at its issue+24. Calibration history excludes first120 scored issues. Gate history begins at first potentially corrected issue and is scored prequentially, never retroactively with current coefficients. Missing targets preserve clock and are skipped.",
+    "latent_maxiter": 500,
+    "latent_variance": 0.75,
+    "offset_cap": 0.6,
+    "offset_refit_period": 24,
+    "outcome_noise_variance": 0.25,
+    "phase_harm_tolerance": 0.01,
+    "practical_fraction": 0.005,
+    "prepared_development": "v10/twinresolve/prepared_development",
+    "prepared_final": "v10/twinresolve/prepared_final",
+    "preservation": "Read-only v1-v11; only v12/twinresolve writes. CPU and BLAS/OMP/MKL threads1; no final-result retuning.",
+    "primary_family_size": 2,
+    "primary_pairs": [
+      [
+        "selected",
+        "latent_direct"
+      ],
+      [
+        "selected",
+        "v11_global002"
+      ],
+      [
+        "guard_global",
+        "settled_global"
+      ],
+      [
+        "settled_global",
+        "global01"
+      ],
+      [
+        "guard_conditional",
+        "guard_global"
+      ]
+    ],
+    "prior": [
+      0.7,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "project": "TwinResolve-Interval",
+    "promotion": "Selected must beat direct by .5% simultaneous practical interval and Holm p<.05 in both controlled and reused external track. If not, direct remains default.",
+    "rates": [
+      0.03,
+      0.1
+    ],
+    "release_bias": 0.8,
+    "release_lags": [
+      2,
+      8,
+      24
+    ],
+    "revision_rng_offset": 9100000,
+    "rhos": [
+      0.0,
+      0.8,
+      0.95
+    ],
+    "scenarios": [
+      "independent",
+      "release_bias_shift"
+    ],
+    "scope": "New simulation/release seeds, reused fixed one-household winter/summer targets and Tetouan development targets. No new household/generalization claim; no formal coverage, noninferiority, risk or regret guarantee. Block SE is heuristic under temporal dependence.",
+    "selection": "First select a common SE multiplier using global gate development equal-track mean normalized score, with each-track full ratio<=1 and each-track disjoint 120-origin phase ratio<=1.02; if none feasible retain c=1 as diagnostic. With that SAME multiplier compare global and conditional gate plus exact direct; select eligible minimum equal-track ratio, ties prefer exact direct. Raw settled offsets are retained as ablations, not primary selection candidates.",
+    "shock_fraction": 0.5,
+    "sources": [
+      {
+        "scope": "Delayed loss availability precedent; v12 gate is not DORM+ and inherits no theorem.",
+        "title": "Online Learning with Optimism and Delay",
+        "url": "https://proceedings.mlr.press/v139/flaspohler21a.html"
+      },
+      {
+        "scope": "Online quantile correction precedent; assumptions/algorithm are not claimed reproduced.",
+        "title": "Online Conformal Prediction via Online Optimization",
+        "url": "https://proceedings.mlr.press/v267/areces25a.html"
+      }
+    ],
+    "state_seed_offset": 8100000,
+    "statistics": "Conditions and scenarios averaged within each of 16 independent simulation/release seeds. Separate Holm family of 5 paired t and sign contrasts per track. Practical .5% uses two-sided family-Bonferroni95 interval on candidate-.995reference. Alias selected denotes one fixed chosen policy and is not extra independent evidence.",
+    "tail_harm_tolerance": 0.01,
+    "update_clip": 10.0,
+    "version": "12.0",
+    "warmup_origins": 24
+  },
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "external_csv_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "heldout_target_access_begins_after_this_receipt": false,
+  "no_repeated_final_samples": true,
+  "phase": "smoke",
+  "seeds": [
+    18200103
+  ],
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v14-twin-delayed-aggregation.md": "ff9f2156865ac4b77a0ebd877b108482463e71bd2f05430e85b8c0d9f316f1a5",
+    "v14/twin/external.py": "222bd6526e7e8603f7f9274d999116fbcb8a81457257f8d829ae00b5d9702d3a",
+    "v14/twin/external_contract.json": "50974581e9f6a27c407103f0c587f9d0faa4afc5b4f911e6b4b0a63edcd0626b",
+    "v14/twin/methods.py": "3f03e151215a3b7014f3a84ae1b90248a4f068cde12da856db2c1dde27979026",
+    "v14/twin/run.py": "ddc96bf0f414ddfa1311dfb077815403c701573b60f012cd52971e0b6c13b97d",
+    "v14/twin/test_contracts.py": "5c6a1972b40e42aec6b979987856d93bdb6f8baee3c44866990b5042822e62f7"
+  },
+  "started_utc": "2026-11-30T11:35:23.891692+00:00"
+}

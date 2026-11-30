@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "completed_utc": "2026-11-30T11:43:47.279801+00:00",
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "per_seed_sha256": "d05f03ffe7a258ebd1dd666eacce0e55ec8b660f8f93ac126072b486bfe56fe8",
+  "phase_per_seed_sha256": "44e10b732a035041a25842311739fa7ac9e51b69d4d022832297c4ae4289058a",
+  "seconds": 383.28730871099833,
+  "seeds": [
+    18200103,
+    18200240,
+    18200377,
+    18200514,
+    18200651,
+    18200788,
+    18200925,
+    18201062
+  ],
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v14-twin-delayed-aggregation.md": "ff9f2156865ac4b77a0ebd877b108482463e71bd2f05430e85b8c0d9f316f1a5",
+    "v14/twin/external.py": "5a337cf969de282524e2fc55585e675058bac284e6b894a19c21838c05cb5bfb",
+    "v14/twin/external_contract.json": "50974581e9f6a27c407103f0c587f9d0faa4afc5b4f911e6b4b0a63edcd0626b",
+    "v14/twin/methods.py": "3f03e151215a3b7014f3a84ae1b90248a4f068cde12da856db2c1dde27979026",
+    "v14/twin/run.py": "ddc96bf0f414ddfa1311dfb077815403c701573b60f012cd52971e0b6c13b97d",
+    "v14/twin/test_contracts.py": "5c6a1972b40e42aec6b979987856d93bdb6f8baee3c44866990b5042822e62f7",
+    "v14/twin/verify.py": "1c204e2f6c630f15f3b43b179edd067591a30c6acefc1c1ca830d227abace145"
+  }
+}

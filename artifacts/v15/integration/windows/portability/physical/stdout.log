@@ -1,0 +1,51 @@
+test_actual_observable_partition_minimizes_routed_loss (physical_portability_contracts.Contracts.test_actual_observable_partition_minimizes_routed_loss) ... ok
+test_all_allowed_paths_preserve_vertices_and_exact_anchors (physical_portability_contracts.Contracts.test_all_allowed_paths_preserve_vertices_and_exact_anchors) ... ok
+test_api_excludes_latent_labels_and_audit_truth (physical_portability_contracts.Contracts.test_api_excludes_latent_labels_and_audit_truth) ... ok
+test_confidence_guard_rejects_unconvincing_shrinkage (physical_portability_contracts.Contracts.test_confidence_guard_rejects_unconvincing_shrinkage) ... ok
+test_determinism_and_router_immutability (physical_portability_contracts.Contracts.test_determinism_and_router_immutability) ... ok
+test_exact_endpoint_is_not_diluted_by_other_leaves (physical_portability_contracts.Contracts.test_exact_endpoint_is_not_diluted_by_other_leaves) ... ok
+test_exact_gray7_on_numerical_ties (physical_portability_contracts.Contracts.test_exact_gray7_on_numerical_ties) ... ok
+test_exclusive_final_refuses_missing_review_and_repeat (physical_portability_contracts.Contracts.test_exclusive_final_refuses_missing_review_and_repeat) ... ok
+test_foreign_and_missing_training_seeds_are_rejected (physical_portability_contracts.Contracts.test_foreign_and_missing_training_seeds_are_rejected) ... ok
+test_invalid_and_unsupported_observations_use_gray7 (physical_portability_contracts.Contracts.test_invalid_and_unsupported_observations_use_gray7) ... ok
+test_original_noise_contract_scope (physical_portability_contracts.Contracts.test_original_noise_contract_scope) ... ok
+test_original_singleton_counts_critical_and_exact_fallback (physical_portability_contracts.Contracts.test_original_singleton_counts_critical_and_exact_fallback) ... ok
+test_registered_namespaces_and_raw_rng_streams_are_distinct (physical_portability_contracts.Contracts.test_registered_namespaces_and_raw_rng_streams_are_distinct) ... ok
+test_seed_holdout_removes_all_rows_of_that_seed (physical_portability_contracts.Contracts.test_seed_holdout_removes_all_rows_of_that_seed) ... ok
+test_stability_fallback_is_exact (physical_portability_contracts.Contracts.test_stability_fallback_is_exact) ... ok
+test_teacher_saved_postaudit_loss_and_distinct_streams (physical_portability_contracts.Contracts.test_teacher_saved_postaudit_loss_and_distinct_streams) ... ERROR
+test_unpurchased_audit_response_poison_invariance (physical_portability_contracts.Contracts.test_unpurchased_audit_response_poison_invariance) ... ok
+test_v14_historical_registry_and_primitive_are_unchanged (physical_portability_contracts.Contracts.test_v14_historical_registry_and_primitive_are_unchanged) ... ok
+
+======================================================================
+ERROR: test_teacher_saved_postaudit_loss_and_distinct_streams (physical_portability_contracts.Contracts.test_teacher_saved_postaudit_loss_and_distinct_streams)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\bjw-0\AppData\Local\Programs\Python\Python311\Lib\shutil.py", line 632, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'E:\\Project11\\energy-v15-delivery\\20261130\\portability\\physical\\temporary\\tmplgn6pd91\\seed_28100103.npz'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Project11\energy-v15-worktrees\physical\v15\physical\tests.py", line 152, in test_teacher_saved_postaudit_loss_and_distinct_streams
+    with tempfile.TemporaryDirectory() as tmp,patch.object(run,"rng",side_effect=track):
+  File "C:\Users\bjw-0\AppData\Local\Programs\Python\Python311\Lib\tempfile.py", line 943, in __exit__
+    self.cleanup()
+  File "C:\Users\bjw-0\AppData\Local\Programs\Python\Python311\Lib\tempfile.py", line 947, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\bjw-0\AppData\Local\Programs\Python\Python311\Lib\tempfile.py", line 929, in _rmtree
+    _shutil.rmtree(name, onerror=onerror)
+  File "C:\Users\bjw-0\AppData\Local\Programs\Python\Python311\Lib\shutil.py", line 787, in rmtree
+    return _rmtree_unsafe(path, onerror)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bjw-0\AppData\Local\Programs\Python\Python311\Lib\shutil.py", line 634, in _rmtree_unsafe
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "C:\Users\bjw-0\AppData\Local\Programs\Python\Python311\Lib\tempfile.py", line 893, in onerror
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'E:\\Project11\\energy-v15-delivery\\20261130\\portability\\physical\\temporary\\tmplgn6pd91\\seed_28100103.npz'
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.977s
+
+FAILED (errors=1)

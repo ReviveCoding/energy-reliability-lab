@@ -1,0 +1,31 @@
+{
+  "seed": 15401336,
+  "domain": "DE_KN_residential5",
+  "phase": "final",
+  "source_hashes": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "plans/v14-market-residual-hedge.md": "409819dd83c5705425b28cc4f8c87fbd08de0bf878ea8ce584417aeab9cb2cc3",
+    "v14/market/README.md": "74edc83dbbf7d619092f7b4973475ced180a491b543e6b27ffc92814e4eef123",
+    "v14/market/external_adapter.py": "dad90a2ae001affacab085a4671f2b0cd8ac47d59b666fc30afd7205efb929a5",
+    "v14/market/external_contract.json": "730aba678aeb70d2cc3b8d5e501faf7727c80f58ccf74acc1cb4eef1a72f9cd7",
+    "v14/market/external_eligibility.json": "b4d5a6efdd51bfe03e31c1d2f940ec32afb8a91d5ea0aef858813eb6b15598b0",
+    "v14/market/methods.py": "e95e1bf4b9a6af75723b88560a167719708ae821f948df682be499c87df2a214",
+    "v14/market/protocol.json": "36c4ab8aa256bf25789951baa1141a955e69e19f344ad66afb08091584ecb745",
+    "v14/market/run.py": "a51c460a584cfd30c4265b0043d8495bf76ed32770d61c560fa4f09c6c251689",
+    "v14/market/selected_parameters.json": "6f61e5926f1727dc675af1aac233768811728554e2df8be1a586c327fbd42367",
+    "v14/market/test_external.py": "30be6bb8ae0e4fb989ebe851f6695a468e650dff1f90b9b787fa3f88df078669",
+    "v14/market/test_lock_and_statistics.py": "70d893a833ce8fe0f403aeab79bd02b63c2888d056866d5823732c160150073a",
+    "v14/market/test_methods.py": "9a2ee04039c89493291dc69cef60f3edf44ec966b22ba848d9228d20f42df0f5",
+    "v14/market/verify.py": "81b2f24d4b25e16ab69cade278fc89669a191e3039b8c554cad8601476608001"
+  },
+  "artifact_sha256": {
+    "diagnostics.json": "31982a70727881266570025cf1c57bf19e7552338f483a9bc103ca09247d37f5",
+    "maturity_events.npz": "6632b15558beacbbdb90f9e46425cb4cee1f7fd69da0a1d3312514c42f9270ef",
+    "per_seed.csv": "8b0fe9cde2e407cd00ee0d74915d9a34afd7cc90edc73d2be04bc21daaae7b42",
+    "predictions.npz": "4f411220c3aac0548e6d29bccaf8e6e024b52ebf095e8a8c0aa13d8e801b5253",
+    "state_per_seed.csv": "a62fc55cf95e87c789d85dd460d0cd88b3280a16774b97213d9ec6eca4d37212",
+    "transitions.csv": "461fa7f98ff2e0a586ff6a909e1f4bd8372002654454c3c281017f5833a587cf",
+    "weights.csv": "a7fa2649822f8d17ede0cb52ca0434bb9250fb4b61fa09c883a7b1868030d5c3"
+  }
+}

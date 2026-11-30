@@ -1,0 +1,9 @@
+track,phase,metric,candidate,reference,relative_change,tolerance,passed,status,required_cells,missing_cells
+controlled,all,lower_tail_penalty,0.50721011545393224,0.51112433596950357,-0.0076580593803009123,0.01,True,VERIFIED,192,[]
+controlled,all,upper_tail_penalty,0.39091480435670151,0.38982069234102551,0.0028067058449499603,0.01,True,VERIFIED,192,[]
+controlled,first120,mean_interval_score,3.0639470717567199,3.0639470717567199,0,0.01,True,VERIFIED,192,[]
+controlled,later,mean_interval_score,3.1542141171554223,3.1567014160014994,-0.00078794238614677474,0.01,True,VERIFIED,192,[]
+external,all,lower_tail_penalty,0.096772901877216044,0.12081585301170292,-0.19900493631541827,0.01,True,VERIFIED,128,[]
+external,all,upper_tail_penalty,0.16061765069548278,0.15399277255790919,0.043020708228902742,0.01,False,VERIFIED,128,[]
+external,first120,mean_interval_score,0.92710174819790103,0.92710174819790103,0,0.01,True,VERIFIED,128,[]
+external,later,mean_interval_score,0.80528192837140466,0.83365423666047633,-0.034033664127621897,0.01,True,VERIFIED,128,[]

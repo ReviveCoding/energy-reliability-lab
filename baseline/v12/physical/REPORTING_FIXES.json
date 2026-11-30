@@ -1,0 +1,7 @@
+{
+  "initial_attempt": "analysis/report.py used pandas.to_markdown; the optional tabulate dependency was not installed, so document rendering stopped before REPORT_KO.md was created.",
+  "correction": "Replaced table rendering with a local plain-Markdown formatter. No new dependency installed.",
+  "scientific_source_or_results_changed": false,
+  "new_experiment_or_retuning": false,
+  "initial_failure_preserved": true
+}

@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "completed_utc": "2026-11-30T14:32:24.241922+00:00",
+  "metric_rows": 55,
+  "per_seed_sha256": "957afe1d8bdd106516250a56b80c4fa8faf21f4d24d9925f526fda6e95f578f2",
+  "seconds": 10.83162031199754,
+  "seeds": [
+    25100103
+  ]
+}

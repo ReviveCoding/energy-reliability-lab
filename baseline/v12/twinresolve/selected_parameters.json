@@ -1,0 +1,59 @@
+{
+  "selected_method": "guard_conditional_c0p0",
+  "common_gate_multiplier": 0.0,
+  "guard_global": "guard_global_c0p0",
+  "guard_conditional": "guard_conditional_c0p0",
+  "scores": [
+    {
+      "method": "latent_direct",
+      "objective": 1.0,
+      "max_track_ratio": 1.0,
+      "max_phase_ratio": 1.0,
+      "eligible": true
+    },
+    {
+      "method": "guard_conditional_c0p0",
+      "objective": 0.9932911251378512,
+      "max_track_ratio": 0.9986321571769924,
+      "max_phase_ratio": 1.00209773355756,
+      "eligible": true
+    },
+    {
+      "method": "guard_conditional_c0p5",
+      "objective": 0.9943597706369236,
+      "max_track_ratio": 0.9984795199634156,
+      "max_phase_ratio": 1.0010157209946844,
+      "eligible": true
+    },
+    {
+      "method": "guard_conditional_c1p0",
+      "objective": 0.9955571992764739,
+      "max_track_ratio": 0.9986705423384669,
+      "max_phase_ratio": 1.000421030353024,
+      "eligible": true
+    },
+    {
+      "method": "guard_global_c0p0",
+      "objective": 0.9933912950891254,
+      "max_track_ratio": 0.9986748555155408,
+      "max_phase_ratio": 1.0019727438375898,
+      "eligible": true
+    },
+    {
+      "method": "guard_global_c0p5",
+      "objective": 0.9944262072326536,
+      "max_track_ratio": 0.9985912783246592,
+      "max_phase_ratio": 1.0010340348646651,
+      "eligible": true
+    },
+    {
+      "method": "guard_global_c1p0",
+      "objective": 0.9956312398095477,
+      "max_track_ratio": 0.9988447860456445,
+      "max_phase_ratio": 1.000501601633969,
+      "eligible": true
+    }
+  ],
+  "development_results_sha256": "9d4fee3e34c9d0d8b835b4390d00ae8f079f4981ae214ba4c5daa0144f57df69",
+  "selection_rule": "First select a common SE multiplier using global gate development equal-track mean normalized score, with each-track full ratio<=1 and each-track disjoint 120-origin phase ratio<=1.02; if none feasible retain c=1 as diagnostic. With that SAME multiplier compare global and conditional gate plus exact direct; select eligible minimum equal-track ratio, ties prefer exact direct. Raw settled offsets are retained as ablations, not primary selection candidates."
+}

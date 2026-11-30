@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-27T10:04:26.691872+00:00",
+  "reports": [
+    "REPORT_KO.md",
+    "KEY_FINDINGS.json",
+    "REPRODUCE.md"
+  ],
+  "uses_final_for_retuning": false,
+  "generated_figures_or_previews": false
+}

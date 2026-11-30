@@ -1,0 +1,23 @@
+{
+  "name": "DeviceGuard public worst-state update-distortion geometry pilot",
+  "version": "1.0",
+  "created_before_test_run": true,
+  "data_kind": "fully synthetic household forecasting simulation",
+  "seeds": [11, 23, 37, 47, 59, 71, 83, 97],
+  "households": {"public_fit": 128, "public_geometry": 64, "protected_train": 256, "unseen_test": 128},
+  "windows_per_household": 4,
+  "horizon": 24,
+  "parameter_dimension": 10,
+  "states": ["normal", "stale", "missing"],
+  "train_state_weights": [0.6, 0.2, 0.2],
+  "scenarios": ["matched", "cohort_shift"],
+  "private_mechanism": {"adjacency": "add/remove entire household", "poisson_probability": 0.125, "fixed_public_normalizer": 32.0, "noise_multiplier": 2.0, "clip_C": 1.0, "steps": 160, "learning_rate": 0.08, "delta": 0.000001, "rdp_integer_orders": [2, 128]},
+  "geometry": {"diagonal_eigenvalue_bounds": [0.05, 4.0], "public_probe_episodes": 40, "public_probe_batch_size": 32, "random_candidates": 96, "coordinate_passes": 3, "parameter_probe_sd": 0.15, "fixed_before_private_training": true},
+  "private_arms": ["identity", "isotropic_public_tuned", "gradient_variance", "normal_output", "mean_output", "worst_output", "noise_only"],
+  "other_arms": ["public_initial", "public_refit_all", "nonprivate"],
+  "primary_metric": "maximum over normal/stale/missing of unseen-household forecast MSE",
+  "secondary_metrics": ["state MSE", "mean state MSE", "95th percentile household MSE", "public conditional update distortion", "clipping rate"],
+  "inference": "paired seed differences, two-sided t confidence interval; stochastic simulation uncertainty only",
+  "selection": "all geometry choices use only public households and fixed public parameter probes; no test or protected training statistics used in tuning",
+  "limits": ["No real households or raw private data", "No claim of real-world prediction improvement", "No full AdaDPS or GeoClip reproduction", "Nominal epsilon applies separately to one run; multiple releases on actual private households would compose", "Clipping rates and household test metrics would need their own release analysis on actual private data"]
+}

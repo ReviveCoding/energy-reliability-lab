@@ -1,0 +1,28 @@
+{
+  "correction_type": "metadata clarification only; original files and locked source preserved",
+  "affected_files": [
+    "DATA_PREFLIGHT.json",
+    "results/metadata.json",
+    "results/decisions.json",
+    "results/checkpoints/*/decisions.json",
+    "reproduction_subset/metadata.json",
+    "reproduction_subset/decisions.json",
+    "reproduction_subset/checkpoints/*/decisions.json"
+  ],
+  "inherited_field": "metadata.primary_metric",
+  "inherited_value": "standardized_target_MSE",
+  "meaning": "Legacy data constructor default. It is not the primary reported v10 evaluation metric.",
+  "actual_primary_metric": "expected absolute error over four prespecified availability paths in native kW",
+  "actual_rows_field": "results/rows.csv: objective=native_mae, native_unit=kW, primary_loss",
+  "target": "next six complete 10-minute mean active-power observations averaged, next-hour mean kW",
+  "neural_training_target": "standardized log1p next-hour mean kW",
+  "legacy_internal_objective_name": "Wh_mae is an inherited code identifier; it does not set physical units",
+  "code_evidence": [
+    "v10/market/methods.py:study -> v9.direction_bank(...,Wh_mae) and v9.evaluate(...,Wh_mae)",
+    "v9/market/methods.py:direction_bank uses data[native]",
+    "v9/market/methods.py:evaluate uses abs(pred-y) when objective!=mse"
+  ],
+  "scientific_source_modified": false,
+  "numerical_results_modified": false,
+  "additional_selection": false
+}

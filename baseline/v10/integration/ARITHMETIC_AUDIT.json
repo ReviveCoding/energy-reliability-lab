@@ -1,0 +1,102 @@
+{
+  "completed_utc": "2026-11-26T17:45:04.631656+00:00",
+  "passed": true,
+  "projects": [
+    {
+      "project": "DeviceGuard",
+      "raw_rows": 5760,
+      "primary_and_promotion_rows": 21,
+      "unique_seeds": 16,
+      "arithmetic_passed": true,
+      "max_absolute_statistic_roundtrip_error": 1.7763568394002505e-15,
+      "holm_families": {
+        "device_deployment_10": 10,
+        "device_mechanism_10": 10,
+        "device_macro_1": 1
+      },
+      "accounting_checks": [
+        "deployment_plus_audit_cost",
+        "objective_from_raw_cost",
+        "budget_cap"
+      ],
+      "raw_sha256": "9eb0afa442d47114bc2afe02caf6c8bcae9e97cb851ec0834812886f7a6e54d1",
+      "primary_sha256": "9926de48f549ca3557063f4e92d7f21f7fba3ca7356f10b414b8931fe00b845e"
+    },
+    {
+      "project": "MarketForge",
+      "raw_rows": 192,
+      "primary_and_promotion_rows": 6,
+      "unique_seeds": 16,
+      "arithmetic_passed": true,
+      "max_absolute_statistic_roundtrip_error": 1.1102230246251565e-16,
+      "holm_families": {
+        "market_factorial_4": 4,
+        "market_deployment_2": 2
+      },
+      "accounting_checks": [],
+      "raw_sha256": "49694a5790aebdb1e51b5ba0342de6add940b75e9a252db55affe108c8d428e8",
+      "primary_sha256": "0ff64894ef067d4938610259560c444698ca1eb90beb2a0ffbd1e109f4114301"
+    },
+    {
+      "project": "SignalForge",
+      "raw_rows": 6720,
+      "primary_and_promotion_rows": 4,
+      "unique_seeds": 16,
+      "arithmetic_passed": true,
+      "max_absolute_statistic_roundtrip_error": 9.43689570931383e-15,
+      "holm_families": {
+        "signal_v10_primary_4": 4
+      },
+      "accounting_checks": [
+        "independent_episode_wait_cost",
+        "label_cost_including_abstention"
+      ],
+      "raw_sha256": "37f93e0ac11515d7cfbad84d9569452fede47bb461821690d0cc83ab4b80e325",
+      "primary_sha256": "b2f6888da3dd5a571b237a770d6f7bf783ca4656630c939866fceb452bac054d"
+    },
+    {
+      "project": "PhysicalTwin",
+      "raw_rows": 10560,
+      "primary_and_promotion_rows": 3,
+      "unique_seeds": 16,
+      "arithmetic_passed": true,
+      "max_absolute_statistic_roundtrip_error": 9.302454639925628e-17,
+      "holm_families": {
+        "unknown_scale_performance_3": 3
+      },
+      "accounting_checks": [
+        "pair_rollout_conversion",
+        "anchors_preserved",
+        "constraints_preserved",
+        "unchanged_controls_across_noise_modes"
+      ],
+      "raw_sha256": "68d2fa5c06f570164b09803e272f804029fa1506e4474a4baecef4e7a98771a9",
+      "primary_sha256": "3c19acfacfc6b74c886165814e6622e25c1962a5bc1040e0d131f9355c56be25"
+    },
+    {
+      "project": "TwinResolve",
+      "raw_rows": 2080,
+      "primary_and_promotion_rows": 8,
+      "unique_seeds": 16,
+      "arithmetic_passed": true,
+      "max_absolute_statistic_roundtrip_error": 4.440892098500626e-16,
+      "holm_families": {
+        "controlled_4": 4,
+        "external_4": 4
+      },
+      "accounting_checks": [],
+      "raw_sha256": "17aeb63dd7387c86df7c7e2e4021c8ffd6010f01b93b40b8f42dfaa9571559a5",
+      "primary_sha256": "c4206d8a3bbcdedf27937ebdc7ebe933b964eb9861c09aa11c721c3d89af64b8"
+    }
+  ],
+  "python": "3.12.14",
+  "independent_from_project_aggregation_implementations": true,
+  "no_model_fitting_or_parameter_selection": true,
+  "parent_preservation": {
+    "original_workspace_only": true,
+    "checked": 4422,
+    "unchanged": true,
+    "changed_files": [],
+    "missing_files": []
+  }
+}

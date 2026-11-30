@@ -1,0 +1,289 @@
+{
+  "name": "DeviceGuard v6 oracle decomposition and randomized target sentinel",
+  "version": "6.0",
+  "rng_namespace": 2026112406,
+  "final_seeds": [
+    10103,
+    10159,
+    10211,
+    10267,
+    10321,
+    10373,
+    10433,
+    10489
+  ],
+  "debug_seeds": [
+    9910103
+  ],
+  "households": {
+    "public_fit": 128,
+    "public_channel": 128,
+    "public_calibration": 128,
+    "public_selection": 128,
+    "public_audit": 128,
+    "private_train": 256,
+    "private_test": 128
+  },
+  "windows_per_household": 4,
+  "cases_per_window": 24,
+  "forecast_lead": 6,
+  "base_information_contract": "The synthetic past-load/calendar/proxy covariates are stipulated available at each case's cutoff. Only weather is modeled as a timestamped sensing channel. This is not a validated end-to-end forecast pipeline on operational meter data.",
+  "observed_training_ages": [
+    1,
+    2,
+    3
+  ],
+  "test_ages": [
+    6,
+    9,
+    12
+  ],
+  "maximum_covariance_lag": 18,
+  "processes": {
+    "ar1_rho": 0.88,
+    "ar2_phi1": 1.1,
+    "ar2_phi2": -0.55,
+    "seasonal_period": 12,
+    "seasonal_variance_fraction": 0.7,
+    "seasonal_noise_rho": 0.4,
+    "ar2_burn_in": 160
+  },
+  "observation": {
+    "normal_noise_sd": 0.18,
+    "stale_noise_sd": 0.2,
+    "shifted_stale_noise_sd": 0.8
+  },
+  "population": {
+    "public_intercept": 3.0,
+    "private_intercept": 3.2,
+    "public_weather_beta": 0.75,
+    "private_weather_beta": 0.85,
+    "past_beta": 0.65,
+    "outside_span_past_beta": 0.95,
+    "outcome_noise_sd": 0.2
+  },
+  "predictors": [
+    "ar1",
+    "empirical_covariance",
+    "age_regression"
+  ],
+  "channel": {
+    "covariance_shrinkage": 0.05,
+    "age_knots": [
+      0,
+      3,
+      6,
+      9,
+      12
+    ],
+    "age_curvature_penalty": 0.5,
+    "variance_floor": 1e-06,
+    "family_labels_used_by_predictor": false,
+    "numerical_parameters_from_private_data": false,
+    "calibration": "Three state-specific residual-MSE/raw-variance ratios fitted on independent public_calibration households with observed ages 1/2/3. No conditional coverage guarantee."
+  },
+  "same_information": "All three predictors receive the same public_channel latent weather histories, observed noisy readings, exact age and forecast lead. Public latent histories contain lags up to 18. This is observed-age holdout, not absence of long-lag latent information.",
+  "private_mechanism": {
+    "adjacency": "add/remove entire household",
+    "poisson_probability": 0.125,
+    "fixed_public_normalizer": 32.0,
+    "noise_multiplier": 2.0,
+    "clip_C": 1.0,
+    "steps": 160,
+    "learning_rate": 0.08,
+    "delta": 1e-06
+  },
+  "train_state_weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "ridge_penalty": 0.001,
+  "acquisition": {
+    "deadline_after_cutoff": 1.0,
+    "sources": [
+      {
+        "name": "fast_coarse",
+        "cost": 1,
+        "noise_sd": 0.5,
+        "arrival_delay": 0.25
+      },
+      {
+        "name": "slow_accurate",
+        "cost": 3,
+        "noise_sd": 0.15,
+        "arrival_delay_local": 0.75,
+        "arrival_delay_remote": 2.0,
+        "remote_fraction": 0.5
+      }
+    ],
+    "measurement_time": "Both sources observe W at the current cutoff, six time units before the target. No source exposes future target weather or energy outcome. Arrival must precede deadline."
+  },
+  "primary_metric": "unweighted mean state household MSE in public-outcome standardized square units",
+  "study": {
+    "scenarios": {
+      "ar1": {
+        "source_family": "ar1",
+        "fit_family": "ar1",
+        "sentinel_family": "ar1",
+        "test_family": "ar1"
+      },
+      "seasonal": {
+        "source_family": "seasonal",
+        "fit_family": "seasonal",
+        "sentinel_family": "seasonal",
+        "test_family": "seasonal"
+      },
+      "regime_shift": {
+        "source_family": "ar1",
+        "fit_family": "ar2",
+        "sentinel_family": "ar2",
+        "test_family": "ar2"
+      },
+      "post_sentinel_shift": {
+        "source_family": "ar1",
+        "fit_family": "ar1",
+        "sentinel_family": "ar1",
+        "test_family": "ar2"
+      }
+    },
+    "response_types": {
+      "homogeneous": {
+        "interaction": 0.0,
+        "null_target_weather": false
+      },
+      "heterogeneous": {
+        "interaction": 0.65,
+        "null_target_weather": false
+      },
+      "null": {
+        "interaction": 0.0,
+        "null_target_weather": true
+      }
+    },
+    "fit_households": 384,
+    "target_sentinel_households": [
+      16,
+      64
+    ],
+    "test_households": 128,
+    "state_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "budget_units_per_case": [
+      0.2,
+      0.5
+    ],
+    "prices_per_unit": [
+      0.0,
+      0.02,
+      0.1
+    ],
+    "target_label_cost": 2.0,
+    "public_label_cost": 0.0,
+    "sentinel_strata": "2 sources x 3 states x 4 calendar quadrants; one uniform eligible case per household per stratum, before labels/readings; shared target labels paid once per household/window/case",
+    "sentinel_lower_bound": "one-sided pointwise Student-t 95% at household level; heuristic, no finite-sample, simultaneous or distribution-shift guarantee",
+    "deploy_policies": [
+      "none",
+      "sensitivity_optional",
+      "public_signed_optional",
+      "public_lcb_optional",
+      "source_sentinel_signed",
+      "source_sentinel_lcb",
+      "target_sentinel_signed",
+      "target_sentinel_lcb"
+    ],
+    "total_budget_policies": [
+      "none",
+      "sensitivity_optional",
+      "source_sentinel_signed",
+      "source_sentinel_lcb",
+      "target_sentinel_signed",
+      "target_sentinel_lcb"
+    ],
+    "budget_panels": [
+      "deployment_cap",
+      "total_cap"
+    ],
+    "oracle_policies": [
+      "rank_fitted_response_fitted_channel",
+      "rank_true_response_fitted_channel",
+      "rank_fitted_response_true_channel",
+      "rank_true_response_true_channel",
+      "oracle_signed_true_innovation"
+    ],
+    "primary_contrasts": [
+      [
+        "target_sentinel_signed",
+        "sensitivity_optional"
+      ],
+      [
+        "target_sentinel_lcb",
+        "sensitivity_optional"
+      ],
+      [
+        "target_sentinel_signed",
+        "source_sentinel_signed"
+      ],
+      [
+        "target_sentinel_lcb",
+        "none"
+      ]
+    ],
+    "secondary_contrasts": [
+      [
+        "target_sentinel_signed",
+        "none"
+      ],
+      [
+        "target_sentinel_lcb",
+        "target_sentinel_signed"
+      ],
+      [
+        "target_sentinel_lcb",
+        "source_sentinel_lcb"
+      ],
+      [
+        "public_signed_optional",
+        "sensitivity_optional"
+      ],
+      [
+        "public_lcb_optional",
+        "none"
+      ]
+    ],
+    "primary_metrics": [
+      "mse_mean",
+      "total_objective_mse_plus_price"
+    ],
+    "decision_freeze": "Sentinel plan, selected observations, household estimates and pointwise lower bounds are frozen before the heldout test cohort is generated. Learner accepts no scenario label or oracle parameters. Test metadata may rank purchases; no target test labels or unread measurements are exposed.",
+    "oracle_scope": "2x2 ranks with squared fitted/true weather coefficient and fitted/true variance reduction; all retain the same fitted DP predictor, fitted base posterior, fitted innovation updates and observed query bank. True beta squared is a ranking diagnostic, not actual utility of misspecified fitted s. Separate oracle_signed_true_innovation uses (2*s*beta-s*s)*true_delta_variance with a true conditional zero-mean innovation added to the fitted baseline; same coefficient vector and query bank, optional rather than forced.",
+    "total_budget_scope": "Pilot query and label cost is debited first; no-query and sensitivity may use the full common cap. Full public calibration exceeds these caps and is not in total_cap panel. Its cost is included in deployment_cap total objective. Sentinel with upfront > cap is marked infeasible, never evaluated as a free policy.",
+    "actual_objective": "standardized raw test MSE + price * (deployment cost + policy-required calibration query + label cost) / number of test counterfactual cases",
+    "null_scope": "private fitting, target sentinel and heldout test have exactly zero weather response; public source retains .75 coefficient. This is a target-weather null, not an outcome-noise-free or no-public-shift condition.",
+    "privacy_scope": "Only fixed training cohort DP fit has nominal epsilon accounting. Target sentinel labels are used without a privacy mechanism, so the complete pipeline is not household-DP for sentinel participants. Public seeds/raw synthetic diagnostics are not actual protected releases.",
+    "counterfactual_scope": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+    "deferred": [
+      "Private alpha selector is not connected: isolate sensing first and retain v5 selector as separate work.",
+      "Two-moment private certificate is deferred: capped loss is not quadratic and a valid new sensitivity/confidence proof is required."
+    ],
+    "primary_family": {
+      "sentinel_households": 64,
+      "budget_basis": "total_cap",
+      "budget_per_case": 0.5,
+      "price": 0.02,
+      "contrast_count": 4,
+      "metrics": [
+        "mse_mean",
+        "total_objective_mse_plus_price"
+      ],
+      "scenario_response_cells": 12,
+      "total_tests": 96,
+      "adjustment": "two-sided paired Student-t p values, Holm familywise .05 over the 96 predeclared tests; all CIs remain pointwise unadjusted; other cells exploratory"
+    }
+  },
+  "inference": "Eight fresh paired seed Student-t 95% intervals, descriptive/unadjusted. Repeated price, budget, pilot-size and method rows share data. Synthetic-household conditional evidence, no external-population generalization.",
+  "freeze_rule": "Debug 9910103 and invariant tests, then executable/protocol/dependency hashes locked before final seeds. Preserve any pre-lock failure/correction and do not tune after final outcomes."
+}

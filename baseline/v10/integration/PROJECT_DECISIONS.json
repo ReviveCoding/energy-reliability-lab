@@ -1,0 +1,92 @@
+{
+  "DeviceGuard": {
+    "evaluation_candidate": "audit_gate_mean",
+    "status": "not_promoted_to_default",
+    "original_four_macro_relative_percent": -3.4693411993622423,
+    "post_sentinel_noquery_harm_percent": 0.5060457969858962,
+    "allowed_noquery_harm_percent": 0.5,
+    "after_current_audit_shift_noquery_harm_percent": 13.164515870989655,
+    "paid_current_audit_implemented": true,
+    "operational_call_order_adapter_verified": true,
+    "unconditional_shift_safety_claimed": false
+  },
+  "MarketForge": {
+    "evaluation_candidate": "gate_e1_information",
+    "status": "retain_legacy_gate",
+    "relative_mae_vs_legacy_percent": -0.0059582463747422,
+    "deployment_holm_p": 0.2697861138634288,
+    "minimum_practical_improvement_percent": 0.5,
+    "eligibility_effect_observed": false,
+    "information_normalization_relative_harm_percent": 0.0072418342715898,
+    "fixed_bank_oracle_headroom_percent": 0.3351736,
+    "metric": "native MAE in kW",
+    "stale_metadata_preserved_and_corrected_in": "market/RESULTS_SCHEMA.json"
+  },
+  "SignalForge": {
+    "evaluation_candidate": "continuation_v10",
+    "status": "research_candidate_not_default_replacement",
+    "incremental_J_vs_refit_v9": -0.0009001809540917782,
+    "minimum_absolute_J_improvement": 0.01,
+    "all_four_primary_practical_gates_passed": false,
+    "delay96_better_than_fixed512": false,
+    "estimated_prior_and_service_delay_evaluated": true
+  },
+  "PhysicalTwin": {
+    "project": "PhysicalTwin",
+    "status": "conditional_contract_extension",
+    "available_for_unknown_independent_homoscedastic_gaussian_audits": "joint_t",
+    "available_for_independent_gaussian_replication_vectors": "block_t",
+    "retain_known_sigma_path": true,
+    "global_accuracy_default_replaced": false,
+    "joint_vs_bonferroni_relative_mae_percent": -2.790920573075004,
+    "joint_vs_legacy_relative_mae_percent": 5.089620979047721,
+    "joint_vs_unchecked_target72_relative_mae_percent": 15.767352647658184,
+    "finite_menu_mse_only": true,
+    "continuous_population_mae_certificate": false,
+    "real_battery_validation": false,
+    "heavy_tail_certificate": false,
+    "test_result_retuning": false,
+    "full_independent_regeneration_completed": true,
+    "byte_identical_result_files": 11
+  },
+  "TwinResolve": {
+    "status": "completed_with_rejected_replacement_candidates",
+    "retained_components": [
+      "causal future conditioning",
+      "signed expected interval score",
+      "latent distribution and existing unrestricted quantile benchmark",
+      "same-information hull/direct ablations",
+      "correct maturity and gap release handling",
+      "missing-clock preservation",
+      "source/parameter/input lock and independent reproduction"
+    ],
+    "not_promoted_to_default": [
+      "global AR1 substitution",
+      "global empirical endpoint calibration selected on Tetouan development"
+    ],
+    "frozen_selected_strength": 0.5,
+    "frozen_selected_step": 1.0,
+    "final_test_used_for_retuning": false,
+    "primary_action_class_improvement_confirmed_in_both_tracks": true,
+    "candidate_outperforms_strong_latent_direct_reference": false,
+    "coverage_or_initial_harm_goal_fully_solved": false,
+    "best_existing_external_score_method": "latent_direct",
+    "all_simulated_release_paths": true,
+    "external_unique_observed_targets": 1197,
+    "external_blocks_observed": [
+      598,
+      599
+    ],
+    "external_independent_households": 1,
+    "simulation_seeds": 16,
+    "methodology_limit": "External inference conditional on fixed targets and base models. Positive fitted winter R is a working-model result, not proof of a true latent decomposition.",
+    "source_paths": [
+      "results/primary_comparisons.csv",
+      "results/per_seed.csv",
+      "PHASE_COMPARISONS.csv",
+      "POSTHOC_SCORE_DECOMPOSITION.csv",
+      "POSTHOC_PARAMETER_DIAGNOSTIC.csv",
+      "VERIFICATION.json"
+    ]
+  }
+}

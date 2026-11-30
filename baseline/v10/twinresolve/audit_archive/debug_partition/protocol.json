@@ -1,0 +1,158 @@
+{
+  "version": "10.0.0",
+  "seeds": [
+    45103,
+    45240,
+    45377,
+    45514,
+    45651,
+    45788,
+    45925,
+    46062,
+    46199,
+    46336,
+    46473,
+    46610,
+    46747,
+    46884,
+    47021,
+    47158
+  ],
+  "debug_seed": 99965001,
+  "revision_rng_offset": 9100000,
+  "alpha": 0.2,
+  "shared_eta": 0.06,
+  "tail_eta": 0.12,
+  "minimum_half_width": 0.05,
+  "release_lags": [
+    2,
+    8,
+    24
+  ],
+  "risk_window": 800,
+  "risk_refit_period": 24,
+  "mixture_eta": 1.0,
+  "mixture_etas": [
+    1.0
+  ],
+  "controlled_calibration_n": 600,
+  "controlled_test_n": 600,
+  "shock_fraction": 0.5,
+  "release_bias": 0.8,
+  "scenarios": [
+    "independent",
+    "release_bias_shift"
+  ],
+  "experts": [
+    "fixed_support",
+    "shared_wait_support",
+    "shared_replace_support",
+    "tail_replace_support",
+    "tail_both_support",
+    "tail_both_half_support"
+  ],
+  "trace_methods": [
+    "gradient_gaussian",
+    "gradient_endpoint",
+    "gradient_arrival",
+    "gradient_prior_oracle",
+    "gradient_conditional_oracle"
+  ],
+  "tail_window": 800,
+  "tail_refit_period": 128,
+  "tail_minimum": 64,
+  "tail_ridge": 0.02,
+  "tail_maxiter": 40,
+  "geometry_identity_fraction": 0.02,
+  "practical_improvement_fraction": 0.005,
+  "controlled_laws": "Stationary latent AR1 variance .75 plus iid outcome noise .25, rho0/.8/.95; cal600 and24 initialization origins precede600 scored origins. Release perturbations .65/.2 sd and .15/.03 mean, with optional +.8 bias at scored halfway.",
+  "checkpoint_rule": "Persist numerical CSV parts after each complete seed. Resume only when source lock, protocol and checkpoint hashes match exactly. A distinct-process full reproduction starts in a new directory.",
+  "state_seed_offset": 8100000,
+  "rhos": [
+    0.0,
+    0.8,
+    0.95
+  ],
+  "latent_variance": 0.75,
+  "outcome_noise_variance": 0.25,
+  "external_calibration_n": 600,
+  "external_test_n": 600,
+  "bias_window": 128,
+  "bias_prior_mass": 64,
+  "local_step": 0.2,
+  "signed_loss_scope": "Direct plug-in expected interval-score minimization and .2 local step within the fixed v8 expert hull. No full closed-loop differentiation; all actual future outcomes are evaluation only until mature.",
+  "dormplus": "Published q=2 DORM+ recurrence; final-only delay24; no hint and last matured regret times outstanding count. Frozen prefinal; own implementation, not author code.",
+  "external_calibration_gap": 24,
+  "external_power_feature_maturity": "All target-derived power lag/rolling features are restricted to source readings in targets with origin <= current_origin-24. Calendar and previous ten-minute weather are separately assumed immediately observed.",
+  "development_seeds": [
+    65103,
+    65240,
+    65377,
+    65514
+  ],
+  "development_controlled_test_n": 600,
+  "warmup_origins": 24,
+  "latent_maxiter": 500,
+  "calibration_window": 256,
+  "calibration_minimum": 64,
+  "calibration_strength_grid": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "guard_step_grid": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "household_source_relative": "v10/market/external_data/household_power_original.zip",
+  "household_source_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "household_source_url": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+  "household_blocks": [
+    {
+      "name": "household_2009_winter",
+      "start": "2009-01-15 00:00:00",
+      "train_start": "2007-01-01",
+      "train_stop": "2008-01-01"
+    },
+    {
+      "name": "household_2010_summer",
+      "start": "2010-07-01 00:00:00",
+      "train_start": "2007-01-01",
+      "train_stop": "2009-01-01"
+    }
+  ],
+  "primary_pairs": [
+    [
+      "ar1_direct",
+      "latent_direct"
+    ],
+    [
+      "ar1_direct",
+      "ar1_hull"
+    ],
+    [
+      "ar1_calibrated",
+      "ar1_direct"
+    ],
+    [
+      "ar1_guarded",
+      "latent_direct"
+    ]
+  ],
+  "primary_families": {
+    "controlled_4": "three rho conditions x two release scenarios, equal macro averaging within seed",
+    "external_4": "two predeclared household calendar blocks x two release scenarios, equal macro averaging within seed"
+  },
+  "development_selection": "Select strength and step minimizing equal-track mean normalized interval score for ar1_guarded, among candidates whose each-track macro absolute coverage error is no more than ar1_direct + .005, and whose each-track first-half mean normalized score is no more than 1.01 times ar1_direct. Reference normalizer is fixed_support score for each seed/case. If none feasible, use strength0, step1. Ties prefer smaller strength, then larger step. No final-data parameter selection.",
+  "initial_information": "At scored origin0, calibration labels through origin-25 are matured. Initialize a retrospective 24-origin gap simulation using only those labels; gap final labels enter only when issue+24<=current. All already arrived gap releases are included. Warmup predictions are internal initialization and are never evaluated or claimed to be historical issued forecasts.",
+  "missing_contract": "Preserve hourly clock. An incomplete final hourly target is never imputed and its releases/final update/score are skipped. Covariate rolling operations use only mature past targets; HGB handles missing covariates.",
+  "model_ablation": "Latent Gaussian likelihood with two deterministic starts/maxiter500 vs centered conditional-OLS AR1 with rho constrained to[0,.995], R=0. Both use the same provisional release assimilation and matured bias adaptation.",
+  "action_ablation": "Both models minimize signed Gaussian expected score on the same expert hull, or issue unrestricted lower-truncated Gaussian quantiles. No claim that unrestricted action was newly invented.",
+  "calibration_contract": "Use first half of historical matured calibration to fit model; obtain delayed prequential standardized errors on latter half after24 warmup. Sliding256 empirical .1/.9 quantiles update only from actual issued model distributions after final maturity. Blend empirical and Gaussian endpoints by strength selected on development only; no formal coverage theorem.",
+  "statistics": "n16 independent simulation/release seeds. Average repeated conditions within each seed before paired t and sign tests; Holm within 4 contrasts separately by track. For external data, uncertainty is conditional on fixed one-household targets and fitted base models. Practical .5% contrast uses candidate-.995*reference and Bonferroni simultaneous95 intervals within four primary contrasts.",
+  "novelty_scope": "A controlled engineering combination and stronger diagnosis; no new Kalman, AR1, conformal, or delayed-regret theorem.",
+  "resource_contract": "CPU only; BLAS/OMP/MKL/NUMEXPR threads1; no GPU/remote/browser. Only v10/twinresolve may be written. Parent sources and raw household zip are read-only.",
+  "source_contract": "All Tetouan observations are development-only because earlier Market experiments had project-wide exposure. Household target data are new, but provisional releases are simulated; not operational release validation.",
+  "protocol_rule": "Development and debug precede a source/protocol/selected-parameter/prepared-model lock. No final-result retuning. Failed methods and all compared arms retained. A separate-process reproduction of prespecified seed0 must match numerical CSVs."
+}

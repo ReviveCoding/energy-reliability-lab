@@ -1,0 +1,84 @@
+{
+  "selected": "anchor_monitor_horizon",
+  "any_eligible": false,
+  "records": [
+    {
+      "policy": "anchor_static",
+      "J": 0.5509877230023039,
+      "eligible": false,
+      "gates": {
+        "stable_percent": {
+          "ar1": {
+            "sensitivity_optional": 0.15846867543478638,
+            "audit_gate_mean": 0.07894484486059561
+          },
+          "seasonal": {
+            "sensitivity_optional": 0.1464082035836256,
+            "audit_gate_mean": 0.031560576080091884
+          }
+        },
+        "shift_percent_vs_none": {
+          "regime_shift": 0.0,
+          "post_sentinel_shift": 0.06709863331815225,
+          "after_current_audit_shift": 13.319531049581702
+        },
+        "all_passed": false
+      }
+    },
+    {
+      "policy": "anchor_monitor",
+      "J": 0.5503463697749045,
+      "eligible": false,
+      "gates": {
+        "stable_percent": {
+          "ar1": {
+            "sensitivity_optional": 0.2096582918072576,
+            "audit_gate_mean": 0.1300938176965305
+          },
+          "seasonal": {
+            "sensitivity_optional": 0.2496175650999577,
+            "audit_gate_mean": 0.1346515773824386
+          }
+        },
+        "shift_percent_vs_none": {
+          "regime_shift": 0.0,
+          "post_sentinel_shift": 0.06709863331815225,
+          "after_current_audit_shift": 12.708897668601239
+        },
+        "all_passed": false
+      }
+    },
+    {
+      "policy": "anchor_monitor_horizon",
+      "J": 0.5502779170359431,
+      "eligible": false,
+      "gates": {
+        "stable_percent": {
+          "ar1": {
+            "sensitivity_optional": 0.18689382594681003,
+            "audit_gate_mean": 0.10734742636888672
+          },
+          "seasonal": {
+            "sensitivity_optional": 0.21772828340846928,
+            "audit_gate_mean": 0.10279886623212331
+          }
+        },
+        "shift_percent_vs_none": {
+          "regime_shift": 0.0,
+          "post_sentinel_shift": 0.06709863331815225,
+          "after_current_audit_shift": 12.690239523184466
+        },
+        "all_passed": false
+      }
+    }
+  ],
+  "source_sha256": "78fe181ff21568f325da0921092343419ff1564f8d320b519926cf58c9cab067",
+  "selection_seeds": [
+    1215103,
+    1215240,
+    1215377,
+    1215514
+  ],
+  "final_seeds_untouched": true,
+  "no_final_tuning": true
+}

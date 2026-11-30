@@ -1,0 +1,10 @@
+{
+  "reproduction_exit_code": 0,
+  "reproduction_wall_seconds": 102.39779611000085,
+  "reproduction_maximum_rss_kib": 181976,
+  "reproduction_user_cpu_seconds": 41.996031,
+  "reproduction_system_cpu_seconds": 0.562493,
+  "measurement": "Linux resource.getrusage(RUSAGE_CHILDREN) for independent one-seed reproduction process; not a measurement of the two-worker aggregate peak",
+  "final_worker_count": 2,
+  "threads_per_worker": 1
+}

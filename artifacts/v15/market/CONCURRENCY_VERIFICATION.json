@@ -1,0 +1,22 @@
+{
+  "observed_utc": "2026-11-30T15:17:40.260717+00:00",
+  "checks": {
+    "development_case_source_capture_consistent": true,
+    "development_completion_source_capture_consistent": true,
+    "selection_case_source_capture_consistent": true,
+    "selection_completion_source_capture_consistent": true,
+    "initial_execution_hashes_identical": true,
+    "selection_materialized_after_observed_development_exit": true,
+    "selected_parameters_identical_to_selection_summary": true
+  },
+  "development_start": "2026-11-30T14:48:15.542084+00:00",
+  "selection_start": "2026-11-30T14:55:02.783416+00:00",
+  "development_completed": "2026-11-30T15:09:11.252532+00:00",
+  "selection_completed": "2026-11-30T15:15:26.769283+00:00",
+  "development_process_exit_code": 0,
+  "selection_process_exit_code": 0,
+  "process_suspended": false,
+  "numerical_threads_per_process": 1,
+  "scientific_settings_or_seed_banks_changed": false,
+  "timing_scope": "overlapping single-thread study processes on shared host; not uncontended deployment latency"
+}

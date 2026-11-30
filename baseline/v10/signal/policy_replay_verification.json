@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "rows": 6720,
+  "numeric_columns": [
+    "seed",
+    "operator",
+    "scenario",
+    "cap",
+    "label_delay",
+    "method",
+    "expected_log_loss",
+    "baseline_risk",
+    "episode_average_log_loss",
+    "current_label_requests",
+    "paid_but_abstained_labels",
+    "response_batches",
+    "service_elapsed",
+    "adopted",
+    "selected_candidate",
+    "objective"
+  ],
+  "max_objective_error": 4.440892098500626e-16,
+  "identical_trace_sha256": true,
+  "certified_forecast_hashes_reproduced": true,
+  "supervised_forecast_hash_reconstructed": false,
+  "generator_replayed": false,
+  "audit_bounds_recomputed": false,
+  "mode": "all policies replayed from saved observable paths in a fresh process"
+}

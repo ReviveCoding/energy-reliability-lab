@@ -1,0 +1,29 @@
+{
+  "selected_strategy": "recent_guard",
+  "development_scores": [
+    {
+      "strategy": "endpoint",
+      "mean_ratio": 1.0457653802097842,
+      "max_fold_ratio": 1.147838448901476,
+      "max_fold_state_ratio": 1.1833630703812734,
+      "guard_violation": 0.1633630703812734
+    },
+    {
+      "strategy": "global",
+      "mean_ratio": 1.0457653802097842,
+      "max_fold_ratio": 1.147838448901476,
+      "max_fold_state_ratio": 1.1833630703812734,
+      "guard_violation": 0.1633630703812734
+    },
+    {
+      "strategy": "recent_guard",
+      "mean_ratio": 1.0420358574088837,
+      "max_fold_ratio": 1.1366498804987746,
+      "max_fold_state_ratio": 1.1833630703812734,
+      "guard_violation": 0.1633630703812734
+    }
+  ],
+  "rule": "Tetouan3zones x4developmentseeds only. For endpoint/global/recent_guard residual strategies, minimize max(0,maxzone relative loss-1.01,maxzone-state relative loss-1.02), then equal-zone/equal-seed mean ratio vs original full legacy, then simpler strategy. No final retuning.",
+  "development_per_seed_sha256": "b2f13d6ac09d3f5b0c7dee380da632d993801c2b6c5cf730e2b7c09218337a99",
+  "selected_before_final": true
+}

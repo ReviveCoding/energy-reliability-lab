@@ -1,0 +1,27 @@
+{
+  "physical": {
+    "passed": true,
+    "raw_rows": 13440,
+    "primary_comparisons": 5,
+    "independent_statistic_checks": 75,
+    "all_fit_audit_pairs_charged": true,
+    "comparison_scope": "prespecified iid two-noise or correlated one-noise macros within seed"
+  },
+  "signal": {
+    "passed": true,
+    "raw_policy_rows": 7200,
+    "primary_comparisons": 4,
+    "independent_statistic_checks": 56,
+    "all_current_labels_charged": true,
+    "historical_cost_not_erased": true,
+    "no_live_truth_or_future_labels": true
+  },
+  "deviceguard": {
+    "passed": true,
+    "raw_rows": 7680,
+    "primary_comparisons": 11,
+    "independent_statistic_checks": 143,
+    "all_audit_monitor_deployment_costs_reconcile": true,
+    "scope": "all batch metadata predeclared known; new readings and labels still delayed; not strict chronological meter forecasting"
+  }
+}

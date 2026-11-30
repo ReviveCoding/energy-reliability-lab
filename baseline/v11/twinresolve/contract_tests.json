@@ -1,0 +1,1 @@
+{"passed": true, "tests": ["pinball_interval_score_identity", "analytic_gradient", "physical_support_and_order", "native_unit_scaling", "unmatured_target_poison_invariance", "later_outcome_really_changes_later_fit", "cold_start_zero", "maturity_and_issued_history", "optimizer_zero_fallback", "frozen_v10_imports"], "n_tests": 10}

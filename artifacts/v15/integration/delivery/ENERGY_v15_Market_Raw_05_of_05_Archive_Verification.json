@@ -1,0 +1,816 @@
+{
+  "bytes": 293295430,
+  "complete_member_hash_verification": true,
+  "embedded_inventory": "delivery_inventories/ENERGY_v15_Market_Raw_05_of_05_CONTENTS.json",
+  "file_name": "ENERGY_v15_Market_Raw_05_of_05.zip",
+  "files": {
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300651/issued_experts.npz": {
+      "bytes": 10757798,
+      "sha256": "319430ebd8709de16ce74839ee5cc93b372a9744b073a6ea2c91d64669368c7d"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300651/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300651/per_seed.csv": {
+      "bytes": 1414,
+      "sha256": "72ed8efd651abb3e3f1bd270757f2686029a61e94d96d86f29f483becfb48d4a"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300651/phase_per_seed.csv": {
+      "bytes": 4549,
+      "sha256": "f3f82f9aa5cc80984393e6568e362f86eea57a1fe189c84fad9317d8da0e2b14"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300651/predictions.npz": {
+      "bytes": 3357581,
+      "sha256": "a55c9e3b762f4095f6d5049a0dbb61f60e18d6af94811be7ac3da755e51fbdde"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300651/state_per_seed.csv": {
+      "bytes": 3329,
+      "sha256": "9f7599773408c9cb26d831b8c6adccd4a8c50b1286f703e79b9bad6d7de13cfb"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300651/transitions.csv": {
+      "bytes": 97013,
+      "sha256": "01251ad7a04b2b81f1de4b6bdb1759a438b65fbd93c8394a2ffad8311d010a1a"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300651/weights.csv": {
+      "bytes": 442614,
+      "sha256": "9ea48cf96fc39136181c58fbf1e801778d0001939ee616eb78a13c5aac71a60c"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "b3eddea6bf3d0397a3c4b786ecdd322c468565a96b3d0dbffe1fd3659df4be49"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/diagnostics.json": {
+      "bytes": 21562,
+      "sha256": "6ef48e4676c549e7c5bd9318797200cad891471ddf91f6bef6c44b71b1584a6c"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/issued_experts.npz": {
+      "bytes": 10810578,
+      "sha256": "cea3f526788a34dc2a5da1674bd106f0996f30b7b788bacf9b30b82b7d92e813"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/per_seed.csv": {
+      "bytes": 1412,
+      "sha256": "287768fb360afa62631ca07cc5bd29279b343b0e357b9c10cc731d3c98cc0c4e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/phase_per_seed.csv": {
+      "bytes": 4544,
+      "sha256": "6f2c8865e6e3fabb29949c922c89833f7957eb414c026c214117287027bfa503"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/predictions.npz": {
+      "bytes": 3352584,
+      "sha256": "bc80bf4bc126e96ff6b70112cc4693bee9236978b27b155684389c00df23047b"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/state_per_seed.csv": {
+      "bytes": 3331,
+      "sha256": "43aa4a32ddf774a95908adbf7a79c406e43d08c839a588f5dc5c877a852391d0"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/transitions.csv": {
+      "bytes": 96045,
+      "sha256": "63458754c626f9cfdc662be11b7c99edcf37e11682c7c34c3b1106ee69464c4a"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300788/weights.csv": {
+      "bytes": 444848,
+      "sha256": "992f19c5ffb0544a3c78fe337a3112daca5a609a37682e20bd474d589f26932f"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "46ad232cdd44fa8cbea37bf431e10ce94e63b9ee12aa17d81ce21ecaf12af943"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/diagnostics.json": {
+      "bytes": 21537,
+      "sha256": "bd32d71370eab85f4216ce5ee2604980d3a60e9553c5079df63ffdd0c14e7556"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/issued_experts.npz": {
+      "bytes": 10724585,
+      "sha256": "e79cf6e27d9870c38cbb4d8989bb551757383c0b32520fbcf08d25aaeb9174b9"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/per_seed.csv": {
+      "bytes": 1415,
+      "sha256": "001f4bf65ecafa3ef48ec7d293c2dbaaef67ab5ce609fb7832a94ff190dbc9ea"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/phase_per_seed.csv": {
+      "bytes": 4544,
+      "sha256": "7c1dfa7b7c261730849ec31567a2dec5d20b4057f77ede5f2b84bbb6dc86a6b6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/predictions.npz": {
+      "bytes": 3344293,
+      "sha256": "bc4534ba7393f8c2c48170cc0fc16b5f2bf9259ae7081326012131f1c3230859"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/state_per_seed.csv": {
+      "bytes": 3333,
+      "sha256": "ab55ef66214951a1d7d982c75910c7b92014bb24c34520c9c227ec69c475856a"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/transitions.csv": {
+      "bytes": 96939,
+      "sha256": "2ab3fb363f61c04643d37e8ac6a3d9037830f1086419626d5e7481bd8502fe86"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26300925/weights.csv": {
+      "bytes": 439740,
+      "sha256": "7cf3ccf2211dbd189f18033f2e1bffcdc7aa43424576d0d3951ce41df7be5fa8"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "d99173cdd90c8e12e8fb659195d923b2c7873da2944efc6847ce04da1386d8b6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/diagnostics.json": {
+      "bytes": 21547,
+      "sha256": "1c9001ad69b3f5f108426e648994e226be28777817bb8a73ac375789b3da284d"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/issued_experts.npz": {
+      "bytes": 10769323,
+      "sha256": "47f49280e5423fa4da8e003309168153c0bbd1a1c414ee6cfe5912e931a1e012"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/per_seed.csv": {
+      "bytes": 1411,
+      "sha256": "326d206644483f853245c90b65fd43a5d1eb6bbaec7238db0c581ed44c61e279"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/phase_per_seed.csv": {
+      "bytes": 4544,
+      "sha256": "8b0094f6679fb40407bf7ed077532230a4b9bac902c9aa979539692baba22f7f"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/predictions.npz": {
+      "bytes": 3350326,
+      "sha256": "ea3959db350c5031753f5cc6da28d51512bcb56ebaf48042db6760c36829bed1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/state_per_seed.csv": {
+      "bytes": 3331,
+      "sha256": "dd6891a91522b5dd06a6d5134c4555150db952e93eea03cd9b38058d2148607a"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/transitions.csv": {
+      "bytes": 96482,
+      "sha256": "689a668851d00a431c2e48342c1f03fce70b1bbe3bf78032d51b20edcf020bdb"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301062/weights.csv": {
+      "bytes": 441905,
+      "sha256": "93be704dfe1a2fb2d0bf588d34f95b851d579768e26a886a182586b0a9f2cac8"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "0422980e0d25d7513ebfe1ac0bf4635d66ead5b0dbef1e6191bb214406b54266"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/diagnostics.json": {
+      "bytes": 21552,
+      "sha256": "64551525ad01c719de8ba53db1f5386231a6cd9614ba14b57c7d443fccc3b65e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/issued_experts.npz": {
+      "bytes": 10755455,
+      "sha256": "609931c39e869332de1ee183333ffa52e802ff75ea937b4a0a4e8f561b423fff"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/per_seed.csv": {
+      "bytes": 1416,
+      "sha256": "cc57650210f80b35aed22fce3ccececcd0bf66a5dbd3761602b0d6869990ac05"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/phase_per_seed.csv": {
+      "bytes": 4549,
+      "sha256": "40784d6251accbda7a8f9b88bef951db1c1056f6851a8452e9a853f30a27fed9"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/predictions.npz": {
+      "bytes": 3352231,
+      "sha256": "7d009d60eef62c680079759bda75e942acc9c89c3d4ab004ebd967a5183ccc4c"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/state_per_seed.csv": {
+      "bytes": 3336,
+      "sha256": "ab1c33633ea7e7c8aee82633ef915ff85392a15be66f429f8cfa3f6fe3431b13"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/transitions.csv": {
+      "bytes": 96914,
+      "sha256": "7ec4434e25f1f3f139bab26dd77b5262d5bbb8e33addc9af7460a12e69074cad"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301199/weights.csv": {
+      "bytes": 443459,
+      "sha256": "a206f08f1b9b118e1faddde0cccb25c30fe96f160fbfe9be2ad1f73eabebe09f"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "e6563f832381f4aa6109fd4619054d65862e6ab6ce511a3836d756ba38ec8c84"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/diagnostics.json": {
+      "bytes": 21487,
+      "sha256": "be7828318998b8454e6fe7f720b0e59e278e5ff64259b9f27753ea44000d8376"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/issued_experts.npz": {
+      "bytes": 10758449,
+      "sha256": "ab87e1f258b7a90d5a225bcb30ad83edb7c5c857ae73e5b138e53ab8ecbd0934"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/per_seed.csv": {
+      "bytes": 1412,
+      "sha256": "719f375e8c8e46c472dce8977467d76d3d24bbb7db1226cd9aba19190878db95"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/phase_per_seed.csv": {
+      "bytes": 4544,
+      "sha256": "6b4ada547dd16af81adcf31443cc28d2695921518bb8a60f19046a0efbefd3f3"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/predictions.npz": {
+      "bytes": 3346655,
+      "sha256": "da6e9ab3baa22e4467c471b6b085190d112ad627b88242bce943dca8836ce162"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/state_per_seed.csv": {
+      "bytes": 3330,
+      "sha256": "878e69135d8dd4166c1d1ab9b146ae758186ad3493c5be290f305fedcca8bffc"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/transitions.csv": {
+      "bytes": 95907,
+      "sha256": "a32c49f77c4cd30376ac377fa6a2a99a7c0fa58623f408c2e4ea33bfdc6b6b6b"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301336/weights.csv": {
+      "bytes": 439838,
+      "sha256": "8612c23e2d0454fce1fd7487d32f9513d772c84413198d06c3c2897116b0485e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "7673ccd34d6d8238659f81aeabd3b73143e0072f73af4e2d9af003297ab33088"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/diagnostics.json": {
+      "bytes": 21559,
+      "sha256": "442474a0a490ec1173cc6e040257f5ad405a826c8a0053d97375e25fded550a8"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/issued_experts.npz": {
+      "bytes": 10772729,
+      "sha256": "c38abb50cf2c27a5f51eca447c4f0f15ed4bb303203e083d797be943d29871c3"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/per_seed.csv": {
+      "bytes": 1410,
+      "sha256": "40876ab6f103624dce4b8eda26a045320064fa8e141a1b355e15b0c6ad46661f"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/phase_per_seed.csv": {
+      "bytes": 4544,
+      "sha256": "2339f303b12cfacc11d647f7e1743c5f5cf2725a49f84992fcfca5eda5695f53"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "32fb9777cb8d1821823bd3e354b9fbbed3b91c568f33d10ab870eceb1da8e5d2"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/state_per_seed.csv": {
+      "bytes": 3335,
+      "sha256": "e8092bb058ad152aa7c5336f59b3d0414cf293d2392fc7453cc08f774f32e833"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/transitions.csv": {
+      "bytes": 97061,
+      "sha256": "69cd2cc1b322888f524c80bb8f14cc78fad575d1446cfbb266275b4a6b2377e8"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301473/weights.csv": {
+      "bytes": 443535,
+      "sha256": "f4d79f5d63242425c755460d8b2f6edbbe5e5ebe94f85e5b917848a0edc21c50"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "f8603a80c918b03342b9f61a33c4080d0e53e4783f47de2b97b744621f92af6e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/diagnostics.json": {
+      "bytes": 21556,
+      "sha256": "d83475794e51a0f76d0a203f9a524b0a6f1f2b2fc1a126bd8c3ad86b4a186b01"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/issued_experts.npz": {
+      "bytes": 10756651,
+      "sha256": "51d7d8d633ae359e7626ec75e22588c31f6efaf52bf7765ce3bb736cc05384ee"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/per_seed.csv": {
+      "bytes": 1412,
+      "sha256": "04c1ea6c363c8d429ad1f1d39795bed14aa1974012cb83d3e42e6045875ba2f9"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/phase_per_seed.csv": {
+      "bytes": 4549,
+      "sha256": "5eb402fa98a8420398ef4b89ce2e3b3f83897127271bfa3bc8abdcb9baca8f9b"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/predictions.npz": {
+      "bytes": 3348820,
+      "sha256": "d8424e4604dab1a07dbc02c196fda8b30775c0fabd74fc9abc5d4ea098eb21e5"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/state_per_seed.csv": {
+      "bytes": 3328,
+      "sha256": "dbcc58eadf1abbce21a82b6be9d6d257f27d3adbdabdf48727cb2fa3d6c61a7f"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/transitions.csv": {
+      "bytes": 96654,
+      "sha256": "9292023ea7d782168082e7af4defb64b97351ab196f95ea7147661cf448d64d0"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone2_seed26301610/weights.csv": {
+      "bytes": 444116,
+      "sha256": "a4f8375e8694022034636e5c38541a0a72012a19788919c39f657aa2be9b7b87"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "1011cbe3fd1be99e86d91f1e5f9f314632c2118c279baf3bc43631194e686cb5"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/diagnostics.json": {
+      "bytes": 21515,
+      "sha256": "c80807700e24ecf3118e2027590a240b277396dd989aafcbce9e7928ede26e37"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "1eedeaa9182f206173353bba76ddfa27caed9e75f859c5db07f842ef6c722a34"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "8e7de53e7b6452b82d2e50634afa78717c9a966a5feb6eacf440e8e9bcc6afdd"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "dacbb956cbba88e8894e5bc192b1fc65f6571871ae2960369d9cec8792fd5575"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "f4702331e0423762c06d96b38bb8d28603d49e17e44cf7b57067ae848d91223c"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300103/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "922764ac52088c5fd6f448a3d843dc721c7965eee6b7bd6beb8bcd3fc2263319"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/diagnostics.json": {
+      "bytes": 21510,
+      "sha256": "5268413636f2d6e99b7117b3d777ba13c852492afefa6bc377ada1f0e72c35c1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "628afd7a2ed1bd60cd5242b34720c90d04343f9ee18985f83bcd66617b836759"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "05e75de7711a4e6465090354bc7a42b8d92462e8c4af23894f023f7c4a697753"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "f43d9f39295a6f00669f753104cece0582e786dd0e8810a1e2e1eb0a28c12226"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "6da5f9fd7502c064d422ce0822bc2634d64703121dde40455d854f2cec71becc"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300240/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "6422dd82c9587dd5e4a06e63fb5e3f8bb720c942a371ad48e14f64f7d1767e2d"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/diagnostics.json": {
+      "bytes": 21542,
+      "sha256": "6d8b2f0d3bcbfcdd608d46fbcbf03d0af6743f566504a10598118f95eace4b95"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/issued_experts.npz": {
+      "bytes": 10907179,
+      "sha256": "59d10da739f456f03b54ccdfa0f695a873a04cf6c1d9aea71d7b46a5b7bfa60e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/per_seed.csv": {
+      "bytes": 1406,
+      "sha256": "84da9835dd374fc6751340282dd2d7bc7b6d7b2ef0558a4f778d9876447c6476"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/phase_per_seed.csv": {
+      "bytes": 4544,
+      "sha256": "0460a5bf70266c8c6705f43d2ab8ca773b87250deee5c139d676b1e31dda2dd6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/predictions.npz": {
+      "bytes": 3381345,
+      "sha256": "8f637d1335178006f711f00c98f3ddc36df4afb7be43478adc9e3e09c2c3b55f"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/state_per_seed.csv": {
+      "bytes": 3338,
+      "sha256": "868d80d7b48c0aed25301e776ba3c201b7ac0ff00cac74d4cb04f79ea7be7293"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/transitions.csv": {
+      "bytes": 95688,
+      "sha256": "fb04ff21deb36f38df74b869835996038fb79ee5f82bc55d8142860fea660979"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300377/weights.csv": {
+      "bytes": 444012,
+      "sha256": "bf18917bc1b7aa4f2d1ba7558a8da3c3ed226c16005cda18b7b375db35f13b29"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "9f17325ff36afee890a457259191abc94ca5c49309eb37052db61f7ed17eb549"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/diagnostics.json": {
+      "bytes": 21521,
+      "sha256": "bedcf2afe96b6eba6a9b5a09353aba36f78ab9b19d7c47d87751e59d16ca0903"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "26334fd784f503f30e33863ffee2fdeead2a03481072ff7ac1940bee76ff2edf"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "f81e3b054138b442268557851f7e597202e5e5c0fea16717134dc78f555f74db"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "bd17583b3f26bd67afe4099b437b602f5bb61b8d99b2132e87bbca131768ac92"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "889884617c0c96b3a647261e08c1018f9614119c4ee67f1b1ae08d43b57cb232"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300514/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "7c7da8adca5d59738d5c104a47dce58c3acb859109a8027e41a5d5e493ecfdf7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/diagnostics.json": {
+      "bytes": 21546,
+      "sha256": "be0e2cd620957a58be82ba72f9e0ebf44acffbd0745e26386cca0dda551b2899"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/issued_experts.npz": {
+      "bytes": 10684050,
+      "sha256": "c67a3811d03357e88e283241e15d6107a2f9234a9b7aac6f870f73bb64504acf"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/per_seed.csv": {
+      "bytes": 1409,
+      "sha256": "1c69b0fdeb61c382d38467ec7bf1d8022590af3e644acf936eb0a8c30a433a34"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/phase_per_seed.csv": {
+      "bytes": 4548,
+      "sha256": "ce9d855755a4865623a7e3be99afcd9e7a675681983ae580a17ca285e3a24289"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/predictions.npz": {
+      "bytes": 3379273,
+      "sha256": "f213c7b00ce01bb09d1d62b19b68b6a7c7e3994fac7ad4d3900af3a04ffef795"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/state_per_seed.csv": {
+      "bytes": 3331,
+      "sha256": "2910275ba737ab0785e9a46ae488d91d9a150f75a514d919bda6bedc7be1cfab"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/transitions.csv": {
+      "bytes": 95485,
+      "sha256": "d0ae377bdd4b346f48d8c0df5a16106515251d35b25416b5733359a4269d407a"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300651/weights.csv": {
+      "bytes": 447659,
+      "sha256": "d30fff040a70edceb5f981d42811cbd95b4cf8d4d1662312857dddb0e1d75c94"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "fc79b374ef3f0aa98542ba9cd853e52acf82fe5fcecb30978aca4f2b6acd71cf"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/diagnostics.json": {
+      "bytes": 21518,
+      "sha256": "4d92de5bbebeb3a37d874cf1ff656cf1f6e36458c7966216b57c4660e94f0d73"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "b800a703a2520c6d65a4041e61d04228e2959df8c8a02e934bebd190ef64073e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "c91a3e3b0f9831fca7b51e1c64137b833d9fd3c05fa91c09ccf04b82fa63dd6c"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "3458771ddbeb38704f7b63d3bea3a0a134c5104b2769512805029f21da3671ef"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "fee47b5a71508186d5e9a396da57851fa01939696a13805ba3a81fc8b1e4c2c2"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300788/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "640e564648dd4a168dfce70537ca627bf7b1749ec232483803c288b46e93eb45"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/diagnostics.json": {
+      "bytes": 21520,
+      "sha256": "be30c286c21ab75dca206f2533eafc204bc986c04725eb4908c23efae05bb0c0"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "a7e68d6504416f100dc7c86c7ae4bba7394d79d159700289636fe093763354c1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "05bf7aa81cba0800a64fe68f641ed3a353f16df721a83e2d2e6432cb0687b134"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "0c5c23c6f936b2396dbceef84380b4664e27eae6eece8d1ce89cc0d544337b80"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "188aea1a86e2e218f51f3c136713b8559af2d41d115bd8d2d4f202f9be0e0d1d"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26300925/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "b02465f7f75d172ad200a99d556c296904b65aafcb2535b32d5b4fbbfd46a2fb"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/diagnostics.json": {
+      "bytes": 21520,
+      "sha256": "d17d7adfb0831e8f4f8b516190e5f9ee83d6fd2aef7cb6b09d2164a7378b018e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "b0cba8a5b6ab5543101ed7b77744adf81be9cfd33a4c72ecbe3bfcca6a700206"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "34a409d05592c85614455ce18c2a7893525a9c3aa1baaa48967f339445a4af3f"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "0d5459111b1d46419c5d8155b972ed24cd22838b497441003d85260bc578ae5a"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "99a70662f8d0007c203498ad6670bd3d94bfd85d22309fac848312825728f57d"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301062/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "1767fc9b71bca210d4535f9c0c35ce145f0340909ac2b25d9efd9bb3a0e03599"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/diagnostics.json": {
+      "bytes": 21516,
+      "sha256": "7ed1a7d7ab67c38a8589e0ac6193f91bbfe2a8c24053d6aefb82d112b0fcf912"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "c3b5b229f42a45fc505eb9b9648da38a9820994b68af4dfb6e7d3a682cef3dcb"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "c6b9a426c72a7ed55f57bf033347a087f46eff70ebedc59934d81e88e4d98399"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "ee7458c76d044e9eb93dc184d427ee5d0e56d308b52f84ea3fdee0085cd318f9"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "96c96c6d1390cbba3bb0a556852affa8c923021ff01c0addc5917ceb7041ef3e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301199/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "7d6cb708b066306866dc7ff4f1274f5c5c5b1ebc5bd3185d1e8a69593390f7e7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/diagnostics.json": {
+      "bytes": 21529,
+      "sha256": "c843d9e57316189e16522efc81e38a88e9c35b7f3371da0db533464ae470c719"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/issued_experts.npz": {
+      "bytes": 10885219,
+      "sha256": "697c7a9ecf7dfec381951cd295de0f433c540cbfe3587863a5aef4654e8134f9"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/per_seed.csv": {
+      "bytes": 1417,
+      "sha256": "016d6857f24abf158aefa019f9e45c35216d5dca47d50e434e7de79d71272615"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/phase_per_seed.csv": {
+      "bytes": 4553,
+      "sha256": "6ad6271113ea6ef2d3cbaf0119cd71db04863793a527292ecddf4459ed5beb0d"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/predictions.npz": {
+      "bytes": 3367526,
+      "sha256": "f56c3b89de932e5e585c1d7f7e6f6e301c50fceccd894cb656b3550578a0d881"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/state_per_seed.csv": {
+      "bytes": 3334,
+      "sha256": "3800805b63ad6c3a23530f1f90dbd47af731fc2e7911b84266e4cab763482724"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/transitions.csv": {
+      "bytes": 94322,
+      "sha256": "212e61133343e94da07a20aed01896a6de69cad3542bcf87f5cf917020d64b48"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301336/weights.csv": {
+      "bytes": 443432,
+      "sha256": "af9b22f611e744692113f1b78171115190db8578a06557d587c6cf042b6b2357"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "b282a24e0bae2e250400f28bec20fc76bd2cdbeae2ff4a9144ec91a7cc648d5d"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/diagnostics.json": {
+      "bytes": 21519,
+      "sha256": "7bd99358228f022673c3d8ab66193255ee7f03f8661e48df282c5fc1056c1f79"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "48d7dd88ce4a5875590399aec99c7c1ff737dacb122ebc5285c223c3ee91bda2"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "8f1308485cfe9cd873c2c5569d79dddca7f2744b9a4936e561f89b67a887c063"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "b312c638fbf074cc6f486bc5464534770e19932c97a764016291f6674f49abae"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "bcf2d1d04a82ac2093fa48810c24ae5ee370f4477513f8624e06c91b1e9a1709"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301473/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/case_complete.json": {
+      "bytes": 3025,
+      "sha256": "4954c02f2209090ab5bbf18148770ca481da163a80088678140cbbfd7b6f8e15"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/diagnostics.json": {
+      "bytes": 21512,
+      "sha256": "8a2b8481898e9e801921191fdcb431626c1c9f103a838faf8ed98009ec7c4b99"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/issued_experts.npz": {
+      "bytes": 10891720,
+      "sha256": "c07d02b80025a4748bfa749c39a4a7786f5c88ee76e9c339fadaa56c35f37ae7"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/per_seed.csv": {
+      "bytes": 1407,
+      "sha256": "982a5c4e7a53112135fe551f72514a6a4ff3888a9cc302c817bbd3c0ba8a6e07"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/phase_per_seed.csv": {
+      "bytes": 4554,
+      "sha256": "6d2d98b48a4a51b8e78d47bd9719b9909ad811f5cf552e16217352d0d3c656be"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/predictions.npz": {
+      "bytes": 3346462,
+      "sha256": "6d6e8d0ec0cfdc6c066e05c6f6adcc721a4335e0228e1f1233c77b32b90b2987"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/state_per_seed.csv": {
+      "bytes": 3345,
+      "sha256": "fdb31f3889e18f3cd7d914eccacf2e86554298600e1b574083828775d3805a86"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/transitions.csv": {
+      "bytes": 94615,
+      "sha256": "df7704c21fff466f49e4f559d6470c0c80c28d6aef415658fbf6d0228e1f837e"
+    },
+    "energy-v15/artifacts/v15/market/selection/tetouan_zone3_seed26301610/weights.csv": {
+      "bytes": 442520,
+      "sha256": "0bb6c8d46c47ece046aa9753a0a64031ea2380ca86b3335e1fd0af35af223fe1"
+    },
+    "energy-v15/artifacts/v15/market/selection/transitions.csv": {
+      "bytes": 8544546,
+      "sha256": "aba9113bdba4c3b5c0b3338374a7ce68474979fdbe029f6d4faf926546089b33"
+    },
+    "energy-v15/artifacts/v15/market/selection_execution.log": {
+      "bytes": 10383,
+      "sha256": "ef27ae3e3ff515b6626b3309c79ebab29c8ac0fbda074b8d6c498731818090d3"
+    },
+    "energy-v15/artifacts/v15/market/selection_verification.log": {
+      "bytes": 2315,
+      "sha256": "20857eb6bd10cc119ab9f3b4de7ded933a63e714b00c529c35a564bb8440219f"
+    }
+  },
+  "project_evidence_files": 201,
+  "sha256": "737ad931c8c02ecb1b4cc984857d00f78005f7820ed19ff12473f538061f7619",
+  "uncompressed_evidence_bytes": 310282836,
+  "verified_utc": "2026-11-30T15:39:50.827773+00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "baseline_protocol_sha256": "02678cca50e9d77e9624d4986115caf3bc6ab28a5b96137d923ad948d03e9748",
+  "command": [
+    "v15/device/run.py",
+    "smoke"
+  ],
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "no_repeated_final_samples": true,
+  "phase": "smoke",
+  "rates": [
+    0.01
+  ],
+  "seeds": [
+    25100103
+  ],
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v15_seed_registry.json": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v15-device-stale-evidence.md": "14c0a79e82d9b741bf5f11e59ed65cd70ede20b1b8a1ca4ebbb763fbb4ff7666",
+    "v15/device/methods.py": "a514052d25b821ef7f5197cf6857634aa95fdf8a59e922339fe293349cb17832",
+    "v15/device/run.py": "edb57ae02852a88b12d18fb43639fdc8d6b8c7a0fb1c67253d9599c8872c0214",
+    "v15/device/test_contracts.py": "0d32c7dbc20a257bec9961747d1ea632fc34650a19d6588969cede2826a29ea6",
+    "v15/device/verify.py": "cc01b2db84b3df3fb917c2b7659c3d5eacde1689a4cfef76fc66a9d55fbd46d8"
+  },
+  "started_utc": "2026-11-30T14:32:13.409974+00:00"
+}

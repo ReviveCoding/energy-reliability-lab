@@ -1,0 +1,20 @@
+{
+  "downloaded_utc": "2026-11-30T11:14:46.271643+00:00",
+  "source_version": "2020-04-15",
+  "license": "CC-BY-4.0",
+  "target_values_not_inspected": true,
+  "files": [
+    {
+      "filename": "datapackage.json",
+      "url": "https://data.open-power-system-data.org/household_data/2020-04-15/datapackage.json",
+      "bytes": 127598,
+      "sha256": "93500241f4bb19f84f2668b100f53ec531e0c7dcbfa5d8759425c1375d588670"
+    },
+    {
+      "filename": "household_data_60min_singleindex.csv",
+      "url": "https://data.open-power-system-data.org/household_data/2020-04-15/household_data_60min_singleindex.csv",
+      "bytes": 15654559,
+      "sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60"
+    }
+  ]
+}

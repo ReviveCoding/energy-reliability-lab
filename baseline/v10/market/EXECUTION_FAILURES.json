@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "optional development",
+    "exit_code": 130,
+    "completed_banks": 5,
+    "reason": "intentional early stop; fixed algorithm already invariant-tested; no performance-driven selection"
+  },
+  {
+    "stage": "sequential final scheduling",
+    "exit_code": 130,
+    "completed_banks": 6,
+    "reason": "execution-only sharding, preserve completed bytes"
+  },
+  {
+    "stage": "3-worker ProcessPool",
+    "error": "BrokenProcessPool",
+    "reason": "abrupt worker termination; cause not established",
+    "scientific_change": false
+  },
+  {
+    "stage": "independent exec shard1",
+    "exit_code": 137,
+    "reason": "abrupt kill; memory pressure possible, not established",
+    "scientific_change": false
+  },
+  {
+    "stage": "independent exec shard2",
+    "exit_code": 130,
+    "reason": "intentional concurrency reduction after resource failures",
+    "scientific_change": false
+  }
+]

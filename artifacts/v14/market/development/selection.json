@@ -1,0 +1,63 @@
+{
+  "phase": "development",
+  "seeds": [
+    15200103,
+    15200240,
+    15200377,
+    15200514,
+    15200651,
+    15200788,
+    15200925,
+    15201062
+  ],
+  "domain_count": 3,
+  "selected_candidate": "exponential_eta0.1",
+  "candidates": [
+    {
+      "candidate": "exponential_eta0.02",
+      "order": 0,
+      "guard_violation": 0.0,
+      "mean_ratio": 0.8397205752587351,
+      "max_domain_state_ratio": 0.8894863386587809
+    },
+    {
+      "candidate": "exponential_eta0.1",
+      "order": 1,
+      "guard_violation": 0.0,
+      "mean_ratio": 0.8338929901299084,
+      "max_domain_state_ratio": 0.8825871281779645
+    },
+    {
+      "candidate": "fixed_share_eta0.02",
+      "order": 2,
+      "guard_violation": 0.03417628926158267,
+      "mean_ratio": 0.931619653321699,
+      "max_domain_state_ratio": 1.0441762892615827
+    },
+    {
+      "candidate": "fixed_share_eta0.1",
+      "order": 3,
+      "guard_violation": 0.0,
+      "mean_ratio": 0.8720726911497033,
+      "max_domain_state_ratio": 0.9727559082676746
+    },
+    {
+      "candidate": "pooled_eta0.02",
+      "order": 4,
+      "guard_violation": 0.02510929597862388,
+      "mean_ratio": 0.9312106269923076,
+      "max_domain_state_ratio": 1.0351092959786239
+    },
+    {
+      "candidate": "pooled_eta0.1",
+      "order": 5,
+      "guard_violation": 0.0,
+      "mean_ratio": 0.8697042226191245,
+      "max_domain_state_ratio": 0.9318737828016246
+    }
+  ],
+  "external_evidence": false,
+  "independent_unit": "computational seed conditional on existing three Tetouan zones",
+  "data_peeking": false,
+  "per_seed_sha256": "486691f5605d3dba4708f2a5f19bf4a77fc11d7cea2519b5167b914b4d16e4ef"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "stage": "initial final process",
+    "exit_code": 137,
+    "completed_seed_checkpoints": 12,
+    "reason": "abrupt kill; resource pressure possible, not established",
+    "scientific_change": false,
+    "response": "resume remaining seeds, byte-preserve completed checkpoints and stream merge"
+  },
+  {
+    "stage": "first resume helper import",
+    "error": "legacy run module namespace collision",
+    "model_started": false,
+    "response": "load local locked runner by explicit absolute path",
+    "scientific_change": false
+  }
+]

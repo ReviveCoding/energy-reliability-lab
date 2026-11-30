@@ -1,0 +1,13 @@
+{
+  "stage": "postrun_metadata_clarification",
+  "scientific_source_and_results_modified": false,
+  "field": "checkpoint metadata.data.primary_metric",
+  "original_inherited_value": "standardized_target_MSE",
+  "actual_executed_value": "native next-hour average active-power MAE in kW",
+  "evidence": [
+    "methods.py: weighted_risk",
+    "independently recomputed all192 final prediction risks",
+    "INDEPENDENT_REVIEW.json"
+  ],
+  "interpretation": "Original metadata remains for audit. Numerical per_seed/primary comparisons use native MAE; no conversion or performance value changed."
+}

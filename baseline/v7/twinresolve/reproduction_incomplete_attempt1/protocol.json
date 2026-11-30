@@ -1,0 +1,83 @@
+{
+  "version": "7.0",
+  "status": "fresh-randomness exploratory pilot, source frozen before final seeds",
+  "seeds": [
+    17103,
+    17159,
+    17211,
+    17267,
+    17321,
+    17373,
+    17433,
+    17489
+  ],
+  "debug_seed": 9917103,
+  "synthetic_seed_offset": 820000,
+  "revision_rng_offset": 4700000,
+  "alpha": 0.2,
+  "shared_eta": 0.06,
+  "tail_eta": 0.12,
+  "minimum_half_width": 0.05,
+  "release_lags": [
+    2,
+    8,
+    24
+  ],
+  "risk_window": 800,
+  "risk_refit_period": 24,
+  "mixture_eta": 1.0,
+  "mixture_etas": [
+    1.0
+  ],
+  "controlled_calibration_n": 600,
+  "controlled_test_n": 1000,
+  "shock_fraction": 0.5,
+  "release_bias": 0.8,
+  "scenarios": [
+    "independent",
+    "correlated",
+    "duplicate",
+    "uninformative",
+    "release_bias_shift"
+  ],
+  "experts": [
+    "fixed_support",
+    "shared_wait_support",
+    "shared_replace_support",
+    "tail_replace_support",
+    "tail_both_support",
+    "tail_both_half_support"
+  ],
+  "trace_methods": [
+    "gradient_gaussian",
+    "gradient_geometry",
+    "gradient_endpoint",
+    "gradient_conditional_oracle"
+  ],
+  "tail_window": 800,
+  "tail_refit_period": 128,
+  "tail_minimum": 64,
+  "tail_ridge": 0.02,
+  "tail_maxiter": 40,
+  "geometry_identity_fraction": 0.02,
+  "primary_families": {
+    "deployable_30": "endpoint loss vs Gaussian and vs v6 geometry; interval score; 3 tracks x 5 scenarios x 2 contrasts; paired t Holm",
+    "oracle_20": "analytic conditional oracle vs Gaussian and vs fixed expert; interval score; 2 controlled tracks x 5 scenarios x 2 contrasts; paired t Holm"
+  },
+  "practical_improvement_fraction": 0.005,
+  "primary_interpretation": "A nominal significance flag alone is not practical success; report whether improvement exceeds the fixed 0.5 percent descriptive threshold, both strong controls, and compute overhead.",
+  "common_training_bank": "All direct learners use the frozen Gaussian-reference issued intervals, features and matured targets. Only training metric differs. Same probability class, ridge, minimum, window, optimizer and refit schedule.",
+  "endpoint_loss": "M=A^T A/2 with A=eta_t B^T(diag(w)-ww^T)J/s^2, evaluated at original Gaussian issued weights and issued learning rate; mean trace normalization plus 0.02 identity as v6. A local one-gradient normalized endpoint-movement surrogate, not future controller loss or regret.",
+  "controlled_laws": "iid N(0,1) and iid mixture .75 N(-.45,.45^2)+.25 N(1.35,.65^2). Known fixed parameters supplied only to a separately marked oracle. Exact posterior uses arrived release prefix; release bias change known only to oracle.",
+  "oracle_scope": "Diagnostic oracle has privileged distribution parameters, not realized future Y. It is neither deployable nor a universal optimal-policy bound. Expert dynamics remain common; oracle changes only its mixture hints. No oracle on UCI.",
+  "uci_scope": "Same pre-v7 UCI one-house holdout, simulated fresh releases. No new independent building or external replication.",
+  "statistics": "8 paired independent RNG seeds per cell. UCI uncertainty is conditional on the fixed reused target sequence. Families corrected separately, not one global FWER claim.",
+  "deferred": [
+    "fixed expert adaptive fallback",
+    "arbitrary nonlinear tail learner",
+    "new UCI holdout",
+    "physical support oracle",
+    "coverage or regret theorem",
+    "adaptive learning rate"
+  ]
+}

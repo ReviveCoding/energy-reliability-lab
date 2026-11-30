@@ -1,0 +1,111 @@
+{
+  "version": "3.0",
+  "status": "locked before fresh-seed evaluation; exploratory research pilot",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "synthetic_seed_offset": 3000,
+  "revision_rng_offset": 730000,
+  "alpha": 0.2,
+  "shared_eta": 0.06,
+  "tail_eta": 0.12,
+  "minimum_half_width": 0.05,
+  "release_lags": [
+    2,
+    8,
+    24
+  ],
+  "risk_window": 800,
+  "risk_refit_period": 24,
+  "first_revision_noise_std": 0.65,
+  "second_revision_noise_std": 0.2,
+  "scenarios": [
+    "learned_risk",
+    "biased_risk",
+    "abrupt_biased_risk",
+    "uninformative_releases"
+  ],
+  "risk_bias": 0.8,
+  "shock_start_fraction": 0.5,
+  "policy_methods": [
+    "fixed_support",
+    "shared_wait_support",
+    "shared_replace_support",
+    "tail_replace_support",
+    "tail_known_support",
+    "tail_truncated_support",
+    "tail_both_support",
+    "tail_both_half_support"
+  ],
+  "mixture_experts": [
+    "fixed_support",
+    "shared_wait_support",
+    "shared_replace_support",
+    "tail_replace_support",
+    "tail_both_support",
+    "tail_both_half_support"
+  ],
+  "mixture_methods": [
+    "mix_uniform",
+    "mix_matured",
+    "mix_revision_raw",
+    "mix_revision_support"
+  ],
+  "mixture_eta": 1.0,
+  "mixture_schedule": "eta / sqrt(1 + number of matured issues); scale by historical fixed interval score",
+  "tracks": [
+    "synthetic_dynamics",
+    "synthetic_nonnegative",
+    "uci_energy_with_simulated_releases"
+  ],
+  "nonnegative_calibration_n": 600,
+  "nonnegative_test_n": 1000,
+  "primary_metric": "mean interval score at alpha=0.2; units normalized for synthetic, Wh for UCI",
+  "primary_pairs": [
+    [
+      "tail_known_support",
+      "tail_replace_support"
+    ],
+    [
+      "tail_truncated_support",
+      "tail_replace_support"
+    ],
+    [
+      "tail_both_support",
+      "tail_replace_support"
+    ],
+    [
+      "mix_matured",
+      "mix_uniform"
+    ],
+    [
+      "mix_revision_support",
+      "mix_matured"
+    ],
+    [
+      "mix_revision_support",
+      "fixed_support"
+    ]
+  ],
+  "secondary_metrics": [
+    "coverage",
+    "lower_miss_rate",
+    "upper_miss_rate",
+    "mean_width",
+    "rolling_120_coverage_min",
+    "rolling_120_coverage_max",
+    "loss_ledger_error",
+    "hint_ledger_error",
+    "support_violation_rate"
+  ],
+  "constraints": "Known lower support is only used on nonnegative tracks. No ledger clipping. Immutable intervals. Final labels used only on maturity. Mixtures do not inherit coverage.",
+  "selection": "No test-based tuning or arm selection; all scenarios/arms retained. Paired t intervals descriptive, no multiplicity guarantee.",
+  "limitations": "UCI holdout previously inspected. All releases synthetic. No novel coverage/regret theorem. Fresh seeds do not imply fresh real deployments."
+}

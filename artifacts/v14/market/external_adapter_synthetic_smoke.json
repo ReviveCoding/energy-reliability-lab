@@ -1,0 +1,12 @@
+{
+  "synthetic_only": true,
+  "real_OPSD_values_opened": false,
+  "seed_role": "development preflight; no additional statistical unit",
+  "seed": 15200103,
+  "network_updates": 51200,
+  "network_features": 16,
+  "hgb_features": 19,
+  "horizon_hours": 1,
+  "all_comparator_predictions_finite": true,
+  "total_seconds": 7.62714826699812
+}

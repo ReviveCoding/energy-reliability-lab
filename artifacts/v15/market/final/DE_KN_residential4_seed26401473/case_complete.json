@@ -1,0 +1,39 @@
+{
+  "seed": 26401473,
+  "domain": "DE_KN_residential4",
+  "phase": "final",
+  "source_hashes": {
+    "baseline/v12/requirements_v12.txt": "9acc457aff7a05718b8869947b3b11cf89e5b64dbab9dff9a8fc8ec7e75cddbb",
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v15_external_contract.json": "fe8c092ed942cde2a73e94694189f803ed1bf7c8398c7a7cddc11c6aa1c7d756",
+    "config/v15_external_eligibility.json": "700a281b115d2aca4c2a851b0a027411bd8eb4f3cfac4dd6d41232156cff449c",
+    "config/v15_prior_evidence_snapshot.json": "e327425058ddb8827be89e75b129b0ca6667704f6e4b8bb7c5e0e36eb18d199e",
+    "config/v15_seed_registry.json": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4",
+    "plans/v15-market-time-aware-direct.md": "7012580e044ae84262d0339ff014b146b7e631261ebeb5b5eddf90c227b279a2",
+    "v14/market/methods.py": "e95e1bf4b9a6af75723b88560a167719708ae821f948df682be499c87df2a214",
+    "v14/market/protocol.json": "36c4ab8aa256bf25789951baa1141a955e69e19f344ad66afb08091584ecb745",
+    "v14/market/selected_parameters.json": "6f61e5926f1727dc675af1aac233768811728554e2df8be1a586c327fbd42367",
+    "v15/market/README.md": "ed947ed252765e6bfa0a1143eadedc0acb5d5fea9bc52f8ad72493bfcd7b13ea",
+    "v15/market/external_adapter.py": "f9021837c93d97846bf348621cd20d0b1ee5c962e0ec912ea010e333eafce7a1",
+    "v15/market/handoff.py": "0eb9d2e7d04b580949d595a55c03a2f757cfba445be265f12c1de148e385ccd5",
+    "v15/market/methods.py": "0deee91be08523f0edde963a60b38e9238f75015e246f6c363e137827cdee7e6",
+    "v15/market/protocol.json": "114d0f3efe4799862eb47ae393085b00fc2f273191b79631431f30b575d181cc",
+    "v15/market/run.py": "1fde682992551f849afe05b93d230bb1331ac5dc6e22905433e35f98ebff451d",
+    "v15/market/selected_parameters.json": "267b98245ed54c42f674619a1df30998fbc0615c9880109b086a33daa5c7bd08",
+    "v15/market/test_external.py": "cee960ed79af527c03a5d2fb5e920858e1449326eb55c9a327a0d341cc64bf3b",
+    "v15/market/test_lock_statistics.py": "73c7bd5344cd14cf0f0c311ef17151fccb32299dcf780cc785b3095905664894",
+    "v15/market/test_methods.py": "a8378f5afd8a7a530cbd5497a8eadc6ac901464e0a6e76040a6252938c9a8018",
+    "v15/market/verify.py": "3315e544805230e6d89072a06227e34bb032da7a45060afa13810d5d85c18300"
+  },
+  "artifact_sha256": {
+    "diagnostics.json": "3202debe5298b04cb1a83f5e6d281c26bf1fec89da935d50fa983b584a4bd11a",
+    "issued_experts.npz": "e94a9a20eaa1864975ab68a8279e6a115311037d1658bcb75a115114d7fd8c76",
+    "maturity_events.npz": "4de70de2b1dc2d07bb693b19b9b9384d6ddf4e953692df21183236e1b94a265d",
+    "per_seed.csv": "a4657ca4a3ce4464b326a8376c6423cd02280cb50cc07920307da136a11fe8b8",
+    "phase_per_seed.csv": "f641f8d8a6cc0af4acdac60e9c1fb50c0ab88767dfcd6ff9cf69cafaf588cd5b",
+    "predictions.npz": "922ec1467e3b7a25eefd2a83ca6d2b34463c64f26f63df9dcedfe38aa09c0576",
+    "state_per_seed.csv": "d0a5e691c31202c9e0a2da964eb75c11c9512efb2bd739fd7c4fb2c6205879c6",
+    "transitions.csv": "853f58c928a7e08a50b97efaafafc3767e6aeaf955852e14c3d010a4db0901e8",
+    "weights.csv": "4aa59bbf9899f0f9b6f8c1cee8df40cf8252a0af1e364d4bf2a306547a79998e"
+  }
+}

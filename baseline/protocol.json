@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-11-24T08:00:32.702113+00:00",
+  "phase": "initial CPU method prototypes",
+  "projects": [
+    "MarketForge-QTR",
+    "SignalForge-QX",
+    "Physical-Causal Interpretability",
+    "TwinResolve",
+    "DeviceGuard"
+  ],
+  "split_policy": "Chronological train/development/test for forecasting; complete disjoint household IDs P/T/E for DeviceGuard. Fit all normalization on training/public data only. Fit labels may be later than historical origins but must precede fit cutoff.",
+  "real_dataset": "UCI Appliances Energy Prediction ID374, 19735 10-minute records, one house",
+  "real_data_scope": "No archived release vintages; no five-domain integration; airport interpolated weather excluded. Any delays and revisions on empirical series are simulation.",
+  "comparisons": "Matched internal controls. Published methods described in literature comparison are not claimed reproduced.",
+  "statistics": "Paired seed comparisons, mean and seed standard deviation. Seed variation on one fixed real time series is not independent-household or independent-time uncertainty. No broad superiority claim from seed-only intervals.",
+  "selection": "Development data only. Test metrics may prompt bug fixes, not hyperparameter selection. Record material repairs.",
+  "privacy": "Synthetic household records only. Same q/sigma/T/delta for each private arm; single-run epsilon not a joint release budget. Public M frozen before private run.",
+  "deliverables": [
+    "source code and reusable CLIs",
+    "configurations and environment",
+    "raw/aggregated experiment results",
+    "data citation and checksums",
+    "Korean technical report with primary source references"
+  ],
+  "execution": "CPU only, single BLAS thread per process. No user GPU or existing repository modified.",
+  "seeds": "Project configs are authoritative: Market/Signal/Physical/Twin use 0..9; DeviceGuard uses 11,23,37,47,59,71,83,97. These were fixed before their first full tests."
+}

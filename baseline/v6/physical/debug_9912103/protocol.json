@@ -1,0 +1,94 @@
+{
+  "version": "physical-v6",
+  "date": "2026-11-24",
+  "seed_entropy": 2026112406,
+  "seeds": [
+    9912103
+  ],
+  "debug_seeds": [
+    9912103
+  ],
+  "total_budgets": [
+    48,
+    96,
+    144
+  ],
+  "fit_fractions": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "mechanisms": {
+    "no_order": 0.0,
+    "weak_order": 1.0,
+    "strong_order": 3.0
+  },
+  "pair_noise_std_kwh": 0.04,
+  "fit_bank_pairs": 144,
+  "unlabeled_design_pairs": 1024,
+  "test_pairs_per_cell": 1024,
+  "certificate_menu_size": 12,
+  "certificate_alpha": 0.025,
+  "practical_mse_margin_kwh2": 1e-05,
+  "direction2_grid_denominator": 20,
+  "area_penalty": 4.0,
+  "cd_penalty": 4.0,
+  "gray_box": {
+    "temperature_min": 8.0,
+    "temperature_max": 43.0,
+    "soc_min": 0.15,
+    "soc_max": 0.85,
+    "power_max": 3.0,
+    "cumulative_charge_max": 18.0,
+    "cumulative_discharge_max": 18.0
+  },
+  "certificate_methods": [
+    "frozen_gray7_uniform",
+    "frozen_gray7_contrast",
+    "direction1_two_sided_uniform",
+    "direction1_two_sided_contrast",
+    "direction1_one_sided_uniform",
+    "direction1_one_sided_contrast",
+    "direction2_uniform_grid",
+    "direction2_trace_grid",
+    "direction2_trace_continuous"
+  ],
+  "target_pilot": {
+    "total_budget": 144,
+    "fit_fraction": 0.5,
+    "menu_size": 12,
+    "methods": [
+      "frozen_gray7_contrast",
+      "direction1_one_sided_contrast",
+      "direction2_trace_continuous"
+    ],
+    "cells": [
+      "matched",
+      "temperature_only",
+      "degradation_only",
+      "temperature_and_degradation"
+    ]
+  },
+  "source_distribution": "Uniform initial SOC .15..85, temperature 8..32, conservative feasible paired controls. The same source pair prefixes and fit noise are used by all arms. Teacher strength and degradation flags are not learner inputs.",
+  "primary_comparisons": [
+    "one-sided versus two-sided rank1 with identical allocation",
+    "contrast versus uniform with identical one-sided rank1",
+    "continuous versus grid rank2 with identical trace allocation",
+    "all split rows versus same-total-budget all-fit gray4, gray7 and old_area",
+    "target finite-menu revalidation versus transfer of source decisions at equal 144 total pairs"
+  ],
+  "split_contract": "The .25,.5,.75 grid is fixed before final outcomes. Every split is reported; no split is selected using final tests. B is pairs, not rollouts. Each pair costs two rollouts. Split controls use only the stated fit observations and explicitly record unused budget.",
+  "certificate_contract": "Fixed independent 12-point source or target menu, known independent Gaussian pair noise sigma=.04, counts fixed before menu outcomes, one prespecified look per arm. One-sided rank1 for nonnegative repair weights; rank2 uses full prespecified dimension2, with no eigenvalue truncation to reduce critical values. No familywise guarantee across methods, budgets, splits, mechanisms or cells.",
+  "continuous_contract": "Convex numerical minimization over nonnegative two-direction weights summing to at most1. The frozen .05 grid is retained as a feasible fallback. No exact floating-point optimum claim.",
+  "target_contract": "Source fit72 + source verify72 versus source fit72 + target verify72, each total144 pairs. Target verification replaces, not adds to, source verification. Same fixed matched control menu transformed to each target temperature cell, with outcome mechanism available only to simulator. Learner sees initial SOC, temperature, commands and noisy responses. Target directions remain fitted solely on source72. Actual target query costs are charged. Target finite-menu guarantee is not a continuous target population or MAE guarantee.",
+  "deployment_contract": "Fresh independent 1024-pair bank created after model decisions. The four cells share controls. Noisy observation errors are used only during fit/certification; test response MAE is against the noiseless simulated mean.",
+  "constraint_contract": "V5 anchor, feature and efficiency constraints preserved. Predicted incremental efficiency in .8..98 inside declared box. Conservative input paths are separately needed for operating bounds. Legacy .8kW anchor ends9.464kWh and is not a safe-operating example.",
+  "statistics": "Eight synthetic paired seed t intervals are descriptive and unadjusted. Budgets, splits, arms and cells share data/noise and are not independent replications. Same-seed reproduction is software verification, not new statistical evidence.",
+  "preservation": "V1-v5 read-only. Debug seed excluded. Protocol and experimental sources/dependencies locked before final runs. No final-seed retuning.",
+  "references": [
+    "https://arxiv.org/abs/2110.01052",
+    "https://proceedings.mlr.press/v267/zecchin25a.html",
+    "https://arxiv.org/abs/1603.03788",
+    "https://proceedings.mlr.press/v266/almeida25a.html"
+  ]
+}

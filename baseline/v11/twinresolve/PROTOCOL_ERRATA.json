@@ -1,0 +1,41 @@
+{
+  "stage": "postrun_metadata_clarification",
+  "scientific_source_and_results_modified": false,
+  "effective_final_seed_field": "final_seeds",
+  "effective_final_seeds": [
+    85103,
+    85240,
+    85377,
+    85514,
+    85651,
+    85788,
+    85925,
+    86062,
+    86199,
+    86336,
+    86473,
+    86610,
+    86747,
+    86884,
+    87021,
+    87158
+  ],
+  "effective_write_scope": "v11 only",
+  "effective_data_exposure": "Reused fixed v10 prepared household targets and base models; new simulation/release RNG seeds only",
+  "unused_inherited_fields": [
+    "seeds",
+    "resource_contract",
+    "primary_families",
+    "guard_step_grid",
+    "calibration_strength_grid",
+    "signed_loss_scope",
+    "dormplus",
+    "action_ablation",
+    "trace_methods"
+  ],
+  "interpretation": "These inherited descriptions refer to v10 and are not the v11 run.py execution contract. Original locked protocol is preserved. v11 final_seeds, source_contract, development_selection, calibration_contract, objective and the actual source determine this run.",
+  "optimizer_records": 10560,
+  "unique_fits_excluding_selected_alias": 7040,
+  "primary_alias": "latent_selected and latent_pinball_global are the same selected global002 fit, not independent results.",
+  "conditional_comparison": "conditional penalty0.1 versus global penalty0.02; not a pure feature ablation"
+}

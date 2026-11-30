@@ -1,0 +1,11 @@
+{
+  "promote": false,
+  "reference_policy": "frozen_v11_input",
+  "legacy_full_retained": true,
+  "max_fold_relative_harm": -0.017438601450294598,
+  "max_fold_state_relative_harm": -0.009597557866448475,
+  "scope": "computational seeds on reused single-household series",
+  "reused_target_series": true,
+  "production_deployment": false,
+  "postfinal_tuning": false
+}

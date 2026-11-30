@@ -1,0 +1,22 @@
+{
+  "source_and_results_unchanged": true,
+  "original_generated_report": "initial_reporting/REPORT_GENERATED_BEFORE_SCOPE_CLARIFICATION.md",
+  "corrections": [
+    {
+      "initial": "원래 base_score가 가격 이하인 case도 제외한다.",
+      "corrected": "배포 구매만 가격 거부를 보존한다. 승인 state의 monitor는 후속 판단을 위한 별도 정보 구매이며 low-score query도 가능하다.",
+      "evidence": "review/INDEPENDENT_REVIEW.json: 5258 low-price-score monitor rows"
+    },
+    {
+      "initial": "그 정보가 배포 의사결정을 바꿀 가능성이 없는 비용을 줄인다.",
+      "corrected": "마지막 잠재 eligible 결정 전 성숙 조건만 확인하며 실제 학습 사용, 채택, gain 또는 위험 감소를 보장하지 않는다.",
+      "evidence": "methods.py monitor_schedule and anchored_monitor; independent review interpretation finding"
+    },
+    {
+      "initial": "all5conditions3responses",
+      "corrected": "2fold household-heldout exact paired gain MSE across5conditions3responses; never final labels",
+      "evidence": "errata_v11/original_DEVELOPMENT_SELECTION.json exact selection_criterion quote"
+    }
+  ],
+  "report_sha256": "1c1048100fa185fdc2df58a3b0a9044f78c99b06801f36f1e0dfc6e521cf8dee"
+}

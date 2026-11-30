@@ -1,0 +1,336 @@
+{
+  "final_summary": {
+    "candidate": "anchor_monitor_horizon",
+    "promotion_pass": false,
+    "retained_default": "audit_gate_mean",
+    "raw_rows": 6720,
+    "aggregate_cells": 420,
+    "grid": {
+      "expected": 6720,
+      "actual": 6720,
+      "unique": 6720,
+      "duplicate_rows": 0,
+      "missing": 0,
+      "unexpected": 0,
+      "responses": [
+        "heterogeneous",
+        "homogeneous",
+        "null"
+      ],
+      "passed": true
+    },
+    "seed_count": 16,
+    "primary_comparisons": 11,
+    "selected_macro_J": 0.5430176384979202,
+    "v10_macro_J": 0.5439416569488379,
+    "v11_macro_J": 0.5441049494242817,
+    "sensitivity_macro_J": 0.559305066021426,
+    "gates": {
+      "stable_percent": {
+        "ar1": {
+          "sensitivity_optional": 1.0549634254105378,
+          "audit_gate_mean": 0.11805004803755459
+        },
+        "seasonal": {
+          "sensitivity_optional": 1.234692721074837,
+          "audit_gate_mean": 0.36579899054411946
+        }
+      },
+      "shift_percent_vs_none": {
+        "regime_shift": 0.0,
+        "post_sentinel_shift": 0.06662328291875408,
+        "after_current_audit_shift": 12.535654303655885
+      },
+      "all_passed": false
+    },
+    "final_tuning": false,
+    "risk_certificate": false,
+    "full_dp": false,
+    "real_new_data": false
+  },
+  "errata": {
+    "original_aggregate": 320,
+    "corrected_aggregate": 480,
+    "original_cv": 480,
+    "corrected_cv": 720,
+    "primary_unchanged": true,
+    "corrected_old_best": {
+      "prior": "source_score",
+      "ridge": 10.0,
+      "heldout_gain_mse": 0.14630358939880148
+    }
+  },
+  "development_selection": {
+    "selected_ridge": 10.0,
+    "selected_prior": "source_score",
+    "cv_rows": 720,
+    "responses": [
+      "heterogeneous",
+      "homogeneous",
+      "null"
+    ],
+    "expected_rows": 720,
+    "all_combinations_present": true,
+    "source_sha256": "f90be6bdb81662d635343efb87e8d483f13ab76b556054f96d60c5abe221f7fc",
+    "development_seeds": [
+      1210103,
+      1210240,
+      1210377,
+      1210514
+    ],
+    "final_seeds_untouched": true,
+    "v11_reference_ridge": 10.0,
+    "v11_reference_prior": "source_score",
+    "old_corrected_cv_not_used_for_selection": true,
+    "ranking": [
+      {
+        "prior": "source_score",
+        "ridge": 10.0,
+        "heldout_gain_mse": 0.13924863282873343
+      },
+      {
+        "prior": "zero",
+        "ridge": 10.0,
+        "heldout_gain_mse": 0.14058605153620765
+      },
+      {
+        "prior": "source_score",
+        "ridge": 1.0,
+        "heldout_gain_mse": 0.14238529684107687
+      },
+      {
+        "prior": "zero",
+        "ridge": 1.0,
+        "heldout_gain_mse": 0.1426512327529788
+      },
+      {
+        "prior": "source_score",
+        "ridge": 0.1,
+        "heldout_gain_mse": 0.14810297652050147
+      },
+      {
+        "prior": "zero",
+        "ridge": 0.1,
+        "heldout_gain_mse": 0.14813610358610504
+      }
+    ]
+  },
+  "selection": {
+    "selected": "anchor_monitor_horizon",
+    "any_eligible": false,
+    "records": [
+      {
+        "policy": "anchor_static",
+        "J": 0.5509877230023039,
+        "eligible": false,
+        "gates": {
+          "stable_percent": {
+            "ar1": {
+              "sensitivity_optional": 0.15846867543478638,
+              "audit_gate_mean": 0.07894484486059561
+            },
+            "seasonal": {
+              "sensitivity_optional": 0.1464082035836256,
+              "audit_gate_mean": 0.031560576080091884
+            }
+          },
+          "shift_percent_vs_none": {
+            "regime_shift": 0.0,
+            "post_sentinel_shift": 0.06709863331815225,
+            "after_current_audit_shift": 13.319531049581702
+          },
+          "all_passed": false
+        }
+      },
+      {
+        "policy": "anchor_monitor",
+        "J": 0.5503463697749045,
+        "eligible": false,
+        "gates": {
+          "stable_percent": {
+            "ar1": {
+              "sensitivity_optional": 0.2096582918072576,
+              "audit_gate_mean": 0.1300938176965305
+            },
+            "seasonal": {
+              "sensitivity_optional": 0.2496175650999577,
+              "audit_gate_mean": 0.1346515773824386
+            }
+          },
+          "shift_percent_vs_none": {
+            "regime_shift": 0.0,
+            "post_sentinel_shift": 0.06709863331815225,
+            "after_current_audit_shift": 12.708897668601239
+          },
+          "all_passed": false
+        }
+      },
+      {
+        "policy": "anchor_monitor_horizon",
+        "J": 0.5502779170359431,
+        "eligible": false,
+        "gates": {
+          "stable_percent": {
+            "ar1": {
+              "sensitivity_optional": 0.18689382594681003,
+              "audit_gate_mean": 0.10734742636888672
+            },
+            "seasonal": {
+              "sensitivity_optional": 0.21772828340846928,
+              "audit_gate_mean": 0.10279886623212331
+            }
+          },
+          "shift_percent_vs_none": {
+            "regime_shift": 0.0,
+            "post_sentinel_shift": 0.06709863331815225,
+            "after_current_audit_shift": 12.690239523184466
+          },
+          "all_passed": false
+        }
+      }
+    ],
+    "source_sha256": "78fe181ff21568f325da0921092343419ff1564f8d320b519926cf58c9cab067",
+    "selection_seeds": [
+      1215103,
+      1215240,
+      1215377,
+      1215514
+    ],
+    "final_seeds_untouched": true,
+    "no_final_tuning": true
+  },
+  "stage_comparison": [
+    {
+      "stage": "development",
+      "n_seeds": 4,
+      "candidate": "anchor_monitor_horizon",
+      "J": 0.5478690410718272,
+      "percent_vs_v10": -0.20819338917212882,
+      "percent_vs_v11": -0.22823759393674203
+    },
+    {
+      "stage": "selection",
+      "n_seeds": 4,
+      "candidate": "anchor_monitor_horizon",
+      "J": 0.5502779170359431,
+      "percent_vs_v10": -0.2825177025027936,
+      "percent_vs_v11": -0.07246615390561484
+    },
+    {
+      "stage": "results",
+      "n_seeds": 16,
+      "candidate": "anchor_monitor_horizon",
+      "J": 0.5430176384979202,
+      "percent_vs_v10": -0.16987455163868237,
+      "percent_vs_v11": -0.19983477957917772
+    }
+  ],
+  "final_candidate_minus_v10_decomposition": {
+    "mse_mean": -0.0002491866366816087,
+    "price_component": -0.000674831814236115,
+    "upfront_total_cost": 0.0,
+    "actual_deployment_cost": -1384.9125000000004,
+    "monitor_extra_query_cost": 6.4875,
+    "monitor_label_cost": 134.575,
+    "monitor_pending": 0.0,
+    "deployment_launch_clock": 0.0
+  },
+  "primary_slices": [
+    {
+      "condition": "ar1",
+      "candidate": 0.48524232355506114,
+      "v10": 0.4846701701863325,
+      "v11": 0.4861518314791108,
+      "none": 0.5245077691753617,
+      "percent_vs_v10": 0.11805004803755459,
+      "percent_vs_none": -7.48615138380776
+    },
+    {
+      "condition": "seasonal",
+      "candidate": 0.35102576205127584,
+      "v10": 0.3497463932752106,
+      "v11": 0.34969565877065106,
+      "none": 0.4269918219702305,
+      "percent_vs_v10": 0.36579899054411946,
+      "percent_vs_none": -17.790987089268175
+    },
+    {
+      "condition": "regime_shift",
+      "candidate": 0.5573400546338882,
+      "v10": 0.5573400546338882,
+      "v11": 0.5573400546338882,
+      "none": 0.5573400546338882,
+      "percent_vs_v10": 0.0,
+      "percent_vs_none": 0.0
+    },
+    {
+      "condition": "post_sentinel_shift",
+      "candidate": 0.6157395816005364,
+      "v10": 0.6157395816005364,
+      "v11": 0.6205420238515311,
+      "none": 0.6153296288010573,
+      "percent_vs_v10": 0.0,
+      "percent_vs_none": 0.06662328291875408
+    },
+    {
+      "condition": "after_current_audit_shift",
+      "candidate": 0.7057404706488393,
+      "v10": 0.7122120850482218,
+      "v11": 0.7067951783862269,
+      "none": 0.6271261095123986,
+      "percent_vs_v10": -0.9086639408743435,
+      "percent_vs_none": 12.535654303655885
+    }
+  ],
+  "worst_descriptive_slices": [
+    {
+      "condition": "seasonal",
+      "response_type": "heterogeneous",
+      "budget_per_case": 0.2,
+      "price": 0.0,
+      "percent_vs_v10": 0.45886550946232507
+    },
+    {
+      "condition": "seasonal",
+      "response_type": "heterogeneous",
+      "budget_per_case": 0.2,
+      "price": 0.02,
+      "percent_vs_v10": 0.45463598429424934
+    },
+    {
+      "condition": "seasonal",
+      "response_type": "homogeneous",
+      "budget_per_case": 0.2,
+      "price": 0.0,
+      "percent_vs_v10": 0.4209510311283582
+    },
+    {
+      "condition": "seasonal",
+      "response_type": "homogeneous",
+      "budget_per_case": 0.2,
+      "price": 0.02,
+      "percent_vs_v10": 0.4163473020653896
+    },
+    {
+      "condition": "seasonal",
+      "response_type": "heterogeneous",
+      "budget_per_case": 0.5,
+      "price": 0.02,
+      "percent_vs_v10": 0.36579899054411946
+    }
+  ],
+  "all_results_complete": true,
+  "validation_pass": true,
+  "new_real_data": false,
+  "original_updater_preserved": true,
+  "all_metadata_preknown_batch": true,
+  "waiting_opportunity_cost_in_J": false,
+  "unbounded_MSE_risk_certificate": false,
+  "end_to_end_DP": false,
+  "post_final_retuning": false,
+  "anchor_scope": "Deployment state/base-score refusal only; approved-state monitoring may acquire low-base-score information.",
+  "horizon_scope": "Maturity before last potential eligible decision only; no guarantee of actual use, adopted gain, safety or optimality.",
+  "independent_review_pass": true,
+  "independent_review_checks": 23,
+  "report_clarifications": "REPORT_CLARIFICATIONS.json"
+}

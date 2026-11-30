@@ -1,0 +1,172 @@
+{
+  "checks": {
+    "cost_ledger": true,
+    "objective": true,
+    "cap": true,
+    "late_queries_zero": true,
+    "baseline_none_cost_zero": true,
+    "unchanged_updater": true,
+    "initial_frozen": true,
+    "no_full_dp_claim": true,
+    "matured_only": true,
+    "update_maturity": true,
+    "queries_meet_deadline": true,
+    "monitor_labels_not_unrequested": true,
+    "audit_gain_identity": true,
+    "adaptive_prospective_batches": true,
+    "exact_rows": true,
+    "statistical_unit": true,
+    "primary_recomputed": true
+  },
+  "all_passed": true,
+  "raw_rows": 7680,
+  "seeds": [
+    81103,
+    81240,
+    81377,
+    81514,
+    81651,
+    81788,
+    81925,
+    82062,
+    82199,
+    82336,
+    82473,
+    82610,
+    82747,
+    82884,
+    83021,
+    83158
+  ],
+  "primary_comparisons": 11,
+  "replay_scope": "not assessed by this verifier; separate first-seed generator replay comparison required",
+  "unbounded_mse": true,
+  "confidence_certificate": false,
+  "actual_operational_service": false,
+  "independent_replay": {
+    "seed": 81103,
+    "independent_full_generator_replay": true,
+    "compared_numeric_csv": 8,
+    "all_identical": true,
+    "files": [
+      {
+        "file": "audit_allocations.csv",
+        "original_sha256": "91c67b982a8772e4ba56468cf459ebcdca82aa8b02687585813fb6ebd45627ab",
+        "replay_sha256": "91c67b982a8772e4ba56468cf459ebcdca82aa8b02687585813fb6ebd45627ab",
+        "byte_identical": true
+      },
+      {
+        "file": "audit_queries.csv",
+        "original_sha256": "5286e21b8f17f2773ee4c6833af3ddb17d9d023bdcd8abcab8a55cfba66cc2da",
+        "replay_sha256": "5286e21b8f17f2773ee4c6833af3ddb17d9d023bdcd8abcab8a55cfba66cc2da",
+        "byte_identical": true
+      },
+      {
+        "file": "model_audits.csv",
+        "original_sha256": "1bab43cb0ee4ffd82f07e9009e33fe7aa75bd2b0aafa737cfd864443f9e56002",
+        "replay_sha256": "1bab43cb0ee4ffd82f07e9009e33fe7aa75bd2b0aafa737cfd864443f9e56002",
+        "byte_identical": true
+      },
+      {
+        "file": "monitor_queries.csv",
+        "original_sha256": "2c6500dd1fbf407eeef30724bf330550104bf9f2ede5c9c3c9b3324a7cb57c41",
+        "replay_sha256": "2c6500dd1fbf407eeef30724bf330550104bf9f2ede5c9c3c9b3324a7cb57c41",
+        "byte_identical": true
+      },
+      {
+        "file": "monitor_updates.csv",
+        "original_sha256": "95a2770f4ff683da2174ed72cb609ca42ca85c774f054ec1525d9ca3290ace57",
+        "replay_sha256": "95a2770f4ff683da2174ed72cb609ca42ca85c774f054ec1525d9ca3290ace57",
+        "byte_identical": true
+      },
+      {
+        "file": "per_seed.csv",
+        "original_sha256": "ce34a5f5ec1bb6b275203cff775d3b0976de43204a5450d1124395169681ee9c",
+        "replay_sha256": "ce34a5f5ec1bb6b275203cff775d3b0976de43204a5450d1124395169681ee9c",
+        "byte_identical": true
+      },
+      {
+        "file": "receipts.csv",
+        "original_sha256": "b8c12ca18939254d8c6f0802bee4727698e582f1f2a2719a66c081fb5ff0495a",
+        "replay_sha256": "b8c12ca18939254d8c6f0802bee4727698e582f1f2a2719a66c081fb5ff0495a",
+        "byte_identical": true
+      },
+      {
+        "file": "stream_trace.csv",
+        "original_sha256": "49a6e9bec04e4e39cc92a62e3157b80ab6fbd596d756f7e408afc08e325d160a",
+        "replay_sha256": "49a6e9bec04e4e39cc92a62e3157b80ab6fbd596d756f7e408afc08e325d160a",
+        "byte_identical": true
+      }
+    ],
+    "scope": "first final seed only, all5conditions3responses4price-budgetsettings8policies; full generated observations and policy decisions rerun",
+    "new_statistical_units": 0,
+    "external_environment": false
+  },
+  "independent_code_and_information_review": {
+    "status": "passed_with_scope_limits",
+    "checks": {
+      "all7680_rows_total_cost_J_and_caps_recomputed": true,
+      "all_audit_receipts_unique_label_costs_and_prospective_batches": true,
+      "policy_upfront_fees_match_paid_bank_or_zero_rejection": true,
+      "primary_slice_monitor_query_overlap_label_dedup_and_pending_costs": true,
+      "settled_update_times_and_final_stream_ledger_match": true,
+      "paid_audit_and_monitor_actual_gain_identity": true,
+      "all_batch_metadata_available_contract_predates_v11": true,
+      "unrequested_private_payload_poison_invariant": true,
+      "future_private_payload_pre_maturity_invariant": true,
+      "locked_scientific_sources_unchanged": true
+    },
+    "n_checks": 10,
+    "raw_rows": 7680,
+    "audit_rows": 159616,
+    "monitor_logged_rows": 38880,
+    "max_receipt_error": 0.0,
+    "max_monitor_cost_error": 0.0,
+    "information_probes": {
+      "unrequested_private_payload_poison_invariant": true,
+      "future_private_payload_cannot_change_pre_maturity_decisions": true,
+      "unchanged_public_batch_metadata": true,
+      "requested_positions": 192,
+      "unique_purchased_labels": 96,
+      "total_cases": 9216,
+      "probe_is_not_extra_performance_seed": true
+    },
+    "batch_contract_evidence": {
+      "8": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+      "9": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+      "10": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+      "11": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases."
+    },
+    "findings": {
+      "initial_metadata_concern_resolved": "Review initially flagged all-future-metadata ranking as noncausal under strict streaming. v8/v9/v10 and the already locked v11 counterfactual_scope explicitly stipulate all batch metadata known; no posthoc contract expansion was made.",
+      "real_limit": "Known batch metadata includes later-case old readings/features; these results are not an end-to-end online meter service with metadata arriving only at its cutoff.",
+      "private_payload": "Query readings only requested positions; target y only requested pending labels after maturity. Controlled poison and future-value perturbation tests passed.",
+      "accounting_scope": "Monitor raw logs cover budget.5,price.02 for all response types; all7680 rows have arithmetic ledger checks, but non-primary monitor purchase IDs are not saved individually.",
+      "simulation_vs_service": "study_seed precomputes shared counterfactual audit banks and fits before per-policy screens; rejected policies are not charged or dependent on these values, but this is not a deployed callback-materialization service demonstration.",
+      "trigger_reservation": "remaining_monitor=3*(maximum_total_queries-actual_queries_so_far) conservatively keeps skipped past trigger queries reserved. It is budget-safe but does not fully recycle trigger savings; selected periodic policy is unaffected.",
+      "guarantees": "Ridge, EVSI allocation and household sandwich SE are heuristics. New target audit/monitor labels are not an end-to-end DP mechanism. Waiting opportunity cost excluded.",
+      "result_status": "Selected periodic monitored candidate fails locked promotion; no success/default claim. Retained baseline comparisons and all failures remain visible."
+    },
+    "final_summary": {
+      "candidate": "conditional_adaptive_monitor",
+      "raw_rows": 7680,
+      "seed_count": 16,
+      "primary_comparisons": 11,
+      "promotion_pass": false,
+      "stable_percent_vs_sensitivity": {
+        "ar1": 0.8410383614571693,
+        "seasonal": 1.1433464342976318
+      },
+      "current_and_after_audit_percent_vs_none": {
+        "post_sentinel_shift": 1.9307995507675813,
+        "after_current_audit_shift": 12.485727011777259
+      },
+      "selected_macro_J": 0.5527534958838939,
+      "sensitivity_macro_J": 0.5673094254530643,
+      "v10_macro_J": 0.5504250121673022,
+      "final_tuning": false,
+      "independent_unit": "RNG seed; 5 conditions averaged within seed",
+      "risk_certificate": false
+    }
+  }
+}

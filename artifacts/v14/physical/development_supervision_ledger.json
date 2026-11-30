@@ -1,0 +1,22 @@
+{
+  "validation_pairs_per_development_seed": 12288,
+  "development_seeds": [
+    17200103,
+    17200240,
+    17200377,
+    17200514,
+    17200651,
+    17200788,
+    17200925,
+    17201062
+  ],
+  "unique_simulated_validation_pairs": 98304,
+  "shared_between_contracts": true,
+  "responses": "noise-free simulator truth, offline development supervision only",
+  "validation_stream": 39000,
+  "performance_test_stream": 40000,
+  "deployment_pair_budgets": {
+    "iid": 144,
+    "corr": 144
+  }
+}

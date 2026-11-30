@@ -1,0 +1,29 @@
+{
+  "actual_frozen_rule": "Choose minimum objective among zero, previous coefficients and any finite optimizer result; preserve order and physical support when issuing.",
+  "all_issued_intervals_independently_verified": true,
+  "all_stored_objectives_finite": true,
+  "chosen_latent_non_success": 0,
+  "exact_performance_impact_of_nonconvergence": "UNKNOWN; no optimization rerun, retuning or outcome exclusion",
+  "exact_previous_coefficients_retained": 109,
+  "final_verification_sha256": "e648939e27ecdf87e9b50f89828ddf7c4b739d6f6d6590d86bc11871b08281ac",
+  "frozen_optimizer_source_sha256": "d9e79976e0cde63aa76a7f3123a99117b33346b5ee4abad94fb9e783f28e799a",
+  "groups": [
+    {
+      "condition": "DE_KN_residential5",
+      "count": 109,
+      "iterations": 0,
+      "method": "v12_common",
+      "status": 2,
+      "track": "external"
+    }
+  ],
+  "latent_failed_starts": 0,
+  "latent_fits": 80,
+  "maximum_non_success_objective_minus_zero": -0.0012280710900648972,
+  "non_success_offset_fits": 109,
+  "numerical_convergence_of_non_success_fits_claimed": false,
+  "observed_non_success_behavior": "Every non-success offset fit retained exactly its previous coefficient vector; no zero replacement was selected.",
+  "offset_fits": 48960,
+  "source_lock_currently_matches": true,
+  "zero_candidates_selected_at_non_success": 0
+}

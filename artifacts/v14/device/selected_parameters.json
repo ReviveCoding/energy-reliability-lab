@@ -1,0 +1,21 @@
+{
+  "development_macro_J": {
+    "0.0": 0.545880272830631,
+    "0.01": 0.5458348256350407
+  },
+  "development_seeds": [
+    14200103,
+    14200240,
+    14200377,
+    14200514,
+    14200651,
+    14200788,
+    14200925,
+    14201062
+  ],
+  "final_seeds_evaluated": false,
+  "primary_policy": "mpv_safe",
+  "rule": "minimum development five-condition heterogeneous macro J; ties favor zero",
+  "selected_process_rate": 0.01,
+  "selected_utc": "2026-11-30T11:23:28.821285+00:00"
+}

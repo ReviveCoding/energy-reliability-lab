@@ -1,0 +1,23 @@
+{
+  "development_seed": 18200103,
+  "case": "DE_KN_residential5_2017_first600",
+  "passed": true,
+  "comparators": {
+    "latent_direct": {
+      "maximum_native_absolute_difference": 0.0,
+      "native_unit": "kWh",
+      "same_frozen_runtime": true
+    },
+    "v12_common": {
+      "maximum_native_absolute_difference": 5.551115123125783e-17,
+      "native_unit": "kWh",
+      "same_frozen_runtime": true
+    },
+    "v12_conditional": {
+      "maximum_native_absolute_difference": 5.551115123125783e-17,
+      "native_unit": "kWh",
+      "same_frozen_runtime": true
+    }
+  },
+  "final_targets_read": false
+}

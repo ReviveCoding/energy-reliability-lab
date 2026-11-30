@@ -1,0 +1,9 @@
+{
+  "command": [
+    "artifacts/v14/twin/commands/complete_final_handoff.py"
+  ],
+  "created_utc": "2026-11-30T12:22:46.840916+00:00",
+  "inputs": "Completed final rows, original optimizer receipts and successful independent verification",
+  "no_experiment_execution": true,
+  "raw_results_or_locked_source_modified": false
+}

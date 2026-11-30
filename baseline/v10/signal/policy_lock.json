@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-11-26T16:46:22.497626+00:00",
+  "model_sha256": {
+    "selected_models.json": "8689b3eadbcd34cbe00c120b8ca1584ebe0d9e7fffa660c016a8d9d6585e28d8",
+    "refit_v9_models.json": "a68fa2b4450b0a91b23927e67da2f18962adf71f97af3ba365c22f1541c18aac"
+  },
+  "source_lock_sha256": "a5b125e47ed5b3e76300574d8be668f087c00761f2b5da63dc54a0eb7181ebe3",
+  "selection_sha256": "17cc1cea4ea18527d55fae7e260085d9b02627c3e57dc3fc01fec8631a7d1b29",
+  "test_results_seen": false
+}

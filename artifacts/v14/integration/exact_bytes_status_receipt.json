@@ -1,0 +1,20 @@
+[
+  {
+    "project": "device",
+    "commit": "166017c26f2934618b1bd31bacb06ec7800aa645",
+    "same_blob_paths_refreshed": 35,
+    "clean": true
+  },
+  {
+    "project": "signal",
+    "commit": "064cb235913a8af6e598dfa658047b360832a3e1",
+    "same_blob_paths_refreshed": 7,
+    "clean": true
+  },
+  {
+    "project": "physical",
+    "commit": "eafff6154b0a4edb0d5b8b34063a995d3eb0c9c0",
+    "same_blob_paths_refreshed": 7,
+    "clean": true
+  }
+]

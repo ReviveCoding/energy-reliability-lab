@@ -1,0 +1,53 @@
+{
+  "all_old_branch_refs_unchanged": true,
+  "branch": "v15/integration",
+  "completed_utc": "2026-11-30T15:25:46.046232+00:00",
+  "files": {
+    ".gitattributes": {
+      "bytes": 296,
+      "sha256": "2a23a879ac7518d3787981c52076688178aa6396b91227807ea21bf706de9470"
+    },
+    "config/v15_external_contract.json": {
+      "bytes": 2148,
+      "sha256": "fe8c092ed942cde2a73e94694189f803ed1bf7c8398c7a7cddc11c6aa1c7d756"
+    },
+    "config/v15_external_eligibility.json": {
+      "bytes": 1722,
+      "sha256": "700a281b115d2aca4c2a851b0a027411bd8eb4f3cfac4dd6d41232156cff449c"
+    },
+    "config/v15_prior_evidence_snapshot.json": {
+      "bytes": 524584,
+      "sha256": "e327425058ddb8827be89e75b129b0ca6667704f6e4b8bb7c5e0e36eb18d199e"
+    },
+    "config/v15_seed_registry.json": {
+      "bytes": 5787,
+      "sha256": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4"
+    },
+    "plans/v15-integration.md": {
+      "bytes": 3687,
+      "sha256": "42c3cf634c5ac813a6e50da5fb109f4e12d31ed0dd27c47e2fa63af589cd7330"
+    },
+    "scripts/verify_v15_integrated.py": {
+      "bytes": 27615,
+      "sha256": "34da8ee893464e527efacb312faf6c20de628666863b3192d93063466a551c35"
+    },
+    "scripts/verify_v15_windows.py": {
+      "bytes": 16397,
+      "sha256": "4d2ab04f5257a48022f0467a70bdee927368ada01a3e38b1d488f3e13494e7ae"
+    },
+    "v15/README.md": {
+      "bytes": 610,
+      "sha256": "72003b02f8c1f12101ff6acf7d64d551a08abe1622ae037c5090d090b02a1374"
+    }
+  },
+  "frozen_baseline_files": 762,
+  "local_commit": "7f2dc7d23f989b85b1cd6f1a1712bf43d6b424ef",
+  "old_worktree_files_unchanged": 1167,
+  "packet_sha256": "e9ae56a2cae79a8af46c5fa76358ff52615e53b970d3d50cfe1cce21c1468ec8",
+  "passed": true,
+  "project": "common",
+  "raw_evidence_location": "Separate complete v15 result archives",
+  "remote_commit": "f924f6d10c352329a0e89956d74bb72a606fb59c",
+  "source_and_compact_evidence_only": true,
+  "worktree": "E:\\Project11\\energy-v15"
+}

@@ -1,0 +1,10 @@
+{
+  "required_files_complete": true,
+  "missing": [],
+  "locked_source_count": 301,
+  "locked_sources_unchanged": true,
+  "changed": [],
+  "reported_raw_rows": 7680,
+  "first_seed_replay_all_identical": true,
+  "independent_review_all_passed": true
+}

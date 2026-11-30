@@ -1,0 +1,138 @@
+{
+  "review": "independent source and development arithmetic review",
+  "reviewed_project": "TwinResolve-Interval-v12",
+  "reviewed_file_sha256": {
+    "v12/twinresolve/methods.py": "ddb1c5e39ec8fe2ae0e2fa7781d215c1513de7fd36c31722c2adfb9b01554c28",
+    "v12/twinresolve/run.py": "1e592a2f5b3a9497bb2cca5dc12ca2ce267ecc64a161b8e7a346e0cd436ac137",
+    "v12/twinresolve/protocol.json": "63c39d87455e9f75407646c580106a763c480d3bb3cae1afb3507791d635becf",
+    "v12/twinresolve/test_contracts.py": "b5b283a55dc343e99528385a4068b9f19c8c8113845ffe2fd0d33f85c10a15b1",
+    "v12/twinresolve/verify.py": "ba77692b8dbfcd7c39c62ac6a8f0ce286ab847b50edfbd74d1765e4089fb5090",
+    "v12/twinresolve/selected_parameters.json": "c3cf48f57ef72e866f592250071f8a7ba302770093d18710d6e66b66998a7652"
+  },
+  "original_module_modified": false,
+  "experiments_or_retraining_run": false,
+  "source_findings": [
+    {
+      "status": "pass",
+      "finding": "Calibrator inputs use original issue base quantiles/scale/lag2 feature. Outcomes enter only at issue+24; settled history starts at144."
+    },
+    {
+      "status": "pass",
+      "finding": "Gate evaluates stored issue-time candidate and convex mixture pools; historical predictions are not recomputed with current offset coefficients."
+    },
+    {
+      "status": "pass",
+      "finding": "Common multiplier is selected with global development arm, then reused for conditional; stored development objectives/eligibility independently recomputed."
+    },
+    {
+      "status": "pass",
+      "finding": "Native interval score is translation invariant and positively homogeneous in saved scale; both tails plus width included."
+    },
+    {
+      "status": "pass",
+      "finding": "Performance averages conditions/scenarios within each seed;16paired seeds and separate Holm5 per track match protocol; adoption requires .5% practical plus Holm in both tracks."
+    },
+    {
+      "status": "scope",
+      "finding": "Prequential adaptation on matured final labels is part of fixed algorithm; no hyperparameter retuning from final outcomes."
+    },
+    {
+      "status": "scope",
+      "finding": "Phase selection safeguards average conditions and scenarios within each track/phase. They do not bound every condition or scenario separately."
+    },
+    {
+      "status": "scope",
+      "finding": "Block SE is heuristic under temporal dependence; no coverage/risk/regret guarantee inherited."
+    }
+  ],
+  "first_potential_settled_fit_clock": 231,
+  "first_potential_gate_clock": 302,
+  "initial_scored_origins_exact_direct": 278,
+  "controlled_scored_origins": 600,
+  "initial_direct_fraction": 0.4633333333333333,
+  "missing_targets_can_delay_gate_further": true,
+  "selected_method": "guard_conditional_c0p0",
+  "common_gate_multiplier": 0.0,
+  "blocking_defects_found": false,
+  "verification_scope": "Read sources, inheritedv11 online_offsets, and independently recompute stored development choice. Final per_seed/statistics and replay are delegated to root; not falsely marked verified here.",
+  "final_review": {
+    "passed": true,
+    "method": "Independent scalar native interval-score recomputation from all savedNPZ, followed by independent seed macro/t/sign/Holm/practical arithmetic; no root verifier imported",
+    "metric_rows": 1920,
+    "max_interval_score_error": 8.881784197001252e-16,
+    "primary_rows": 10,
+    "decision_recomputed": {
+      "selected": "guard_conditional_c0p0",
+      "promote_all_tracks": false,
+      "retained_default": "latent_direct",
+      "primary_rows": 10,
+      "n_final_seeds": 16,
+      "reused_fixed_household_targets": true,
+      "formal_guarantee": false,
+      "final_retuning": false,
+      "production_deployment": false
+    },
+    "selected_comparisons": [
+      {
+        "scope": "controlled",
+        "declared_reference": "latent_direct",
+        "candidate_mean": 3.1305937972552296,
+        "reference_mean": 3.1433447868910958,
+        "relative_change_percent": -0.4056503661017955,
+        "p_t_holm": 0.0254823978137966,
+        "practical_confirmed": false
+      },
+      {
+        "scope": "controlled",
+        "declared_reference": "v11_global002",
+        "candidate_mean": 3.1305937972552296,
+        "reference_mean": 3.128859437603083,
+        "relative_change_percent": 0.055431050410986,
+        "p_t_holm": 1.0,
+        "practical_confirmed": false
+      },
+      {
+        "scope": "external",
+        "declared_reference": "latent_direct",
+        "candidate_mean": 2.2218707893313705,
+        "reference_mean": 2.219238211056589,
+        "relative_change_percent": 0.1186253130315595,
+        "p_t_holm": 0.0002954735648292,
+        "practical_confirmed": false
+      },
+      {
+        "scope": "external",
+        "declared_reference": "v11_global002",
+        "candidate_mean": 2.2218707893313705,
+        "reference_mean": 2.276429135714466,
+        "relative_change_percent": -2.3966635080855245,
+        "p_t_holm": 3.1832671634974336e-16,
+        "practical_confirmed": true
+      }
+    ],
+    "reviewed_scientific_hashes_unchanged": true,
+    "report_sha256": "1afc4d2b219838c00695fec017a97b6d751c6b106c48222835d9b018954138eb",
+    "report_numeric_tokens": {
+      "0.405650": true,
+      "0.118625": true,
+      "2.396664": false,
+      "direct": true
+    },
+    "limitations": "No extra experiment or retraining. Logical clock and source review above remains the causal check; root replay is separate evidence.",
+    "report_numeric_rounding_checked": {
+      "controlled_vs_direct": {
+        "closest_report_numeric_error": 1.0179551646061213e-10,
+        "consistent_with_rounding": true
+      },
+      "external_vs_direct": {
+        "closest_report_numeric_error": 3.155950500932647e-11,
+        "consistent_with_rounding": true
+      },
+      "external_vs_v11": {
+        "closest_report_numeric_error": 1.9144756890909775e-09,
+        "consistent_with_rounding": true
+      }
+    },
+    "exact_token_check_is_diagnostic_only": "Exact six-decimal token absent for one number because report uses different display precision; numeric values independently match within stated rounding."
+  }
+}

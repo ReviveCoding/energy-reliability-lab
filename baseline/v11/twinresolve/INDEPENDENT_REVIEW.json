@@ -1,0 +1,53 @@
+{
+  "reviewer": "SignalForge implementation agent, separate readonly review of TwinResolve",
+  "reviewed_at_utc": "2026-11-27T08:04:22.351682+00:00",
+  "blocking_code_error_found": false,
+  "scientific_sources_or_final_results_modified": false,
+  "source_hashes_match": true,
+  "reviewed_source_hashes": {
+    "v11/twinresolve/methods.py": "d9e79976e0cde63aa76a7f3123a99117b33346b5ee4abad94fb9e783f28e799a",
+    "v11/twinresolve/run.py": "e578323d7751035491b81262e428d6f7c0b72a6e802b99c656e8087e3f971654",
+    "v11/twinresolve/test_contracts.py": "8f4491332c7bc3f52a1ac103971a95f1c33f6061f5a93660c89bc4dc8aab07d4",
+    "v11/twinresolve/protocol.json": "f27d20e41cc33aa1b8c3c2107276ebb1416e45ce05fc6d86c7f7346e655d5c28",
+    "v11/integration/stats.py": "ed4e0d0676e55c5a1da2e7e0521c548ff4033915d0dd986b71cb5bedd25b3784",
+    "v11/twinresolve/selected_parameters.json": "83674f1e786a99cec6bf0775f595b321836a9c039bb88ab1e4a30c3165191a8e"
+  },
+  "independent_fixture_checks": {
+    "seed": 1872026,
+    "rows_per_gradient_fixture": 47,
+    "finite_difference_step": 1e-07,
+    "gradient_max_abs_error_unconstrained": 2.0745738460448138e-10,
+    "gradient_max_abs_error_support_crossing_clipping": 5.210472053818194e-10,
+    "future_lag2_release_feature_poison_invariance": true,
+    "scope": "piecewise numerical derivative away from exact kinks; not global optimizer proof"
+  },
+  "confirmed_contracts": [
+    "native-unit pinball and penalty scaling",
+    "support then endpoint sorting",
+    "current lag2 release only",
+    "frozen issue-time endpoints/scale/features",
+    "mature final labels at24 clocks",
+    "minimum64valid actuallyissued labels",
+    "cold start exactzero",
+    "same-information latentdirect strong baseline",
+    "development-only parameter selection"
+  ],
+  "optimizer_evidence": {
+    "recorded_rows": 10560,
+    "distinct_rows_excluding_method_alias": 7040,
+    "reported_nonconvergence": 0,
+    "max_training_penalized_objective_minus_zero": -8.244589332684349e-06,
+    "future_performance_guarantee": false
+  },
+  "interpretation_limits": [
+    "conditional penalty.1 versus global penalty.02 confounds feature and regularization contributions",
+    "latent_selected and latent_pinball_global are identical cached method aliases",
+    "first fit clock111 means87initial scored predictions are uncorrected; first120guard mostly covers coldstart",
+    "fixed previous one-household target series and base models reused; only release/random seeds new",
+    "16seeds, conditions averaged withinseed, separate Holm4 by track; not independent rows",
+    "inherited protocol fields for oldseeds/v10write/minimumhalfwidth are stale or inactive; actualrun uses final_seeds andv11",
+    "alpha.2 fixed matches hard-coded pinball quantiles.1/.9; generic alpha behavior unverified"
+  ],
+  "recommendation": "retain latent_direct; do not retune selected method on final results; qualify conditional-v-global attribution",
+  "root_separate_validation": "full raw recomputation and first-seed regeneration performed/reported separately by integration owner"
+}

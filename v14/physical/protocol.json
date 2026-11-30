@@ -1,0 +1,123 @@
+{
+  "version": "PhysicalTwin-Audit-v14",
+  "entropy": 202611301404,
+  "development_seeds": [
+    17200103,
+    17200240,
+    17200377,
+    17200514,
+    17200651,
+    17200788,
+    17200925,
+    17201062
+  ],
+  "calibration_seed": 17500103,
+  "calibration_trials": 20000,
+  "nominal_sigma": 0.04,
+  "alpha": 0.025,
+  "numerical_alpha": 0.0001,
+  "quantile_simulations": 65536,
+  "test_pairs": 1024,
+  "practical_menu_margin": 1e-05,
+  "practical_mae_relative_improvement": 0.01,
+  "mechanisms": {
+    "no_order": 0,
+    "weak_order": 1,
+    "strong_order": 3
+  },
+  "cells": [
+    "matched",
+    "temperature_only",
+    "degradation_only",
+    "temperature_and_degradation"
+  ],
+  "noise_modes": [
+    "gaussian_nominal",
+    "gaussian_scale150",
+    "gaussian_heteroscedastic",
+    "gaussian_correlated",
+    "student_t4_stress"
+  ],
+  "gray_box": {
+    "temperature_min": 8,
+    "temperature_max": 43,
+    "soc_min": 0.15,
+    "soc_max": 0.85,
+    "power_max": 3,
+    "cumulative_charge_max": 18,
+    "cumulative_discharge_max": 18
+  },
+  "cost_contract": "Audited primary policies cost exactly 144 pairs: IID target108+audit36; correlated target72+audit72. Legacy source72+target36+audit36 costs144. Original block3 diagnostics use source72+target36+audit36, target108+audit36, or target72+audit36 (108 total). Unchecked36/72/108/144 cost their exact target-fit pairs. Offline development supervision and calibration are separately disclosed.",
+  "statistical_contract": "Two primary contrasts; seed-level internal averages; two-sided paired t and exact sign tests with Holm; pointwise95 CI; family-Bonferroni one-sided95 practical1percent upper; no final retuning",
+  "information_contract": "All candidates, observable router outputs, audit counts, alpha and menu hashes freeze before audit responses. Only lambda is selected by singleton audit. Runtime router has no true mechanism/shift/noise-mode or audit/test response input.",
+  "certificate_contract": "Conditional fixed12point uniformly weighted menuMSE only. Original4candidate allocation unchanged. Singleton exact t(1-alpha,df); retained weighted baseline uses alpha weights .1/.7/.1/.1. IID unknown-common-variance Gaussian df24; correlated independent12DGaussian vectors with arbitrary within-vector covariance df5. Original block3 diagnostics df2. No continuousMAE or hardware certificate.",
+  "calibration_geometries": [
+    "beneficial",
+    "near_zero",
+    "adversarial"
+  ],
+  "cpu_only": true,
+  "selection_seeds": [
+    17300103,
+    17300240,
+    17300377,
+    17300514,
+    17300651,
+    17300788,
+    17300925,
+    17301062
+  ],
+  "final_seeds": [
+    17400103,
+    17400240,
+    17400377,
+    17400514,
+    17400651,
+    17400788,
+    17400925,
+    17401062,
+    17401199,
+    17401336,
+    17401473,
+    17401610,
+    17401747,
+    17401884,
+    17402021,
+    17402158
+  ],
+  "contract_test_seed": 17900103,
+  "stability_range": 0.25,
+  "minimum_development_seeds": 6,
+  "hard_stability_votes": 6,
+  "support_radius": 3.0,
+  "harmful_adoption_excess_tolerance": 0.005,
+  "primary_candidate": "safe",
+  "primary_reference": "v12_gray7",
+  "primary_family": "physical_v14_two_contracts",
+  "primary_contracts": {
+    "iid": [
+      "gaussian_nominal",
+      "gaussian_scale150"
+    ],
+    "corr": [
+      "gaussian_correlated"
+    ]
+  },
+  "historical_v13_source": "unavailable; exact replay pending",
+  "decision_inputs": "purchased fit observations and measured inputs only; no latent stratum or noise labels",
+  "development_rule": "eight registered seeds fit hierarchy and observable router; selection seeds do not retune parameters",
+  "baseline_aliases": {
+    "v12_iid_singleton": "iid/v12_gray7",
+    "v12_corr_singleton": "corr/v12_gray7",
+    "target108_joint": "iid/family_audit",
+    "target72_block6": "corr/family_audit",
+    "legacy_joint": "iid/legacy_joint",
+    "legacy_block3": "corr/legacy_block3",
+    "target108_block3": "corr/target108_block3",
+    "target72_block3": "corr/target72_block3",
+    "iid_weighted": "iid/v12_weighted",
+    "corr_weighted": "corr/v12_weighted",
+    "unchecked": "target36_unchecked,target72_unchecked,target108_unchecked,target144_unchecked (Gray7)"
+  },
+  "calibration_excess_bound": "One-sided simultaneous95 exact Clopper-Pearson upper for positive paired harm discordance probability, Bonferroni over all required geometry/weight/contract comparisons; conservatively ignores negative discordances."
+}

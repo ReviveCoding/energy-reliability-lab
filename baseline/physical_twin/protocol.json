@@ -1,0 +1,48 @@
+{
+  "protocol_version": "1.0",
+  "locked_before_full_test_run": true,
+  "seed_list": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "physical": {
+    "data": "synthetic battery simulation; no measured battery data",
+    "capacity_kwh": 10,
+    "horizon_steps": 12,
+    "step_hours": 0.5,
+    "query_budgets": [4, 8, 16, 32],
+    "candidate_pairs": 500,
+    "design_pairs": 300,
+    "test_pairs_per_scenario": 500,
+    "pair_observation_noise_std_kwh": 0.04,
+    "selectors": ["uniform", "full_feature_information", "editable_feature_information"],
+    "test_scenarios": ["same_simulator", "hot_degraded_simulator"],
+    "fit": "same null-space ridge adapter for every selector; raw output and SOC-clipped output reported separately",
+    "primary_metric": "terminal paired response MAE in kWh",
+    "test_access": "selectors use only candidate/design features, never test features or unqueried responses"
+  },
+  "twin": {
+    "alpha": 0.2,
+    "eta_normalized_units": 0.06,
+    "release_lags": [2, 8, 24],
+    "first_revision_noise_std": 0.65,
+    "second_revision_noise_std": 0.2,
+    "maturity_lag": 24,
+    "risk_model": "separate ridge-normal regression at each release stage; fit only on past matured pairs",
+    "risk_refit_period": 24,
+    "risk_window": 800,
+    "minimum_width": 0.05,
+    "methods": ["fixed_calibration", "wait_maturity", "first_release_as_truth", "optimistic_without_replacement", "replacement"],
+    "scenarios": ["learned_risk", "biased_risk"],
+    "biased_risk_definition": "add 0.8 normalized units to the risk model conditional mean after fitting, a deliberately misspecified model",
+    "data_tracks": ["synthetic_dynamics", "uci_energy_with_simulated_releases"],
+    "primary_metrics": ["coverage", "mean_width", "mean_interval_score"],
+    "ledger": "immutable issued interval; event-id idempotence; constant eta and unprojected internal state; width has an output-only floor",
+    "uci": {
+      "source": "https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction",
+      "target": "sum of next six 10-minute appliance readings, Wh over one hour",
+      "origins": "every six rows; timezone unknown",
+      "features": "strictly historical appliance/lights/indoor temperature and relative humidity plus known calendar; airport weather excluded",
+      "split": "50% chronologically for base fitting, 20% later calibration, 30% later test; purge target-boundary overlap",
+      "base_model": "HistGradientBoostingRegressor(max_iter=100,max_leaf_nodes=15,l2_regularization=1,learning_rate=0.08,random_state=0)",
+      "replications": "same measured series, ten independently simulated revision paths; not ten independent household datasets"
+    }
+  }
+}

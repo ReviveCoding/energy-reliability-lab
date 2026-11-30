@@ -1,0 +1,169 @@
+{
+  "all_old_branch_refs_unchanged": true,
+  "branch": "v15/device",
+  "completed_utc": "2026-11-30T15:31:12.149700+00:00",
+  "files": {
+    "artifacts/v15/device/ARTIFACT_MANIFEST.json": {
+      "bytes": 114955,
+      "sha256": "8ce2461647065f774fee5cf75500294819816202a711d869bfc525eb7877aadc"
+    },
+    "artifacts/v15/device/FINALIZATION_INTEGRITY.json": {
+      "bytes": 68890,
+      "sha256": "58ab41a733ecd5d908bbe7ed256ec4936a24847bdc2b198f9d2c6a6abb74dee8"
+    },
+    "artifacts/v15/device/FINAL_SUMMARY.json": {
+      "bytes": 235804,
+      "sha256": "2054f162a94f3941e8a30e69375629d49ebd1234e9557b1e397f5323d4b890a3"
+    },
+    "artifacts/v15/device/ROOT_READINESS.json": {
+      "bytes": 36725,
+      "sha256": "07e78c9f2bba6247958c982e4dc5b9bc819955dffbff77f87ae80bf73dd3202c"
+    },
+    "artifacts/v15/device/development/COMPLETION.json": {
+      "bytes": 408,
+      "sha256": "19f705d5e73baa6d1c70eed9d9ce3e8fa60018d8ea1dce8d688c333114a055a2"
+    },
+    "artifacts/v15/device/development/RUN_START.json": {
+      "bytes": 1577,
+      "sha256": "87a46d35e358a86b9b9d7caa510e57d2486106024d7fe06e8b1668ebfa798ef0"
+    },
+    "artifacts/v15/device/development/comparisons.csv": {
+      "bytes": 3317,
+      "sha256": "a2e7805bb7b24fa991d6ec0b8860245faa8fa65917075f499c06a8f06438ba81"
+    },
+    "artifacts/v15/device/development/independent_verification.json": {
+      "bytes": 27997,
+      "sha256": "5925a07b2b67556e18ffc39932a4634c993fbd77283a3712995ff848e0efd820"
+    },
+    "artifacts/v15/device/development/verification_tests.txt": {
+      "bytes": 1646,
+      "sha256": "28962447fb1cfb386f28287eeac047e180507864b3a1b291e3a5026d5f9a9b95"
+    },
+    "artifacts/v15/device/execution_device_v15_development.log": {
+      "bytes": 624,
+      "sha256": "ea1adeba6c9c6248c0e3bcbd52ec052fdd6803dc7c265cce8e815bf27b6b73fb"
+    },
+    "artifacts/v15/device/execution_device_v15_final.log": {
+      "bytes": 1104,
+      "sha256": "6a562a3f3b881c3987511bf2bea13e718a22d8b5f70bc14e5c680be100ec3cf4"
+    },
+    "artifacts/v15/device/execution_device_v15_selection.log": {
+      "bytes": 600,
+      "sha256": "3a5b368437bc5492e4621d734623da1a197c341c7954b15fdb57a4e4c3619254"
+    },
+    "artifacts/v15/device/execution_device_v15_verify_development.log": {
+      "bytes": 379,
+      "sha256": "766ffaaa91c03b81786504b56584fd51b552ff5bba87c57e604db9745d01b8b1"
+    },
+    "artifacts/v15/device/execution_device_v15_verify_selection.log": {
+      "bytes": 377,
+      "sha256": "12cd6de9ddcc9e250035107f42ad9325d2b69a0f6d01b6e8ec0b9ab7ff866a17"
+    },
+    "artifacts/v15/device/final/COMPLETION.json": {
+      "bytes": 575,
+      "sha256": "68e19dd85e57ca7c05b4e15bc57f46d4199f0f9b688c01b3205e20b0fb69e5f5"
+    },
+    "artifacts/v15/device/final/RUN_START.json": {
+      "bytes": 1763,
+      "sha256": "631501e06b9d0c4c8944e7792e069c2cb2a1e00c46f773110864d7524b8c1543"
+    },
+    "artifacts/v15/device/final/comparisons.csv": {
+      "bytes": 3438,
+      "sha256": "a4dc4ffe927fd3efa08696dd8749351a85865a1ca7b927c87d3371a45f17e494"
+    },
+    "artifacts/v15/device/final/independent_verification.json": {
+      "bytes": 47337,
+      "sha256": "00439de6dbc1b89014aa98a205250cef0e59f4431e13632a867ca7fd1273b59e"
+    },
+    "artifacts/v15/device/final/verification_tests.txt": {
+      "bytes": 1646,
+      "sha256": "7ca8c031ebd37bc151f6092dddf8683f71eb75a81a746ae5929f097d863d2117"
+    },
+    "artifacts/v15/device/final_method_condition_summary.csv": {
+      "bytes": 35533,
+      "sha256": "acd6713cb2e5457a8ba0ee50b6ecf75869c0b7b2c0841f853d0e4762ac554c76"
+    },
+    "artifacts/v15/device/final_method_macro_summary.csv": {
+      "bytes": 8407,
+      "sha256": "097812b9586b0f47eca7a942177c7baad62519877fc125f639594a4f1efa406e"
+    },
+    "artifacts/v15/device/final_paid_monitoring_summary.csv": {
+      "bytes": 943,
+      "sha256": "c6ee69dc7bf3471522043deeb6881b2e3e5d53048dddc80317ad1dab40e864d0"
+    },
+    "artifacts/v15/device/prelock_tests.txt": {
+      "bytes": 1646,
+      "sha256": "2041cc43aa3e06101f49b950c4144c4041490e881c28295726d5f4b6c13827a9"
+    },
+    "artifacts/v15/device/protocol_lock.json": {
+      "bytes": 4160,
+      "sha256": "7f292551e0c0808d21c8d78ab8981b1c16118260731301b4242914e6417b1e26"
+    },
+    "artifacts/v15/device/selected_parameters.json": {
+      "bytes": 784,
+      "sha256": "83ceb6ba270ed2662134a73ee85dd4ef0dc4e44938d2c9524a3439680636ad67"
+    },
+    "artifacts/v15/device/selection/COMPLETION.json": {
+      "bytes": 408,
+      "sha256": "93c2d604644bb94369b191d4fc119deb4115c223b2e6f57421af5bc56d9d998b"
+    },
+    "artifacts/v15/device/selection/RUN_START.json": {
+      "bytes": 1573,
+      "sha256": "3b860aeb186f2ae56c34d4decd9d328f872bfca3b0f515a1e473de2c4ec63a96"
+    },
+    "artifacts/v15/device/selection/comparisons.csv": {
+      "bytes": 3212,
+      "sha256": "90c9008bfabd21974de0939a1430f5eee4e8d47b54ac083e785ef9f4b4a06459"
+    },
+    "artifacts/v15/device/selection/independent_verification.json": {
+      "bytes": 27923,
+      "sha256": "e414aa5ad885b4cd7f571b4e931b029602641402975c3747989e05becc532b16"
+    },
+    "artifacts/v15/device/selection/verification_tests.txt": {
+      "bytes": 1646,
+      "sha256": "277878b296261247de3afd69ba4d160b80b985320ea26b6298a219dde1325015"
+    },
+    "artifacts/v15/device/smoke/COMPLETION.json": {
+      "bytes": 251,
+      "sha256": "768dc135309302827c82af73369f008386857150bdfb9ccd90089564d69e3650"
+    },
+    "artifacts/v15/device/smoke/RUN_START.json": {
+      "bytes": 1411,
+      "sha256": "31b9f2c56698d6603400cf96bcf82f4055fd6d9331f71aba7513adecc545ebe5"
+    },
+    "plans/v15-device-stale-evidence.md": {
+      "bytes": 3924,
+      "sha256": "14c0a79e82d9b741bf5f11e59ed65cd70ede20b1b8a1ca4ebbb763fbb4ff7666"
+    },
+    "v15/device/HANDOFF.md": {
+      "bytes": 12225,
+      "sha256": "027595fa587f98d9e26bf8fbcd57efaf6ab68b149affbda3197da78e96c50f4d"
+    },
+    "v15/device/methods.py": {
+      "bytes": 28366,
+      "sha256": "a514052d25b821ef7f5197cf6857634aa95fdf8a59e922339fe293349cb17832"
+    },
+    "v15/device/run.py": {
+      "bytes": 9677,
+      "sha256": "eb8ab82377dc0995a8cd05abec0841e6b82346624363bc45a2830a1dfab3d352"
+    },
+    "v15/device/test_contracts.py": {
+      "bytes": 10378,
+      "sha256": "0d32c7dbc20a257bec9961747d1ea632fc34650a19d6588969cede2826a29ea6"
+    },
+    "v15/device/verify.py": {
+      "bytes": 8330,
+      "sha256": "8c6bd12775958a343574c3d2fd052791d05bacb288074d78dce60e01505ccad9"
+    }
+  },
+  "frozen_baseline_files": 762,
+  "local_commit": "dbc56be99fb93a8cff83ccb1ce0c12cce4c5e2d4",
+  "old_worktree_files_unchanged": 1167,
+  "packet_sha256": "2c974c82b7c1f1758e1c33477c6177eaf3a6d693e1a717147a26a3b57997e7ae",
+  "passed": true,
+  "project": "device",
+  "raw_evidence_location": "Separate complete v15 result archives",
+  "remote_commit": "ccd7e712877fa4cc382a5cfae601915a8fa20d6a",
+  "source_and_compact_evidence_only": true,
+  "worktree": "E:\\Project11\\energy-v15-worktrees\\device"
+}

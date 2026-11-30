@@ -1,0 +1,18 @@
+{
+  "project": "PhysicalTwin",
+  "status": "conditional_contract_extension",
+  "available_for_unknown_independent_homoscedastic_gaussian_audits": "joint_t",
+  "available_for_independent_gaussian_replication_vectors": "block_t",
+  "retain_known_sigma_path": true,
+  "global_accuracy_default_replaced": false,
+  "joint_vs_bonferroni_relative_mae_percent": -2.790920573075004,
+  "joint_vs_legacy_relative_mae_percent": 5.089620979047721,
+  "joint_vs_unchecked_target72_relative_mae_percent": 15.767352647658184,
+  "finite_menu_mse_only": true,
+  "continuous_population_mae_certificate": false,
+  "real_battery_validation": false,
+  "heavy_tail_certificate": false,
+  "test_result_retuning": false,
+  "full_independent_regeneration_completed": true,
+  "byte_identical_result_files": 11
+}

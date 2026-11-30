@@ -1,0 +1,133 @@
+selection: observation seed 1/12
+selection: observation seed 2/12
+selection: observation seed 3/12
+selection: observation seed 4/12
+selection: observation seed 5/12
+selection: observation seed 6/12
+selection: observation seed 7/12
+selection: observation seed 8/12
+selection: observation seed 9/12
+selection: observation seed 10/12
+selection: observation seed 11/12
+selection: observation seed 12/12
+evaluated 10/120 cases
+evaluated 20/120 cases
+evaluated 30/120 cases
+evaluated 40/120 cases
+evaluated 50/120 cases
+evaluated 60/120 cases
+evaluated 70/120 cases
+evaluated 80/120 cases
+evaluated 90/120 cases
+evaluated 100/120 cases
+evaluated 110/120 cases
+evaluated 120/120 cases
+evaluated 10/120 cases
+evaluated 20/120 cases
+evaluated 30/120 cases
+evaluated 40/120 cases
+evaluated 50/120 cases
+evaluated 60/120 cases
+evaluated 70/120 cases
+evaluated 80/120 cases
+evaluated 90/120 cases
+evaluated 100/120 cases
+evaluated 110/120 cases
+evaluated 120/120 cases
+{
+  "0": {
+    "mode": "v14",
+    "enabled": true,
+    "v14_J": 1.0862799691026026,
+    "candidate_J": 1.0862799691026026,
+    "eligible_modes": [],
+    "max_cell_harms": {
+      "split_mean": 0.010156250000000014,
+      "split_guard": 0.0
+    },
+    "selection_seeds": [
+      27300103,
+      27300240,
+      27300377,
+      27300514,
+      27300651,
+      27300788,
+      27300925,
+      27301062,
+      27301199,
+      27301336,
+      27301473,
+      27301610
+    ],
+    "final_results_seen": false,
+    "stable_full_law_J": {
+      "split_mean": 1.032027151950373,
+      "split_guard": 1.0300089227837061,
+      "voi_safe": 1.0287719436170397
+    }
+  },
+  "24": {
+    "mode": "split_mean",
+    "enabled": true,
+    "v14_J": 1.097691643097652,
+    "candidate_J": 1.0971077825249074,
+    "eligible_modes": [
+      "split_mean"
+    ],
+    "max_cell_harms": {
+      "split_mean": 0.0014722038293631574,
+      "split_guard": 0.0
+    },
+    "selection_seeds": [
+      27300103,
+      27300240,
+      27300377,
+      27300514,
+      27300651,
+      27300788,
+      27300925,
+      27301062,
+      27301199,
+      27301336,
+      27301473,
+      27301610
+    ],
+    "final_results_seen": false,
+    "stable_full_law_J": {
+      "split_mean": 1.045308893877564,
+      "split_guard": 1.0474040887528453,
+      "voi_safe": 1.0462435630250673
+    }
+  },
+  "96": {
+    "mode": "v14",
+    "enabled": true,
+    "v14_J": 1.116854082780642,
+    "candidate_J": 1.116854082780642,
+    "eligible_modes": [],
+    "max_cell_harms": {
+      "split_mean": 0.007021465225961254,
+      "split_guard": 0.0
+    },
+    "selection_seeds": [
+      27300103,
+      27300240,
+      27300377,
+      27300514,
+      27300651,
+      27300788,
+      27300925,
+      27301062,
+      27301199,
+      27301336,
+      27301473,
+      27301610
+    ],
+    "final_results_seen": false,
+    "stable_full_law_J": {
+      "split_mean": 1.0770216203935146,
+      "split_guard": 1.0794750040589267,
+      "voi_safe": 1.0775869832255933
+    }
+  }
+}

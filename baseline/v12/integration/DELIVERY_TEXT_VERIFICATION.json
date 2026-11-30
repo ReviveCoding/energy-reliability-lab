@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "report_full_sha256": "82559e7bf618b17a626f8b0a30b641cd8fc0ca312349bfe650eec15140ec3def",
+  "independent_report_review_matches": true,
+  "open_material_findings": 0,
+  "initial_and_corrected_reports_retained": true,
+  "asterisks": 0,
+  "em_dashes": 0,
+  "preview_generated": false
+}

@@ -1,0 +1,116 @@
+{
+  "baseline_check": "Verified 762 historical files and 5 project entry points.",
+  "baseline_protocol_sha256": "02678cca50e9d77e9624d4986115caf3bc6ab28a5b96137d923ad948d03e9748",
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "exact_v13_replay": "PENDING_ORIGINAL_SOURCE",
+  "final_gate": "root readiness review required before final command",
+  "final_seeds_untouched": true,
+  "locked_utc": "2026-11-30T11:25:45.580139+00:00",
+  "mechanism_family": [
+    "point_vs_v12",
+    "lower_vs_point",
+    "safe_vs_lower",
+    "boundary_reimplementation_vs_v12"
+  ],
+  "primary_family": [
+    "safe_vs_v12_macro",
+    "safe_vs_sensitivity_macro",
+    "safe_vs_none_macro"
+  ],
+  "scope": "synthetic registered primary budget/price; all three response types diagnostic",
+  "seed_registry": {
+    "development": [
+      14200103,
+      14200240,
+      14200377,
+      14200514,
+      14200651,
+      14200788,
+      14200925,
+      14201062
+    ],
+    "final": [
+      14400103,
+      14400240,
+      14400377,
+      14400514,
+      14400651,
+      14400788,
+      14400925,
+      14401062,
+      14401199,
+      14401336,
+      14401473,
+      14401610,
+      14401747,
+      14401884,
+      14402021,
+      14402158
+    ],
+    "note": "Reserved for v14. Do not recycle replay seeds as statistical samples.",
+    "selection": [
+      14300103,
+      14300240,
+      14300377,
+      14300514,
+      14300651,
+      14300788,
+      14300925,
+      14301062
+    ]
+  },
+  "selected_parameters": {
+    "development_macro_J": {
+      "0.0": 0.545880272830631,
+      "0.01": 0.5458348256350407
+    },
+    "development_seeds": [
+      14200103,
+      14200240,
+      14200377,
+      14200514,
+      14200651,
+      14200788,
+      14200925,
+      14201062
+    ],
+    "final_seeds_evaluated": false,
+    "primary_policy": "mpv_safe",
+    "rule": "minimum development five-condition heterogeneous macro J; ties favor zero",
+    "selected_process_rate": 0.01,
+    "selected_utc": "2026-11-30T11:23:28.821285+00:00"
+  },
+  "selected_parameters_sha256": "b035b006459816da47c8c8e68021c1924efa85ab11daaac13bb715f470bba9e6",
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v14-device-mpv.md": "c895bb1fd4ff33d8dc8662acde08adb71f1e865b18d39ab030de0eb26dbd0c3a",
+    "v14/device/methods.py": "a24572e365dc8959c7106213961cc184ac6d0db269a27f1709eaf3c3f4a76885",
+    "v14/device/run.py": "d92d48393cdff51238c1b15f83f6a0916a3995aaa2cd795474f93a75076ba0dd",
+    "v14/device/test_contracts.py": "21497a36ed8a9e4a300f41cdb5619f0ea6bec90341e35b7329def257e8298afe",
+    "v14/device/verify.py": "fcdf8f03b30bd3fa06b9967d75bb7511cf2badc5fa34faaa533e2ca1858484d2",
+    "v14/device/verify_reference.py": "941cb0cb5402445b80ce2f372c516581ea40b84e2866a06680b1a0f5ab2059c7"
+  },
+  "state_harm_family": [
+    "ar1_vs_v12",
+    "ar1_vs_sensitivity",
+    "seasonal_vs_v12",
+    "seasonal_vs_sensitivity",
+    "regime_vs_none",
+    "post_sentinel_vs_none",
+    "after_audit_vs_none"
+  ],
+  "waiting_opportunity_cost_in_J": false
+}

@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "project": "market",
+      "remote_commit": "80a203b2fafe36b6f227188868919491a91bd581",
+      "local_commit": "d5d8d30eabfb5716ce7616dcd444ddb0f1284a48",
+      "file_count": 3,
+      "all_transferred_git_blobs_sha256_verified": true,
+      "clean": true
+    }
+  ],
+  "packet_sha256": "bd114f5d0790794ec6342181edce5f49de1fedd6eb101a7395017eebc176c21f"
+}

@@ -1,0 +1,65 @@
+{
+  "final_variants": {
+    "latent_pinball_global": {
+      "kind": "global",
+      "penalty_rate": 0.02
+    },
+    "latent_pinball_conditional": {
+      "kind": "conditional",
+      "penalty_rate": 0.1
+    },
+    "latent_selected": {
+      "kind": "global",
+      "penalty_rate": 0.02
+    }
+  },
+  "selected_global": "global002",
+  "selected_conditional": "conditional01",
+  "selected_primary": "global002",
+  "development_scores": [
+    {
+      "method": "global002",
+      "objective": 0.9761422683751759,
+      "max_track_ratio": 1.000373253823344,
+      "max_early_track_ratio": 1.001232036200979,
+      "feasible": true
+    },
+    {
+      "method": "global01",
+      "objective": 0.9823498479637138,
+      "max_track_ratio": 0.9975037080922958,
+      "max_early_track_ratio": 0.9987902614036339,
+      "feasible": true
+    },
+    {
+      "method": "global05",
+      "objective": 0.9944007677955842,
+      "max_track_ratio": 0.9987332011480342,
+      "max_early_track_ratio": 0.9995270828162687,
+      "feasible": true
+    },
+    {
+      "method": "conditional01",
+      "objective": 0.9822189587863304,
+      "max_track_ratio": 0.9975099285742736,
+      "max_early_track_ratio": 0.9987750239024907,
+      "feasible": true
+    },
+    {
+      "method": "conditional05",
+      "objective": 0.9943731056027791,
+      "max_track_ratio": 0.9987326843303297,
+      "max_early_track_ratio": 0.9995401658440987,
+      "feasible": true
+    },
+    {
+      "method": "zero",
+      "objective": 1.0,
+      "max_track_ratio": 1.0,
+      "max_early_track_ratio": 1.0,
+      "feasible": true
+    }
+  ],
+  "development_results_sha256": "771478c1e5cbbc4ff17a44f317053b481bac4a5d56cdc4b239abff76cda220b8",
+  "selection": "equal track mean ratio, first120 score guard<=1.02; direct zero eligible; no final-result choice"
+}

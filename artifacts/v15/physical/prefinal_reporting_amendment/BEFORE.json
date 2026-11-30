@@ -1,0 +1,4 @@
+{
+  "reason": "Root review requested derived promotion decision; also disambiguate exact Gray7 leaf from outside-support fallback in reporting. No runtime, parameter, threshold or data modification.",
+  "old_verifier_sha256": "f17e62cdd17b1a1958a066cd6a292fb165efb2f01749206436ee3abb9bb6b5c8"
+}

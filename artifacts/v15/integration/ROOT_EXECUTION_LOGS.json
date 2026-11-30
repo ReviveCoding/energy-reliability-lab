@@ -1,0 +1,105 @@
+{
+  "scope": "Original root terminal transcripts, including preserved pre-correction Signal development and selection logs; scientific results use locked project artifacts",
+  "files": [
+    {
+      "path": "artifacts/v15/integration/execution_logs/device_v15_development.log",
+      "bytes": 624,
+      "sha256": "ea1adeba6c9c6248c0e3bcbd52ec052fdd6803dc7c265cce8e815bf27b6b73fb"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/device_v15_final.log",
+      "bytes": 1104,
+      "sha256": "6a562a3f3b881c3987511bf2bea13e718a22d8b5f70bc14e5c680be100ec3cf4"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/device_v15_selection.log",
+      "bytes": 600,
+      "sha256": "3a5b368437bc5492e4621d734623da1a197c341c7954b15fdb57a4e4c3619254"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/device_v15_verify_development.log",
+      "bytes": 379,
+      "sha256": "766ffaaa91c03b81786504b56584fd51b552ff5bba87c57e604db9745d01b8b1"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/device_v15_verify_selection.log",
+      "bytes": 377,
+      "sha256": "12cd6de9ddcc9e250035107f42ad9325d2b69a0f6d01b6e8ec0b9ab7ff866a17"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/signal_v15_development.log",
+      "bytes": 702,
+      "sha256": "ac55076fee9d2fa83c805515eea0a7e5d5bdeeec958cee2ee01652c73a701bd3"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/signal_v15_development_isolated.log",
+      "bytes": 702,
+      "sha256": "ac55076fee9d2fa83c805515eea0a7e5d5bdeeec958cee2ee01652c73a701bd3"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/signal_v15_final.log",
+      "bytes": 1278,
+      "sha256": "fbf547809a6db7fb832fbc2d3ee2f31a37c35fe9d4ed95f296b92bf61a6807ff"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/signal_v15_selection.log",
+      "bytes": 2960,
+      "sha256": "997116c4dfc090f649eaec35fe8684d8b7cf9c854749b7c0c7cdcb2518b61ac8"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/signal_v15_selection_isolated.log",
+      "bytes": 2950,
+      "sha256": "4c3a1c6b64c97fe03c8e475a4ed04cae78e25c3b622cb253118bb08443e0ada7"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_development.log",
+      "bytes": 5893,
+      "sha256": "a0229d2f7363e6133f883c6293c1c5be45336a46861f47ca47b725360e630cb3"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_final.log",
+      "bytes": 6624,
+      "sha256": "5daee0d578c710ed923916d8077e30ba16c0d45d3a08562a887c0386b6242992"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_lock.log",
+      "bytes": 94,
+      "sha256": "8caf71d287892195ba70665d26f50f4e91a5cd3a5a388263245046041ae9596a"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_optimizer_audit.log",
+      "bytes": 2792,
+      "sha256": "4cada2012beec82fdcaef29954ea43b01a5ebab43eae36fb7a78f88d372cc16f"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_selection.log",
+      "bytes": 3359,
+      "sha256": "d459001104b97ad901b598eba2a01f172c77450acb11ad529b06f0a4409d46a2"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_smoke.log",
+      "bytes": 135,
+      "sha256": "e2dfb45c3349dbd3b3da9da70f4dec80c75ccf2634ff5f8f4df14614ee6d64fc"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_target_audit.log",
+      "bytes": 2721,
+      "sha256": "afe96ffadc4d8fbe9fb40120255f35910630154fb2c096e47723c3a800aafcdc"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_verify_development.log",
+      "bytes": 654,
+      "sha256": "b2c654542109af34f6fe04de007776210eace55c233fc7cf4a56cde1f3494fa2"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_verify_final.log",
+      "bytes": 648,
+      "sha256": "7bf465d1d79ee893577988f4ebd6665e23587b3afd3cea2076f1ca9aab331eb4"
+    },
+    {
+      "path": "artifacts/v15/integration/execution_logs/twin_v15_verify_selection.log",
+      "bytes": 653,
+      "sha256": "a0c86379d4d750e29ee3db6cb1bcb8370443254630d98b960326efacd9b6a42a"
+    }
+  ]
+}

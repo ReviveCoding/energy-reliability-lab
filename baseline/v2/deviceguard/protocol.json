@@ -1,0 +1,81 @@
+{
+  "name": "DeviceGuard v2 representation and public rollout geometry ablation",
+  "version": "2.0",
+  "created_before_full_run": true,
+  "data_kind": "fully synthetic, fresh RNG namespace, no observed private households",
+  "rng_namespace": 20261124,
+  "seeds": [11, 23, 37, 47, 59, 71, 83, 97],
+  "households": {
+    "public_fit": 128,
+    "public_rollout_train": 256,
+    "public_validation": 128,
+    "public_audit": 128,
+    "protected_train": 256,
+    "unseen_test": 128
+  },
+  "windows_per_household": 4,
+  "horizon": 24,
+  "representations": ["shared_slope", "state_interaction"],
+  "max_parameter_dimension": 11,
+  "states": ["normal", "stale", "missing"],
+  "train_state_weights": [0.6, 0.2, 0.2],
+  "scenarios": ["matched", "cohort_shift"],
+  "private_mechanism": {
+    "adjacency": "add/remove entire household",
+    "poisson_probability": 0.125,
+    "fixed_public_normalizer": 32.0,
+    "noise_multiplier": 2.0,
+    "clip_C": 1.0,
+    "steps": 160,
+    "learning_rate": 0.08,
+    "delta": 0.000001,
+    "rdp_integer_orders": [2, 128]
+  },
+  "geometry": {
+    "diagonal_eigenvalue_bounds": [0.05, 4.0],
+    "public_probe_episodes": 40,
+    "public_probe_batch_size": 32,
+    "random_candidates": 96,
+    "coordinate_passes": 3,
+    "parameter_probe_sd": 0.15,
+    "fixed_before_private_training": true
+  },
+  "rollout_selection": {
+    "steps": 160,
+    "noise_replicates": 3,
+    "independent_audit_replicates": 3,
+    "candidates_per_family": 65,
+    "diagonal_log_shape_sd": 0.6,
+    "objective": "mean across noise replicates of maximum state MSE on disjoint public validation households",
+    "public_population": "matched public generator, beta=0.75 and no private intercept shift",
+    "families": "same 65 scalar scales; diagonal family has fixed random determinant-one shapes within eigenvalue bounds; shared identity and boundary candidates",
+    "selection_rule": "first minimum; no private data or audit feedback",
+    "audit": "new public households and fresh independent rollout randomness, after geometry selection"
+  },
+  "methods": [
+    "public_initial", "public_refit_all", "nonprivate_sgd", "nonprivate_ridge",
+    "identity", "small_radius", "one_step_isotropic", "one_step_diagonal",
+    "rollout_isotropic", "rollout_diagonal", "identity_shrink50"
+  ],
+  "fixed_shrinkage": 0.5,
+  "ridge_penalty": 0.001,
+  "primary_metric": "maximum across states of unseen-household mean MSE",
+  "primary_geometry_contrast": "rollout_diagonal minus rollout_isotropic, separately by representation and scenario",
+  "representation_contrast": "state_interaction minus shared_slope, within each method and scenario",
+  "secondary_metrics": [
+    "mean state MSE", "training-weighted MSE", "state MSE", "household worst-state MSE 95th percentile",
+    "public audit rollout risk", "clipping rate", "raw normal/stale weather slope",
+    "missing-state population weather-plus-noise variance component",
+    "state risk and maximum state regret relative to a common public per-state ten-feature ridge reference"
+  ],
+  "inference": "paired eight-seed t intervals, descriptive and unadjusted; synthetic stochastic uncertainty, not real-world cohort coverage",
+  "limits": [
+    "Development was informed by v1; v2 uses fresh synthetic streams but the same two generator families",
+    "No nested information-filtration or posterior model is claimed",
+    "Public rollout population deliberately retains public/private response mismatch",
+    "The public validation selection score is not an independent generalization result",
+    "Per-household loss diagnostics and deterministic seeds are synthetic-only outputs",
+    "Nominal per-run epsilon describes a randomized recipe with secret randomness, not this public-seed harness",
+    "Shared-noise multiarm releases on actual private households do not justify composition of marginal epsilons"
+  ]
+}

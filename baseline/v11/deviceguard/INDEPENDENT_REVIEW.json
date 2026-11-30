@@ -1,0 +1,67 @@
+{
+  "status": "passed_with_scope_limits",
+  "checks": {
+    "all7680_rows_total_cost_J_and_caps_recomputed": true,
+    "all_audit_receipts_unique_label_costs_and_prospective_batches": true,
+    "policy_upfront_fees_match_paid_bank_or_zero_rejection": true,
+    "primary_slice_monitor_query_overlap_label_dedup_and_pending_costs": true,
+    "settled_update_times_and_final_stream_ledger_match": true,
+    "paid_audit_and_monitor_actual_gain_identity": true,
+    "all_batch_metadata_available_contract_predates_v11": true,
+    "unrequested_private_payload_poison_invariant": true,
+    "future_private_payload_pre_maturity_invariant": true,
+    "locked_scientific_sources_unchanged": true
+  },
+  "n_checks": 10,
+  "raw_rows": 7680,
+  "audit_rows": 159616,
+  "monitor_logged_rows": 38880,
+  "max_receipt_error": 0.0,
+  "max_monitor_cost_error": 0.0,
+  "information_probes": {
+    "unrequested_private_payload_poison_invariant": true,
+    "future_private_payload_cannot_change_pre_maturity_decisions": true,
+    "unchanged_public_batch_metadata": true,
+    "requested_positions": 192,
+    "unique_purchased_labels": 96,
+    "total_cases": 9216,
+    "probe_is_not_extra_performance_seed": true
+  },
+  "batch_contract_evidence": {
+    "8": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+    "9": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+    "10": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+    "11": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases."
+  },
+  "findings": {
+    "initial_metadata_concern_resolved": "Review initially flagged all-future-metadata ranking as noncausal under strict streaming. v8/v9/v10 and the already locked v11 counterfactual_scope explicitly stipulate all batch metadata known; no posthoc contract expansion was made.",
+    "real_limit": "Known batch metadata includes later-case old readings/features; these results are not an end-to-end online meter service with metadata arriving only at its cutoff.",
+    "private_payload": "Query readings only requested positions; target y only requested pending labels after maturity. Controlled poison and future-value perturbation tests passed.",
+    "accounting_scope": "Monitor raw logs cover budget.5,price.02 for all response types; all7680 rows have arithmetic ledger checks, but non-primary monitor purchase IDs are not saved individually.",
+    "simulation_vs_service": "study_seed precomputes shared counterfactual audit banks and fits before per-policy screens; rejected policies are not charged or dependent on these values, but this is not a deployed callback-materialization service demonstration.",
+    "trigger_reservation": "remaining_monitor=3*(maximum_total_queries-actual_queries_so_far) conservatively keeps skipped past trigger queries reserved. It is budget-safe but does not fully recycle trigger savings; selected periodic policy is unaffected.",
+    "guarantees": "Ridge, EVSI allocation and household sandwich SE are heuristics. New target audit/monitor labels are not an end-to-end DP mechanism. Waiting opportunity cost excluded.",
+    "result_status": "Selected periodic monitored candidate fails locked promotion; no success/default claim. Retained baseline comparisons and all failures remain visible."
+  },
+  "final_summary": {
+    "candidate": "conditional_adaptive_monitor",
+    "raw_rows": 7680,
+    "seed_count": 16,
+    "primary_comparisons": 11,
+    "promotion_pass": false,
+    "stable_percent_vs_sensitivity": {
+      "ar1": 0.8410383614571693,
+      "seasonal": 1.1433464342976318
+    },
+    "current_and_after_audit_percent_vs_none": {
+      "post_sentinel_shift": 1.9307995507675813,
+      "after_current_audit_shift": 12.485727011777259
+    },
+    "selected_macro_J": 0.5527534958838939,
+    "sensitivity_macro_J": 0.5673094254530643,
+    "v10_macro_J": 0.5504250121673022,
+    "final_tuning": false,
+    "independent_unit": "RNG seed; 5 conditions averaged within seed",
+    "risk_certificate": false
+  }
+}

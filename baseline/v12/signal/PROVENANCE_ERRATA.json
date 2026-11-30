@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-27T10:04:25.493979+00:00",
+  "type": "metadata clarification only",
+  "original_file": "development/TRAINING_PROVENANCE.json",
+  "original_sha256": "62ccc30ad0a724873193d310adad3b161dc74514b59ffd7b741a4e654cf2a1a2",
+  "original_field": "forecast_candidates_retrained",
+  "original_value": false,
+  "problem": "The field name is too broad: it may be read as saying no current-data forecast fitting was rerun. That is not the execution that occurred.",
+  "corrected_execution_statement": "The forecast candidate algorithms, hyperparameters and certification implementation were unchanged. New calibration32, selection16 and final16 seeds each generated new observations and reran the inherited v10.build_case/decide pipeline at all active prefixes. Its current-fitted candidates were fitted anew from the paid-prefix even-position labels; the independent odd-position audit was rerun. The96 earlier value-training seed paths were reused. Value regression models were newly fitted and independently calibrated.",
+  "evidence": [
+    "run_v12.py:generate_cases calls v10.make_episodes and v10.build_case",
+    "v10/signal/signal_v10.py:build_case calls decide(law,p0,counts,current[:n],...)",
+    "v9/signal/signal_v9.py:prepare uses current[::2] for current-fitted candidates"
+  ],
+  "original_locked_metadata_preserved": true,
+  "scientific_sources_changed": false,
+  "final_outputs_changed": false,
+  "retuned": false
+}

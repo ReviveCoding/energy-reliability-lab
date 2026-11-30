@@ -1,0 +1,54 @@
+{
+  "artifacts": {
+    "artifacts/v14/physical/development/audit_plans.csv": "c748b5a5b01704f58a1bc786ef3b64de4c7da58ce26c3be7958ca8252efda7ca",
+    "artifacts/v14/physical/development/candidate_bounds.csv": "6347ee0234cc1d26c864dca91fc00cac2148616d650728a9ccf1f59ac86604ca",
+    "artifacts/v14/physical/development/certificates.csv": "f0efb35614d92b3a78348ab9e9f62478af542d79d2c627ccdf2b4dae619d40d2",
+    "artifacts/v14/physical/development/macro_per_seed.csv": "94cd0d2ad077c261a58780518a4045cec22abb455999d197e3f0bddaed6d2f7b",
+    "artifacts/v14/physical/development/menu_audit.csv": "d9f262981ca555b87cd09770e17a2b207e51432bee6c062f55c52a17ab555e56",
+    "artifacts/v14/physical/development/model_locks/seed_17200103.json": "51637139af0360fe5e875013f25b69233c284e68ac84d0c683419972279f966c",
+    "artifacts/v14/physical/development/model_locks/seed_17200240.json": "929d7275e2d84484282ec157879d44605f8aee6237abf4e7fd0bb3f38ee8028b",
+    "artifacts/v14/physical/development/model_locks/seed_17200377.json": "445bdb2cf3b1c216459bb264835eb79742fb9bf4b036c5b1ac5ebf997448b0cd",
+    "artifacts/v14/physical/development/model_locks/seed_17200514.json": "a81a8d9b088c1a51bdf7f21c5aa3be7f46af0500e69fd3b1057d24cbd88c9739",
+    "artifacts/v14/physical/development/model_locks/seed_17200651.json": "d479ffb1edddf367c93e77d06a4a1d233fa919239c4376020775a1f1845f5de6",
+    "artifacts/v14/physical/development/model_locks/seed_17200788.json": "aef5aaa79e2da862ac62a8fb85edb23d411d2fd8289ca4a288ab3919daf0f3ec",
+    "artifacts/v14/physical/development/model_locks/seed_17200925.json": "c562a091ec4d662a83251c949c844a6536bca13b5139df1fae47bd2cd4e27359",
+    "artifacts/v14/physical/development/model_locks/seed_17201062.json": "8645d4e9c8700ff259e3d021156ea5c8d479374bac50671403107581b98d1527",
+    "artifacts/v14/physical/development/model_routes.csv": "2dc2feafc4760ec729ba502fb24791391027364c903c35d329950dac64598fa8",
+    "artifacts/v14/physical/development/per_seed.csv": "d4f6ba8b4dbcffb6bf05eb0da6615b7e6354dcb96cfdce1f12f257af750f853e",
+    "artifacts/v14/physical/development/policy_footprints.csv.gz": "e1d8bac4ca9fa7401c29437627da1f7f0a72e1e0080c5e2020a628e20778506d",
+    "artifacts/v14/physical/development/query_ledger.csv.gz": "535020d71a86af7dfc7a5a5610b0e61bdc41f7dde35b17d6fc1299eb11e72f79"
+  },
+  "completed_utc": "2026-11-30T11:21:31.644491+00:00",
+  "independent_unit": "seed_after_internal_cell_average",
+  "phase": "development",
+  "registry_sha256": "02d91eab2092b8739ba04c852fd01a7584569851cbfcaf4acc8204f85ce5f282",
+  "runtime": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "seconds": 15.544475893999333,
+  "seeds": [
+    17200103,
+    17200240,
+    17200377,
+    17200514,
+    17200651,
+    17200788,
+    17200925,
+    17201062
+  ],
+  "source_scope": "simulator"
+}

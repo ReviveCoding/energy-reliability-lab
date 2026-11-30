@@ -1,0 +1,72 @@
+{
+  "additional_independent_seeds": 16,
+  "artifacts": {
+    "artifacts/v14/physical/final/audit_plans.csv": "1f07cc904d15b3f2639f3692e8eac34e2125f2a98eac32c32a773f163727ff5c",
+    "artifacts/v14/physical/final/candidate_bounds.csv": "53e75b45d6b6a4c992143b44d54bbb4c3bd2542e6c44357e95095b75f0b40c89",
+    "artifacts/v14/physical/final/certificates.csv": "92819620485e6d170fb4fe87708c98c2db304a7ca24df0dd7838706577e4a886",
+    "artifacts/v14/physical/final/macro_per_seed.csv": "1e58827256edadbdb2ac9f8287be7e88989851e29bda7dd0c06b3fc15e7a07c5",
+    "artifacts/v14/physical/final/menu_audit.csv": "01b0577fc471665e25246d8bb60f8c7de80982847e472d88d4d1d48fe024e3aa",
+    "artifacts/v14/physical/final/model_locks/seed_17400103.json": "98d4cc9a61f4e55db6938cecf200df5102e533594a982954d37b7e92e0d8f16c",
+    "artifacts/v14/physical/final/model_locks/seed_17400240.json": "baf8d4b2bd82afaefd24d1d8863380fd94e47d85741d981bb4df794e84e81847",
+    "artifacts/v14/physical/final/model_locks/seed_17400377.json": "06af0ad3635ef96b96e1bdd3408e5abcb4a6274affb32e26b8bcf2a914155b68",
+    "artifacts/v14/physical/final/model_locks/seed_17400514.json": "408062c8a3c96c279efa557e286b1ad893bc9ae4af55385c2350973637fbc1ce",
+    "artifacts/v14/physical/final/model_locks/seed_17400651.json": "c30032593616953da0f340b915f90cf9c9dbf21d8cee1d54233c9ef65853cab4",
+    "artifacts/v14/physical/final/model_locks/seed_17400788.json": "273e61385ac639371096785f98f346078ae48f30eba80f628b0a6f6afc5dc35e",
+    "artifacts/v14/physical/final/model_locks/seed_17400925.json": "12e68b6b4a378ee8e8711c0e5974e9110264819a0984acb219dbff9987c52287",
+    "artifacts/v14/physical/final/model_locks/seed_17401062.json": "6cf8ee8ccc4d09bbaa729f0d687fce4004fc54886b6a91ed20ce969e5c5ce20c",
+    "artifacts/v14/physical/final/model_locks/seed_17401199.json": "9f67d28424ca9f875c80856266e13c1399087ce71e04ed5d6fa7e1023d22e4ce",
+    "artifacts/v14/physical/final/model_locks/seed_17401336.json": "37e60bd70e49862881af9e5b09033013d7ceebe242ff335ce7d7d2e173afb97b",
+    "artifacts/v14/physical/final/model_locks/seed_17401473.json": "f7e698b451ec5d32f91b26b5f463d3561aec47be2c325f43762e0d35537f9251",
+    "artifacts/v14/physical/final/model_locks/seed_17401610.json": "f3efdb8401807eafee8988f26a92395475b20f5772178df7fedd125d630ff607",
+    "artifacts/v14/physical/final/model_locks/seed_17401747.json": "102128415b1dbef8e43fff215319977429079922ae2ec0b53a546af191b4dcf4",
+    "artifacts/v14/physical/final/model_locks/seed_17401884.json": "b80049a9b7e1023e1534dd74be7e1de93dbcce7a5ac6408289937210aa810f87",
+    "artifacts/v14/physical/final/model_locks/seed_17402021.json": "42ddacb59ae5ae267bd4a2e9c03e8e872d933343409414fbb3ba9268c4729e5f",
+    "artifacts/v14/physical/final/model_locks/seed_17402158.json": "612a7af330629c469573f2fc660819dbdb0c7a54c19074ce7a689683c49a6b74",
+    "artifacts/v14/physical/final/model_routes.csv": "da3237cc2e660afd3e4f80c1b9950bb28b4f84427ee822020cadeeb31ac87fdf",
+    "artifacts/v14/physical/final/per_seed.csv": "a7244a431d0750777bf48595d0d8447b179e6c385d70c506be6b5e06d3ed4abf",
+    "artifacts/v14/physical/final/policy_footprints.csv.gz": "1855da7cdf3aa679059674d4543b1608279c53f2263be0438e79ee1eb58bc79a",
+    "artifacts/v14/physical/final/query_ledger.csv.gz": "6abfb0b40d32087f404025d26ed2cef2481e45b7d83dd2260d8b3bc2cd6937a9"
+  },
+  "completed_utc": "2026-11-30T11:35:42.529576+00:00",
+  "diagnostic_baseline_supplement": false,
+  "independent_unit": "seed_after_internal_cell_average",
+  "phase": "final",
+  "registry_sha256": "02d91eab2092b8739ba04c852fd01a7584569851cbfcaf4acc8204f85ce5f282",
+  "runtime": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "seconds": 41.697192400999484,
+  "seeds": [
+    17400103,
+    17400240,
+    17400377,
+    17400514,
+    17400651,
+    17400788,
+    17400925,
+    17401062,
+    17401199,
+    17401336,
+    17401473,
+    17401610,
+    17401747,
+    17401884,
+    17402021,
+    17402158
+  ],
+  "source_scope": "simulator"
+}

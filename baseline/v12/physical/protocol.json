@@ -1,0 +1,133 @@
+{
+  "version": "PhysicalTwin-Audit-v12",
+  "entropy": 202611271204,
+  "development_seeds": [
+    1280103,
+    1280240,
+    1280377,
+    1280514
+  ],
+  "test_seeds": [
+    1290103,
+    1290240,
+    1290377,
+    1290514,
+    1290651,
+    1290788,
+    1290925,
+    1291062,
+    1291199,
+    1291336,
+    1291473,
+    1291610,
+    1291747,
+    1291884,
+    1292021,
+    1292158
+  ],
+  "debug_seeds": [
+    99912801
+  ],
+  "calibration_seed": 1297401,
+  "calibration_trials": 20000,
+  "nominal_sigma": 0.04,
+  "alpha": 0.025,
+  "numerical_alpha": 0.0001,
+  "quantile_simulations": 65536,
+  "test_pairs": 1024,
+  "practical_menu_margin": 1e-05,
+  "practical_mae_relative_improvement": 0.01,
+  "mechanisms": {
+    "no_order": 0,
+    "weak_order": 1,
+    "strong_order": 3
+  },
+  "cells": [
+    "matched",
+    "temperature_only",
+    "degradation_only",
+    "temperature_and_degradation"
+  ],
+  "noise_modes": [
+    "gaussian_nominal",
+    "gaussian_scale150",
+    "gaussian_heteroscedastic",
+    "gaussian_correlated",
+    "student_t4_stress"
+  ],
+  "gray_box": {
+    "temperature_min": 8,
+    "temperature_max": 43,
+    "soc_min": 0.15,
+    "soc_max": 0.85,
+    "power_max": 3,
+    "cumulative_charge_max": 18,
+    "cumulative_discharge_max": 18
+  },
+  "primary_comparisons": [
+    {
+      "id": "iid_focused_vs_family",
+      "family": "iid_v12_2",
+      "candidate": "selected_iid",
+      "reference": "target108_joint",
+      "noise_modes": [
+        "gaussian_nominal",
+        "gaussian_scale150"
+      ]
+    },
+    {
+      "id": "iid_focused_vs_unchecked72",
+      "family": "iid_v12_2",
+      "candidate": "selected_iid",
+      "reference": "target72_unchecked",
+      "noise_modes": [
+        "gaussian_nominal",
+        "gaussian_scale150"
+      ]
+    },
+    {
+      "id": "corr_focused_vs_family",
+      "family": "correlated_v12_3",
+      "candidate": "selected_corr",
+      "reference": "target72_block6",
+      "noise_modes": [
+        "gaussian_correlated"
+      ]
+    },
+    {
+      "id": "same_candidates_block6_vs_block3",
+      "family": "correlated_v12_3",
+      "candidate": "target72_block6",
+      "reference": "target72_block3",
+      "noise_modes": [
+        "gaussian_correlated"
+      ]
+    },
+    {
+      "id": "corr_focused_vs_unchecked72",
+      "family": "correlated_v12_3",
+      "candidate": "selected_corr",
+      "reference": "target72_unchecked",
+      "noise_modes": [
+        "gaussian_correlated"
+      ]
+    }
+  ],
+  "development_selection": "Four development seeds, independently choose singleton versus weighted by continuous response MAE across12cells and prespecified iid/correlated noise scopes. No test outcome choice. Singleton removes3audit candidates before any audit; weighted allocates fixed alpha [.1,.7,.1,.1].",
+  "cost_contract": "All newly focused policies keep v11total144pairs. iid target108+audit36; correlatedtarget72+audit72. Same-target72 block3 costs108pairs vs block6 costs144: an explicit extra36audit-pair replication ablation, not a costmatched claim. legacy144,target108block3 retained. Unchecked72/108/144 charged exact pairs. Sourceprior not extended.",
+  "statistical_contract": "Average12cells and prespecifiednoise withinseed; n16. Holmwithin iid2/correlated3; separate sign correction; pointwise95 CI. One-sided familyBonf95 practical1percent upper. Different families not jointFWER. Calibration separate from performance.",
+  "information_contract": "Focus plan input is pre-audit Plan and fixed developmentselected strategy only. Counts/candidate models/alpha/menu and hashes frozen before audit. Same target72 fittedcandidate/menu hashes must match block3and6. No oracle/noise-mode-based deployment selector.",
+  "certificate_contract": "Frozen12point uniform menuMSE only. Use original4candidate allocation unchanged. Singleton takes predeclared fulltargetgray7 and t(1-alpha,df); weightedBonferroni t(1-alpha*w_k,df),sumw1. iid pooledunknowncommonGaussian sigma df24; block independent12DGaussian vectors arbitrarywithinvector covariance df2/5. No continuousMAE or hardware guarantee.",
+  "calibration_geometries": [
+    "beneficial",
+    "near_zero",
+    "adversarial"
+  ],
+  "adoption_rule": "For each noise contract promote focused policy only if its primary vs v11costmatchedfamily meets1percent practical simultaneous bound and Holm t<.05, plus valid invariants. Failure vsunchecked72 remains explicit. No final tuning.",
+  "deferred": "No new continuous-domain certificate, no new source prior, no recycled v11 calibration evidence. Fresh20000trials per noise for original and selected focused plans; three truthgeometries share noise and are not3times independent event trials.",
+  "cpu_only": true,
+  "focus_strategies": [
+    "singleton",
+    "weighted"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-11-27T09:50:01.632494+00:00",
+  "test_results_seen": false,
+  "source_lock_sha256": "2bf2aac0cacd98ff1f4412c09fbac87d8e3cdb644d6545447deab657b3e2192a",
+  "model_sha256": {
+    "development/all_models.json": "c2c0b06dcfbc0a6c4d49b5e853359e12a40771f2e7d0506635fa0c9dfb8858f2",
+    "development/selection.json": "e551567b0703c8b53e309801d05ec04785628e151d59b4d041a105e519e585d7",
+    "development/TRAINING_PROVENANCE.json": "62ccc30ad0a724873193d310adad3b161dc74514b59ffd7b741a4e654cf2a1a2"
+  }
+}

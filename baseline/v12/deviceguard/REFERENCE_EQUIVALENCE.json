@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "seed": 1210103,
+  "compared_rows": 240,
+  "policies": [
+    "none",
+    "sensitivity_optional",
+    "audit_gate_mean",
+    "conditional_adaptive_monitor"
+  ],
+  "max_absolute_errors": {
+    "mse_mean": 1.1102230246251565e-16,
+    "purchases": 0.0,
+    "actual_deployment_cost": 0.0,
+    "upfront_total_cost": 0.0,
+    "total_actual_cost": 0.0,
+    "price_component": 9.8879238130678e-17,
+    "total_objective_mse_plus_price": 1.1102230246251565e-16,
+    "monitor_extra_query_cost": 0.0,
+    "monitor_label_cost": 0.0,
+    "monitor_requested": 0.0,
+    "monitor_rows_used": 0.0,
+    "monitor_pending": 0.0,
+    "monitor_query_overlap": 0.0,
+    "deployment_launch_clock": 0.0
+  },
+  "untouched_v11_generator": true,
+  "all5conditions3responses4price_budget_settings": true,
+  "extra_performance_seeds": 0,
+  "purpose": "Verify inherited reference arms were not changed by v12 integration."
+}

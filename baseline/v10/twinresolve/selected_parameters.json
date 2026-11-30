@@ -1,0 +1,253 @@
+{
+  "created_utc": "2026-11-26T17:09:29.099371+00:00",
+  "strength": 0.5,
+  "step": 1.0,
+  "selection_feasible": true,
+  "objective": 0.8327644160090184,
+  "development_seeds": [
+    65103,
+    65240,
+    65377,
+    65514
+  ],
+  "rule": "Select strength and step minimizing equal-track mean normalized interval score for ar1_guarded, among candidates whose each-track macro absolute coverage error is no more than ar1_direct + .005, and whose each-track first-half mean normalized score is no more than 1.01 times ar1_direct. Reference normalizer is fixed_support score for each seed/case. If none feasible, use strength0, step1. Ties prefer smaller strength, then larger step. No final-data parameter selection.",
+  "grid": [
+    {
+      "strength": 0.0,
+      "step": 0.25,
+      "objective": 0.8968359272338651,
+      "feasible": false,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.9249933321963693,
+          "coverage_error": 0.017291666666666622,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.9151880083741825,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": false
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.8686785222713608,
+          "coverage_error": 0.06680555555555552,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7718246915066462,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "strength": 0.0,
+      "step": 0.5,
+      "objective": 0.8672823856199632,
+      "feasible": false,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.9073120165239654,
+          "coverage_error": 0.027083333333333282,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.8986561890934887,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": false
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.827252754715961,
+          "coverage_error": 0.08916666666666663,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7514880320989682,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "strength": 0.0,
+      "step": 1.0,
+      "objective": 0.858410286615394,
+      "feasible": true,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.8953012754054104,
+          "coverage_error": 0.051666666666666604,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.8852370738021634,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": true
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.8215192978253775,
+          "coverage_error": 0.09499999999999996,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7730339427455656,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "strength": 0.5,
+      "step": 0.25,
+      "objective": 0.8930159778182547,
+      "feasible": false,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.9261066574881255,
+          "coverage_error": 0.014999999999999944,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.9160739688589553,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": false
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.8599252981483838,
+          "coverage_error": 0.05722222222222218,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7607247931735714,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "strength": 0.5,
+      "step": 0.5,
+      "objective": 0.8566505886953943,
+      "feasible": false,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.9080460274957544,
+          "coverage_error": 0.02083333333333328,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.899359561376922,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": false
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.8052551498950343,
+          "coverage_error": 0.06854166666666663,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7238444104456004,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "strength": 0.5,
+      "step": 1.0,
+      "objective": 0.8327644160090184,
+      "feasible": true,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.8890362759007151,
+          "coverage_error": 0.037222222222222164,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.8820761892738466,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": true
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.7764925561173218,
+          "coverage_error": 0.046874999999999965,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7154987934484592,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "strength": 1.0,
+      "step": 0.25,
+      "objective": 0.890540095084821,
+      "feasible": false,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.9279317900845911,
+          "coverage_error": 0.013402777777777727,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.9174196900293098,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": false
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.853148400085051,
+          "coverage_error": 0.044861111111111074,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7521250054020586,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "strength": 1.0,
+      "step": 0.5,
+      "objective": 0.8517759701755102,
+      "feasible": false,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.9116659061642906,
+          "coverage_error": 0.017013888888888832,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.9021715927336301,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": false
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.7918860341867299,
+          "coverage_error": 0.04118055555555552,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7062674607928111,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    },
+    {
+      "strength": 1.0,
+      "step": 1.0,
+      "objective": 0.8366622925994014,
+      "feasible": true,
+      "tracks": [
+        {
+          "track": "controlled",
+          "normalized_score": 0.8966778824853351,
+          "coverage_error": 0.0294444444444444,
+          "reference_coverage_error": 0.051666666666666604,
+          "first_half_normalized_score": 0.8887353197639811,
+          "reference_first_half_normalized_score": 0.8852370738021634,
+          "feasible": true
+        },
+        {
+          "track": "development_external",
+          "normalized_score": 0.7766467027134677,
+          "coverage_error": 0.029374999999999957,
+          "reference_coverage_error": 0.09499999999999996,
+          "first_half_normalized_score": 0.7105859637010367,
+          "reference_first_half_normalized_score": 0.7730339427455656,
+          "feasible": true
+        }
+      ]
+    }
+  ],
+  "development_result_sha256": "9670bffbf5aac45d41a0566efa4f418c4aa0fdb43eab322894e058822980870f",
+  "nominal_coverage": 0.8,
+  "no_formal_coverage_guarantee": true
+}

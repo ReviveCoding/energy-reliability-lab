@@ -1,0 +1,16 @@
+{
+  "iid": {
+    "promote": true,
+    "reference": "target108_joint",
+    "candidate": "selected_iid",
+    "contract": "fixed12point menuMSE; independent Gaussian audit assumptions only",
+    "production_deployment": false
+  },
+  "correlated": {
+    "promote": true,
+    "reference": "target72_block6",
+    "candidate": "selected_corr",
+    "contract": "fixed12point menuMSE; independent Gaussian audit assumptions only",
+    "production_deployment": false
+  }
+}

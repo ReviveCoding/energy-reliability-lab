@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-11-30T11:33:12.965844+00:00",
+  "files": {
+    "artifacts/v14/physical/calibration/PLAN_LOCK.json": "d1d37326672e6084e13a09211e61e190cab40d1f9fb0614c6e7adea4d9c98d8c",
+    "artifacts/v14/physical/calibration/RUN.json": "41bf871d03b8fc99638b339ebfc5ffcf9f631237867dfe245fecb9a68254e1fe",
+    "artifacts/v14/physical/development/INDEPENDENT_VERIFICATION.json": "ead118c58cbe36b5848f7c79430a9259b9e7e49af0cf795d6a865018d371280f",
+    "artifacts/v14/physical/development/RUN.json": "10de5113d8909698523dc716feacbffe28c573da0b6e385f56d6ff85763283bb",
+    "artifacts/v14/physical/development_baseline_supplement/RUN.json": "53fa5456c66cb50fb0970da6cbb140e6c5b7aa3bc9e9095174531611a9df8497",
+    "artifacts/v14/physical/development_supervision_ledger.json": "c4ae654a78638b4c8228ce7b088c89064e7e692a205e624c195efaad79a358c5",
+    "artifacts/v14/physical/development_validation_index.json": "b4166ca9b19d1c7a0362d73168cd05b02c215faedcf63d6cbbb0d2a1fe6fa03d",
+    "artifacts/v14/physical/selected_parameters.json": "bca824df382580356765083ce00a224d7f33ca27c33dabc7506933bc5516a29e",
+    "artifacts/v14/physical/selection/INDEPENDENT_VERIFICATION.json": "e7d5e7de056b914f915e4f354daadb2391b1c85fa00f9c93e7e56cfc7837bd92",
+    "artifacts/v14/physical/selection/RUN.json": "f9a484d0a9a39f17f33c3d57f9985bb7092405c726619b69661d273d9fda6f3f",
+    "artifacts/v14/physical/selection_baseline_supplement/RUN.json": "dd7506895e6c0e1003bbbfedfa6a44d4098a140c1fe693ef6037cbb9ccdf17aa",
+    "artifacts/v14/physical/tests.json": "e57cdf3e133e6a5cb226ca559a27d2a6fed6b11af077201efe93decee011b2cf",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v14-physical-hierarchical-path.md": "eaad09614290839ed451776ec15d1e5446d45e219248fecd5bcb39fab100ebd2",
+    "v14/physical/methods.py": "721f3a744c8d7d5b199ab6bae7c201204fa785fce61e4554fbf3d82170129fd6",
+    "v14/physical/protocol.json": "cde210b7efb78f7ea263ee6239546c88559ea4686e639c851c0900a15a3558af",
+    "v14/physical/run.py": "618654390e233b452c23752a0bc8eaf682271e2202f26927d3b1a9a6becf3b9a",
+    "v14/physical/tests.py": "46a1e16562e84fdfc0dc508f15250c1bd9b06b2b233b38baa69af0106cab0024",
+    "v14/physical/verify.py": "66b50fce3fe74d8b340f63d5e7329795eea98c84f8cc8cac10340ad775a677ec"
+  },
+  "final_authorization": "parent_review_required",
+  "final_results_seen": false,
+  "frozen_baseline_sha256": "ead4b4114c705090fa76adca57fd096a914834596bb280d93077b5a882e64f88",
+  "historical_v13_exact_replay": "PENDING_ORIGINAL_SOURCE",
+  "primary_candidate": "safe",
+  "primary_reference": "v12_gray7",
+  "runtime": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "seed_check": {
+    "calibration_seed": 17500103,
+    "counts": {
+      "development": 8,
+      "final": 16,
+      "selection": 8
+    },
+    "historical_values_checked": 865,
+    "passed": true
+  }
+}

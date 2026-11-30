@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": {
+    "all16_seed_grain_costs_physical_anchors_constraints_and_unique_purchases": true,
+    "block3_6_exact_same_target72_candidate_menu_predictions": true,
+    "covered_event_menu_bound_and_no_continuous_certificate_claim": true,
+    "development_selection_and_all_models_plans_frozen_before_audit": true,
+    "five_primary_seed_statistics_Holm_and_practical_margins": true,
+    "fresh_selected_method_calibration_20000_trials_all_geometries": true,
+    "one_seed_plus_new_calibration_exact_independent_replay": true,
+    "source_lock_preserved": true
+  },
+  "n_checks": 8,
+  "performance_rows": 12480,
+  "certificate_rows": 7680,
+  "continuous_MAE_harm_vs_frozen_count": {
+    "selected_iid": 0,
+    "selected_corr": 0
+  },
+  "fixed_menu_harm": 0,
+  "scope": "one-seed replay and all fresh calibration; conditional fixed-menu guarantee, no population MAE certificate"
+}

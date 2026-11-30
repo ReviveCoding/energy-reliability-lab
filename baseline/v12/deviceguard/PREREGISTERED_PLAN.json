@@ -1,0 +1,465 @@
+{
+  "recorded_utc": "2026-11-27T09:36:08.202604+00:00",
+  "protocol_sha256": "8ecbdfd08358884fdf8abd0a8cd5a4272bc84150500b0608ba74f2c8e1e4c321",
+  "protocol": {
+    "name": "DeviceGuard-Sense v12 anchored conditional veto and useful-horizon monitoring",
+    "version": "12.0",
+    "rng_namespace": 2026112408,
+    "final_seeds": [
+      1220103,
+      1220240,
+      1220377,
+      1220514,
+      1220651,
+      1220788,
+      1220925,
+      1221062,
+      1221199,
+      1221336,
+      1221473,
+      1221610,
+      1221747,
+      1221884,
+      1222021,
+      1222158
+    ],
+    "debug_seeds": [
+      129990103
+    ],
+    "households": {
+      "public_fit": 128,
+      "public_channel": 128,
+      "public_calibration": 128,
+      "public_selection": 128,
+      "public_audit": 128,
+      "private_train": 256,
+      "private_test": 128
+    },
+    "windows_per_household": 4,
+    "cases_per_window": 24,
+    "forecast_lead": 6,
+    "base_information_contract": "The synthetic past-load/calendar/proxy covariates are stipulated available at each case's cutoff. Only weather is modeled as a timestamped sensing channel. This is not a validated end-to-end forecast pipeline on operational meter data.",
+    "observed_training_ages": [
+      1,
+      2,
+      3
+    ],
+    "test_ages": [
+      6,
+      9,
+      12
+    ],
+    "maximum_covariance_lag": 18,
+    "processes": {
+      "ar1_rho": 0.88,
+      "ar2_phi1": 1.1,
+      "ar2_phi2": -0.55,
+      "seasonal_period": 12,
+      "seasonal_variance_fraction": 0.7,
+      "seasonal_noise_rho": 0.4,
+      "ar2_burn_in": 160
+    },
+    "observation": {
+      "normal_noise_sd": 0.18,
+      "stale_noise_sd": 0.2,
+      "shifted_stale_noise_sd": 0.8
+    },
+    "population": {
+      "public_intercept": 3.0,
+      "private_intercept": 3.2,
+      "public_weather_beta": 0.75,
+      "private_weather_beta": 0.85,
+      "past_beta": 0.65,
+      "outside_span_past_beta": 0.95,
+      "outcome_noise_sd": 0.2
+    },
+    "predictors": [
+      "ar1",
+      "empirical_covariance",
+      "age_regression"
+    ],
+    "channel": {
+      "covariance_shrinkage": 0.05,
+      "age_knots": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "age_curvature_penalty": 0.5,
+      "variance_floor": 1e-06,
+      "family_labels_used_by_predictor": false,
+      "numerical_parameters_from_private_data": false,
+      "calibration": "Three state-specific residual-MSE/raw-variance ratios fitted on independent public_calibration households with observed ages 1/2/3. No conditional coverage guarantee."
+    },
+    "same_information": "All three predictors receive the same public_channel latent weather histories, observed noisy readings, exact age and forecast lead. Public latent histories contain lags up to 18. This is observed-age holdout, not absence of long-lag latent information.",
+    "private_mechanism": {
+      "adjacency": "add/remove entire household",
+      "poisson_probability": 0.125,
+      "fixed_public_normalizer": 48.0,
+      "noise_multiplier": 2.0,
+      "clip_C": 1.0,
+      "steps": 160,
+      "learning_rate": 0.08,
+      "delta": 1e-06
+    },
+    "train_state_weights": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "ridge_penalty": 0.001,
+    "acquisition": {
+      "deadline_after_cutoff": 1.0,
+      "sources": [
+        {
+          "name": "fast_coarse",
+          "cost": 1,
+          "noise_sd": 0.5,
+          "arrival_delay": 0.25
+        },
+        {
+          "name": "slow_accurate",
+          "cost": 3,
+          "noise_sd": 0.15,
+          "arrival_delay_local": 0.75,
+          "arrival_delay_remote": 2.0,
+          "remote_fraction": 0.5
+        }
+      ],
+      "measurement_time": "Both sources observe W at the current cutoff, six time units before the target. No source exposes future target weather or energy outcome. Arrival must precede deadline."
+    },
+    "primary_metric": "unweighted mean state household MSE in public-outcome standardized square units",
+    "study": {
+      "scenarios": {
+        "ar1": {
+          "source_family": "ar1",
+          "fit_family": "ar1",
+          "sentinel_family": "ar1",
+          "test_family": "ar1"
+        },
+        "seasonal": {
+          "source_family": "seasonal",
+          "fit_family": "seasonal",
+          "sentinel_family": "seasonal",
+          "test_family": "seasonal"
+        },
+        "regime_shift": {
+          "source_family": "ar1",
+          "fit_family": "ar2",
+          "sentinel_family": "ar2",
+          "test_family": "ar2"
+        },
+        "post_sentinel_shift": {
+          "source_family": "ar1",
+          "fit_family": "ar1",
+          "sentinel_family": "ar1",
+          "test_family": "ar2"
+        }
+      },
+      "response_types": {
+        "homogeneous": {
+          "interaction": 0.0,
+          "null_target_weather": false
+        },
+        "heterogeneous": {
+          "interaction": 0.65,
+          "null_target_weather": false
+        },
+        "null": {
+          "interaction": 0.0,
+          "null_target_weather": true
+        }
+      },
+      "fit_households": 384,
+      "test_households": 128,
+      "state_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "pilot_fit_households": 16,
+      "pilot_audit_households": 16,
+      "target_label_cost": 2.0,
+      "budget_units_per_case": [
+        0.2,
+        0.5
+      ],
+      "prices_per_unit": [
+        0.0,
+        0.02
+      ],
+      "channel_residual_ridge": 0.01,
+      "multiplier_ridge": 0.01,
+      "value_ridge": 0.0001,
+      "multiplier_clip": 2.0,
+      "gain_scale_clip": 4.0,
+      "channel_features": [
+        "normal_intercept",
+        "stale_intercept",
+        "missing_intercept",
+        "normal_old_centered",
+        "stale_old_centered",
+        "stale_old_centered_times_age_centered"
+      ],
+      "multiplier_features": [
+        "normal",
+        "stale",
+        "missing",
+        "stale_times_age_centered"
+      ],
+      "age_center": 9.0,
+      "age_scale": 3.0,
+      "pilot_plan": "Uniform eligible query per household/source/state/calendar quadrant. 32 disjoint target households; first16 fit channel and multiplier, final16 fit 6 source/state value scales. Cases randomized before readings and target labels; duplicate labels charged once.",
+      "channel_fit": "Ridge toward zero for query reading minus fitted conditional mean on six observable features. No latent weather/history or condition label.",
+      "residual_update_fit": "Ridge toward multiplier[1,1,1,0] for normalized target residual on fitted sensitivity * fitted k * corrected innovation times 4 metadata features. Case multiplier clipped[-2,2].",
+      "value_fit": "On independent audit households, zero-intercept ridge regression of exact paired loss gain on existing s^2*Delta_v separately for source/state; coefficients clipped[-4,4]. No confidence certificate.",
+      "candidate_score": "source/state gain scale times original fitted sensitivity squared times original fitted conditional variance reduction. Preserves calendar and exact-age structure within source/state.",
+      "decision_freeze": "All 32-household observations, fitted parameters and gain scales fixed before test cohort generation. Rank inputs exclude outcomes, latent weather/history, unread sensor measurements and scenario label.",
+      "trace_rows_per_policy": 8,
+      "privacy_scope": "Only fixed training cohort DP fit has nominal epsilon accounting. Target sentinel labels are used without a privacy mechanism, so the complete pipeline is not household-DP for sentinel participants. Public seeds/raw synthetic diagnostics are not actual protected releases.",
+      "counterfactual_scope": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+      "null_scope": "private fitting, target sentinel and heldout test have exactly zero weather response; public source retains .75 coefficient. This is a target-weather null, not an outcome-noise-free or no-public-shift condition.",
+      "total_budget_scope": "Always-pilot coherent and v7 structured pay all32 pilot query and distinct-label costs even if no query is selected. Screened branch pays zero only when the pre-pilot source-only screen rejects. Its rejected decision is no-query, not sensitivity. Worst-case pilot cost3072 is used only for screening; actual deduplicated cost for accounting.",
+      "objective": "public-outcome standardized raw MSE + price*(deployment query cost + all policy pilot query and target label cost)/test decision cases",
+      "deferred": [
+        "Private target pilot and complete DP mechanism.",
+        "Finite-sample simultaneous or shift-robust value certificate.",
+        "Real operational meter data or optimal knapsack guarantee.",
+        "Larger or reverse-sign q classes and learned postpilot drift detection."
+      ],
+      "coherent_q_ridge": 0.1,
+      "coherent_q_bounds": [
+        0.0,
+        1.0
+      ],
+      "coherent_moments": "First16 pilot households fit source/state q=clip(a_fit/(b_fit+0.1),0,1), with a=E[r delta0]/base_score and b=E[delta0^2]/base_score estimated by zero-intercept ridge on the existing age/calendar base_score. Last16 independent households estimate a_audit,b_audit. The exact same q used for the update gives score=(2q*a_audit-q^2*b_audit)*base_score. This is a working model estimate, not a confidence bound.",
+      "pilot_screen": "Before target pilot readings/labels exist, source public-calibration metadata and fitted sensitivity forecast acquisition value after reserving the known worst-case pilot cost: all768 query costs1536 plus at most768 distinct labels at2, total3072. Proceed only if modeled gross selected score exceeds price*(selected query cost+3072). Same cap and case count. This is a source-model screen, not a true upper bound or shift-robust guarantee.",
+      "statistics": "16 fresh independent synthetic RNG seeds. Paired t and sign sensitivity. Primary deployment family10 and mechanism family10 separately Holm-corrected.",
+      "practical_improvement_fraction": 0.005
+    },
+    "inference": "16 independent RNG seeds. Paired two-sided t and exact sign sensitivity; separate Holm within the prespecified 8 and 4 contrast families. Pointwise 95 percent CIs. No global FWER or 6144 independent observations claim.",
+    "freeze_rule": "Debug and invariants first; freeze protocol and source hashes before all fresh final seeds; no final tuning.",
+    "parent_protocol_sha256": "103f25f84336fc6ed9b1c0d2240c6852e77bcd1481d057fc46608ad220cffd10",
+    "development_seeds": [
+      1210103,
+      1210240,
+      1210377,
+      1210514
+    ],
+    "v10": {
+      "audit_households": 32,
+      "audit_se_multiplier": 1.28,
+      "label_extra_delay": 2,
+      "scenarios": {
+        "ar1": {
+          "source_family": "ar1",
+          "fit_family": "ar1",
+          "sentinel_family": "ar1",
+          "test_family": "ar1",
+          "audit_family": "ar1"
+        },
+        "seasonal": {
+          "source_family": "seasonal",
+          "fit_family": "seasonal",
+          "sentinel_family": "seasonal",
+          "test_family": "seasonal",
+          "audit_family": "seasonal"
+        },
+        "regime_shift": {
+          "source_family": "ar1",
+          "fit_family": "ar2",
+          "sentinel_family": "ar2",
+          "test_family": "ar2",
+          "audit_family": "ar2"
+        },
+        "post_sentinel_shift": {
+          "source_family": "ar1",
+          "fit_family": "ar1",
+          "sentinel_family": "ar1",
+          "test_family": "ar2",
+          "audit_family": "ar2"
+        },
+        "after_current_audit_shift": {
+          "source_family": "ar1",
+          "fit_family": "ar1",
+          "sentinel_family": "ar1",
+          "audit_family": "ar1",
+          "test_family": "ar2"
+        }
+      },
+      "policies": [
+        "none",
+        "sensitivity_optional",
+        "v8_screened_coherent",
+        "audit_paid_no_gate",
+        "audit_gate_mean",
+        "audit_gate_se"
+      ],
+      "fixed_candidate": "audit_gate_mean",
+      "audit_sources": [
+        0
+      ],
+      "audit_states": [
+        1,
+        2
+      ],
+      "calendar_strata": 4,
+      "current_audit_contract": "Independent current households sampled before deployment; requested sensor readings obey their original deadline; labels arrive target+2; wait until every audit label matures then launch independent deployment cohort. This adds current information and launch delay beyond v9.",
+      "update": "Unchanged fitted sensitivity update; no q or learned new ranking. State eligibility gates fast sensor only.",
+      "gate": "Fixed candidate: pooled household gain/score ratio>0 by state. 1.28clusterSE gate retained only as ablation. Neither is a risk certificate.",
+      "screen": "Source-only forecast of net gain after reserving maximum768cost units. Reject before materializing observations for this policy.",
+      "privacy": "New target-audit labels are not private. Only frozen original training recipe carries nominal DP accounting.",
+      "primary": "heterogeneous,budget.5,price.02: fixed candidate vs sensitivity and none in all5conditions; Holm10.",
+      "mechanism": "same primary slice: gate_mean vs paid_no_gate and gate_se vs gate_mean in all5conditions; Holm10.",
+      "practical_improvement_fraction": 0.005,
+      "stable_slice_max_degradation_fraction": 0.01,
+      "current_shift_noquery_tolerance_fraction": 0.005,
+      "default_promotion": "Require macro over original4conditions at least.5percent improvement vs sensitivity and Holm significance, stable slices no more1percent worse, current shift noquery gap at most.5percent. Late-shift failure forbids unconditional safety/default claims.",
+      "final_tuning": false,
+      "independent_unit": "seed",
+      "future_test_labels_for_decisions": 0,
+      "evidence_estimator": "pooled_ratio_cluster",
+      "development_selection": "H8 initial SEgate failed stable slices. H32 pooledratio compared mean and1.28SE gates on4development seeds only; SEgate exceeded1percent stable-harm criterion, mean gate chosen. No further parameter search or final tuning.",
+      "latency_scope": "Record every measurement, label maturity, launch, and globally offset deployment query/target time. Waiting opportunity cost is not in J; batching must be deferrable."
+    },
+    "selection_seeds": [
+      1215103,
+      1215240,
+      1215377,
+      1215514
+    ],
+    "v11": {
+      "rng_tag_base": 11000000,
+      "audit_pool_households": 56,
+      "fixed_audit_households": 32,
+      "adaptive_initial_households": 8,
+      "adaptive_batch_households": 8,
+      "adaptive_groups_per_batch": 4,
+      "adaptive_max_queries": 256,
+      "conditional_feature_names": [
+        "state_intercept",
+        "base_score",
+        "score_times_age",
+        "score_times_old",
+        "score_times_old_squared",
+        "score_times_sensitivity"
+      ],
+      "ridge_candidates": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "se_candidates": [
+        0.0
+      ],
+      "selected_ridge": 10.0,
+      "selected_se": 0.0,
+      "monitor_queries_per_tick": 8,
+      "trigger_min_queries_per_tick": 2,
+      "metadata_trigger_threshold": 0.5,
+      "monitor_initial_weight_decay": 64.0,
+      "monitor_min_mature_rows": 16,
+      "trigger_period_ticks": 6,
+      "policies": [
+        "none",
+        "sensitivity_optional",
+        "audit_gate_mean",
+        "paired_state_fixed",
+        "conditional_fixed",
+        "conditional_adaptive",
+        "conditional_adaptive_monitor",
+        "conditional_adaptive_monitor_trigger"
+      ],
+      "candidate_pool": [
+        "conditional_fixed",
+        "conditional_adaptive",
+        "conditional_adaptive_monitor",
+        "conditional_adaptive_monitor_trigger"
+      ],
+      "selected_candidate": "conditional_adaptive_monitor",
+      "primary_response": "heterogeneous",
+      "primary_budget": 0.5,
+      "primary_price": 0.02,
+      "primary_families": "selected vs sensitivity and v10 mean gate macro; selected vs none per5conditions; mechanism fixed-state vs conditional, adaptive vs fixed, monitor vs adaptive, trigger vs periodic macro; separate Holm per family",
+      "clinical_or_financial_cost_claim": false,
+      "conditional_model": "weighted ridge of exact paired gain onto purchase-time metadata; state-specific model, unchanged original updater; household sandwich SE heuristic only",
+      "audit_information": "independent prospective household batches; only requested rows enter learner; stage labels mature target+2 before next allocation; queries and unique labels charged once",
+      "monitor_information": "at each cutoff, predictions and decisions frozen before readings; audit-only query may leave baseline prediction unchanged; its label enters model only after target+2; no unpurchased outcome/readings enter learner",
+      "monitor_cost": "shared query is paid once if deployment also buys it, unique monitor target labels paid once; total cap includes initial audit, deployment, monitoring",
+      "screen": "same fast-only stale/missing action class; source metadata screen reserves fixed worst audit plus optional monitor maximum; modeled source net gain, no guarantee",
+      "training_label_cost_scope": "original historical public and fixed-DP training data inherited; all new current audit/monitoring purchases charged; no total lifecycle or end-to-end DP claim",
+      "waiting_scope": "initial adaptive audit delays launch; delay recorded but J excludes launch opportunity cost, same deferrable batch contract as v10",
+      "fixed_test_trajectory": "synthetic fresh seeds, all5conditions including post-audit shift; no new operational data",
+      "default_promotion": "macro >=0.5percent lower J vs sensitivity and adjusted p<.05; stable condition point means <=1percent harm; all current and after-audit shift point means noquery gap<=0.5percent; failures remain failures",
+      "selection_rule": "Development fixed-audit data only: 2fold disjoint-household prediction MSE selects zero/source-score gain prior and ridge among0.1/1/10. SE multiplier fixed0; no confidence guarantee. Four separate selection seeds select the candidate by primary5conditionJ with stable harm<=1percent; if none pass, choose lowestJ and flag failure. Final frozen.",
+      "seed_unit": "16 fresh RNG seeds; conditions first averaged within seed; no global family error guarantee",
+      "gain_prior": "source_score"
+    },
+    "v12": {
+      "created_utc": "2026-11-27T09:36:08.202097+00:00",
+      "project_name": "DeviceGuard-Sense",
+      "parent_source": "v11/deviceguard; frozen reference",
+      "policies": [
+        "none",
+        "sensitivity_optional",
+        "audit_gate_mean",
+        "conditional_adaptive_monitor",
+        "anchor_static",
+        "anchor_monitor",
+        "anchor_monitor_horizon"
+      ],
+      "candidate_pool": [
+        "anchor_static",
+        "anchor_monitor",
+        "anchor_monitor_horizon"
+      ],
+      "selected_candidate": null,
+      "ridge_candidates": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "prior_candidates": [
+        "zero",
+        "source_score"
+      ],
+      "selected_ridge": 10.0,
+      "selected_gain_prior": "source_score",
+      "development_selection": "Two-fold household-held-out exact paired-gain MSE. All 4 development seeds, 5 conditions, 3 response types, 2 priors, 3 ridges, 2 folds: 720 cells. Null is a literal response label. Select minimum macro MSE; tie prefers larger ridge, then source_score. This only selects v12 learner; v11 reference is unchanged.",
+      "decision_rule": "Frozen v10 source screen and fixed 32-household audit. A state rejected by v10 pooled mean gain gate can never be reopened. All candidates further require original base_score>price and predicted conditional gain>price. Rank remaining cases by unchanged original base_score and metadata priority. Fitted updater unchanged.",
+      "monitor_rule": "8 queries per cutoff maximum, 4 per originally approved state. All batch metadata is stipulated known. Query positions selected by fixed metadata priority, not outcomes. Labels enter only strictly after target+2. Initial audit rows fade by exp(-mature_rows/64); minimum16 matured rows. Same frozen v11 learning routine and original updater.",
+      "monitor_horizon_rule": "Only anchor_monitor_horizon stops a query if its target+2 maturity is not strictly earlier than the last remaining decision cutoff of its initially approved state with original base_score>price and on-time sensor eligibility. Future metadata is already known by contract. Do not reopen states. Reserve the actual future planned maximum monitoring cost; charge realized query overlap and unique labels once.",
+      "audit_sunk_cost_rule": "Initial audit cost charged once per policy deployment, never per update. Monitor query charged once when shared with deployment; unique target labels charged once across counterfactual states.",
+      "selection_rule": "Four independent selection seeds. Candidates eligible if both stable conditions are <=1% worse than both sensitivity and v10 gate and each of regime_shift/post_sentinel_shift/after_current_audit_shift is <=0.5% worse than no-query in mean J. Choose eligible minimum five-condition macro J. If none eligible choose lowest J diagnostically and record failure; final promotion is still forbidden unless final gates pass.",
+      "primary_response": "heterogeneous",
+      "primary_budget": 0.5,
+      "primary_price": 0.02,
+      "primary_metric": "total_objective_mse_plus_price",
+      "primary_families": {
+        "deployment_macro": [
+          "selected vs sensitivity_optional",
+          "selected vs audit_gate_mean",
+          "selected vs conditional_adaptive_monitor"
+        ],
+        "noquery_control": [
+          "selected vs none in each of five conditions"
+        ],
+        "mechanism_macro": [
+          "anchor_static vs audit_gate_mean",
+          "anchor_monitor vs anchor_static",
+          "anchor_monitor_horizon vs anchor_monitor"
+        ]
+      },
+      "statistics": "Independent unit is RNG seed. Average five conditions within each seed before paired macro tests. Two-sided paired t with pointwise95%CI and exact sign sensitivity; Holm separately in three prespecified families. No global family or simultaneous safety theorem.",
+      "promotion_rule": "Require >=0.5% lower macro J versus both sensitivity and v10 gate and both deployment-family Holm p<.05. Both stable point-mean harms <=1% versus both. All three shift point-mean noquery gaps <=0.5%. Otherwise retain v10 gate; no post-final tuning.",
+      "full_grid": "5 conditions x3 responses x2 budgets x2 prices x7 policies per seed; all null labels preserved. Supplementary heterogeneity is descriptive and not used for selection after final.",
+      "scope": "Fresh synthetic RNG seeds, not new real data. Deferrable batch with all metadata known; monitoring is delayed paid-label reevaluation, not validated strict streaming. Opportunity cost of launch delay omitted from J. Unbounded squared loss, no risk certificate, no end-to-end DP.",
+      "final_tuning": false,
+      "errata_rule": "Preserve v11 raw and original aggregates/CV. Write corrected v12 errata artifacts from v11 raw with literal null. Original v11 CV evaluated only homogeneous/heterogeneous:480 rows although description claimed all3; corrected total720. Original aggregate320 omitted160 null cells; corrected480. Primary heterogeneous analysis is unaffected."
+    }
+  },
+  "no_development_results_seen": true,
+  "final_seeds_untouched": true
+}

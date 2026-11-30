@@ -1,0 +1,6 @@
+Command: python3 -B v14/twin/run.py development
+Observed initial stdout chunk:
+  case=rho_0 calendar=600 seconds=1.67
+  case=rho_0.8 calendar=600 seconds=1.28
+  case=rho_0.95 calendar=600 seconds=1.28
+  case=DE_KN_residential5 calendar=8760 seconds=23.62

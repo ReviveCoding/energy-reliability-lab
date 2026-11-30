@@ -1,0 +1,18 @@
+test_candidate_value_decomposition (signal_portability_contracts.Contracts.test_candidate_value_decomposition) ... ok
+test_cluster_error_uses_distinct_seeds (signal_portability_contracts.Contracts.test_cluster_error_uses_distinct_seeds) ... ok
+test_effective_rng_streams_are_phase_disjoint (signal_portability_contracts.Contracts.test_effective_rng_streams_are_phase_disjoint) ... ok
+test_exact_disabled_and_unsupported_fallback (signal_portability_contracts.Contracts.test_exact_disabled_and_unsupported_fallback) ... ok
+test_four_components_reconstruct_every_path_difference (signal_portability_contracts.Contracts.test_four_components_reconstruct_every_path_difference) ... ok
+test_frozen_v14_bytes_and_controller_are_preserved (signal_portability_contracts.Contracts.test_frozen_v14_bytes_and_controller_are_preserved) ... ok
+test_original_fit_audit_independence_and_fixed_candidates (signal_portability_contracts.Contracts.test_original_fit_audit_independence_and_fixed_candidates) ... ok
+test_paid_requests_and_immutable_service_snapshots (signal_portability_contracts.Contracts.test_paid_requests_and_immutable_service_snapshots) ... ok
+test_prefix_whitelist_and_runtime_signature (signal_portability_contracts.Contracts.test_prefix_whitelist_and_runtime_signature) ... ok
+test_privileged_risk_and_identity_poisoning (signal_portability_contracts.Contracts.test_privileged_risk_and_identity_poisoning) ... ok
+test_seed_splits_are_disjoint_from_reused_training (signal_portability_contracts.Contracts.test_seed_splits_are_disjoint_from_reused_training) ... ok
+test_unrequested_future_prefix_poisoning (signal_portability_contracts.Contracts.test_unrequested_future_prefix_poisoning) ... ok
+test_weighted_cvar_and_belief_are_finite (signal_portability_contracts.Contracts.test_weighted_cvar_and_belief_are_finite) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.919s
+
+OK

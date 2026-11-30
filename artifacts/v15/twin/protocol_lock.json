@@ -1,0 +1,344 @@
+{
+  "baseline_check": "Verified 762 historical files and 5 project entry points.",
+  "baseline_protocol_sha256": "63c39d87455e9f75407646c580106a763c480d3bb3cae1afb3507791d635becf",
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "exact_v13_replay": "PENDING_MISSING_SOURCE",
+  "external_csv_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "final_gate": "root review before the once-only final command",
+  "final_seeds_untouched": true,
+  "final_targets_untouched": true,
+  "frozen_config": {
+    "alpha": 0.2,
+    "bias_prior_mass": 64,
+    "bias_window": 128,
+    "calibration_minimum": 64,
+    "calibration_window": 256,
+    "candidate_kinds": [
+      "ew",
+      "fixed_share",
+      "optimistic"
+    ],
+    "controlled_calibration_n": 600,
+    "controlled_test_n": 600,
+    "created_utc": "2026-11-27T09:38:50.944194+00:00",
+    "debug_seed": 13990103,
+    "development_gate_multipliers": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "development_seeds": [
+      1300103,
+      1300240,
+      1300377,
+      1300514
+    ],
+    "direct_floor": 0.5,
+    "exclude_initial_scored": 120,
+    "external_development_period": "2016H2",
+    "external_final_period": "2017H1",
+    "final_seeds": [
+      1310103,
+      1310240,
+      1310377,
+      1310514,
+      1310651,
+      1310788,
+      1310925,
+      1311062,
+      1311199,
+      1311336,
+      1311473,
+      1311610,
+      1311747,
+      1311884,
+      1312021,
+      1312158
+    ],
+    "fixed_share": 0.01,
+    "gate_block_size": 24,
+    "gate_margin_fraction": 0.0025,
+    "gate_minimum": 48,
+    "gate_strengths": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "gate_windows": [
+      48,
+      144
+    ],
+    "hypotheses": [
+      "Discarding early filter-transient residuals can reduce stale calibration bias.",
+      "A two-window delayed prequential gate can retain direct forecasts when realized interval-score gains are absent.",
+      "Conditional features are compared at the same penalty .1, same gate threshold and same history."
+    ],
+    "information_contract": "Only original issued quantiles, scale and lag2 release feature; each target enters fitting and gate only at its issue+24. Calibration history excludes first120 scored issues. Gate history begins at first potentially corrected issue and is scored prequentially, never retroactively with current coefficients. Missing targets preserve clock and are skipped.",
+    "latent_maxiter": 500,
+    "latent_variance": 0.75,
+    "offset_cap": 0.6,
+    "offset_refit_period": 24,
+    "outcome_noise_variance": 0.25,
+    "phase_harm_tolerance": 0.01,
+    "practical_fraction": 0.005,
+    "prepared_development": "v10/twinresolve/prepared_development",
+    "prepared_final": "v10/twinresolve/prepared_final",
+    "preservation": "Read-only v1-v11; only v12/twinresolve writes. CPU and BLAS/OMP/MKL threads1; no final-result retuning.",
+    "primary_family_size": 2,
+    "primary_pairs": [
+      [
+        "selected",
+        "latent_direct"
+      ],
+      [
+        "selected",
+        "v11_global002"
+      ],
+      [
+        "guard_global",
+        "settled_global"
+      ],
+      [
+        "settled_global",
+        "global01"
+      ],
+      [
+        "guard_conditional",
+        "guard_global"
+      ]
+    ],
+    "prior": [
+      0.7,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "project": "TwinResolve-Interval",
+    "promotion": "Selected must beat direct by .5% simultaneous practical interval and Holm p<.05 in both controlled and reused external track. If not, direct remains default.",
+    "rates": [
+      0.03,
+      0.1
+    ],
+    "release_bias": 0.8,
+    "release_lags": [
+      2,
+      8,
+      24
+    ],
+    "revision_rng_offset": 9100000,
+    "rhos": [
+      0.0,
+      0.8,
+      0.95
+    ],
+    "scenarios": [
+      "independent",
+      "release_bias_shift"
+    ],
+    "scope": "New simulation/release seeds, reused fixed one-household winter/summer targets and Tetouan development targets. No new household/generalization claim; no formal coverage, noninferiority, risk or regret guarantee. Block SE is heuristic under temporal dependence.",
+    "selection": "First select a common SE multiplier using global gate development equal-track mean normalized score, with each-track full ratio<=1 and each-track disjoint 120-origin phase ratio<=1.02; if none feasible retain c=1 as diagnostic. With that SAME multiplier compare global and conditional gate plus exact direct; select eligible minimum equal-track ratio, ties prefer exact direct. Raw settled offsets are retained as ablations, not primary selection candidates.",
+    "shock_fraction": 0.5,
+    "sources": [
+      {
+        "scope": "Delayed loss availability precedent; v12 gate is not DORM+ and inherits no theorem.",
+        "title": "Online Learning with Optimism and Delay",
+        "url": "https://proceedings.mlr.press/v139/flaspohler21a.html"
+      },
+      {
+        "scope": "Online quantile correction precedent; assumptions/algorithm are not claimed reproduced.",
+        "title": "Online Conformal Prediction via Online Optimization",
+        "url": "https://proceedings.mlr.press/v267/areces25a.html"
+      }
+    ],
+    "state_seed_offset": 8100000,
+    "statistics": "Conditions and scenarios averaged within each of 16 independent simulation/release seeds. Separate Holm family of 5 paired t and sign contrasts per track. Practical .5% uses two-sided family-Bonferroni95 interval on candidate-.995reference. Alias selected denotes one fixed chosen policy and is not extra independent evidence.",
+    "tail_candidates": [
+      "tail_separate",
+      "tail_outward",
+      "tail_lower_only"
+    ],
+    "tail_harm_tolerance": 0.01,
+    "tail_margin_fraction": 0.00125,
+    "tail_maximum_fraction": 0.5,
+    "tail_minimum": 48,
+    "tail_refit_hours": 24,
+    "tail_windows": [
+      48,
+      144
+    ],
+    "update_clip": 10.0,
+    "version": "15.0",
+    "warmup_origins": 24
+  },
+  "locked_utc": "2026-11-30T14:51:16.642171+00:00",
+  "prepared_development_sha256": {
+    "prepared_development/DE_KN_residential3_development.json": "c78f472ef04973334bd9cd87eeec38fd1102704c28a4cd58a9dc70872f4de3a4",
+    "prepared_development/DE_KN_residential3_development.npz": "d6b75501fb48dc036f70503e70897ea20aad56dadf4f92928d5c3a8f66a07f2b",
+    "prepared_development/DE_KN_residential3_model.joblib": "2425af9648cb8ff329e5ad31bf53ef886251f1a2da80bb0f8464bbf679bd52d6",
+    "prepared_development/DE_KN_residential4_development.json": "df28b996522240251d0ec22eee905f8054c51e99ed75c915ccbbc6420432b2b9",
+    "prepared_development/DE_KN_residential4_development.npz": "5b8550a49f189d2a50b02e01f0c0b190c4394baeb223cc370d5f8f41ba2d3858",
+    "prepared_development/DE_KN_residential4_model.joblib": "7162639706ed5a6d9d742383101c8ddf160ed4be0fe679bcdb26b07a4cc90e79",
+    "prepared_development/PREPARATION.json": "96a6658947f1a777a83e559d797d997a9b8bad5ce0c27b112b173e2f6540a1a4"
+  },
+  "primary_family": [
+    "selected_vs_direct_controlled",
+    "selected_vs_direct_external"
+  ],
+  "seed_registry": {
+    "calibration": [
+      29500103,
+      29500240,
+      29500377,
+      29500514
+    ],
+    "debug": [
+      29100103,
+      29100240,
+      29100377,
+      29100514
+    ],
+    "development": [
+      29200103,
+      29200240,
+      29200377,
+      29200514,
+      29200651,
+      29200788,
+      29200925,
+      29201062,
+      29201199,
+      29201336,
+      29201473,
+      29201610
+    ],
+    "final": [
+      29400103,
+      29400240,
+      29400377,
+      29400514,
+      29400651,
+      29400788,
+      29400925,
+      29401062,
+      29401199,
+      29401336,
+      29401473,
+      29401610,
+      29401747,
+      29401884,
+      29402021,
+      29402158,
+      29402295,
+      29402432,
+      29402569,
+      29402706,
+      29402843,
+      29402980,
+      29403117,
+      29403254
+    ],
+    "note": "v15 only; no reuse of v14 final samples; calibration and debugging are not inferential units",
+    "selection": [
+      29300103,
+      29300240,
+      29300377,
+      29300514,
+      29300651,
+      29300788,
+      29300925,
+      29301062,
+      29301199,
+      29301336,
+      29301473,
+      29301610
+    ]
+  },
+  "selected_parameters": {
+    "default_until_all_gates_pass": "latent_direct",
+    "development_eligible": true,
+    "development_results_sha256": "e6f0d2cea541a3f4c2769dffa4dc33260e6a1a5e236250498600cba49bd400a1",
+    "final_seeds_evaluated": false,
+    "final_target_values_read": false,
+    "rule": "minimum eligible equal-track macro relative score; diagnostic minimum if none eligible",
+    "scores": [
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.9991693347847335,
+        "controlled_lower_tail_penalty_ratio": 0.9843756426495606,
+        "controlled_score_ratio": 0.999337916518578,
+        "controlled_upper_tail_penalty_ratio": 0.9989828612590405,
+        "eligible": true,
+        "every_required_phase_observed": true,
+        "external_first120_ratio": 1.0,
+        "external_later_ratio": 0.9407274199281506,
+        "external_lower_tail_penalty_ratio": 0.7850270745018518,
+        "external_score_ratio": 0.9417835807263912,
+        "external_upper_tail_penalty_ratio": 0.9721577135450918,
+        "method": "tail_separate",
+        "objective": 0.9705607486224845
+      },
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.9988868877042142,
+        "controlled_lower_tail_penalty_ratio": 0.9811196904323464,
+        "controlled_score_ratio": 0.9991127914706637,
+        "controlled_upper_tail_penalty_ratio": 0.9981505583558238,
+        "eligible": true,
+        "every_required_phase_observed": true,
+        "external_first120_ratio": 1.0,
+        "external_later_ratio": 0.9413483341550452,
+        "external_lower_tail_penalty_ratio": 0.7850270745018518,
+        "external_score_ratio": 0.9423949494562283,
+        "external_upper_tail_penalty_ratio": 0.9708493902005331,
+        "method": "tail_outward",
+        "objective": 0.970753870463446
+      },
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.9991544583964953,
+        "controlled_lower_tail_penalty_ratio": 0.9843756426495606,
+        "controlled_score_ratio": 0.9993260592616053,
+        "controlled_upper_tail_penalty_ratio": 1.0,
+        "eligible": true,
+        "every_required_phase_observed": true,
+        "external_first120_ratio": 1.0,
+        "external_later_ratio": 0.9451080896044388,
+        "external_lower_tail_penalty_ratio": 0.7850270745018518,
+        "external_score_ratio": 0.9460755684170274,
+        "external_upper_tail_penalty_ratio": 1.0,
+        "method": "tail_lower_only",
+        "objective": 0.9727008138393164
+      }
+    ],
+    "selected_method": "tail_separate",
+    "selected_utc": "2026-11-30T14:42:59.437763+00:00"
+  },
+  "selected_parameters_sha256": "b3781f6ef286b0622807e97a6df6ac4e2562a5e3336923d98f0a28faef65617b",
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v15_external_contract.json": "fe8c092ed942cde2a73e94694189f803ed1bf7c8398c7a7cddc11c6aa1c7d756",
+    "config/v15_external_eligibility.json": "700a281b115d2aca4c2a851b0a027411bd8eb4f3cfac4dd6d41232156cff449c",
+    "config/v15_seed_registry.json": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v15-twin-tail-constrained.md": "55238467694d6555b0ee19f966094192e04602392945745fe733f50c3b32311a",
+    "v14/twin/methods.py": "3f03e151215a3b7014f3a84ae1b90248a4f068cde12da856db2c1dde27979026",
+    "v15/twin/external.py": "9e683c3e6aedf66310565387b80efcb00b93963c70e95f2e6edf6c9c22711cb7",
+    "v15/twin/methods.py": "a6d890beb50cf1f59e3deec73465a303a3d2aafac9cd6f58a2da96e5c78adc9e",
+    "v15/twin/run.py": "1bbe2f3ccb963e89fe4461506c1fe1daea0a4b8a1a2d1b63f8a96e7237e82e59",
+    "v15/twin/test_contracts.py": "b2c7b0301b047fdbcff733610712fd8d6cd23cbaad7e9fbf07f4b63c6e66ded0",
+    "v15/twin/test_verifier.py": "8071c10d867932db094bc70f7b0f71fcbed02e1c771986c09c5d8c983aab0846",
+    "v15/twin/verify.py": "4a24b0fbdedf7d600eb7453b00c7b5896e6235544a8cbf0f111abf7b71fd44a5"
+  }
+}

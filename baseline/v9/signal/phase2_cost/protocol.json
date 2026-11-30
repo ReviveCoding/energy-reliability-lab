@@ -1,0 +1,167 @@
+{
+  "version": "9.0-cost-followup",
+  "sentinel": {
+    "contexts": 4,
+    "target_bins": 4,
+    "release_events": 3,
+    "fit_episodes": 1600,
+    "stream_episodes": 640,
+    "event1_delay": 1,
+    "event2_delay": 4,
+    "target_delay": 24,
+    "forgetting_factor": 0.995,
+    "pseudocount": 1.0,
+    "shift_fraction": 0.5,
+    "projection_tolerance": 1e-10,
+    "pending_prior_count": 64.0,
+    "inverse_ridge": 0.01,
+    "singular_threshold": 0.06,
+    "prior_l1_cap": 0.2,
+    "confidence_global_delta": 0.05,
+    "check_every": 8,
+    "law_window": 1600,
+    "gate_alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "practical_margin": 1e-06,
+    "operators": [
+      "weak_original",
+      "strong_control"
+    ],
+    "historical_per_class": [
+      2048
+    ],
+    "event_budgets": [
+      2048
+    ],
+    "current_label_budgets": [
+      0,
+      32,
+      128,
+      512,
+      2048
+    ],
+    "test_samples": 4096,
+    "risk_delta": 0.05,
+    "identification_delta": 0.05,
+    "candidate_shrinks": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "smoothing": 1.0,
+    "minimum_gain": 1e-06,
+    "forecast_batch_size": 1024,
+    "policy_caps": [
+      512,
+      2048
+    ],
+    "partial_law_fraction": 0.5,
+    "combined_law_fraction": 0.5,
+    "practical_improvement_nats": 0.01
+  },
+  "offset": 1940000000,
+  "development_seeds": [
+    9019103,
+    9019240,
+    9019377,
+    9019514,
+    9019651,
+    9019788,
+    9019925,
+    9020062,
+    9020199,
+    9020336,
+    9020473,
+    9020610,
+    9020747,
+    9020884,
+    9021021,
+    9021158,
+    9021295,
+    9021432,
+    9021569,
+    9021706,
+    9021843,
+    9021980,
+    9022117,
+    9022254,
+    9022391,
+    9022528,
+    9022665,
+    9022802,
+    9022939,
+    9023076,
+    9023213,
+    9023350
+  ],
+  "test_seeds": [
+    35103,
+    35240,
+    35377,
+    35514,
+    35651,
+    35788,
+    35925,
+    36062,
+    36199,
+    36336,
+    36473,
+    36610,
+    36747,
+    36884,
+    37021,
+    37158
+  ],
+  "debug_seed": 9992103,
+  "budgets": [
+    0,
+    32,
+    128,
+    512,
+    2048
+  ],
+  "caps": [
+    512,
+    2048
+  ],
+  "price": 0.1,
+  "horizon": 1024,
+  "ridge_penalty": 10.0,
+  "training": "32 independent development seeds, four disjoint blocks by index modulo4, eight seeds per stage. Later-stage policy fitted first. Current-stage target: current true simulation risk minus realized true risk after buying one next batch and following the already frozen later-stage policy, minus all incremental label cost. Ten operator-world cells are equally weighted. Training targets use privileged synthetic truth; deployed features do not.",
+  "features": "Current-prefix budget, certified count, selected candidate identity, common odd empirical loss differences, betting upper bounds, pre-audit support ranges, baseline conditional entropy/variation and observed event entropy. No world, operator name, true risk, change type, or future labels.",
+  "action": "At each planned budget stop with the currently certified-ERM forecast (or baseline), or buy the next batch if predicted net continuation gain > 0. No hindsight choice of an earlier forecast. Primary delay0 fixed episode; risk certificate remains separate from total cost.",
+  "primary_family": {
+    "name": "cost_continuation_primary_2",
+    "count": 2,
+    "contrasts": [
+      {
+        "cap": 512,
+        "candidate": "cost_continuation",
+        "reference": "first_certificate",
+        "metric": "objective"
+      },
+      {
+        "cap": 2048,
+        "candidate": "cost_continuation",
+        "reference": "first_certificate",
+        "metric": "objective"
+      }
+    ],
+    "aggregation": "Equal ten operator-world cells inside each independent test seed; known p0",
+    "practical_margin": 0.01
+  },
+  "statistical_contract": "16 fresh independent test seeds; paired t and exact sign with separate Holm correction across two primary contrasts. Pointwise95% intervals not simultaneous. Cellwise and other-baseline comparisons exploratory. Development observations never counted as final evidence.",
+  "baseline_methods": [
+    "first_certificate",
+    "fixed_certified",
+    "fixed_supervised",
+    "no_query"
+  ],
+  "scope": "Independent confirmation of one cost-aware continuation design after phase1 early-stop failure. Same finite synthetic family, no external data or nonstationary guarantee, no total-cost certificate, no global optimality. Both original phase1 source/protocol/results remain immutable.",
+  "freeze": "Freeze source/protocol before development generation; freeze fitted models before evaluation on35103+137i. No final-result retuning."
+}

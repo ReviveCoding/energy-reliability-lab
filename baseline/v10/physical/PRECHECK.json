@@ -1,0 +1,24 @@
+{
+  "contract_checks": [
+    "unknown_noise_minimum_repeats",
+    "no_free_variance_pilot",
+    "all_plans_immutable",
+    "covariance_psd",
+    "numerical_error_charged",
+    "unpurchased_observations_ignored",
+    "deployable_t_does_not_use_sigma_oracle",
+    "pooled_noise_df_and_scale",
+    "joint_t_has_distinct_nonplugin_radius",
+    "single_candidate_exact_student_quantile",
+    "zero_directions_exact_frozen_fallback",
+    "block_bound_matches_scipy_ttest",
+    "block_t_df_is_replications_minus_one",
+    "moment_event_implies_all_segment_mse_bounds",
+    "deployed_strength_is_nonnegative_and_bounded",
+    "mode_and_mechanism_absent_from_decider",
+    "heavy_tail_contract_not_claimed",
+    "correlated_gaussian_only_supported_by_block_arm"
+  ],
+  "contract_check_count": 18,
+  "passed": true
+}

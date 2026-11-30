@@ -1,0 +1,77 @@
+{
+  "baseline_after": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "baseline_before": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "command": [
+    "E:\\Project11\\energy-v14\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "E:\\Project11\\energy-v14-delivery\\20261130\\verify_windows_portability.py",
+    "--child",
+    "device",
+    "--root",
+    "E:\\Project11\\energy-v14-worktrees\\device",
+    "--output",
+    "E:\\Project11\\energy-v14-delivery\\20261130\\portability\\device"
+  ],
+  "contract_results": {
+    "completed_utc": "2026-11-30T12:34:27.565106+00:00",
+    "environment": {
+      "executable": "E:\\Project11\\energy-v14\\.venv\\Scripts\\python.exe",
+      "machine": "AMD64",
+      "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+      "packages": {
+        "joblib": "1.5.3",
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.0",
+        "threadpoolctl": "3.6.0",
+        "torch": null
+      },
+      "platform": "Windows-10-10.0.26100-SP0",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+      "system": "Windows",
+      "thread_environment": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      }
+    },
+    "errors": [],
+    "expected_contracts": 8,
+    "failures": [],
+    "final_evaluation_rerun": false,
+    "passed": true,
+    "project": "device",
+    "seconds": 31.12390799995046,
+    "skipped": [],
+    "started_utc": "2026-11-30T12:33:56.440652+00:00",
+    "test_ids": [
+      "device_portability_contracts.ContractTests.test_closed_anchor_never_reopens",
+      "device_portability_contracts.ContractTests.test_future_payloads_do_not_change_earlier_choices",
+      "device_portability_contracts.ContractTests.test_posterior_only_changes_on_given_rows",
+      "device_portability_contracts.ContractTests.test_query_overlap_unique_labels_and_total_cap",
+      "device_portability_contracts.ContractTests.test_strict_maturity_boundary",
+      "device_portability_contracts.ContractTests.test_unpurchased_payloads_do_not_affect_policy",
+      "device_portability_contracts.ContractTests.test_unsupported_safe_exactly_matches_original",
+      "device_portability_contracts.ContractTests.test_value_decomposition_matches_normal_integral"
+    ],
+    "tests_run": 8
+  },
+  "expected_contracts": 8,
+  "passed": true,
+  "returncode": 0,
+  "tracked_bytes_and_git_state_unchanged": true,
+  "worktree": "E:\\Project11\\energy-v14-worktrees\\device"
+}

@@ -1,0 +1,130 @@
+{
+  "version": "physical-v9",
+  "date": "2026-11-26",
+  "seed_entropy": 2026112609,
+  "seeds": [
+    30103,
+    30240,
+    30377,
+    30514,
+    30651,
+    30788,
+    30925,
+    31062,
+    31199,
+    31336,
+    31473,
+    31610,
+    31747,
+    31884,
+    32021,
+    32158
+  ],
+  "debug_seeds": [
+    9992103
+  ],
+  "total_budget": 144,
+  "source_prefix_pairs": 72,
+  "target_total_pairs": 72,
+  "target_split_fit_pairs": 36,
+  "target_split_audit_pairs": 36,
+  "mechanisms": {
+    "no_order": 0.0,
+    "weak_order": 1.0,
+    "strong_order": 3.0
+  },
+  "cells": [
+    "matched",
+    "temperature_only",
+    "degradation_only",
+    "temperature_and_degradation"
+  ],
+  "pair_noise_std_kwh": 0.04,
+  "audit_menu_size": 12,
+  "certificate_alpha": 0.025,
+  "practical_mse_margin_kwh2": 1e-05,
+  "unlabeled_design_pairs": 1024,
+  "test_pairs_per_cell": 1024,
+  "area_penalty": 4.0,
+  "cd_penalty": 4.0,
+  "gray_box": {
+    "temperature_min": 8.0,
+    "temperature_max": 43.0,
+    "soc_min": 0.15,
+    "soc_max": 0.85,
+    "power_max": 3.0,
+    "cumulative_charge_max": 18.0,
+    "cumulative_discharge_max": 18.0
+  },
+  "primary_contrasts": [
+    {
+      "id": "uniform_joint_vs_bonferroni",
+      "candidate": "common_k4_joint",
+      "reference": "common_k4_uniform"
+    },
+    {
+      "id": "contrast_joint_vs_bonferroni",
+      "candidate": "family4_joint",
+      "reference": "family4_legacy"
+    },
+    {
+      "id": "menu18_vs_menu12",
+      "candidate": "target36_menu18",
+      "reference": "target36_uniform"
+    },
+    {
+      "id": "menu36_vs_menu12",
+      "candidate": "target36_menu36",
+      "reference": "target36_uniform"
+    }
+  ],
+  "primary_performance_metric": "response_mae_kwh",
+  "certificate_contract": "Conditional on candidate fits, realized menu and pre-outcome allocation, known Gaussian pair noise sigma=.04. Bonferroni alpha=.025. Joint-Gaussian statistical alpha=.0249 and numerical tolerance failure beta=.0001 total <=.025. 65536 independent Gaussian numerical draws; smallest k such that Binomial(N,1-alpha_stat).sf(k-1)<=beta. Exact univariate quantile uses alpha=.025 and no numerical budget. Valid simultaneous-in-candidate-and-lambda menu MSE bound. No continuous-population or MAE certificate. Floating point +1e-10 guard is engineering protection, not interval arithmetic proof.",
+  "cost_contract": "Frozen0; target36 unchecked36; target72 unchecked72; target36 with any36 audit72; pooled-family source72+targetfit36+audit36=144. CommonK1/K2 also buy source72 although unused, explicitly diagnostic. One audit is not charged separately for each candidate. Two physical rollouts per noisy residual pair. Source and target historical costs are fully shown.",
+  "data_contract": "Sourcefit144,targetfit72,auditmenu12 and test1024 use distinct named RNG streams. Prefixes and noise share within seed for paired arms. All models and immutable audit plans fixed before audit outcomes. Audit outcomes never fit candidates or allocation. Test bank generated only after all deployment decisions. Known mechanism/degradation labels are simulator/evaluation metadata only.",
+  "target_contract": "Source temperature8..32 maps to hot33..43 with no overlap; degradation changes the simulator response law. Learners see SOC, temperature, commands and noisy residual responses, never the mechanism/degradation flag. Pooled learning may suffer negative transfer; target-only controls test this without an oracle label.",
+  "frozen_contract": "Frozen physics is the original zero-residual model, represented by zero gray coefficients only for convex mixing. The original anchors, gray4/gray7 basis and box efficiency constraints remain unchanged. Rejecting a frozen-reference audit deploys this exact model. The older gray4-reference control still rejects to source72 gray4 and is not certified versus frozen physics.",
+  "preservation": "All v1-v8 frozen. New v9 files only. Single-thread CPU. Debug9992103 excluded. Freeze source/protocol/transitive dependencies before16 fresh base seeds; conditional protocol also frozen before base evaluation. No final tuning. Independent-process byte reproduction is not extra statistical evidence.",
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11788266/",
+    "https://doi.org/10.1080/01621459.1955.10501294",
+    "https://arxiv.org/abs/2110.01052"
+  ],
+  "practical_mae_improvement_fraction": 0.01,
+  "joint_seeds": [
+    33103,
+    33240,
+    33377,
+    33514,
+    33651,
+    33788,
+    33925,
+    34062,
+    34199,
+    34336,
+    34473,
+    34610,
+    34747,
+    34884,
+    35021,
+    35158
+  ],
+  "quantile_simulations": 65536,
+  "quantile_failure_probability": 0.0001,
+  "joint_primary_contrasts": [
+    {
+      "id": "joint_allocation_vs_uniform",
+      "candidate": "family4_joint_allocation",
+      "reference": "common_k4_joint"
+    },
+    {
+      "id": "joint_allocation_vs_normalized_trace",
+      "candidate": "family4_joint_allocation",
+      "reference": "family4_joint"
+    }
+  ],
+  "statistics": "Within each independent seed, average the 12 prespecified cells equally. Four base contrasts form one Holm family, with separate sign-test sensitivity and pointwise plus Bonferroni95 intervals. Conditional allocation phase has 16 disjoint fresh seeds and two separately Holm-adjusted contrasts. There is no global FWER across phases or projects.",
+  "menu_contract": "Audit menu: concatenate three independent 12-point blocks from original v4 make_bank (named streams30,32,33). SOC uniform[.15,.85], temperature uniform[8,32], original feasible-control generator; hot cell uses unchanged factorial transform. Menus12,18,36 are nested and correlated across arms. Each uses equal menu weights and36 total audit measurements, with3,2,1 repetitions. All fixed before independent audit noise. Independent1024-point test from stream40 evaluates continuous-distribution noiseless-response MAE.",
+  "conditional_expansion_gate": "Run joint-allocation phase only if at least one of the two certificate-only base contrasts has mean MAE reduction>=1 percent and Holm4 paired-t p<.05. This is a research expansion gate, not proof of practical improvement. Frozen joint phase chooses among <=6 pre-outcome allocation proposals (uniform,normalized trace,one contrast per candidate), minimizing simulated common critical*max_k SE_k/sqrt(B_k). Search draws4096 and final certification draws65536 use distinct streams. No audit outcome enters plan selection; joint phase uses disjoint seeds.",
+  "candidate_order_contract": "Common K1/K2/K4 order: targetgray7,targetgray4,pooledgray7,pooledgray4. Legacy family4 and its joint-certificate counterpart preserve v8 order: pooledgray4,pooledgray7,targetgray4,targetgray7. Within each certificate-only pair, ordering is identical."
+}

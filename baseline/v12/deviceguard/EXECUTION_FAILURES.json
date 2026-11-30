@@ -1,0 +1,22 @@
+{
+  "failures": [
+    {
+      "stage": "development verification terminal summary",
+      "cause": "NumPy boolean scalar in json.dumps without a default converter. All assertions passed and VERIFICATION.json was saved before terminal printing failed.",
+      "preserved_source": "initial_failures/verify_results_before_json_scalar_fix.py",
+      "preserved_log": "initial_failures/development_verification_first.log",
+      "fix": "Convert NumPy scalar values when printing JSON. No scientific method, generated observations, primary metric or selection changed."
+    },
+    {
+      "stage": "first final seed replay verification entrypoint",
+      "original_command": "python v12/deviceguard/verify_replay.py",
+      "cause": "Inherited modules preloaded run from v2/deviceguard/run.py; unqualified from run import sources resolved to that legacy module.",
+      "preserved_source": "initial_failures/verify_replay_before_import_binding.py",
+      "preserved_log": "initial_failures/replay_verification_import_failure.log",
+      "fix": "Keep every locked source unchanged; use review/entrypoint.py to explicitly bind the intended v12 run.py module before executing the original verification or report script.",
+      "new_verification_command": "python v12/deviceguard/review/entrypoint.py verify_replay.py",
+      "new_report_command": "python v12/deviceguard/review/entrypoint.py build_report.py",
+      "scientific_result_effect": "None. All eight replay checkpoint CSVs were already byte-identical. No policy, learner, seeds, metrics or lock file changed."
+    }
+  ]
+}

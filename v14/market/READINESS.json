@@ -1,0 +1,22 @@
+{
+  "project": "MarketForge-QTR-Energy",
+  "status": "READY_FOR_PARENT_FINAL_REVIEW",
+  "source_commit": "7cc855115d6eeb0aefccb87077dabdff8483cf24",
+  "locked_utc": "2026-11-30T11:47:21.736710+00:00",
+  "pre_final_lock_sha256": "7625ace3f80ba0985d1fefe065784ca56db7ced46fd94358c48a2336dfdc57d8",
+  "selected_candidate": "exponential_eta0.1",
+  "development_cases": 24,
+  "selection_cases": 24,
+  "contract_tests_passed": 21,
+  "independent_update_events_checked_per_phase": 1508112,
+  "immutable_files_verified": 762,
+  "external_sites": [
+    "DE_KN_residential5",
+    "DE_KN_residential6"
+  ],
+  "final_seed_count": 16,
+  "final_run_started": false,
+  "independent_review": "implement_physical read-only review: no blocker; one complete case recalculated with exact zero MAE discrepancy",
+  "final_command": "python3 -B v14/market/run.py --phase final --confirm-locked-final --external-source ../external_opsd/household_data_60min_singleindex.csv",
+  "verification_command": "python3 -B v14/market/verify.py --phase final"
+}

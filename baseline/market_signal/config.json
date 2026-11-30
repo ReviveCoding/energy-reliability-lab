@@ -1,0 +1,40 @@
+{
+  "protocol_version": "1.0",
+  "status": "locked_before_full_test_run",
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "market": {
+    "hidden_units": 8,
+    "warmup_steps": 360,
+    "candidate_steps": 80,
+    "batch_size": 256,
+    "learning_rate": 0.025,
+    "auxiliary_loss_weight": 0.5,
+    "weight_decay": 0.0001,
+    "path_probabilities": [0.85, 0.05, 0.05, 0.05],
+    "paths": ["normal", "delayed", "missing", "outage_recovery"],
+    "guard_relative_tolerance": 0.01,
+    "guard_block_size": 96,
+    "guard_standard_error_multiplier": 1.28,
+    "synthetic_rows": 7200,
+    "real_train_fraction": 0.6,
+    "real_development_fraction": 0.2,
+    "horizon_steps": 6,
+    "outage_period_steps": 288,
+    "outage_start": 48,
+    "outage_end": 144
+  },
+  "signal": {
+    "contexts": 8,
+    "target_bins": 8,
+    "release_events": 4,
+    "train_episodes": 1600,
+    "development_episodes": 800,
+    "test_episodes": 2400,
+    "smoothing_candidates": [0.05, 0.5, 5.0, 50.0],
+    "joint_smoothing_candidates": [0.001, 0.01, 0.1, 1.0],
+    "projection_tolerance": 1e-11,
+    "projection_max_iterations": 10000,
+    "bad_prior_mixing_weight": 0.4,
+    "bad_release_law_mixing_weight": 0.65
+  }
+}

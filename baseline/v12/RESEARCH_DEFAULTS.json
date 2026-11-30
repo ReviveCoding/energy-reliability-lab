@@ -1,0 +1,50 @@
+{
+  "version": "v12",
+  "scope": "Research method registry only; no external deployment",
+  "lineage": "Independent ENERGY method research branch inspired by earlier project names; not a claim of direct original finance/ETF/ACN repository inheritance.",
+  "projects": {
+    "DeviceGuard-Sense": {
+      "new_candidate": "anchor_monitor_horizon",
+      "promote": false,
+      "default": "audit_gate_mean",
+      "evidence": "deviceguard/results/SUMMARY.json"
+    },
+    "MarketForge-QTR-Energy": {
+      "new_candidate": "selected_policy",
+      "promote": false,
+      "default": "v11_input",
+      "evidence": "market/DECISION.json"
+    },
+    "SignalForge-QX-Acquire": {
+      "new_candidate": "v12",
+      "promote": false,
+      "default": "frozen_v10",
+      "delay_specific_findings_retained": true,
+      "evidence": "signal/KEY_FINDINGS.json"
+    },
+    "PhysicalTwin-Audit": {
+      "iid": {
+        "promote": true,
+        "reference": "target108_joint",
+        "candidate": "selected_iid",
+        "contract": "fixed12point menuMSE; independent Gaussian audit assumptions only",
+        "production_deployment": false
+      },
+      "correlated": {
+        "promote": true,
+        "reference": "target72_block6",
+        "candidate": "selected_corr",
+        "contract": "fixed12point menuMSE; independent Gaussian audit assumptions only",
+        "production_deployment": false
+      },
+      "default_requires_stated_Gaussian_audit_contract": true,
+      "evidence": "physical/DECISION.json"
+    },
+    "TwinResolve-Interval": {
+      "new_candidate": "guard_conditional_c0p0",
+      "promote": false,
+      "default": "latent_direct",
+      "evidence": "twinresolve/results/decision.json"
+    }
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "phase": "selection",
+  "verification_passed": true,
+  "selected_candidate": "time_direct_h168",
+  "candidate_name": "time_direct_h168",
+  "contrasts": [
+    {
+      "candidate": "time_direct_h168",
+      "reference": "v11_input",
+      "n": 12,
+      "candidate_mean": 0.1647415284150857,
+      "reference_mean": 0.16883107763102476,
+      "mean_difference": -0.0040895492159391,
+      "standard_error": 0.0003256038677101287,
+      "df": 11,
+      "ci95_low": -0.004806198496837535,
+      "ci95_high": -0.003372899935040666,
+      "paired_t_p": 7.26987350754864e-08,
+      "exact_sign_p": 0.00048828125,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "improvement_fraction": 0.02422272767148148,
+      "holm_p": 1.453974701509728e-07
+    },
+    {
+      "candidate": "time_direct_h168",
+      "reference": "residual_endpoint",
+      "n": 12,
+      "candidate_mean": 0.1647415284150857,
+      "reference_mean": 0.167021905917931,
+      "mean_difference": -0.002280377502845402,
+      "standard_error": 0.00036180366578905866,
+      "df": 11,
+      "ci95_low": -0.003076702002113875,
+      "ci95_high": -0.001484053003576929,
+      "paired_t_p": 5.8146314113453864e-05,
+      "exact_sign_p": 0.00048828125,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "improvement_fraction": 0.013653164178151767,
+      "holm_p": 5.8146314113453864e-05
+    }
+  ],
+  "gates": {
+    "mean_improvement_vs_v11": true,
+    "raw_endpoint_harm": true,
+    "primary_holm": true,
+    "domain_state_harm": true,
+    "matched_direct_budget": true,
+    "timing_and_information_contracts": true,
+    "new_external_population": false,
+    "source_and_data_lock": false
+  },
+  "promotion": false,
+  "decision": "KEEP v11_input",
+  "conditional_seed_count": 12,
+  "independent_households": 2,
+  "independent_unit": "computational seed conditional on the same two households",
+  "final_interpretation": "2017H1 temporal holdout in newly introduced households after past-data fitting; not zero-shot unseen-household prediction",
+  "cross_project_population_dependence": "same households as Twin; not independent population replication",
+  "maximum_registered_harm": 0.006715952705948602,
+  "checked_cases": 60,
+  "checked_update_events": 2304660,
+  "preserved": {
+    "frozen_baseline_files": 762,
+    "prior_local_files_checked": 1121,
+    "prior_raw_files_not_present_in_worktree": 1736,
+    "full_original_prior_artifact_audit_owner": "integration"
+  },
+  "case_summaries": [
+    {
+      "seed": 26300103,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26300103,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26300103,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300103,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300103,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300240,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26300240,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26300240,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300240,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300240,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300377,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26300377,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26300377,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300377,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300377,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300514,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26300514,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26300514,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300514,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300514,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300651,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26300651,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26300651,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300651,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300651,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300788,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26300788,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26300788,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300788,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300788,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300925,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26300925,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26300925,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300925,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26300925,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301062,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26301062,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26301062,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301062,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301062,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301199,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26301199,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26301199,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301199,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301199,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301336,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26301336,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26301336,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301336,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301336,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301473,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26301473,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26301473,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301473,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301473,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301610,
+      "domain": "DE_KN_residential3",
+      "methods": 13,
+      "targets": 4321,
+      "checked_update_events": 21600
+    },
+    {
+      "seed": 26301610,
+      "domain": "DE_KN_residential4",
+      "methods": 13,
+      "targets": 2673,
+      "checked_update_events": 13360
+    },
+    {
+      "seed": 26301610,
+      "domain": "tetouan_zone1",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301610,
+      "domain": "tetouan_zone2",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    },
+    {
+      "seed": 26301610,
+      "domain": "tetouan_zone3",
+      "methods": 13,
+      "targets": 10479,
+      "checked_update_events": 52365
+    }
+  ],
+  "per_seed_sha256": "903881638d3d21ad2e33f8c379c0c714c7e92b598dc81a529b8591988f756aaa",
+  "state_per_seed_sha256": "e490b267eac877b6adf2bfa05fed21c81a577c3119def058b490078de2acf640"
+}

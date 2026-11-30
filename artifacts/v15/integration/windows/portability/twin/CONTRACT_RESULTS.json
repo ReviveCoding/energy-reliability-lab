@@ -1,0 +1,61 @@
+{
+  "completed_utc": "2026-11-30T15:42:56.723769+00:00",
+  "environment": {
+    "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "machine": "AMD64",
+    "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.2.6",
+      "pandas": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.16.3",
+      "threadpoolctl": "3.6.0",
+      "torch": "2.15.0+cpu"
+    },
+    "platform": "Windows-10-10.0.26100-SP0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+    "system": "Windows",
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "errors": [],
+  "expected_contracts": 22,
+  "failures": [],
+  "final_evaluation_rerun": false,
+  "passed": true,
+  "project": "twin",
+  "seconds": 12.93425930000376,
+  "skipped": [],
+  "started_utc": "2026-11-30T15:42:43.789479+00:00",
+  "test_ids": [
+    "test_contracts.AggregationContracts.test_clipping_only_changes_update",
+    "test_contracts.AggregationContracts.test_convex_support_floor_and_original_score",
+    "test_contracts.AggregationContracts.test_future_final_first_affected_clock",
+    "test_contracts.AggregationContracts.test_hint_replacement_and_expiry",
+    "test_contracts.AggregationContracts.test_missing_targets_preserve_time",
+    "test_contracts.AggregationContracts.test_nonoptimistic_never_reads_provisionals",
+    "test_contracts.AggregationContracts.test_unreleased_provisional_first_affected_clock",
+    "test_contracts.AggregationContracts.test_updates_use_original_issued_intervals",
+    "test_contracts.SourceContracts.test_exact_frozen_references_and_source_poisoning",
+    "test_contracts.SourceContracts.test_meter_endpoint_mask",
+    "test_contracts.SourceContracts.test_predictor_lag_availability",
+    "test_contracts.TailContracts.test_continuous_fraction_tail_feasibility",
+    "test_contracts.TailContracts.test_crossing_repair_preserves_direct_path",
+    "test_contracts.TailContracts.test_future_final_boundary",
+    "test_contracts.TailContracts.test_independent_endpoint_acceptance",
+    "test_contracts.TailContracts.test_lower_only_upper_exact_and_direct_fallback",
+    "test_contracts.TailContracts.test_maturity_uniqueness_and_missing_clock",
+    "test_contracts.TailContracts.test_original_issued_candidate_only",
+    "test_contracts.TailContracts.test_outward_tail_monotonicity_for_arbitrary_outcomes",
+    "test_verifier.MissingEvidenceContracts.test_deleted_phase_cells_cannot_disappear_from_mean",
+    "test_verifier.MissingEvidenceContracts.test_empty_phase_fails_without_nan_json",
+    "test_verifier.MissingEvidenceContracts.test_missing_full_cell_blocks_primary_and_tail_claim"
+  ],
+  "tests_run": 22
+}

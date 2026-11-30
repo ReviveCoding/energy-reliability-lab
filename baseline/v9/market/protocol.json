@@ -1,0 +1,162 @@
+{
+  "name": "MarketForge v9 fixed-grid SE-prior factorial and external Tetouan validation",
+  "version": "9.0",
+  "parent_config_sha256": "62ffab7a6536cb87aeae011699904606789f1080a4d1a2d19de4fce3351d46a6",
+  "final_seeds": [
+    29103,
+    29240,
+    29377,
+    29514,
+    29651,
+    29788,
+    29925,
+    30062,
+    30199,
+    30336,
+    30473,
+    30610,
+    30747,
+    30884,
+    31021,
+    31158
+  ],
+  "debug_seeds": [
+    9994103
+  ],
+  "offsets": {
+    "market": 810000000,
+    "offline": 830000000,
+    "sentinel": 840000000
+  },
+  "market": {
+    "hidden_units": 8,
+    "warmup_checkpoints": [
+      6400,
+      12800,
+      25600,
+      51200
+    ],
+    "candidate_steps": 160,
+    "batch_size": 256,
+    "learning_rate": 0.025,
+    "auxiliary_loss_weight": 0.5,
+    "weight_decay": 0.0001,
+    "path_probabilities": [
+      0.85,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "ridge_penalties": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "moment_prior_origins": 64,
+    "moment_block_size": 48,
+    "moment_se_multiplier": 1.28,
+    "gamma_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "synthetic_rows": 7200,
+    "horizon_steps": 6,
+    "outage_period_steps": 288,
+    "outage_start": 48,
+    "outage_end": 144,
+    "oof_fraction_cuts": [
+      0.4,
+      0.7,
+      1.0
+    ],
+    "horizon_purge": 5,
+    "gate_prior_origins": 64.0,
+    "practical_improvement_fraction": 0.005
+  },
+  "datasets": [
+    "synthetic",
+    "uci_appliances",
+    "tetouan_zones_1_2_3"
+  ],
+  "external_adapter": {
+    "train_fraction": 0.6,
+    "development_fraction": 0.2,
+    "test_fraction": 0.2,
+    "target": "mean of next 6 source power readings",
+    "native_units": "source power units unspecified by UCI, not Wh",
+    "weather_lag_fresh": 1,
+    "weather_lag_delayed": 7,
+    "zones": [
+      1,
+      2,
+      3
+    ],
+    "aggregation": "equal-zone mean within each seed",
+    "metadata_source": "v9/external_data/SOURCE.json"
+  },
+  "contracts": {
+    "same_seven_direction_bank": true,
+    "same_v8_selector": true,
+    "gamma_grid_unchanged": true,
+    "temporal_prior_strength": 64,
+    "no_auxiliary_continuation_needed_for_base_pool": true,
+    "original_native_gate_equals_grid_se1_prior0": true,
+    "mse_grid_diagnostics_change_moment_pooling": true,
+    "block_SE_is_penalty_not_risk_certificate": true,
+    "all_decisions_before_test_diagnostics": true,
+    "uci_reuses_v8_holdout": true,
+    "tetouan_external_to_v8": true,
+    "same_actual_dataset_across_training_seeds": true
+  },
+  "primary_families": {
+    "market_grid_factorial_8": {
+      "datasets": [
+        "uci_appliances",
+        "tetouan"
+      ],
+      "objective": "native_mae",
+      "contrasts": [
+        "remove_se_no_prior",
+        "remove_se_with_prior",
+        "add_prior_no_se",
+        "add_prior_with_se"
+      ],
+      "count": 8
+    },
+    "market_continuous_4": {
+      "datasets": [
+        "uci_appliances",
+        "tetouan"
+      ],
+      "objective": "native_mae",
+      "contrasts": [
+        "continuous_no_prior",
+        "continuous_with_prior"
+      ],
+      "count": 4
+    }
+  },
+  "statistics": "Paired two-sided t and exact sign sensitivity with Holm in separate families of 8 and 4. Tetouan zone scores are averaged within seed. Pointwise intervals, not simultaneous. n16 computational replicates on fixed real time series do not establish population generalization.",
+  "expansion_gate": "Only a >=0.5 percent native-MAE improvement of grid_se1_prior1 over legacy with Holm p<.05 on the independent Tetouan macro permits selector-alignment expansion. No final-label-dependent policy modification is allowed in this run. Otherwise retain the original gate.",
+  "freeze_rule": "Debug and invariants, source/protocol/data hashes locked before all fresh final seeds; no final tuning."
+}

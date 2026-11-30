@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "tests": [
+    "matured_gate_only",
+    "informative_gain_changes_actions",
+    "future_final_poison_invariance",
+    "future_candidate_snapshot_invariance",
+    "missing_clock_preserved",
+    "native_unit_gate_invariance",
+    "support_and_order",
+    "interval_score_identity",
+    "full_pipeline_future_final_poison",
+    "settled_calibration_excludes_initial120",
+    "new_fit_maturity",
+    "read_only_v11_import"
+  ],
+  "n_checks": 12
+}

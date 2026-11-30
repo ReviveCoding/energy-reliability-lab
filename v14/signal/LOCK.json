@@ -1,0 +1,155 @@
+{
+  "artifact_sha256": {
+    "artifacts/v14/signal/DEVELOPMENT_COMPLETED.json": "289715f3753d1bb176aa558b200ba27bc3532f6279130a43e1d6bf657c76c0c9",
+    "artifacts/v14/signal/INDEPENDENT_SOURCE_REVIEW.json": "c71c4c53930c032a6748c1bfb3ed524888cedea320de90ce6046b05e101103e8",
+    "artifacts/v14/signal/SELECTION_COMPLETED.json": "df30f67d17e0776a13ff22735f1ebeab1a4274cba7d41c2e7651ccf849965c81",
+    "artifacts/v14/signal/TESTS.json": "5510c74ced596f056cee6136c9ba049cb64828422649fc903103c3b4f1fd8aeb",
+    "artifacts/v14/signal/TRAINING_PROVENANCE.json": "8867027203b6cd2d86c5668484725162c269033547771c76727173beb7ebd5cf",
+    "artifacts/v14/signal/development/GENERATION.json": "cc07a531da1aa512fc1d663897838acaa7c98c1a0f57a0c57fc3afdd311d0de3",
+    "artifacts/v14/signal/development/audit_rows.csv": "a525bfd24dc28e7883ce0f893d1100be231717a74865d721a868f09c07010e30",
+    "artifacts/v14/signal/development/cases.json.gz": "7c49eb53819f602dbdacc0cfcac8831fa57c1180151a4cd84caa351df07b9e93",
+    "artifacts/v14/signal/development/cell_harms.csv": "9ccc6edfb0b04dd787f17aebd66c6615550854bf03b0dc4cd1987da31ef006ff",
+    "artifacts/v14/signal/development/comparisons.csv": "2c7a4b1e8ea936974fa5087e2a4a1e1620c7ab6c6767371c9787247721853fe0",
+    "artifacts/v14/signal/development/independent_verification.json": "c86fb1796fb54dcc174fe1d5e71f85eea20392d0fe093a2c2dd99d33a5d8cf86",
+    "artifacts/v14/signal/development/per_seed.csv": "f11772aeee1d2898ff8959ffde8b5ac165f394bf67f1dee75bbbf81a5df6d030",
+    "artifacts/v14/signal/development/rows.csv": "89b3d9051ffb9eda57774300f2fb4beebe06b412a470cceaf6859083c873a05b",
+    "artifacts/v14/signal/development/traces.json.gz": "3d796542957090816a1c4ff4db1083281355ac233e0e998dba7d7713c1264eb1",
+    "artifacts/v14/signal/model.json.gz": "1cd54be4dbd2b08a12cf99f2f6b7dc27426f8d6de052e5d37fb09797e9566ea5",
+    "artifacts/v14/signal/selection.json": "16090d62c9ac974e39a3efaa39ab36846864e539f1df390afb70961b84c9c664",
+    "artifacts/v14/signal/selection/GENERATION.json": "e08e73f7f9679b0a46ce2c85444bcb762054038b2b043c1418208e571b9900b0",
+    "artifacts/v14/signal/selection/audit_rows.csv": "22f8fe86f84683edf2577df701968d130e50952c750c615cd5edef0b3be91567",
+    "artifacts/v14/signal/selection/cases.json.gz": "2fc5375b7a3c28879c13bf5b39d5f5a78d36e379bd194905a26843057ef44ac7",
+    "artifacts/v14/signal/selection/cell_harms.csv": "0324606c35ed90fc29631aad39ab51fe65af4f749a17f22e8cb6f7eb96198ae1",
+    "artifacts/v14/signal/selection/comparisons.csv": "02423bdce209060e2a3999da0630964d160c1e823f19071386b875f1d8b03ab3",
+    "artifacts/v14/signal/selection/independent_verification.json": "f00df2a95b70527a1e09330067b2af2ab7472cef1d9ecb929edbcca6917dd19b",
+    "artifacts/v14/signal/selection/per_seed.csv": "606c0740508aeae1504f6c6de855c7474cf1ce44dab6724217f2e5bcd70343c6",
+    "artifacts/v14/signal/selection/rows.csv": "617090373e9b9c68af0169b114dde4a4f5b670ed74ca9dc65e5feac46462e48f",
+    "artifacts/v14/signal/selection/traces.json.gz": "d3378e3a7feda1e529c5861d7113a1c1090a408d89060ac23f023c02db5765b9",
+    "artifacts/v14/signal/training_value_decomposition.csv": "97f2552dd82c30ed7b146a5b7ef3b1738ef0d74404b65a742793261e7a9a34e1"
+  },
+  "baseline": {
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "verified_files": 762
+  },
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "threads": 1
+  },
+  "final_results_seen": false,
+  "locked_utc": "2026-11-30T11:38:03.828949+00:00",
+  "seed_splits": {
+    "development": [
+      16200103,
+      16200240,
+      16200377,
+      16200514,
+      16200651,
+      16200788,
+      16200925,
+      16201062
+    ],
+    "final": [
+      16400103,
+      16400240,
+      16400377,
+      16400514,
+      16400651,
+      16400788,
+      16400925,
+      16401062,
+      16401199,
+      16401336,
+      16401473,
+      16401610,
+      16401747,
+      16401884,
+      16402021,
+      16402158
+    ],
+    "selection": [
+      16300103,
+      16300240,
+      16300377,
+      16300514,
+      16300651,
+      16300788,
+      16300925,
+      16301062
+    ]
+  },
+  "selection": {
+    "0": {
+      "candidate_J": 1.092401525294367,
+      "enabled": true,
+      "final_results_seen": false,
+      "max_cell_harm": 0.0,
+      "mode": "cvar",
+      "selection_seeds": [
+        16300103,
+        16300240,
+        16300377,
+        16300514,
+        16300651,
+        16300788,
+        16300925,
+        16301062
+      ],
+      "v12_J": 1.093026525294367
+    },
+    "24": {
+      "candidate_J": 1.1020461359595493,
+      "enabled": true,
+      "final_results_seen": false,
+      "max_cell_harm": 0.0025859493246076504,
+      "mode": "expected",
+      "selection_seeds": [
+        16300103,
+        16300240,
+        16300377,
+        16300514,
+        16300651,
+        16300788,
+        16300925,
+        16301062
+      ],
+      "v12_J": 1.1039058851388575
+    },
+    "96": {
+      "candidate_J": 1.117401444345806,
+      "enabled": true,
+      "final_results_seen": false,
+      "max_cell_harm": 0.0,
+      "mode": "expected",
+      "selection_seeds": [
+        16300103,
+        16300240,
+        16300377,
+        16300514,
+        16300651,
+        16300788,
+        16300925,
+        16301062
+      ],
+      "v12_J": 1.118573319345806
+    }
+  },
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "plans/v14-signal-voi.md": "bd59523e5adc03683a0a1b4530d198a005a46b124acbdd027635cc02e70179ff",
+    "v14/signal/methods.py": "038319b355dfa97b5c62591c709200fdb3f288ebba83eadc61334497cb10d0b7",
+    "v14/signal/protocol.json": "560ed404604b988b735e17edf12001ca46fbca6b7b863ec15aaa61b4e101f2bc",
+    "v14/signal/run.py": "714c4c98e4c8220207f1666d7f38926722307a9caae908f2d4918e1fad7090e6",
+    "v14/signal/test_contracts.py": "70d76b5886cd41b7e27f694a73dd8f249ff9b6bfa651c2a8d7469e17f23d2fa4",
+    "v14/signal/verify.py": "4bd45e24c7f2f848b09ebc7358f104a74aabb0a50f92debf42bff3ecb72b2873"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "csv_byte_reproduction": {
+    "aggregate.csv": true,
+    "audit_evidence.csv": true,
+    "audit_queries.csv": true,
+    "decision_audits.csv": true,
+    "macro_comparison.csv": true,
+    "macro_per_seed.csv": true,
+    "paired.csv": true,
+    "per_seed.csv": true,
+    "primary_comparisons.csv": true,
+    "query_trace.csv": true,
+    "receipts.csv": true
+  },
+  "rows": 5760,
+  "primary_recomputed": 20,
+  "budget_reconciled": true,
+  "receipt_dedup_recomputed": true,
+  "label_maturity_checked": true,
+  "absolute_selection_chronology_checked": true,
+  "deadline_checked": true,
+  "unit_tests_passed": true,
+  "source_hash_equal": true
+}

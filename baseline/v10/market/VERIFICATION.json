@@ -1,0 +1,55 @@
+{
+  "completed": true,
+  "scientific_sources_unchanged": true,
+  "raw_final_rows": 192,
+  "primary_comparisons_independently_recomputed": 6,
+  "paired_t_sign_and_Holm_recomputed": true,
+  "seed_unit16_conditional_on_fixed_household": true,
+  "chronology_and_units_checked": true,
+  "pointwise_CI_and_relative_percent_recomputed": true,
+  "all_saved_aggregate_tables_recomputed": true,
+  "state_contributions_reconciled": true,
+  "eligibility_nonzero_rows": 192,
+  "all_selected_nonzero_eligibility_pass": true,
+  "prespecified_reproduction_banks": 4,
+  "full32bank_reproduction_executed": false,
+  "byte_reproduction": {
+    "year2009_zone0_seed42103": {
+      "rows": true,
+      "state_rows": true,
+      "gate_rows": true,
+      "gate_curve": true,
+      "diagnostics": true,
+      "costs": true,
+      "decisions.json": true
+    },
+    "year2009_zone0_seed44158": {
+      "rows": true,
+      "state_rows": true,
+      "gate_rows": true,
+      "gate_curve": true,
+      "diagnostics": true,
+      "costs": true,
+      "decisions.json": true
+    },
+    "year2010_zone0_seed42103": {
+      "rows": true,
+      "state_rows": true,
+      "gate_rows": true,
+      "gate_curve": true,
+      "diagnostics": true,
+      "costs": true,
+      "decisions.json": true
+    },
+    "year2010_zone0_seed44158": {
+      "rows": true,
+      "state_rows": true,
+      "gate_rows": true,
+      "gate_curve": true,
+      "diagnostics": true,
+      "costs": true,
+      "decisions.json": true
+    }
+  },
+  "unit_tests_passed": true
+}

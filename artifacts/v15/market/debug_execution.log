@@ -1,0 +1,3 @@
+{"seed": 26100103, "domain": "DE_KN_residential3", "phase": "debug", "baseline_seconds": 6.289347872996586, "aggregation_seconds": 5.2304713709963835}
+{"seed": 26100103, "domain": "DE_KN_residential4", "phase": "debug", "baseline_seconds": 8.047700088995043, "aggregation_seconds": 3.6225948899882496}
+{"seed": 26100103, "domain": "tetouan_zone1", "phase": "debug", "baseline_seconds": 12.350899529999879, "aggregation_seconds": 13.642062703991542}

@@ -1,0 +1,60 @@
+{
+  "contract_sha256": "730aba678aeb70d2cc3b8d5e501faf7727c80f58ccf74acc1cb4eef1a72f9cd7",
+  "csv_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "quality_only": true,
+  "target_descriptive_statistics_read": false,
+  "sites": [
+    {
+      "site": "DE_KN_residential1",
+      "train_origins": 8629,
+      "validation_origins": 1702,
+      "test_origins": 0,
+      "invalid_source_target_rows": 15974,
+      "eligible": false
+    },
+    {
+      "site": "DE_KN_residential2",
+      "train_origins": 7583,
+      "validation_origins": 759,
+      "test_origins": 0,
+      "invalid_source_target_rows": 17963,
+      "eligible": false
+    },
+    {
+      "site": "DE_KN_residential3",
+      "train_origins": 7126,
+      "validation_origins": 4529,
+      "test_origins": 0,
+      "invalid_source_target_rows": 14650,
+      "eligible": false
+    },
+    {
+      "site": "DE_KN_residential4",
+      "train_origins": 6190,
+      "validation_origins": 8704,
+      "test_origins": 832,
+      "invalid_source_target_rows": 10583,
+      "eligible": false
+    },
+    {
+      "site": "DE_KN_residential5",
+      "train_origins": 8387,
+      "validation_origins": 8760,
+      "test_origins": 5962,
+      "invalid_source_target_rows": 3196,
+      "eligible": true
+    },
+    {
+      "site": "DE_KN_residential6",
+      "train_origins": 8038,
+      "validation_origins": 8760,
+      "test_origins": 2351,
+      "invalid_source_target_rows": 7178,
+      "eligible": true
+    }
+  ],
+  "selected_sites": [
+    "DE_KN_residential5",
+    "DE_KN_residential6"
+  ]
+}

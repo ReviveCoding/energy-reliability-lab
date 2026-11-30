@@ -1,0 +1,16 @@
+{
+  "final_seeds_used": false,
+  "passed": true,
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "plans/v14-signal-voi.md": "bd59523e5adc03683a0a1b4530d198a005a46b124acbdd027635cc02e70179ff",
+    "v14/signal/methods.py": "038319b355dfa97b5c62591c709200fdb3f288ebba83eadc61334497cb10d0b7",
+    "v14/signal/protocol.json": "560ed404604b988b735e17edf12001ca46fbca6b7b863ec15aaa61b4e101f2bc",
+    "v14/signal/run.py": "714c4c98e4c8220207f1666d7f38926722307a9caae908f2d4918e1fad7090e6",
+    "v14/signal/test_contracts.py": "70d76b5886cd41b7e27f694a73dd8f249ff9b6bfa651c2a8d7469e17f23d2fa4",
+    "v14/signal/verify.py": "4bd45e24c7f2f848b09ebc7358f104a74aabb0a50f92debf42bff3ecb72b2873"
+  },
+  "test_count": 9,
+  "utc": "2026-11-30T11:38:02.881329+00:00"
+}

@@ -1,0 +1,2704 @@
+{
+  "bytes": 393133254,
+  "complete_member_hash_verification": true,
+  "embedded_inventory": "delivery_inventories/ENERGY_v15_Market_Raw_01_of_05_CONTENTS.json",
+  "file_name": "ENERGY_v15_Market_Raw_01_of_05.zip",
+  "files": {
+    "energy-v15/artifacts/v15/market/ARTIFACT_MANIFEST.json": {
+      "bytes": 544544,
+      "sha256": "28ce43fc313cbaf4cc8311357dcba4ee8bfcf35b8e08ff7a119eba0099907027"
+    },
+    "energy-v15/artifacts/v15/market/ARTIFACT_MANIFEST_PRE_FINAL.json": {
+      "bytes": 393893,
+      "sha256": "8a381a15a9217e887049486427bbb63b3cf1f9f6c488bf8708d09e1960f55c0d"
+    },
+    "energy-v15/artifacts/v15/market/CLAIMS_FINAL.md": {
+      "bytes": 800,
+      "sha256": "9292194b557c6f265ba1934a7666bfa883fc512b48fbf923a77e9175b1b85a71"
+    },
+    "energy-v15/artifacts/v15/market/CONCURRENCY_VERIFICATION.json": {
+      "bytes": 1037,
+      "sha256": "2c96dae89b1541985289085782a91ee3d09ef5b8aed13f3c59c870a94c18c6ce"
+    },
+    "energy-v15/artifacts/v15/market/DEVELOPMENT_DATA_QUALITY.json": {
+      "bytes": 1298,
+      "sha256": "8b03ccca2217e6d1d6243c08043f0773ad4097bf4d0fe7f21ae6ac2690dcde14"
+    },
+    "energy-v15/artifacts/v15/market/DEVELOPMENT_EXIT_OBSERVATION.json": {
+      "bytes": 416,
+      "sha256": "0641ae22e2213c34005a555418e288df913eb3a6236cdf1799df4c198672cf69"
+    },
+    "energy-v15/artifacts/v15/market/FINAL_HANDOFF.md": {
+      "bytes": 3932,
+      "sha256": "b0c82cda74efc3f9de37bbbcea2342ae86553b889953c5f3a7f96cea2bad5730"
+    },
+    "energy-v15/artifacts/v15/market/FINAL_SUMMARY.json": {
+      "bytes": 12194,
+      "sha256": "620081befecf065b1bdf972ebb7d5db3b43c05819ba516a044496100f564a1ce"
+    },
+    "energy-v15/artifacts/v15/market/PRESERVATION_BEFORE.json": {
+      "bytes": 184,
+      "sha256": "a5c6c692293c0039eadcb9b93edf1c7e7aec1bdd053dfb8d5603454e2bad174a"
+    },
+    "energy-v15/artifacts/v15/market/PRE_FINAL_HANDOFF.md": {
+      "bytes": 3941,
+      "sha256": "88ade4c95fdacaf73321617a3e5a7b6e6b8d7a25c2369cef50b3c0c2f3c2593d"
+    },
+    "energy-v15/artifacts/v15/market/PRE_FINAL_SUMMARY.json": {
+      "bytes": 14073,
+      "sha256": "34377ede1a6e78403561fd440495f10b8c98d28d71b08be9cf01f1cbce4aef87"
+    },
+    "energy-v15/artifacts/v15/market/READINESS.json": {
+      "bytes": 1682,
+      "sha256": "330663df5d83ef4b3969da012b3c2767f7c3cc304a53052ca260fa9f145c39fd"
+    },
+    "energy-v15/artifacts/v15/market/ROOT_FINAL_AUTHORIZATION.json": {
+      "bytes": 591,
+      "sha256": "881f6ee4efee3ee545f3123aca01b6b731e41089158298c8cc961618c746def3"
+    },
+    "energy-v15/artifacts/v15/market/RUNTIME_SCOPE.md": {
+      "bytes": 705,
+      "sha256": "51dc186493823f02cc3ff2b516d3b221c6125c37eca33fab8dc455007e90e80d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/debug/DE_KN_residential3_seed26100103/forecasts.npz": {
+      "bytes": 795194,
+      "sha256": "ea51587913c8dae81fac34b5ed3cf04763a40e7f911de6728458da33fcc1e55a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/debug/DE_KN_residential3_seed26100103/receipt.json": {
+      "bytes": 15725,
+      "sha256": "348fb15e3360a454fc497663ed96bbf67d2c71b5565374f822dbd66b70935f7a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/debug/DE_KN_residential4_seed26100103/forecasts.npz": {
+      "bytes": 465485,
+      "sha256": "496ed240c81ff5d199ca83259c00870d93d2898aa6deea3d0f0027f7536503a1"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/debug/DE_KN_residential4_seed26100103/receipt.json": {
+      "bytes": 15639,
+      "sha256": "51faef49f58470f02e9f5dfbbceaa47fec3516a84cdde537e205c45f1014154d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/debug/tetouan_zone1_seed26100103/forecasts.npz": {
+      "bytes": 1939261,
+      "sha256": "aa335fa169bacb464345a567964ef2ce7229143d941590b424bc835b69254783"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/debug/tetouan_zone1_seed26100103/receipt.json": {
+      "bytes": 15240,
+      "sha256": "525cd92a5b7b164d769cdbadd3644f2f4e784dd972aba4d98f4555529aaeaa81"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200103/forecasts.npz": {
+      "bytes": 782409,
+      "sha256": "c36937e164c8b87f084ef597a2d041a6216328984f693bc58d19ea3207e074d4"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200103/receipt.json": {
+      "bytes": 15710,
+      "sha256": "56ed490bb1e4804865e98a88ff2102d8fb8bae3b510959f941eda9c33a202695"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200240/forecasts.npz": {
+      "bytes": 795333,
+      "sha256": "86229a11eb6c96b46ae9d8987fb42a7b8c0f36d84c863c55aec3281caeb2826a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200240/receipt.json": {
+      "bytes": 15725,
+      "sha256": "3a425c57c4b4924ce87f94f95892fc97bf5840afd25a7a48eec00c38fa1eee5c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200377/forecasts.npz": {
+      "bytes": 790964,
+      "sha256": "789ce24c75f36829d83e83f9e39e237d205f2c5709f37b20c169e4eefcaea51e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200377/receipt.json": {
+      "bytes": 15722,
+      "sha256": "78e2992eea915fca71ba759479b981f76c8a8dd9f67bb41e4b4a0ca7382726dc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200514/forecasts.npz": {
+      "bytes": 790865,
+      "sha256": "b547f28b2079dfe52254fe9cd63782ef3a40604d91d4d821338b9ef32124a958"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200514/receipt.json": {
+      "bytes": 15718,
+      "sha256": "f0f4c3ec40c38963fd3736e54eeadb497270b675f85db187251869605c1a61de"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200651/forecasts.npz": {
+      "bytes": 796616,
+      "sha256": "b9cffe8fe9d092ace92ac17e5237e137a070e27f5a9550e496630d60629a4696"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200651/receipt.json": {
+      "bytes": 15721,
+      "sha256": "8984197cd2e8754e62a8822ffcfa3c95c604ded6b2eb36dad58eeaa94c4770de"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200788/forecasts.npz": {
+      "bytes": 799843,
+      "sha256": "2cc429a7648f344540eae29ae4be7480e91e070d5e3b85323a946a215d30b562"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200788/receipt.json": {
+      "bytes": 15716,
+      "sha256": "c81b1cbf06c914f6b16bce342048996a8a6e97b183448e4abea303780df3575f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200925/forecasts.npz": {
+      "bytes": 797418,
+      "sha256": "e5ecdf381d51cfac00a7d3b711d89fec21a0492ca6a58df50882bb5b02598bf6"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26200925/receipt.json": {
+      "bytes": 15725,
+      "sha256": "bfc0bd99beca7b16b01202747fa26dfdf27780b74e3f6b9c943f5beb16731a58"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201062/forecasts.npz": {
+      "bytes": 786235,
+      "sha256": "b819b75ee40e05afeedbe514084eaa5945a2f5184a8cd1376ce71db0862bee2d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201062/receipt.json": {
+      "bytes": 15726,
+      "sha256": "0ea230a30fb1be3985b52ea73c9d3c51549ee0b6dce9b72b7b7435a6ca26d76d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201199/forecasts.npz": {
+      "bytes": 783608,
+      "sha256": "2612a6fbc21cb62d9504801d568164cdada276a5ef49ae7e008e56338616999a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201199/receipt.json": {
+      "bytes": 15726,
+      "sha256": "caa1c73fb4907de1512348cbf216b4040f45c3015ca1f7baa624a9ab7287aacc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201336/forecasts.npz": {
+      "bytes": 804530,
+      "sha256": "6faa463f5c4be1992f8ef65fe267b9ecbf05754814206542ad111e013d4f1be3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201336/receipt.json": {
+      "bytes": 15728,
+      "sha256": "cfec13294ccd098ac769f6b40176244c8361d2fb9bd0612aa8ff2c0302e32159"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201473/forecasts.npz": {
+      "bytes": 791458,
+      "sha256": "18ab3c5af656a56a00670ab4168af2a823282ff295b5864c17e15740e6924990"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201473/receipt.json": {
+      "bytes": 15732,
+      "sha256": "fd9f10000e0d16fb848d1e0da252ef5901266b2b2cc369f6b9431472c2e18c4b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201610/forecasts.npz": {
+      "bytes": 784197,
+      "sha256": "dd22578329cbdf4bebf278fb756c180591cef87089b943f5231773c3271027b4"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential3_seed26201610/receipt.json": {
+      "bytes": 15733,
+      "sha256": "6715a275c095967aae4d7eebc4b7e0ea1a25de0845075360c896a238d1a8169b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200103/forecasts.npz": {
+      "bytes": 468724,
+      "sha256": "93cd0375ab7d181d3bb1acd62d8f6f8d5cead0034fc6925db2ffae26530a5dd5"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200103/receipt.json": {
+      "bytes": 15644,
+      "sha256": "bee14bcc9b77e96cd18f773ac8f3c657ac7b22fc04273ab00afa4b065c417b22"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200240/forecasts.npz": {
+      "bytes": 456014,
+      "sha256": "03cb5835ee2ee16ea7804d6b926ea88da034f98c7e7c68d13f7e5dd20c820c82"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200240/receipt.json": {
+      "bytes": 15661,
+      "sha256": "db429fccd5a24c06058605775734474a2a4106de9bfc067ee1d0aab9e7523f05"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200377/forecasts.npz": {
+      "bytes": 471269,
+      "sha256": "e5fb0d9cfc85522cf6df054b04de429f43534fccc85589b20504e7459e2b5ddf"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200377/receipt.json": {
+      "bytes": 15722,
+      "sha256": "713eb3a7059c1dd722a0e18e27c2575a2e28337ab6aab4d400733fc1e87485c1"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200514/forecasts.npz": {
+      "bytes": 471274,
+      "sha256": "49941b56a21e64147251cb9027f133693396c0890bcfa0303bc4d846377854c4"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200514/receipt.json": {
+      "bytes": 15654,
+      "sha256": "278f3ac9dfa84f9ec47bb47cac2d598b33dffdbc9cd35ac629bb693ffade1807"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200651/forecasts.npz": {
+      "bytes": 467797,
+      "sha256": "fde038f22295bf456ccd256d6e567800848a62758198d695d0d8a11a9508eeda"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200651/receipt.json": {
+      "bytes": 15706,
+      "sha256": "b98457a4d140d8cd5085eaa804bf43e7e5582d4083fdedbf3b48df6c76d5eae3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200788/forecasts.npz": {
+      "bytes": 461267,
+      "sha256": "0138caeebc8a535c97b77d339e994d172c36015d25cde3810a94eb8517f068b3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200788/receipt.json": {
+      "bytes": 15713,
+      "sha256": "f75a2021e4fc76cc2d87843b8c0201df5c5aecbc0a81e25113d7188802b1c59f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200925/forecasts.npz": {
+      "bytes": 461082,
+      "sha256": "7d59dfb91b6f162484c335247fbb41ce93b70923babd026076977ae21538593f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26200925/receipt.json": {
+      "bytes": 15721,
+      "sha256": "55cb19138bd736b1d1bafa6153df9ce3dbbcf8c62c83f95a9f6d105c5e610d7d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201062/forecasts.npz": {
+      "bytes": 451702,
+      "sha256": "a9d10d9a4e3ee19254f9a8e8084330eb26a58dbc3271b1575f30a52f20f84423"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201062/receipt.json": {
+      "bytes": 15653,
+      "sha256": "29dd62eb96e50d373f9c74ce4e2639971659eb5c81b0b6c83d8e224f22d6886c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201199/forecasts.npz": {
+      "bytes": 461416,
+      "sha256": "2e82fdb16a085e2530ab3705947027f3c7ffa3bb0ee0258bcee93ae187452135"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201199/receipt.json": {
+      "bytes": 15649,
+      "sha256": "b2cfd7efa79d35c4599849d5eaf95c8ce21c826d36c4eb9f70af4b8640a71e43"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201336/forecasts.npz": {
+      "bytes": 463827,
+      "sha256": "485bfedbbde8ff047f56c06c424bd476d2072d30f3f9abd8ce7844f4625c3bcc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201336/receipt.json": {
+      "bytes": 15658,
+      "sha256": "fdbe513e763f9fc783eb785b4b37be1459d50d411c9ee484244b0a8858c59220"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201473/forecasts.npz": {
+      "bytes": 464112,
+      "sha256": "c70e1d8eafef649da46674631de640fa1960cc4c468baf7af874ea2ec603064a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201473/receipt.json": {
+      "bytes": 15718,
+      "sha256": "f4771aed7b3b2ca4915bbd17b5df6f6621dd114cc7ca846a9299ee4b89ea97f5"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201610/forecasts.npz": {
+      "bytes": 456848,
+      "sha256": "862c1ff4e4e4346f4f40eb0f02486d056b4a7f579a17c6a3be7edf384b1b8205"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/DE_KN_residential4_seed26201610/receipt.json": {
+      "bytes": 15714,
+      "sha256": "611448cd2fae8d4111da85b170d568282ea8ad71f12c7889f894708f24f5ef00"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200103/forecasts.npz": {
+      "bytes": 1941091,
+      "sha256": "f47c10509144379471255295bdaa1745ebe119eb49457cfbace82f4d24afdd43"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200103/receipt.json": {
+      "bytes": 15254,
+      "sha256": "54139240d647cfa4271b8872f3b704c1c3fddf1624037c3fc65e867327f7803a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200240/forecasts.npz": {
+      "bytes": 1943007,
+      "sha256": "9d6ba9c4407253d325b16ffa8d2fd91182a95e080e473bc64fe655d0e24b2484"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200240/receipt.json": {
+      "bytes": 15263,
+      "sha256": "1e28500842c3af9e23588fef1c74102b5ee2999034cadf6d94fac7c82f701c14"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200377/forecasts.npz": {
+      "bytes": 1942452,
+      "sha256": "de557d99bcddaa8a8765c36845cbb76770ea5fb432bc9b5c0653188341d09978"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200377/receipt.json": {
+      "bytes": 15257,
+      "sha256": "7755d228a935d549db50cc8dd8e7ddf1d475a93c2514dd5becf6657c0c4afbe2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200514/forecasts.npz": {
+      "bytes": 1946662,
+      "sha256": "9139b1a334d2800b1aa271b71df3f1bed9a5f1b5e03613b0e45e62193c710080"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200514/receipt.json": {
+      "bytes": 15250,
+      "sha256": "512565e43252813da74ab134f84862752877194e3c5d8e408e60e2b8eedae855"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200651/forecasts.npz": {
+      "bytes": 1945608,
+      "sha256": "e6ae56f639e6c03624adb8dd644081f67fd97d2ac56e6c3cfde2b63162788f3b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200651/receipt.json": {
+      "bytes": 15247,
+      "sha256": "2d7603e01e1189d21174602a94843824bc98a76016bd0191bc3eb917e361ea54"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200788/forecasts.npz": {
+      "bytes": 1945649,
+      "sha256": "e875042ce7559864c0ffb05946a96ef446e9b110679d8b08f62b4d45392dc2ac"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200788/receipt.json": {
+      "bytes": 15251,
+      "sha256": "f54fedd910f498dabbdc37a4c4e7ca7761fcc9e81783bc4857ab89454f4bbd43"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200925/forecasts.npz": {
+      "bytes": 1942158,
+      "sha256": "ae9555b6525d964367354b93ed932225d3d35e05cfa2b6c9693161bbee1bf5f2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26200925/receipt.json": {
+      "bytes": 15262,
+      "sha256": "99913409cf6ff3290d2c9a7fe47805b8fccc071bf1e6afe8b72ab1b04c5aec7a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201062/forecasts.npz": {
+      "bytes": 1943865,
+      "sha256": "8cca359502ac3f10fd00e9a57494c17b9358a39cc85de405ff69d8bd6031d9f4"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201062/receipt.json": {
+      "bytes": 15253,
+      "sha256": "8f62e840bfe2be3247e521df0d1689f132b2e712bcdc5043788c0287d3430773"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201199/forecasts.npz": {
+      "bytes": 1940982,
+      "sha256": "26dab1f2df1610dbf6a3414743cb7ec6a7ff98df3544eed513de1f8dbbb4542d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201199/receipt.json": {
+      "bytes": 15253,
+      "sha256": "c99473882f3f4eda8ecd9a4e3ad17550e951d17f4f3378010e1e8901ec066548"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201336/forecasts.npz": {
+      "bytes": 1941230,
+      "sha256": "c7833a0301fb27fda02b50452386985f3e6225d6e795790a282aa259108972ba"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201336/receipt.json": {
+      "bytes": 15249,
+      "sha256": "b6b6377356fc2d5333664eb5d052e3d72ea530814846d1812934c2d75792cf0a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201473/forecasts.npz": {
+      "bytes": 1942815,
+      "sha256": "89cf91ad196e9f1b562840a69a8b9193dcf9ced8be56a53bf80fe3aca1bd2aeb"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201473/receipt.json": {
+      "bytes": 15248,
+      "sha256": "f118b75319c29ce6da908123cacc7f42f61afa547e07bd7c399be32d5777f335"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201610/forecasts.npz": {
+      "bytes": 1950594,
+      "sha256": "69ca20b9a7099deb0ea607e57e05fd1db1df3eba27a10c0177bdd9b1e69f4e0e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone1_seed26201610/receipt.json": {
+      "bytes": 15243,
+      "sha256": "de64a91ea8264a76748af2c9b04222e39f1c7eb4a38dcdc846085fcf9f203e8a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200103/forecasts.npz": {
+      "bytes": 1950393,
+      "sha256": "791e33d0c3786ff0c9fd816bc7c75ead9a6d40e692cab0b7a64455fc7fdfe4f5"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200103/receipt.json": {
+      "bytes": 15259,
+      "sha256": "4552726f32b2e47b2f4d6c487018357c4373cff9bfc1514f80635e76c35b7ffd"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200240/forecasts.npz": {
+      "bytes": 1949272,
+      "sha256": "b0c4279bc9e32c7c633a2d97a0ff7f45abaa9fe7c4b0de771f040eb8a67530a7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200240/receipt.json": {
+      "bytes": 15257,
+      "sha256": "8a4b1bb8f52b12e498cad7c5c9ed45832b2f48399efae8fae51df0dc051e2137"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200377/forecasts.npz": {
+      "bytes": 1950516,
+      "sha256": "1fe50ecfb0849d68890faa383d220be4b2749a68d70243bef7825802555f34d7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200377/receipt.json": {
+      "bytes": 15257,
+      "sha256": "45ca5b95b493949c277201837847e72645f3adb9d0f15c632717810b650f5f96"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200514/forecasts.npz": {
+      "bytes": 1953123,
+      "sha256": "9eb2da256258c5d7d39e3cf5bf32faaec101bc44b5f6119e52605858a7943ef3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200514/receipt.json": {
+      "bytes": 15254,
+      "sha256": "f8e291deb57d357e4a0a0fe314ceb52ab50065799a74c71f06e7bb25a810f1d2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200651/forecasts.npz": {
+      "bytes": 1952049,
+      "sha256": "678c4f440a9e5317936c31ab87e541778caea10e3826ef5da8973d7c9eaac305"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200651/receipt.json": {
+      "bytes": 15258,
+      "sha256": "c8ab179557aace1826afcef8a889bf9e26f6bce7a60cb7ee54eb974cfb319f5f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200788/forecasts.npz": {
+      "bytes": 1949890,
+      "sha256": "8b412049d6bb2841b62bc3550e1600c9ff62937812ca6f9e170b413ef8812e68"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200788/receipt.json": {
+      "bytes": 15252,
+      "sha256": "3393f12e0ae282927e0a056c5d0472581247dba45953b7f196501745acd4671f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200925/forecasts.npz": {
+      "bytes": 1954927,
+      "sha256": "4e5199f969df5abe2101613c260a2c6d4012717616af0ca3c2397e84ed6c3719"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26200925/receipt.json": {
+      "bytes": 15258,
+      "sha256": "406f018e5fe5f9611e8787e06e7a53aeb7964fedebf4f2a2be43b7cd3f30e675"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201062/forecasts.npz": {
+      "bytes": 1958865,
+      "sha256": "9a6fbe820ebaed10660bb84b8c80b1ff5804ef40784390a565cacf54af9539ba"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201062/receipt.json": {
+      "bytes": 15248,
+      "sha256": "4bdca1264369a4e9668c6a156e285f17477fc30a2f867a71c21fe38df8192a3c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201199/forecasts.npz": {
+      "bytes": 1964326,
+      "sha256": "c0fe29c4291dff29d5ee9a556fe59b9c5f5e57055d63fd990218bf758a69f1bb"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201199/receipt.json": {
+      "bytes": 15261,
+      "sha256": "3dfe462d4a1d8586ef2be88f98eacf3e0f8e1f4b6bd23d3659dc7a030a4c5ae7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201336/forecasts.npz": {
+      "bytes": 1951459,
+      "sha256": "2268930cb7c012aa877a206df7147987458e1bff81c5f3bf5d956ab2b13457b7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201336/receipt.json": {
+      "bytes": 15251,
+      "sha256": "5b71c906bf19eacb603382f1b7ed882a9946a196d253c889350d44fba9646ceb"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201473/forecasts.npz": {
+      "bytes": 1957544,
+      "sha256": "768f03aa8310e0092d3e904306e4db23e5180c80dea24b227d82e676292bbbd3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201473/receipt.json": {
+      "bytes": 15255,
+      "sha256": "aff059a8b7005bf078ed6f8e514166f94c388d5241d8c49f100408f917718792"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201610/forecasts.npz": {
+      "bytes": 1954575,
+      "sha256": "19af7efab60499815d7129d4b89f437e6776c2c29188ba686defab86445f9866"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone2_seed26201610/receipt.json": {
+      "bytes": 15253,
+      "sha256": "426672712bd3b16d2482bc3d8d90f4dc3a9a5ffe0c8cede04da7998f42e63d2b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200103/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200103/receipt.json": {
+      "bytes": 15241,
+      "sha256": "a5ed0fbd6d568c38940d0ee9a49750ccb3a7fa2fae4a1960653aafad379fb32b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200240/forecasts.npz": {
+      "bytes": 1976977,
+      "sha256": "d4b6207710a6e55f3930e5dfcbee30f071ed4a977f3fda2be9c458bf57f143ee"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200240/receipt.json": {
+      "bytes": 15246,
+      "sha256": "49086feb8df83c6acb476efe2706e74c918ec9c9ea6ca4bd40449b1343b2a2f0"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200377/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200377/receipt.json": {
+      "bytes": 15242,
+      "sha256": "2826bf282c85ea3bac23d71ff2f86510b92f4a14b9f6768e38bab99ef84a697a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200514/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200514/receipt.json": {
+      "bytes": 15242,
+      "sha256": "1c0cff218ab15d211ab7220d71db7b139200eefea9b72b69ab7a679e1cfddfe1"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200651/forecasts.npz": {
+      "bytes": 1993231,
+      "sha256": "208fd5661eb225b0cde3aa223a47a7d857402abc49b56fb3c49db43750d6d2c2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200651/receipt.json": {
+      "bytes": 15257,
+      "sha256": "f88ed4a1cc598ce548f0807b444c30a6819a257bc859897fe6b50e36c586b590"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200788/forecasts.npz": {
+      "bytes": 1971523,
+      "sha256": "f3bc718330dc08806b7ddb3f418f84a29e99d759c5f5b9b3860828ae6b00ff3b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200788/receipt.json": {
+      "bytes": 15257,
+      "sha256": "d33d9e5737e569982d4901fc3482b2594e5a894dc2e07965c89e46e6264c92fc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200925/forecasts.npz": {
+      "bytes": 1983132,
+      "sha256": "e56e3a70deeea84ecd8ff7169fb3469fafe022b1424f61bb5a1eaf47ade6fa68"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26200925/receipt.json": {
+      "bytes": 15242,
+      "sha256": "045c541a6910f9d97df506de6d3eefb91542ecc727d0dd4ecc150c69256765ae"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201062/forecasts.npz": {
+      "bytes": 1985572,
+      "sha256": "208744fedad155de69574c41b6bea90fdb301b28f6f001a7926e9827887c7df8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201062/receipt.json": {
+      "bytes": 15261,
+      "sha256": "de8c61ba24916db213cc1e02d6c0e53a80639f3022008ae6dd33ad6b4fd0b916"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201199/forecasts.npz": {
+      "bytes": 1979133,
+      "sha256": "2c6dcfd93576846bc5433f5ba8847c3791f850bdba08cfbcead646bf3acfbdb4"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201199/receipt.json": {
+      "bytes": 15252,
+      "sha256": "e36e8f778239cfcfe76558b897081fcab6f9a8f743e1ebf19bd0bc7d1061fcf5"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201336/forecasts.npz": {
+      "bytes": 1967737,
+      "sha256": "c74fa99c20d3b8949cda243e76a74ecb6bdb1a40df8d13c2e9ad3b87f5e00fe7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201336/receipt.json": {
+      "bytes": 15248,
+      "sha256": "6428f97ececd2520f0428d59a981ea2603efa63d87175de5319dffde781f9837"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201473/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201473/receipt.json": {
+      "bytes": 15234,
+      "sha256": "f45b221d06cabff07ed54c438dc4ac994caf30dab1152dd531b3b2b873f9c06c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201610/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/development/tetouan_zone3_seed26201610/receipt.json": {
+      "bytes": 15239,
+      "sha256": "8a170874c4c33d6067143ec27e2e6cdec5a108c8c48dc75faa9373e2899793b8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400103/forecasts.npz": {
+      "bytes": 804731,
+      "sha256": "155a72edef279b1a8e504b8ceb4d3cb429d1e34a49a756f003d4d9984d0a1cb3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400103/receipt.json": {
+      "bytes": 15724,
+      "sha256": "26fae58c4b1e6267a691d562f298b97939e35ede7fecd8297b8d62f5d804456c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400240/forecasts.npz": {
+      "bytes": 806074,
+      "sha256": "894f81cc046ecfac83424a5553cf045b9bc033bf3c6649d128981ff46bde967b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400240/receipt.json": {
+      "bytes": 15742,
+      "sha256": "fa1071c63bc2612064860383120791cdc859de869c4e9db310611fc35d104689"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400377/forecasts.npz": {
+      "bytes": 816906,
+      "sha256": "ea6386755007c47fe38c14f31897127931ee90a3809c47d412e233d3f4cf6b34"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400377/receipt.json": {
+      "bytes": 15731,
+      "sha256": "94d64024d756fc0caa2a344ebc92663b963d8b1fe1936976bb9488fd6f24d038"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400514/forecasts.npz": {
+      "bytes": 818004,
+      "sha256": "d663d2c0ef0a9db8e31411d66837105bc2456f78641c3335db56ca6873e5388d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400514/receipt.json": {
+      "bytes": 15738,
+      "sha256": "c0627272b32f5eb07b48e2e1cb57b492c4df8265e47f0fce6d0adcb5b4bfb436"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400651/forecasts.npz": {
+      "bytes": 818606,
+      "sha256": "d1fc533546bbddcebfe5f20a7b1870dbc40d8c8cab714e580e43374fc4d2ec67"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400651/receipt.json": {
+      "bytes": 15741,
+      "sha256": "0bc713a0f8e7fb93211a02a414da622bc0eb2dadbb3048bd52686d6dda5e1f63"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400788/forecasts.npz": {
+      "bytes": 820139,
+      "sha256": "08ae2853583babd4eaf044f5778015ee4a2cf2eb96267b8a9fca59447de36a80"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400788/receipt.json": {
+      "bytes": 15737,
+      "sha256": "cd080d0773b41e1e62da8794b19b6f2b89f59ff453a4bf0256dbd8ff1aac6ea8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400925/forecasts.npz": {
+      "bytes": 809442,
+      "sha256": "43e85f6fe49b4bdf9aff1d64a0e9cafe9ee13872073a834fbcf1d2dfc8999b5d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400925/receipt.json": {
+      "bytes": 15733,
+      "sha256": "c4fd8ee5b08b54989803de65153d7ba35eac2275406971216bfc183a1ede2683"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401062/forecasts.npz": {
+      "bytes": 806898,
+      "sha256": "d4f78cea26a0c86222e452ed53ef73e008d73551991b96a67da71c8b04566b94"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401062/receipt.json": {
+      "bytes": 15735,
+      "sha256": "bfa165060420eca310b79ac081861d75fc53a2e1c14882edf8e5999892f046db"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401199/forecasts.npz": {
+      "bytes": 812469,
+      "sha256": "999741591633278d40cec23ba6fbaac4f55c92f8a960a60d1c7819898a7cd8b5"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401199/receipt.json": {
+      "bytes": 15740,
+      "sha256": "75155fb5e584230b662de435d0af67643c69ba4904d06b689796c392b9f22b9d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401336/forecasts.npz": {
+      "bytes": 812780,
+      "sha256": "883edb525c8c5fe41bfd74e54c93cbda181bbf93759ddb8da6e396f787285e54"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401336/receipt.json": {
+      "bytes": 15736,
+      "sha256": "040bbf961be324e306002e6aa61e08a40501826850bb9ffa75f830db34beca24"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401473/forecasts.npz": {
+      "bytes": 804379,
+      "sha256": "c54560aedacaad0bacda278550176be78ab4491eb39d1ac1c6cc5feb16c8c35c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401473/receipt.json": {
+      "bytes": 15733,
+      "sha256": "b791bf03418da943a3b878e789296b9e25259953f70f6aa6aa5ea81cc2ead4de"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401610/forecasts.npz": {
+      "bytes": 812671,
+      "sha256": "05f37e7517cb772050c35e00b3a0cf3f2bf3a234ea3602bf075181f095798fa3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401610/receipt.json": {
+      "bytes": 15732,
+      "sha256": "b2262e08d67d14ec73e5c6abacea5982ef2b3c809de29d3b6028d510f4b4e7a1"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401747/forecasts.npz": {
+      "bytes": 809628,
+      "sha256": "5755ede50bd26425552361458d4ba5525582dab33cf57f790c5600faec0b00d8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401747/receipt.json": {
+      "bytes": 15733,
+      "sha256": "1fd0c3f36dc1a8cfff093050f5ad776acedc306213869f137be233239c4673ca"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401884/forecasts.npz": {
+      "bytes": 801774,
+      "sha256": "62982f1b865d2908ce2dbc33b2e36df0df42300f26969b822e4e64e57daf666f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401884/receipt.json": {
+      "bytes": 15728,
+      "sha256": "022d2cbd5467b5c333d34f5339b322492744315952a8b93e7b8ba46f7128a1f5"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402021/forecasts.npz": {
+      "bytes": 822614,
+      "sha256": "9310545672d91c9debf9cf7f4bd84cd0a6ad4c3bfc8826d6111e6f0bd5f1f064"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402021/receipt.json": {
+      "bytes": 15734,
+      "sha256": "bb0c1fa35d4d649ba4c43e1f4109ea52dbbbe9c576147739ada71754024a3000"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402158/forecasts.npz": {
+      "bytes": 817134,
+      "sha256": "251f39607a936e200ce60f02aa1f6c4e54c536d06750716825eeeb689f44c1d5"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402158/receipt.json": {
+      "bytes": 15737,
+      "sha256": "c5e505ca78831f1e520e7b61453c1099cc1b362dc74059f2add21221a61d2ad9"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402295/forecasts.npz": {
+      "bytes": 807602,
+      "sha256": "81a997c6c1b4f2c740c989238a60ce5524fefd3d1e3b22fda9e121d116bf92f8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402295/receipt.json": {
+      "bytes": 15728,
+      "sha256": "6d2f769b5016f55d7b8af556ed655ec740c4c23e3f503f2593e67e14fea5b923"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402432/forecasts.npz": {
+      "bytes": 814259,
+      "sha256": "f870e1aa72a01620e1e74c598ebd74bfe3b1c8b857dc6939cd7349606577d681"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402432/receipt.json": {
+      "bytes": 15742,
+      "sha256": "7fbf4d6bb845f3a0504210151fd79a4a64d7c9b044348a1c60f0f7d8d3b518f8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402569/forecasts.npz": {
+      "bytes": 810056,
+      "sha256": "e8dd50da2e82d4923af552c71e661334018bfe667f29c26b1a82c6abf309f726"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402569/receipt.json": {
+      "bytes": 15722,
+      "sha256": "51316d5a0679ff7c22c30d4df4480fa4b41c87ed17efbc8517c7b9dc958c6559"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402706/forecasts.npz": {
+      "bytes": 819058,
+      "sha256": "504a31fae73317ec1d7c056637bcc1958b60d71433c48de20a351ff43b0bd1a9"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402706/receipt.json": {
+      "bytes": 15727,
+      "sha256": "f5418294a74a4ca6285b3b624135cb4ac39d2df909b000b121f07b9d8a0573e2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402843/forecasts.npz": {
+      "bytes": 802379,
+      "sha256": "bf0979b93471db48022d4dd719207a7ac4fed3b7615e01e3902b6527f537254f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402843/receipt.json": {
+      "bytes": 15727,
+      "sha256": "497ce487f4bc7b1d48183c1c6486c8916c35d4ed9d8189ae766ad215bebe7bac"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402980/forecasts.npz": {
+      "bytes": 811030,
+      "sha256": "2c795d24bd8c8ea731078228adadae587f478020d50ce63f72a0ea56423f6cfa"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402980/receipt.json": {
+      "bytes": 15735,
+      "sha256": "7c1a698b998563c1ae112e8d9d254961bb08c269f5aee2d47fcd2e8f701e5bb1"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26403117/forecasts.npz": {
+      "bytes": 820291,
+      "sha256": "3e759dd52832af8dc1a7446d8d221fc49311e24fc2aadcd25b805228a715c393"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26403117/receipt.json": {
+      "bytes": 15738,
+      "sha256": "09f0346b68c500ba24cf2e8e566cdddc732d2fe1530f7bca2be320911deda9d9"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26403254/forecasts.npz": {
+      "bytes": 806617,
+      "sha256": "a897bab5a0e2e09682c443b9010a2ae27cf09fee062fcad135c3940b7fe83afe"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26403254/receipt.json": {
+      "bytes": 15734,
+      "sha256": "6a7877503e8c1b6936f705553e7eaef7eeda8793123cd18fda26c019422ba7bb"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400103/forecasts.npz": {
+      "bytes": 778554,
+      "sha256": "60469d1d228ace30dd71e21f5cbdf773b0a9aadb1c71d6be34be29277d3d5dad"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400103/receipt.json": {
+      "bytes": 15712,
+      "sha256": "6d491bf1ccd8ad5a812cf5f268f08031b4a13eac0583527421486b1ead96c80e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400240/forecasts.npz": {
+      "bytes": 773792,
+      "sha256": "f7129eb1a13bb065e16be8843840969f794a2a45c422d7f2ee5a9501e6b5bc00"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400240/receipt.json": {
+      "bytes": 15708,
+      "sha256": "3fa5c2115a8bc2cf808cd65e3ee5d9b80ad770c19082d49b061e45f3f262b5a0"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400377/forecasts.npz": {
+      "bytes": 785212,
+      "sha256": "cd02de23a5b92032776d03806e16cd41058bc7dc5a2d0b09c9717dfb122a382a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400377/receipt.json": {
+      "bytes": 15710,
+      "sha256": "53ff21b388af0a6d40ce5c703fba748e26e8d24060de128fcc98d073432ecea8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400514/forecasts.npz": {
+      "bytes": 769591,
+      "sha256": "92d9e2080fd27402e2eb2d2158a3f1616b71c44abc3b8de839a9958e70aa9fa1"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400514/receipt.json": {
+      "bytes": 15706,
+      "sha256": "89ce01abfbfe733721a56e03614b6376250f3bb0b42031051a943fa5e45d2993"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400651/forecasts.npz": {
+      "bytes": 786822,
+      "sha256": "7ba205ca7aaec2b42794d2a01c438c801a900bc37d5b8b5063e7206889a3c7e9"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400651/receipt.json": {
+      "bytes": 15709,
+      "sha256": "f3f9e29c7222e939f49477ae2f6afbeca70bf10446dade59f3140e51e0187c26"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400788/forecasts.npz": {
+      "bytes": 780610,
+      "sha256": "9305b655f5cd596503131324f94443f1c5adbbb48a4ee18d5bcb3046cbf90155"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400788/receipt.json": {
+      "bytes": 15717,
+      "sha256": "68de9192791261f24b2f0ae162f5ef4cecde06587289753532f0784e3966342f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400925/forecasts.npz": {
+      "bytes": 793316,
+      "sha256": "746ae160c856c9e7310bba1ab54a5e39698b43aca5a700afbbc791e3074f18f4"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400925/receipt.json": {
+      "bytes": 15703,
+      "sha256": "6a9b6ea2454f445d3fb64a869078cfda653ea01fa4717c7c05b63a3ec0036ee0"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401062/forecasts.npz": {
+      "bytes": 772702,
+      "sha256": "9dd2d6c0c3ba2aea71c01df1010fc9e83f9c3625b7aacced46252350357df652"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401062/receipt.json": {
+      "bytes": 15712,
+      "sha256": "429f6acc7e137bd071aa45b60f694b72b5dc3bbc39ad190aacdd25ba95092aea"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401199/forecasts.npz": {
+      "bytes": 780187,
+      "sha256": "2530fdfc69bc5121b0008a127729106518097cf6c2551926930f1fa915dbb14d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401199/receipt.json": {
+      "bytes": 15706,
+      "sha256": "c698ee178f9c68a84421e4cdbf2c795c560c0bf296aa26276b7424db2afb5c7b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401336/forecasts.npz": {
+      "bytes": 789919,
+      "sha256": "897585883bf90126deb33fba728ffd2c767e99a724836234b643c9f84875da56"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401336/receipt.json": {
+      "bytes": 15713,
+      "sha256": "bda253489be933e6b1300b01c6c146e47905f008b2c7c3c778c19d8aec651710"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401473/forecasts.npz": {
+      "bytes": 771730,
+      "sha256": "43200674deb2b7cd32a4b2b112a83407aa1a0706b87513866453945c0865c633"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401473/receipt.json": {
+      "bytes": 15708,
+      "sha256": "12c8f257d28460e54df97d4e4f4e6d8bee4684280773a310dfe3ec5a7c312de6"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401610/forecasts.npz": {
+      "bytes": 789400,
+      "sha256": "1e4b9b59b1c42de17c3d4b36114ef91a2c1bdbc44ede44cc6f34741999bb72ce"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401610/receipt.json": {
+      "bytes": 15714,
+      "sha256": "15cd8b63dddbc1d7996e8f3e5e078da80624815f04229595d2eb5501e4476e91"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401747/forecasts.npz": {
+      "bytes": 769476,
+      "sha256": "cac7f758a339cb9b5dbc3c2c52ab6503f5537e55acc3596ac03eb913943d5849"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401747/receipt.json": {
+      "bytes": 15705,
+      "sha256": "ebacc5610313d03d7a4702ca42fc6ad66bc9ddfe6a027582008a1eb2b1a8394e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401884/forecasts.npz": {
+      "bytes": 762466,
+      "sha256": "77cbb005e97703f072aa6eafcf0f1ed8ff4878265256efc151d44577ce870c8d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401884/receipt.json": {
+      "bytes": 15703,
+      "sha256": "6c472c707efdf13e6ddd3306e3bbd3dcfdcb0f23433bdfc3266dfe6839dd8cf2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402021/forecasts.npz": {
+      "bytes": 785883,
+      "sha256": "b441d891b8ca7d6a6939d62cde22be077f9ab6668f51a3a73399910bc31c5cb3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402021/receipt.json": {
+      "bytes": 15721,
+      "sha256": "0ca51bf4a7a5fe1a110c18dc66e147dee6c5315746dce5d6396ed2437f68af0b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402158/forecasts.npz": {
+      "bytes": 782398,
+      "sha256": "65c60dcfd0dbea1e959cfed60ead2bb1ea9976dfac0f2384f9ab3e4b4d6fcdf2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402158/receipt.json": {
+      "bytes": 15702,
+      "sha256": "f3b0578fbe4d14648e4c50027224ba090aa5ac04b634c6aa58555c000c878f5d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402295/forecasts.npz": {
+      "bytes": 769678,
+      "sha256": "99da5fde7eaa2489f075d2ac7ab0050bd3d6e584bd01166481d10f9dbf887a84"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402295/receipt.json": {
+      "bytes": 15709,
+      "sha256": "d77a5cc03ce509c17c5ee4dd01d832835550491f22c5a662b41bcc19134ccb4e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402432/forecasts.npz": {
+      "bytes": 779454,
+      "sha256": "c6f5ec52b6c0e62f23eba608e9513cdc5503418a70433f159d77c22048ab52ef"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402432/receipt.json": {
+      "bytes": 15712,
+      "sha256": "0fbe4fb235ae78585bf058416f2fc2dd88d9e5f9a2e428669319dbc38215a513"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402569/forecasts.npz": {
+      "bytes": 777907,
+      "sha256": "a3ec2ef93f7ba1b088d3fc013536fdc777b62f27b159afd0ea5f3e83fd4dbc94"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402569/receipt.json": {
+      "bytes": 15711,
+      "sha256": "98eff533a3218e7f3de08bc33e4e328a842ebb621be822558d4703f8e44b18e8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402706/forecasts.npz": {
+      "bytes": 775397,
+      "sha256": "84bfa32a1b40695f65ceffe1bdae78548a379de5f9d911d03f14acfa7d6f4095"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402706/receipt.json": {
+      "bytes": 15716,
+      "sha256": "e55640107c994e0ee97edbf3297e79fa3b4a30778ed0da5467441e65f4f7478c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402843/forecasts.npz": {
+      "bytes": 773460,
+      "sha256": "bf16ca30179519f8c07424531ff807615cd4585b20cd01dff06a3dfe4e55584e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402843/receipt.json": {
+      "bytes": 15702,
+      "sha256": "04b5e0efb56f0c49f0e89b32d7619b137b97ee1047bc765b0c50720c42e3fa81"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402980/forecasts.npz": {
+      "bytes": 780962,
+      "sha256": "4ec1b8fb0630e495a866792980bd7fb94aa8573592c950e5e7d506814263a1f0"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402980/receipt.json": {
+      "bytes": 15703,
+      "sha256": "472973c00c5c77a96f0b6a0a6c0ff22dec06935f4cb6c8169803f3770de78f0b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26403117/forecasts.npz": {
+      "bytes": 776174,
+      "sha256": "2a3d1da58924dd434481143fa334d7fd184635a1e03754bb07bddc1b11da0d6b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26403117/receipt.json": {
+      "bytes": 15718,
+      "sha256": "b5e71888553b725ba615aaea8e04b97c544b5e542fcb118fe161e20a3bb0079f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26403254/forecasts.npz": {
+      "bytes": 788431,
+      "sha256": "da67f1b7fbeff47f175d84569bc471034b8992a5ee1a98b4e86c01b03773ded7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26403254/receipt.json": {
+      "bytes": 15708,
+      "sha256": "29efd2e42f7dbfdd638b34f8cd4df3931d308b63cb6d17ec0b29462ce9e82bdc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300103/forecasts.npz": {
+      "bytes": 782878,
+      "sha256": "c5ed56a7ec5d4b008845cc9bc32440f6307b638c90c3fb7589ffc3be97107342"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300103/receipt.json": {
+      "bytes": 15730,
+      "sha256": "907c59e2144909aef567526a31f261725e3a2dc8fe3626fdf4cb629ae7aaa514"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300240/forecasts.npz": {
+      "bytes": 793547,
+      "sha256": "3d6e2c770bbd39188ffbd46501877c7d373acf37cacc61db60027ec544c726b9"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300240/receipt.json": {
+      "bytes": 15725,
+      "sha256": "88991a25ddcc8e58bfbd80a8e1a22d28f2b4a7526045198a15e79fd9a5abe627"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300377/forecasts.npz": {
+      "bytes": 787202,
+      "sha256": "87979f648a94ebebae078892851a1e251058a32bdb482d2d4be6c4f07855288f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300377/receipt.json": {
+      "bytes": 15727,
+      "sha256": "b39f4bebe4890a805096f4e07396107ea2d65a3d9b1a407862d4fadfccc4a26a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300514/forecasts.npz": {
+      "bytes": 793144,
+      "sha256": "d49cf4df66afac47555109e47c9cbacc353be463ff42f1c857b17cb9bb6843d9"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300514/receipt.json": {
+      "bytes": 15727,
+      "sha256": "afce40f3a8af732ffd7a86ec47e4bbe2fa24134d84edd348dd94782e35b3c2cd"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300651/forecasts.npz": {
+      "bytes": 800180,
+      "sha256": "664ace0e8e5be8203bb807bebf1e33c6a2f4f1eddaa5dcc2b92d6f43d3c35c6f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300651/receipt.json": {
+      "bytes": 15728,
+      "sha256": "259ddf6fb856230a945835d6f0744cabb0b292eb7a3d21f5c984cf2e8dcada72"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300788/forecasts.npz": {
+      "bytes": 799549,
+      "sha256": "96297d8f8e9c41d292e55d2244a9b7f727659fd75b339109d4b51b56de18bf3b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300788/receipt.json": {
+      "bytes": 15720,
+      "sha256": "61701e459c2c5967fd08c6e9b3f797324fd656942153b7f6408d799e8ecce31d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300925/forecasts.npz": {
+      "bytes": 799407,
+      "sha256": "47e75b3bd1bdb28100ce9c9ffac808bb02b0e60038c8d707d8badad903b1a649"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26300925/receipt.json": {
+      "bytes": 15725,
+      "sha256": "2ea0d09bfd36d7e164e5024c1a35d69e84bcae27712276469065ffda4ff4ef93"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301062/forecasts.npz": {
+      "bytes": 788546,
+      "sha256": "1d6f93ebcc372c316e79abb2e9108ddc2f276d847fa6b9b21b070b100ca54981"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301062/receipt.json": {
+      "bytes": 15727,
+      "sha256": "d79c628efbbd5531ec2702b4173c8119403b0ee8f15cf2644ac11da8f6575ab3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301199/forecasts.npz": {
+      "bytes": 783435,
+      "sha256": "3b83165f02e38bb4ef3b908e0ded772410c6fc309e53ad135c5cc7816f74c288"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301199/receipt.json": {
+      "bytes": 15725,
+      "sha256": "986c62486d0b092b5d36f97a8d8ec66bd13f92fb543bd8210a89923646c16aee"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301336/forecasts.npz": {
+      "bytes": 803823,
+      "sha256": "ad3d85fa9c32caf1dc42a5238695f22503b7aaff952b16f597bad18601fcad96"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301336/receipt.json": {
+      "bytes": 15725,
+      "sha256": "b1eb2f218f56b6c8958dba826419958eebb43d2fb0155d53a0edd5fa7402df84"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301473/forecasts.npz": {
+      "bytes": 795691,
+      "sha256": "f0601fe1231935565a30ce8753d9e4a0818aa008c5335f6617a1b7bf1e7a6a70"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301473/receipt.json": {
+      "bytes": 15715,
+      "sha256": "d3fe07a52cf37096f50cb0c0a7a44ab65cb423a8ca3c3eb97c2ab67444f4e3d8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301610/forecasts.npz": {
+      "bytes": 794357,
+      "sha256": "5e2b1b6b043a41f14c2d462011d4375e1266c051e9e79237445e52a686b765e6"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential3_seed26301610/receipt.json": {
+      "bytes": 15728,
+      "sha256": "0e4e5c8143e2f29260e542c00997f7c470f57f3aeff689b1e2e20b8b64958867"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300103/forecasts.npz": {
+      "bytes": 464613,
+      "sha256": "a7387340b687513f6ce92eba7a9cb18868dc9297f868865544ae63ad7407b0d2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300103/receipt.json": {
+      "bytes": 15661,
+      "sha256": "0abf49cf459c8dc86b7265381c84304873fdc0cebcd94f4ee75a658507170123"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300240/forecasts.npz": {
+      "bytes": 460454,
+      "sha256": "afa21cc8a8ed5cf09edb0f18c85120cd2c70e72e7a7d3bdc60497ba0aa29d0f3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300240/receipt.json": {
+      "bytes": 15654,
+      "sha256": "1dae905529ea597948d3f5a06d98ff3105e44126d3abff9869a3e7b3c57c74e7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300377/forecasts.npz": {
+      "bytes": 461952,
+      "sha256": "6ec68b84e8cf2ab32055f47f805e3a198c72881ed4962f58f789466029802e88"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300377/receipt.json": {
+      "bytes": 15708,
+      "sha256": "f3a0717c134517546cfce03ffebedffb08a7ac1e192cfb30fb3618d8d5581531"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300514/forecasts.npz": {
+      "bytes": 463657,
+      "sha256": "308821030f069d3f1b45304d87232e955a78cab67658c3a36896b393056bd8b0"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300514/receipt.json": {
+      "bytes": 15704,
+      "sha256": "1ddd13f1a6d0d22aa975b48a2f60e37e92139ee288fbcc61d49ea8c50f345156"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300651/forecasts.npz": {
+      "bytes": 466672,
+      "sha256": "2fab45563b797758521aabe9785be948168b6c772c2c80a004f00ea3fe3b1c8d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300651/receipt.json": {
+      "bytes": 15709,
+      "sha256": "5f649b218012b5994e2267fd27df6502a25e80b99bc3b37f63aee903f544c380"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300788/forecasts.npz": {
+      "bytes": 464203,
+      "sha256": "131854ee2d1f4930366d091df07712c768a6a8deb513a72404924eb06f836125"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300788/receipt.json": {
+      "bytes": 15657,
+      "sha256": "351b58d24367f3e603e45909ae73180dce180107a1cbf21f4bed733735e44709"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300925/forecasts.npz": {
+      "bytes": 460332,
+      "sha256": "ca4ef1fc4f91b1d9c00b86934e7af9deaf0dd91629ec515e0c99ae44523dac8f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26300925/receipt.json": {
+      "bytes": 15652,
+      "sha256": "ad8baedda5df51ad01831486d15c1411a375998feaa5e211fd3c11b50a2ae8ac"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301062/forecasts.npz": {
+      "bytes": 466863,
+      "sha256": "3b5d9ef793433321bb43173c45234ebd5236a55bf2dfe0151cd8d9a2ddf40220"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301062/receipt.json": {
+      "bytes": 15648,
+      "sha256": "8fcfd0e72f1e69b055516e2af2484d518e1ade081f28e82a2565f922a9555999"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301199/forecasts.npz": {
+      "bytes": 461705,
+      "sha256": "8d0669b9cc2c3de0ce24de968dc48dc3d554741bdaf85c32676ccffcd87da94c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301199/receipt.json": {
+      "bytes": 15644,
+      "sha256": "69cde6cacacfc18de2f528d2a104ac0ecbbd2be40ca5c9e3f137e6bf40a4a65d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301336/forecasts.npz": {
+      "bytes": 458896,
+      "sha256": "3c413c3f9c783342b52365452124535611972848f5a0db2c5374d27cf49799c0"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301336/receipt.json": {
+      "bytes": 15711,
+      "sha256": "d742147c662d494a68c6547b3080193ab84e2525bbb7e8443915ab2b5088c06f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301473/forecasts.npz": {
+      "bytes": 466923,
+      "sha256": "6dc4c9b4b6228485a34b8393c804246e7fdba70aed967181c8908a8b708dc3dc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301473/receipt.json": {
+      "bytes": 15707,
+      "sha256": "0de79eb9ced3c518c9e626c3a3f1d67877fb264a3d2d1080416d7cc482626cc6"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301610/forecasts.npz": {
+      "bytes": 463321,
+      "sha256": "2858540a6381b88c4d85253b4cda7baf4090418c2465e23aca1f445bcaedee5e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/DE_KN_residential4_seed26301610/receipt.json": {
+      "bytes": 15658,
+      "sha256": "8820bdbf3f0b6b7af198741c1e2e05cd1db3648bfe6f1a643a113b0cf2e788ee"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300103/forecasts.npz": {
+      "bytes": 1937536,
+      "sha256": "9a84db0df85daee56f3bc1b627e53bc753345253674745720dd157c69106c2f1"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300103/receipt.json": {
+      "bytes": 15246,
+      "sha256": "1003cccafb88557a054e1565bbac2b1af3f4b27ea1388c0384131564a6f9cc2f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300240/forecasts.npz": {
+      "bytes": 1944507,
+      "sha256": "a09cb3be84d1a42be6ba85f675a308949210e2f5e1a7c48afaccb68567a19c29"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300240/receipt.json": {
+      "bytes": 15250,
+      "sha256": "1a7c1e788863d2ae0831d8fa929529e89e80b1e9dd7649954fce8aca8aa33f1d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300377/forecasts.npz": {
+      "bytes": 1937871,
+      "sha256": "cc513c58490760048f1e87b2888440e6655198e617433fb89a8ef351071b091c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300377/receipt.json": {
+      "bytes": 15196,
+      "sha256": "7eb1d61f76bbc3764712c228479c84092a53c1cb506936045acdf876cd6aba48"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300514/forecasts.npz": {
+      "bytes": 1943816,
+      "sha256": "848d0de0744b535c93e01943f901ffacc09d46f755eaecaaac84ef1c79cf16df"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300514/receipt.json": {
+      "bytes": 15263,
+      "sha256": "5d18134ee08c5f6f4df34e8f6bf22b45d125c6dbcc68a53147118c607c03c729"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300651/forecasts.npz": {
+      "bytes": 1939573,
+      "sha256": "391288d9d5ae85a734157838b63f5e9f17976bfc3514889c0d89a678924d62a6"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300651/receipt.json": {
+      "bytes": 15247,
+      "sha256": "cbf05968beb819eac70e37f76f6fa28e7a076d8970c79020fb2b155004eac6dd"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300788/forecasts.npz": {
+      "bytes": 1940125,
+      "sha256": "474bf9f19048c0a6f625054bbb15ddc3bb6935e542abff7b8a322fea5e8620f5"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300788/receipt.json": {
+      "bytes": 15255,
+      "sha256": "ac0ce382e2742559c3fcd927ef5094d6c11be98d9588d281ad7a7c8a5807c107"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300925/forecasts.npz": {
+      "bytes": 1942280,
+      "sha256": "a00f35753a0f1462ff9a4eece787b05db554a86ce1582f1f7474ca19e51b629e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26300925/receipt.json": {
+      "bytes": 15247,
+      "sha256": "474a654c0273657a9ded1bd4609bf4af761bfd6b4c589e0810ad7106ee6b8997"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301062/forecasts.npz": {
+      "bytes": 1944485,
+      "sha256": "521ac59d4bd3119fdefc0ce190f1f4f389c1c1e265dd77d3729089e9bdd1be9f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301062/receipt.json": {
+      "bytes": 15258,
+      "sha256": "337e7b08bd3e85817aef63c6f628987de7e1d4d3481189f77cd57953c8538d11"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301199/forecasts.npz": {
+      "bytes": 1947668,
+      "sha256": "1a7162bd69f321c2b8e3b257df37b4dd3c01d92a88455c5e3da00e1bf0cbad5b"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301199/receipt.json": {
+      "bytes": 15184,
+      "sha256": "3c679d0e0e953dcd1330fdffaeb09bf78c338ba922ed657ceaedc32228b57420"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301336/forecasts.npz": {
+      "bytes": 1943563,
+      "sha256": "469afac5b3fdad6535d6833f3bc80d8d35cd47cf99a4fef433fcea9d5a410669"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301336/receipt.json": {
+      "bytes": 15256,
+      "sha256": "7721c70d1db01b4b8649d35384bbabd0b13d9bbe0b2f1e0f10c75b3b4ede5908"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301473/forecasts.npz": {
+      "bytes": 1943111,
+      "sha256": "d05bf6b1a3a74850f19a6559e527976a04670e15a1baaeb2ec58b5295ad61bc3"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301473/receipt.json": {
+      "bytes": 15251,
+      "sha256": "4e8484abfc25b882140c0b055b587194ad874da4e1e05ea5e3eac845dc8676a7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301610/forecasts.npz": {
+      "bytes": 1937621,
+      "sha256": "f389a344d3cfe4cd9ee6c781623e72f3319e0d623ff4130ed81c0f51460bc30a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone1_seed26301610/receipt.json": {
+      "bytes": 15252,
+      "sha256": "71c0845e7500da65b01e35ad04fab9d6e0a141113a5b864d8df25a30aca6f83f"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300103/forecasts.npz": {
+      "bytes": 1953731,
+      "sha256": "7a3850d75cc15279ebb1db9e769c424a16a9f78f0850bf9c2a442068a92424d6"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300103/receipt.json": {
+      "bytes": 15255,
+      "sha256": "1e12b35d071358a0231dc1bd93804d0f09dfb3318a48798417096e851b0ce600"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300240/forecasts.npz": {
+      "bytes": 1953406,
+      "sha256": "5f14204642ddf6c1b25e0700678ffb7b0b83c36e40bf4920b026dc508c7ad99c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300240/receipt.json": {
+      "bytes": 15250,
+      "sha256": "98241096596d484bf34e6795ff2a03efcfc8bf54dd7a014f33c780a00851d196"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300377/forecasts.npz": {
+      "bytes": 1954760,
+      "sha256": "58307b0751413d08065db414cef28e5d738eb2b283996d87bf9da552253608b9"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300377/receipt.json": {
+      "bytes": 15249,
+      "sha256": "735db4fda3a68491e88ba0309ab67fa9c058466d2264cc2401aa4736744a353d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300514/forecasts.npz": {
+      "bytes": 1961079,
+      "sha256": "e6b02e43324d73f3e33aa8efcff48fddf8d5528e0a8ec1ffcbd36f04ec12acb2"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300514/receipt.json": {
+      "bytes": 15263,
+      "sha256": "4cdafc66fa14d13c02e8143c954534aad7b726d7b7509a863a8ced1ea2fab282"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300651/forecasts.npz": {
+      "bytes": 1963000,
+      "sha256": "606a514e6cd9afc1974be4214131fbeb8cf1ff6529d43658306fd1bce781663a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300651/receipt.json": {
+      "bytes": 15246,
+      "sha256": "393c3aaf30427e4a1c6c792320a1c4626804092c107e5c1f425632e39559fdf6"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300788/forecasts.npz": {
+      "bytes": 1957537,
+      "sha256": "a00c1da80a2d98e1fe7cd879d16d89d615bf0d3c2766cde0f5a6152e71d68660"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300788/receipt.json": {
+      "bytes": 15264,
+      "sha256": "90f471b4b593a9127ab9aaf3b96d11613592f769757a787ec69e0c8f72754df7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300925/forecasts.npz": {
+      "bytes": 1948723,
+      "sha256": "6c3d90f438571ab8c2247a8ad061d2b877c6e4559bba57e97c4b1f85a2977a92"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26300925/receipt.json": {
+      "bytes": 15250,
+      "sha256": "f5548e1027250d674ac21fbfb9549fdd303dd56be0a1eb00b934ee7a4b1ba1ba"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301062/forecasts.npz": {
+      "bytes": 1954811,
+      "sha256": "eea5b01cb0b514fa6846695f50f43aba9fc70cf6d97fade273f34f7c9bc4fc3c"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301062/receipt.json": {
+      "bytes": 15242,
+      "sha256": "7c43a55b0dbb827ae7b481a62404c5b8eb298611657b9cfefe9361c3fb405790"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301199/forecasts.npz": {
+      "bytes": 1957161,
+      "sha256": "6b5659316934655d2c58b3be79fbed4f5ebe32c1e78e2b20f2d9413335ee99f8"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301199/receipt.json": {
+      "bytes": 15250,
+      "sha256": "b52646554f57b60ea46161bc747357a59b6f8548403709bb2ae77d68bebb0e17"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301336/forecasts.npz": {
+      "bytes": 1951445,
+      "sha256": "52a415050a977e261c9fb796446e5d1f50c6f7f037e15ebe0d4f27cb321ece4e"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301336/receipt.json": {
+      "bytes": 15193,
+      "sha256": "2b58b95a2e1db3b3ff60daf5bf62555b75cebab64c0ab7a66cfb9a2bdc6575c7"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301473/forecasts.npz": {
+      "bytes": 1951459,
+      "sha256": "3bc6bcd58286a65d0ae605891e65cc1bd1d27d239a6ef83dfe7d4118129ea823"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301473/receipt.json": {
+      "bytes": 15264,
+      "sha256": "96176fc7d606f4032e7691f6620a5070ad7e9a9eac32379613d4de5e83741a09"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301610/forecasts.npz": {
+      "bytes": 1953537,
+      "sha256": "dcc481c628c1f7038602101a4c8bc7e520be62a47afdf5aed6c3b55d7a529f69"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone2_seed26301610/receipt.json": {
+      "bytes": 15256,
+      "sha256": "b2d4a03e04005f80f244884f895385714d1c07e1818060f1794a8c0c12de19b1"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300103/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300103/receipt.json": {
+      "bytes": 15234,
+      "sha256": "fe2ad9c12c240e593abdc96676d28c9f29114d7fea6b3a9138092846e3f53939"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300240/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300240/receipt.json": {
+      "bytes": 15229,
+      "sha256": "71782600d878144ef5ca1b02d8bc60f71f756ced734b9bff7d5403c6b07e5615"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300377/forecasts.npz": {
+      "bytes": 1989009,
+      "sha256": "e20f98ef38181c0d9c00e27a917150d574893fe090960b43a822a2de227d0e08"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300377/receipt.json": {
+      "bytes": 15246,
+      "sha256": "1146a1fcdf2d80595d3a55af125af3edee00d014425e0030b0c095226736a671"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300514/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300514/receipt.json": {
+      "bytes": 15238,
+      "sha256": "35f6bd965bbcecfb535980c141ed0235c0a80bdf57a7e85bc78b6b6b41059494"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300651/forecasts.npz": {
+      "bytes": 1985978,
+      "sha256": "d9e750670c586f235b20f9ecb5c6d20e580732337acab79be665eae836435fbc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300651/receipt.json": {
+      "bytes": 15247,
+      "sha256": "c2af8f039f969ac0e1f9d1ba0c39eccaf6ceeb9f6dacf4449260a12f3c6f1a61"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300788/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300788/receipt.json": {
+      "bytes": 15235,
+      "sha256": "3811072a6874f6d7342c1acee334063f8ec394b1969c52e891c099cd8815ce8a"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300925/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26300925/receipt.json": {
+      "bytes": 15236,
+      "sha256": "d6772dc6a8fe2507191322e70ebc53b582c371af50d3fbdcc7f318d6cb01063d"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301062/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301062/receipt.json": {
+      "bytes": 15234,
+      "sha256": "342b8373cfe503c97449384e1ed8a55ea1098d99600895ae3b90d8a35be3bce9"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301199/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301199/receipt.json": {
+      "bytes": 15232,
+      "sha256": "11c40bfcfb121c15eb74f9fe1f77e3ad60dcc8fe51b6f483ad9de668a97aaca0"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301336/forecasts.npz": {
+      "bytes": 1974333,
+      "sha256": "9beb3b43ef4bc5bc802ca426f9e551eb615a3f44a4cdc197e67b25fdbdf6f9cc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301336/receipt.json": {
+      "bytes": 15242,
+      "sha256": "fa5840c7410b8c9813549d230ec48c778f5f041a362b05f6243e7b7c2f4b7052"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301473/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301473/receipt.json": {
+      "bytes": 15235,
+      "sha256": "b115c6a134a156db227caebeb54047fc381767507031be1844b06485c413a6cc"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301610/forecasts.npz": {
+      "bytes": 1951990,
+      "sha256": "0b22ec3d127ec260455b7dfbe1cd365d95fdd4151b8858a2973f79855796fb59"
+    },
+    "energy-v15/artifacts/v15/market/baseline_cache/selection/tetouan_zone3_seed26301610/receipt.json": {
+      "bytes": 15229,
+      "sha256": "3584cfde7ef6d97386eea181af2c2b3fb760b2b50a620a7b4bab2a514cc54184"
+    },
+    "energy-v15/artifacts/v15/market/contract_tests_01.txt": {
+      "bytes": 3655,
+      "sha256": "d8e5fc08f1e45c364c393822421a7c16c9d0244f731d69ef64a94241d073a309"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/case_complete.json": {
+      "bytes": 3026,
+      "sha256": "989be9f2367fcc24dd8a7fbd6efb653625964eb55333a22626c2cca6836b1788"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/diagnostics.json": {
+      "bytes": 22062,
+      "sha256": "27ae2bcd0abac8f354931c0eab85a72a790e2e8289a0426b63c60ecdd78ac2fe"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/issued_experts.npz": {
+      "bytes": 4912234,
+      "sha256": "dedc288f2528f6b7335ea0234d5f0d54fc366336323046ff760e9416fe38ae38"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/per_seed.csv": {
+      "bytes": 1109,
+      "sha256": "12562a1379fb561e1db10c94caa3709bc88d4de5acab999dcc8c7040aeb6b93e"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/phase_per_seed.csv": {
+      "bytes": 4784,
+      "sha256": "820d31f520e3a245c82b012db833f0ce70a9635fe8e0d2a50fcc0de34285af22"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/predictions.npz": {
+      "bytes": 1412664,
+      "sha256": "37cc76ce7d8732929ba762905f71a19062069664f197300815b246cfc8b18d2c"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/state_per_seed.csv": {
+      "bytes": 3539,
+      "sha256": "54a8263d86c2b155af02f241bcf29ed8cdca25c9340762ee9299f0ec06cfe61b"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/transitions.csv": {
+      "bytes": 219898,
+      "sha256": "3bfd21a4f2df4fe1817457730afadc12e45964ed0193abb8b5f3b6c9b19390a8"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential3_seed26100103/weights.csv": {
+      "bytes": 831411,
+      "sha256": "201128bf5e5de0477ebff0aa177c2caa39b1501447e0d897104ffaa15ac8634f"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/case_complete.json": {
+      "bytes": 3026,
+      "sha256": "1cd28f2a9184f46f39f9b6ca08c100f4717d35eb64c49b533ca6759ebe56c66b"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/diagnostics.json": {
+      "bytes": 21916,
+      "sha256": "6ac0c4481e908bbd13482a5ef27ed2c8201662b4dbb74e95e26bf5799721561b"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/issued_experts.npz": {
+      "bytes": 2823169,
+      "sha256": "3a4f0567d4123e06d1c38429ec342cfd9c76f167ba23fe16baa627f7da834dbc"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/per_seed.csv": {
+      "bytes": 1109,
+      "sha256": "4f48ffdccbecad98f4c6f1e71b7a1914ac516dce5daf620d95a074fb649b5cba"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/phase_per_seed.csv": {
+      "bytes": 4783,
+      "sha256": "e615d8a5693f77c0c67661ff3b026407534ef22647ba6c0635f9438a9c49e42c"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/predictions.npz": {
+      "bytes": 813465,
+      "sha256": "1066234f51b9f8ea5205494ac4c22c7fe3f5457bbed9840a6133ce1dab76af4c"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/state_per_seed.csv": {
+      "bytes": 3537,
+      "sha256": "3d13ae03d27be4b47e52d6af9b16eef6225d987c6030fc241e3bce13cd0c5145"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/transitions.csv": {
+      "bytes": 217680,
+      "sha256": "2c170bf2546eebf68f510884441a6e7e9b3ebc330565557878feee5d2777cfd2"
+    },
+    "energy-v15/artifacts/v15/market/debug/DE_KN_residential4_seed26100103/weights.csv": {
+      "bytes": 770585,
+      "sha256": "183aa78f5880748c686762323bca776b11f4de261a2b9ee07ba487337d3207ef"
+    },
+    "energy-v15/artifacts/v15/market/debug/completion.json": {
+      "bytes": 2368,
+      "sha256": "a4fb84d4094f9b74b1ffa4a9f0493292a5cb0f4c2270f5bb046e58faa3e61af1"
+    },
+    "energy-v15/artifacts/v15/market/debug/execution_lock.json": {
+      "bytes": 2678,
+      "sha256": "53587a8c97fa725400f3811ae569624de54e22600202217397c243eb81466ee4"
+    },
+    "energy-v15/artifacts/v15/market/debug/harm_checks.csv": {
+      "bytes": 955,
+      "sha256": "b10a82e030e80bfeb092813ece6ce7871453ba607f4802c34e98a7c7c89337d7"
+    },
+    "energy-v15/artifacts/v15/market/debug/independent_verification.json": {
+      "bytes": 1901,
+      "sha256": "13551a13c22ff9e8c68691695cafcb0569969dc0ce315674aae29b49dac74c05"
+    },
+    "energy-v15/artifacts/v15/market/debug/paired_primary_rows.csv": {
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "energy-v15/artifacts/v15/market/debug/per_seed.csv": {
+      "bytes": 3499,
+      "sha256": "87fd3de04e2b22ac927cf74ca2f8d0f45cf86012a60da02942b5c62eda73234d"
+    },
+    "energy-v15/artifacts/v15/market/debug/phase_per_seed.csv": {
+      "bytes": 13886,
+      "sha256": "e12c4f07a7645a50cef297e10ad136cb21fe5f7ce458d33be7ce2989394027ac"
+    },
+    "energy-v15/artifacts/v15/market/debug/primary_comparisons.csv": {
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "energy-v15/artifacts/v15/market/debug/runtime_comparisons.csv": {
+      "bytes": 2541,
+      "sha256": "bd2beb2eaae85353050981849d65f169e5ea7096574e0eb8f0192f48c71bf3ed"
+    },
+    "energy-v15/artifacts/v15/market/debug/state_per_seed.csv": {
+      "bytes": 10056,
+      "sha256": "ee6cc33a1667ff1c2c23b7af416537a5b6759f08c7182adabb0f41c85ad1c108"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/case_complete.json": {
+      "bytes": 3021,
+      "sha256": "c682aaf3a77962d555fbe3cbd818e8040c030802c651bfb0e9cfab2c10405af9"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/diagnostics.json": {
+      "bytes": 21593,
+      "sha256": "68877c9220f533b5dedc477cd7707ee7cbf00861157eaeeab3fbdea4d722ad06"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/issued_experts.npz": {
+      "bytes": 10991736,
+      "sha256": "b6e4f96acdfa61e4d767189a1dfd8f8f1314cfa056da24cf8763afedf6d473fc"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/per_seed.csv": {
+      "bytes": 1413,
+      "sha256": "dcbbb48deaba3d14679a3f2f693c25542d5356cbd9a1f87bfe4a95c6f4a720be"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/phase_per_seed.csv": {
+      "bytes": 4540,
+      "sha256": "3d7108d06b6fb095b8a2b016953e71f6b37e3a44ee414ad9686e265271c548df"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/predictions.npz": {
+      "bytes": 3333085,
+      "sha256": "0a1829055d325603a6153c1d654940e4f4bc2f53aff6730dea4d37ffe25bc440"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/state_per_seed.csv": {
+      "bytes": 3332,
+      "sha256": "239865cd85f04756583569734891be1f80892038661400562cccef8fd8538026"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/transitions.csv": {
+      "bytes": 95779,
+      "sha256": "9efc8f3ac74052735c67965a66ea04908048a1dd430d91d1de42a50c0a284b02"
+    },
+    "energy-v15/artifacts/v15/market/debug/tetouan_zone1_seed26100103/weights.csv": {
+      "bytes": 456928,
+      "sha256": "38f55479d75c2f395c6574f446e91976058b7ff5ffae3fdd76bda3bb175cac58"
+    },
+    "energy-v15/artifacts/v15/market/debug/transitions.csv": {
+      "bytes": 522486,
+      "sha256": "d357d6478935e87133428b8514e6b7652835b7810f63ae76cd802b950b9083ad"
+    },
+    "energy-v15/artifacts/v15/market/debug_execution.log": {
+      "bytes": 449,
+      "sha256": "1c70bedca9853e888c3356ea704479f5cf02016d301ca857164bd7b280aa7023"
+    },
+    "energy-v15/artifacts/v15/market/debug_verification.log": {
+      "bytes": 1315,
+      "sha256": "442bb897769f0febc3ce81a30957e6f65e260b5a985455a9ac52c9fe597f0db8"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "1649a0bfb59466d82bb29e3892b0efa0e43301d2906b7044b193841f4d23fe47"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/diagnostics.json": {
+      "bytes": 22052,
+      "sha256": "6d7187cbaed6462f6200a9b1ee2c30d82e6b560ff12f19f102092591469a3d95"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/issued_experts.npz": {
+      "bytes": 4828730,
+      "sha256": "c9b277ea003b737af3f5bead9f60d45a260d6d6c1483714ef296a4653ab24442"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/per_seed.csv": {
+      "bytes": 1107,
+      "sha256": "7400191c180d67f3e8e335d648e5559b98de67476b3a5b3124899ed5fd851e52"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/phase_per_seed.csv": {
+      "bytes": 4781,
+      "sha256": "e956f9e109c950555dd914dad693a643f59ad6f7e0e869ec8a4be5219e7170d1"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/predictions.npz": {
+      "bytes": 1399804,
+      "sha256": "c11969af7f77b6798f45431fc8b61e485b00ffe7346a63c67ec00034b40cce1e"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/state_per_seed.csv": {
+      "bytes": 3533,
+      "sha256": "65440ba00ce2f6c67203b3639b476596da604c92b9e4289ecf42a0438c3d8965"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/transitions.csv": {
+      "bytes": 219744,
+      "sha256": "3ded10d8b7bc26c7b8941727c94ae1c3354ce76a92fdab6e0a7a6f0aa37ad9ad"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200103/weights.csv": {
+      "bytes": 829414,
+      "sha256": "817efdb4b1abe27c84ddb30719e070204cc005a1b2ebd1466f24234a4cae4f37"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "6cb4bf4bde1cca600f881682e2d7a8c4ff9388363280b4802237dc48cfe2434f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/diagnostics.json": {
+      "bytes": 22060,
+      "sha256": "8f2cf95f13ff5e885603be627542fd5f66c4ce013446315c51cfb8c6aac9471c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/issued_experts.npz": {
+      "bytes": 4901203,
+      "sha256": "781714fa7d018d4963eaa6e4fa299ba1258ca0c1a4ed2af0aaed3cdd81681f6f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/per_seed.csv": {
+      "bytes": 1112,
+      "sha256": "c8b954706e243741bbc0403e1322404226098c498fada82964d93f08754078ab"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/phase_per_seed.csv": {
+      "bytes": 4789,
+      "sha256": "49c51d8ced36cbd84f71d38f774ec45c629f86f9a64a93692186e9f0c57ea579"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/predictions.npz": {
+      "bytes": 1412306,
+      "sha256": "ea96c8e8027194bfa63af38bf66925484761bd3a6f0d23fdb4c22f611b71ef83"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/state_per_seed.csv": {
+      "bytes": 3544,
+      "sha256": "5a74c1a31c4439df6add38c450b3dde2fc2a515e2c611f29970e239be3afb336"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/transitions.csv": {
+      "bytes": 219535,
+      "sha256": "8714f17295143df8a7e253754b127343ae328d3a4714002f735fabcee147e2fa"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200240/weights.csv": {
+      "bytes": 827024,
+      "sha256": "01112658acb0a161f21f14b8eb5a0133693f79a211ffa799133687aa016bc4be"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "03d278f51edf538fbab1fc91e2f60bdc0c379003536f7a80e4338ff7a3afc3e9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/diagnostics.json": {
+      "bytes": 22065,
+      "sha256": "acfc011fa7fdd126072d3ad935026a249aa363bc5c3ff15a624e83d89febc3e3"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/issued_experts.npz": {
+      "bytes": 4725044,
+      "sha256": "2049c575395cb4cc68283755b72c54776a5bc69d2eb0cc1a03c437fc3c8b399b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/per_seed.csv": {
+      "bytes": 1108,
+      "sha256": "4504cefa37d8189af2f137271394013b626e761940dd87b5c9065df284bb650e"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/phase_per_seed.csv": {
+      "bytes": 4785,
+      "sha256": "743d873ddafa1e66468ab7ab576ee8966616e79c4c79c50d5992da8066374462"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/predictions.npz": {
+      "bytes": 1403406,
+      "sha256": "ae435e94008fb320127c4c6816ccc1f3d20da30c021e8f0e17eb5b2e43b9c404"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/state_per_seed.csv": {
+      "bytes": 3544,
+      "sha256": "be38737531dc2eaa41ff03ef90147bcc2f22a070399c805eb0d545028d427981"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/transitions.csv": {
+      "bytes": 216856,
+      "sha256": "5bd8b8ec8f2517fa777cba6cb0b93e21cad739e42e77079808d00b5356727c80"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200377/weights.csv": {
+      "bytes": 829485,
+      "sha256": "3aa14e183e18afe3a1f17b58f9cdafdb003d2c2ea9ca48aa7da78788aed17cef"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "c88adc624343c17337ab819d6ef7d2df1de0a2f2d63326a22827bffe8a77ede9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/diagnostics.json": {
+      "bytes": 22053,
+      "sha256": "5b6f1a068e41bebf4f8ca9ef90629d508d0a0140892b9d13aff70c2a832ef67f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/issued_experts.npz": {
+      "bytes": 4893307,
+      "sha256": "47bd3db21b764d809cf2396eda4951cbd66737bb0037e555f9391b9b4627bcea"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/per_seed.csv": {
+      "bytes": 1112,
+      "sha256": "a54cb689afc7bac270e07ffc077e44b0f861288dcae20a1aa0a7c0f9fd72bfb6"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/phase_per_seed.csv": {
+      "bytes": 4784,
+      "sha256": "f73d960539913db003fc34cfa9a6466f8c7da7a0849564489ea923d80be4293e"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/predictions.npz": {
+      "bytes": 1408429,
+      "sha256": "044422404148fbbcd7531cd8b77ac3af4110905da0c6ca8641db4ef1a5a5887f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/state_per_seed.csv": {
+      "bytes": 3546,
+      "sha256": "3f888875fbea857e776b22f6f487cdeee466b2946a3b1c030f57525a4da369c7"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/transitions.csv": {
+      "bytes": 219674,
+      "sha256": "57d2406667565a29bdee9655e489fe15c33cfd7f5af00bcbbfa85e961c2b194f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200514/weights.csv": {
+      "bytes": 828731,
+      "sha256": "1da3602ab63f63dc6798c1d1a94160437cb5315bb0a60b7e8fc3f4a6bdae6179"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "a0af2bd25cc442296291d3f0e8b6754ce26a6d577b51dc7e5865ce7b9ddb3850"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/diagnostics.json": {
+      "bytes": 22061,
+      "sha256": "cc9ef38c3ccdf2ec5f58b00e71b3a991289d071957afd719123fde77c87f67bc"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/issued_experts.npz": {
+      "bytes": 4908710,
+      "sha256": "2e49e799869aab230418679d239e139e7d3726dad346d4b388ca2ecfb526e1d4"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/per_seed.csv": {
+      "bytes": 1107,
+      "sha256": "9eb5baf37313a37433cea85ffe24dcdc40389ec926f0534f19a5ab2e0b190894"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/phase_per_seed.csv": {
+      "bytes": 4788,
+      "sha256": "41c4b163d9ead7d684a7ec22757828883ec06589ffecf044e5633e59c0c26a2f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/predictions.npz": {
+      "bytes": 1413644,
+      "sha256": "b4347dcb1db7f8e07279eb14f8fd3fb994c7bb110f64b0e8eb765e885a3c9526"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/state_per_seed.csv": {
+      "bytes": 3545,
+      "sha256": "683be598d2f488d50a28d09c3eaf07a8adac7e355691ab1dd022506bf1f67cc8"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/transitions.csv": {
+      "bytes": 219408,
+      "sha256": "ad16814dfb2d2aee37f0b4b3cbeec5478c960aea70dab0c484f7404c105a9dcb"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200651/weights.csv": {
+      "bytes": 830286,
+      "sha256": "915414bde1f7c7ce75afa0b04b072bb68cbabbafc2d1dd91a285b18d49d8fee1"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "1753392deb0cc102bfd7b834562ec4194bf8727cf7cf71439e3f0f9863026d39"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/diagnostics.json": {
+      "bytes": 22056,
+      "sha256": "dda215191ea24c582a0d68c73b1f400cbc78922a99b209ebe78f545a44881f4a"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/issued_experts.npz": {
+      "bytes": 4912284,
+      "sha256": "d5b1e38770c31b54417bddec84862af7b42188c90ed798755cefa380cdb4cd8b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/per_seed.csv": {
+      "bytes": 1109,
+      "sha256": "4b65738e633532ccde49b3897e9476fafa6d36c7da25d33d3a95dc97d312d3b4"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/phase_per_seed.csv": {
+      "bytes": 4789,
+      "sha256": "488e0fecf21f605511a8635756f9a38351ad53bb49acf86104ab185e188d870c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/predictions.npz": {
+      "bytes": 1416200,
+      "sha256": "1b651df214fbe1629747a6fcb6f58ba8a01bf2f92b705bf7c61cb325d3da7c40"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/state_per_seed.csv": {
+      "bytes": 3541,
+      "sha256": "e5a17f4f1353c4e74561bb45ca8181e07c30b90f5795ef47955b159f221977d1"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/transitions.csv": {
+      "bytes": 219598,
+      "sha256": "45ebb40730a73d524abd716e4d20fd66aef88f852d96f2c1b3a5a3416aa364c9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200788/weights.csv": {
+      "bytes": 829583,
+      "sha256": "89c319d1e908d11c0b1dfc497b75d707aab000b2841d3b33aba2645adaf0bf10"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "83e240ce4f75a3e5c9559a0ee9798d7562932af53eb59e46eb663ce3a4c96d48"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/diagnostics.json": {
+      "bytes": 22069,
+      "sha256": "0f27dace32941ab7edefb054c23d9604859ece2334ebf1352ad3e2aaf0ff1a9e"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/issued_experts.npz": {
+      "bytes": 4914357,
+      "sha256": "0f8f420939d67775ac8257d90579c3f1ec5bedc8385c3afbc9cd9772c9be5cb3"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/per_seed.csv": {
+      "bytes": 1107,
+      "sha256": "e4a829477f32fc605d297e702719df91f347f5dfd45c133f90903d090a777e9b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/phase_per_seed.csv": {
+      "bytes": 4778,
+      "sha256": "b31592de0afd0994813a4546d86efcd306db35ac16a74844f24cc59aebb7a377"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/predictions.npz": {
+      "bytes": 1414592,
+      "sha256": "b6ab7718312b7aabf2c09e1ff1ac43caebf38332a381b082e152b02f07a55975"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/state_per_seed.csv": {
+      "bytes": 3540,
+      "sha256": "0dc29592acaa5b8218765080ae7873f8cc6f26f6e4cce303a67f823965832851"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/transitions.csv": {
+      "bytes": 219844,
+      "sha256": "fed25e0c068c771bec32c4e007b5978e774f6c14c824dbecd58441f4f4e705a5"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26200925/weights.csv": {
+      "bytes": 830259,
+      "sha256": "bdd0f059517424793e2b488097183ef1fd34f418966b814db480fbe4065d47f2"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "53d9f3dd205ec0a35bb480c7f6dfb7c813138c0eae095b4da97ec4c04787008f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/diagnostics.json": {
+      "bytes": 22059,
+      "sha256": "48bbf72828ced03ddaf4bf24a30670adda3e769c4ca2872e774461f075dfbb8b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/issued_experts.npz": {
+      "bytes": 4582050,
+      "sha256": "d77be1279a1088d976abd3bb6fb7a52b57fc5d949d5f0be1c02eb4d10b556315"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/per_seed.csv": {
+      "bytes": 1109,
+      "sha256": "a0cd7d242079c997a6e599fdaf7f7a5293aac0bad06923b4f4457af72b254cb2"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/phase_per_seed.csv": {
+      "bytes": 4790,
+      "sha256": "33c1159987435136af55a0ead2928934cf64069797de198bf2eb6d0b40559a95"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/predictions.npz": {
+      "bytes": 1399112,
+      "sha256": "1089f25c31c6230a517d068b77415822d51fe379834e28b0f0856b55b6a6db42"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/state_per_seed.csv": {
+      "bytes": 3534,
+      "sha256": "b6386e0a53d77bcdaccadd2514ff90c512ba06f809e2f08eed5be937ec1da848"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/transitions.csv": {
+      "bytes": 216699,
+      "sha256": "ef31e733c5ccdfb45adc977ec74fbc85e9c596dd0e85cb7d77be3f2d57815536"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201062/weights.csv": {
+      "bytes": 829462,
+      "sha256": "8e5fef72518caf6611b5ee396657d5d3809d23f98b7d37926372cad31cb71a20"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "da484f682e601318df6ec902036a12dbd1f36be3a8046a7e5a68882ebb410055"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/diagnostics.json": {
+      "bytes": 22066,
+      "sha256": "c4c8af67ad05f8efa1ae92764afb768aac7922ef4bd62c088f8b07046b049297"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/issued_experts.npz": {
+      "bytes": 4854882,
+      "sha256": "293cfb3fc749c2cbf2b898fb8692b1d2567451b0d954e55d62c30322b9938b2f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/per_seed.csv": {
+      "bytes": 1110,
+      "sha256": "2858f47301f5b420b3d9bf66dd5cb7297673cdc874df11bbc4a511e28da7ee76"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/phase_per_seed.csv": {
+      "bytes": 4792,
+      "sha256": "999d67d06cc94ddf8fa18384d5f978ba66625cf2851a22a71e5994ee98e6fdeb"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/predictions.npz": {
+      "bytes": 1400325,
+      "sha256": "7a557e8366b3b273264b632f2288535f90275c8c1ce6d21368514c29b927a799"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/state_per_seed.csv": {
+      "bytes": 3543,
+      "sha256": "1a5f468d5a1b0e5b2f73bcceeb39e74497d5d00559fad4132f9cfeea333f06b0"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/transitions.csv": {
+      "bytes": 216648,
+      "sha256": "432788d2c9a7453b2a5a10f2db2cbd0aed259163490c40be4d2f071e45e6cd96"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201199/weights.csv": {
+      "bytes": 832608,
+      "sha256": "ae0bfdc776b92973fed999f5d862590d8b8642a73932747b194aebdfaa6db8ba"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "02814d1243c785df1532e3211f5ce76afe3b6addf068f282fab314a0638ef786"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/diagnostics.json": {
+      "bytes": 22066,
+      "sha256": "6b2284a8ce306087e39c5b52e7cfb318ef0e38a70be56e3773f7a9962ed280e1"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/issued_experts.npz": {
+      "bytes": 4962561,
+      "sha256": "4b70dc911884c31f02996667f71cdb84a4afbe25c044dfc0fadb19c330b9d668"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/per_seed.csv": {
+      "bytes": 1108,
+      "sha256": "cc1e990a32a6fe3f3c2e73f0586bb0d7309ce7ed640d3739f265ec309a9a8af0"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/phase_per_seed.csv": {
+      "bytes": 4789,
+      "sha256": "3676ac2a7fe2878a26915dfe85e2ecd858171b08625ca7f6ceb36d3e0988f5b7"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/predictions.npz": {
+      "bytes": 1420810,
+      "sha256": "153545c2a654557d58294c8815b194fff086989537439cb4890a6ea6ca9b15e3"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/state_per_seed.csv": {
+      "bytes": 3540,
+      "sha256": "20d0a8556d5d432990e21124c4df9a418915a0265b6e51c3f3f2c108a7fee026"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/transitions.csv": {
+      "bytes": 219698,
+      "sha256": "c83c4ff1ed99ada67da4dbb22f5372762933725fb8f8cba7c40dec96a9111a2c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201336/weights.csv": {
+      "bytes": 831502,
+      "sha256": "3e49f06b3e0cfe3f90d318690f9b5e7a773c7a9a89af922d60397e3bf57c64ec"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "65ecee01171b578ec850a2c53f93e1eb63e5e25e7e2f4bbd2152f2e54fe6362b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/diagnostics.json": {
+      "bytes": 22062,
+      "sha256": "ce266c5aa3ba41befc22f0fc8e85c54a7a8700866f5e90a555a36f635b46ed5c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/issued_experts.npz": {
+      "bytes": 4896816,
+      "sha256": "ba49b19c23a66353049affbb4b44bcf0fbdf55501bbf0bc614bbe18d8100654b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/per_seed.csv": {
+      "bytes": 1108,
+      "sha256": "fd1c58d036f3876b3c61a4f1c8a1d20a11c95f35c8f2228c698a5c2fd655b027"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/phase_per_seed.csv": {
+      "bytes": 4789,
+      "sha256": "9fbff6a8ff3595b8b15ac513047d2cb59e7963af26236e54c78ad64606daffa5"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/predictions.npz": {
+      "bytes": 1408288,
+      "sha256": "a0798e8a6ea04d035e76aa4974288af23ed339d0c3bc2d5ea687da11a900df88"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/state_per_seed.csv": {
+      "bytes": 3543,
+      "sha256": "778ee4aecc8c88f9b68a50b05774212885cd2326a25802c28911d29d2fd09c9a"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/transitions.csv": {
+      "bytes": 219716,
+      "sha256": "71934075e0ca0cf3f3f5b5521b92982b340ab02f3c4364872fa4630cfb820514"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201473/weights.csv": {
+      "bytes": 828714,
+      "sha256": "d6fa74f8271fcc2fca2afe364c39e967de8f059a5f1b6039809e5a1f41234f6f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "1a47352c57487ba86bd42bc02ae1ab720cfd32b255cda10be1e84c0dc78f15ef"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/diagnostics.json": {
+      "bytes": 22071,
+      "sha256": "f13b983a6d32831e2e7715b082f67e393804fa892fc19f7dcfd81146947e97be"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/issued_experts.npz": {
+      "bytes": 4841743,
+      "sha256": "d0cbab7ca8dd351be31eadb75ac27708fd33b985526eea30e4e634a47415b321"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/maturity_events.npz": {
+      "bytes": 125426,
+      "sha256": "d2cb57b9d9bc3345999fdc2822e31987d0b10419ecbd73f0be2c75f6f2e78b02"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/per_seed.csv": {
+      "bytes": 1111,
+      "sha256": "bf0dd5bc889dd01ef34951038d930406ae3750c3d734669603b2da423a474c36"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/phase_per_seed.csv": {
+      "bytes": 4785,
+      "sha256": "91495e758a0a7fa7e70709d695bac8ea64d02fbbdc601fea279d3b03520aa608"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/predictions.npz": {
+      "bytes": 1401999,
+      "sha256": "16f0567690139357a75799f013e5089d20acea933b154528503381b8980c7481"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/state_per_seed.csv": {
+      "bytes": 3539,
+      "sha256": "184bb170e8a66ed922f0c2de5be7e507cc50d74faef47e8421b17dccef00ec83"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/transitions.csv": {
+      "bytes": 219414,
+      "sha256": "2874d1956cd3bebaa1cf806217507c1d90649e97c4c8d5205da3abb17cfdd3b2"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential3_seed26201610/weights.csv": {
+      "bytes": 828173,
+      "sha256": "e6c7931f6606f6cb9fb87cec541f94f95dc63b4d57ba9816b25beb93862ae577"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "b9e350b178866a9142a5650fc32500c17fae15c5e7977e60fb8bf79fdced4ea8"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/diagnostics.json": {
+      "bytes": 21929,
+      "sha256": "51fadbbe87666a4ed315d049acfa071bd4c768766e72bed538a38b80975a674e"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/issued_experts.npz": {
+      "bytes": 2808791,
+      "sha256": "45174459e59cd0542d17a8ac2357403a8d429cdb90a6fbe339baaaca7ef8d024"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/per_seed.csv": {
+      "bytes": 1108,
+      "sha256": "c0b3b0878376d50188b2f0388cb5c217542af2a001fab7944de70973a432708b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/phase_per_seed.csv": {
+      "bytes": 4776,
+      "sha256": "da9d7c7691e4411ac0481346a731aa05b82f4eb6055ac70932bbbd3f54b226b2"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/predictions.npz": {
+      "bytes": 812843,
+      "sha256": "6e01dc4eb1c874ce73145017284cd996fb2b9d48bebdb6f60f7d7e9025d2c567"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/state_per_seed.csv": {
+      "bytes": 3542,
+      "sha256": "22514313a43effaec5e4b6d397d3b997a4e19794bb594b551963a54deff96ad9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/transitions.csv": {
+      "bytes": 217751,
+      "sha256": "317ed82f8add5d69b6516892dfa17469fdc64692ffb404b2d2fda4bdb28b439d"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200103/weights.csv": {
+      "bytes": 767069,
+      "sha256": "db40226548741a0cd0efd1d7d3c4e1f78f536ca6498c63e285b4c260255aa25c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "4dbfc4f689ff7d327d7ff1c21aaa804f843c365272bf1203a8cb9adac858709b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/diagnostics.json": {
+      "bytes": 21952,
+      "sha256": "c9ee819dc6856130309294c0a994340b0d39ced668b9a888138c8c8de15e0de3"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/issued_experts.npz": {
+      "bytes": 2771623,
+      "sha256": "d26eae15ff12152245c1488b084078d073284ac8d60de76807227198d66ecebb"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/per_seed.csv": {
+      "bytes": 1105,
+      "sha256": "ded4d35ba1aa18e2d69f346b4e819bee5e3c068d6a42d5d1f6f46df95a89b63c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/phase_per_seed.csv": {
+      "bytes": 4769,
+      "sha256": "3061c162dacbb0b8ae284527bba321330fee7cb8bd5542b914b979bf30f43ac4"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/predictions.npz": {
+      "bytes": 804599,
+      "sha256": "a29788e7e2ffd05100ac81564d421f1fcfd5431e5df74854b0dff34800e5fe05"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/state_per_seed.csv": {
+      "bytes": 3543,
+      "sha256": "5e6a7c1e903a6f6e395c59c409ff0c6ba9f04cede83d338f6f6c22d79d356842"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/transitions.csv": {
+      "bytes": 217130,
+      "sha256": "e662f3547b9734d9251d04a89de557b28797e61feda3e230b3c5082fbeb45d30"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200240/weights.csv": {
+      "bytes": 771574,
+      "sha256": "b8494772d707b50dda5620d7eeca46c0c8b9d634deb3f53d77cd1e4fe919e42d"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "a0bbbac5f2d1715a3e55f224f3593e97cee4122efcd431d360eb6295b162993d"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/diagnostics.json": {
+      "bytes": 22020,
+      "sha256": "0224900f5439dc440fb95b291cf60293b3f0629385062be1c9c77b90e9177c25"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/issued_experts.npz": {
+      "bytes": 2826146,
+      "sha256": "a335d217dcd36cb869fd9b771222d0fbd391c74f2d33a0c4d8ea490a1a54b729"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/per_seed.csv": {
+      "bytes": 1105,
+      "sha256": "c0619504abe19c5a14f2990b8a1fd6cd3aed759e333b2759843887811cb5c48b"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/phase_per_seed.csv": {
+      "bytes": 4776,
+      "sha256": "e89e4d5f3c19aa202f65229ee96eab24fd238da123502f32f505a0efca8cc573"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/predictions.npz": {
+      "bytes": 819002,
+      "sha256": "56dbfe735f74091ae4a82ae7eb551e324edc328bdf4ad0011b5fd526710f27bf"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/state_per_seed.csv": {
+      "bytes": 3544,
+      "sha256": "499df919f18de1618c98d129770009b4ea85757a30897da55fd31a0c80a2b860"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/transitions.csv": {
+      "bytes": 218929,
+      "sha256": "e0676c289220fb2a53fdf854d6afc88634aaa5a98d02b7f995b356d7092f72ee"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200377/weights.csv": {
+      "bytes": 773207,
+      "sha256": "04048e175028e1ae562107e552c2aed3b6ca545efbf977c3d9c81faa5ef343e9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "22c1db9c085a78bda583015f6cd435aeff11700fee13c0d7cb3c4c9da34c1421"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/diagnostics.json": {
+      "bytes": 21931,
+      "sha256": "ec8383ff68df26f17b2c0f35350b908ae57249d569902bbd688c3d2e3d797acc"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/issued_experts.npz": {
+      "bytes": 2846842,
+      "sha256": "4b1be3c4c1861120f0031e4cf82faa9c24dfbff2664c5d6d6a38571172cc8b2d"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/per_seed.csv": {
+      "bytes": 1109,
+      "sha256": "eb47838a137e48f505251aeaff8a9a2179fadee9a7feea2da7f1b6926827dde6"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/phase_per_seed.csv": {
+      "bytes": 4768,
+      "sha256": "9ed5fb8860fbc3b5533eb420feded6537c9bc2dad9997194bf80b6b2fd8094ec"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/predictions.npz": {
+      "bytes": 819382,
+      "sha256": "8359446c0f718bed99783dabf250386aa98b8c09a4871c3a9f264716cdba932c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/state_per_seed.csv": {
+      "bytes": 3543,
+      "sha256": "4445d11d3a45342b22be47fc85cde8cfc6c7aa21c4e1295a16456f1b20339d56"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/transitions.csv": {
+      "bytes": 217987,
+      "sha256": "7246ee07e200e4362b3397ea66e549ef38c81aacadf9d6d99b8048e497f8fe3a"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200514/weights.csv": {
+      "bytes": 772800,
+      "sha256": "6128629a8a1a5fb51125ca73478bd7375fb9022bf1ad6df4e50fd9822ed9e161"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "8d9a3d86de2c75a9b057747ef419014a53acb7a41a86fd480bf7f5213c8ce6ee"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/diagnostics.json": {
+      "bytes": 21976,
+      "sha256": "3c05b5771e4febbd72335c8224f07e2eacdbf28adee8f6ad4b4f5ed72458d8bf"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/issued_experts.npz": {
+      "bytes": 2806960,
+      "sha256": "14b0138c3b541390546857150e625468d40e86f246198ac6eb9094532e3c9b1f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/per_seed.csv": {
+      "bytes": 1111,
+      "sha256": "da341d128f87ccb845eeeb3a0169253f09ae2c07de76a3a5568daa4c24867052"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/phase_per_seed.csv": {
+      "bytes": 4780,
+      "sha256": "a5f2a483da7aa92b88b61137567d663f2378c685480dccd80e2d4b9215f9a949"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/predictions.npz": {
+      "bytes": 812936,
+      "sha256": "0c75353184189277e806f4f9f346df13160226318f37ddc98feceadcfd27a0d8"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/state_per_seed.csv": {
+      "bytes": 3543,
+      "sha256": "79396eaabd803c40a4e5ab9864df26daec348691067b5369126b1781639496e1"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/transitions.csv": {
+      "bytes": 218910,
+      "sha256": "0b4311fa9ee80a60c91ea4d6260d1a651d375e3f196367aed207bd010caade1c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200651/weights.csv": {
+      "bytes": 767112,
+      "sha256": "f68d93181100a2c3b3bf956c6e436ef0c9ab492a5730faa64d0c6fb40ceccd1a"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "4f9b116b55ee32edb4f4dfe0e0f13df7fd2b39e63dd94031294314f1a537e3b9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/diagnostics.json": {
+      "bytes": 21992,
+      "sha256": "f98cdcec51a18a1b7dd11fb17c32a90c9e437cbc8008272aea47459fefa486ca"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/issued_experts.npz": {
+      "bytes": 2771289,
+      "sha256": "2fcbe108259d4e23f51f02aff3232d4269ede554512aad77e833360de31b18f8"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/per_seed.csv": {
+      "bytes": 1110,
+      "sha256": "6bbb7fa79494339e13e6b8972e608ff28dd319e0641b7e88ef4a7ca787e5d735"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/phase_per_seed.csv": {
+      "bytes": 4771,
+      "sha256": "85e8df67ece718ed45f6a7000a2679f83a425f737a5f20e4d35043e8b008de3e"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/predictions.npz": {
+      "bytes": 807456,
+      "sha256": "0c8b34004c6fbc767b847bb47ccc4a7d0c8cf88fb31dab6c114b57c3c9d498c9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/state_per_seed.csv": {
+      "bytes": 3543,
+      "sha256": "02528e9fa299bc0ac094e6eefeca6554fa1cccf709ca3f6977071fc7589a8c0c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/transitions.csv": {
+      "bytes": 220608,
+      "sha256": "88e7fb07ff5a9ba241988f7e2b25d3cbab2583e0023bcd1f1cac73c3f390e897"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200788/weights.csv": {
+      "bytes": 764811,
+      "sha256": "d28cc6ea5caf716edfabc30cff03db28e17b27aa86214ae37c03075e1e874957"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "9465f3f7420768927c00b4f6ad570d354c1e25967f8b66dd30354ed79d9f827d"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/diagnostics.json": {
+      "bytes": 21995,
+      "sha256": "ba9c60454430451c2b63044223fc5851245ae1d1c3031f91d59c9387d6c67397"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/issued_experts.npz": {
+      "bytes": 2808668,
+      "sha256": "7b5f2026a608500729e645d49d7c7e4ad7b54e0597ef464ad9395bef7d268713"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/per_seed.csv": {
+      "bytes": 1106,
+      "sha256": "2463e1c8fde6b27fef8443c3bea26536a0b0810e6123d42d5a42a636aef1dfe0"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/phase_per_seed.csv": {
+      "bytes": 4781,
+      "sha256": "74fb78c3411a1f560484128edfb53515b0b92b98b7b972900086021733fdba22"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/predictions.npz": {
+      "bytes": 809077,
+      "sha256": "594fc5e3f2859e6601c6d0a94e9a74fa37af854d85132848c85314605d29c7c8"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/state_per_seed.csv": {
+      "bytes": 3544,
+      "sha256": "9166b203e7773c3148f1b85418595672a5beca7604ae443d7f39c683dec80ecb"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/transitions.csv": {
+      "bytes": 220189,
+      "sha256": "fbe3fa72c4dd014b4b3a08a5a9ae9bb2cc189615cc136ab113d66e842d27f244"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26200925/weights.csv": {
+      "bytes": 769439,
+      "sha256": "dd4ed1e18649e9504b46b2aa6076f82c624e5193f0af4fbf126015788570adcb"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "6c725f452e708c36c47b0dd7bf1b0571046cc0086e2c52f407e5667b5becf246"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/diagnostics.json": {
+      "bytes": 21925,
+      "sha256": "f78d460704741565f5bde2e98e34359edc3bce19160992f6bc23457ef915c113"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/issued_experts.npz": {
+      "bytes": 2755403,
+      "sha256": "3ced094c0cf3eae4843b961f4b73628c26b411be44367c8df4d11ec3d9c0694e"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/per_seed.csv": {
+      "bytes": 1108,
+      "sha256": "9771a654af4651caa5c01923b45bd5b1d2b9a72b1575ea8d6d412861700f159d"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/phase_per_seed.csv": {
+      "bytes": 4772,
+      "sha256": "21b05ab3062b53b12c1b78c4498a99c915bd469274a173a467d02b1169e190e1"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/predictions.npz": {
+      "bytes": 794647,
+      "sha256": "e1060d9d09e17e0697195b784940cf56bffdab480c5d2033828f54cb39432845"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/state_per_seed.csv": {
+      "bytes": 3537,
+      "sha256": "9615b7f88f7819dfaa37d0bf176430b536624e7fdad30ccbfa77be74d430ca25"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/transitions.csv": {
+      "bytes": 217295,
+      "sha256": "cdf69ecb5434797918ec2379c8cf869cdba564ccb4962c8b29a54db98cf227c6"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201062/weights.csv": {
+      "bytes": 763543,
+      "sha256": "d38326e520579f97cba2fdc33151f30b06045ae81d11585bdf3c6e31f893b2c2"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "6b26728b08a32dc3a35fea48aba74682aed7106514ee4c05896b09a48a300f34"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/diagnostics.json": {
+      "bytes": 21936,
+      "sha256": "d9ed15f8dcab581bd579d78f2e6c0a004dc3f33c9bd97b04fe2b74270c247ed6"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/issued_experts.npz": {
+      "bytes": 2767498,
+      "sha256": "4ace5f070f16eac2f660c6fa3d1ffcdae6601dffdfcaf118ea734d26fbba58fa"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/per_seed.csv": {
+      "bytes": 1110,
+      "sha256": "9cce805df1395d9d190b01535ccb8a8590ed096a8004dbac7bd94cdf9820c826"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/phase_per_seed.csv": {
+      "bytes": 4776,
+      "sha256": "0059167d8dc7f537d2337cab110ce72ab59e3cac0ddb2ae2340ef486d4e90969"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/predictions.npz": {
+      "bytes": 806190,
+      "sha256": "e7ede5d22f6bab3820a1d4c839e4335c38aa7c8b6fc0a243467707190f33ba0c"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/state_per_seed.csv": {
+      "bytes": 3539,
+      "sha256": "2c1cdfb6db91fe931dd42344898611bfdc93b89c4ce574cbed4c2cd427a4b929"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/transitions.csv": {
+      "bytes": 217542,
+      "sha256": "c102b9b72ca36f05710a079df117058d508f14c3b9f13239bcc17497b6259a36"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201199/weights.csv": {
+      "bytes": 768483,
+      "sha256": "c1c965e289c8589d065314d36b1024e1f5bd9e9a389921e2e83ef66dccb39dcc"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "b85624bdbb3cefc634c83d105dd45a3ffc5fca4d4b675ddb940ae8dd4ad1c9a1"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/diagnostics.json": {
+      "bytes": 21933,
+      "sha256": "8e79703ef3a47cd1964b50f0f6c1a771492b95909919cebda7829f5aaf237038"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/issued_experts.npz": {
+      "bytes": 2803742,
+      "sha256": "377f90010911325a8fededad59459e4e2d13617b4d94eb2d38b22f467ead4881"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/per_seed.csv": {
+      "bytes": 1106,
+      "sha256": "7998749bbac82d74e293753bfe6c7116edbc693227b26a5e8cc61ddfd5f1b2c1"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/phase_per_seed.csv": {
+      "bytes": 4780,
+      "sha256": "bb41c6bc456e78ca49524e232fd439e49b1a7e6acb70b31b30f3c509f86bc6bd"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/predictions.npz": {
+      "bytes": 811223,
+      "sha256": "cafb7f92fd31b86511dcd558db00fcc5b06cbc9d0a829d185a4d1a13be8932c2"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/state_per_seed.csv": {
+      "bytes": 3543,
+      "sha256": "3b6879f11897c14d094308d54adaa10401fce23be37045d7f03fa0756d8ab233"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/transitions.csv": {
+      "bytes": 217483,
+      "sha256": "98c59504d44ce164c0d0cfaa7c24e3948b091cef85bb2c7c799497cd02a603d9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201336/weights.csv": {
+      "bytes": 771461,
+      "sha256": "5455856222d6ec16efd1544a3a8017c79004154f86190a71ee668cb6051f5ed8"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "2fac55feec6250783653e9c1211c6540bf90a915aa256b1336489603c99ece3e"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/diagnostics.json": {
+      "bytes": 21999,
+      "sha256": "9d1c105791c1cc0c22ff8e1cb1cfeb10b147d260ac177d1f1fae6f51c6b6b34f"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/issued_experts.npz": {
+      "bytes": 2800248,
+      "sha256": "b308227536a064af5f828928cc10ae6bd0fc882a41a56893758a7b5883fdc889"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/per_seed.csv": {
+      "bytes": 1111,
+      "sha256": "8d37236bbb4cfddccb49b7320d366beaf4887f77d7704b0c75f5a7510db365b9"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/phase_per_seed.csv": {
+      "bytes": 4777,
+      "sha256": "cb5086f8c819c536646a2f2f1a9b8ce53d786544410afa1774388dfad0cf3c29"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/predictions.npz": {
+      "bytes": 806582,
+      "sha256": "1f9265ea0188b10d3a4e482cc4edf482fd4b73e8126c9ad488ce3279b83ccfa7"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/state_per_seed.csv": {
+      "bytes": 3538,
+      "sha256": "37d097c49d9bfcb83b1144ecf646dad428995f005f79b7601c63c2bffabf19cd"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/transitions.csv": {
+      "bytes": 218632,
+      "sha256": "452c9b17dfd85ab29a9f536d7fcba45cdba9067021456093a82b326dd69d48fe"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201473/weights.csv": {
+      "bytes": 766990,
+      "sha256": "abb3fbaa75ac60cfc1d65ee467b8593cc939cb7385157b16faf580ca869eae64"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/case_complete.json": {
+      "bytes": 3032,
+      "sha256": "7696c418a22bcf7dfbbf84af9686039b512b82601d15488d6587d1339592fa5a"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/diagnostics.json": {
+      "bytes": 22001,
+      "sha256": "e46a1148eaceb3b55a337d08fedcac2c40930acb432717b57c14f58c19d233b3"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/issued_experts.npz": {
+      "bytes": 2744512,
+      "sha256": "58eb2169c3e5028076eb590d32cc83188b2adf0a2d0da2d59b01f031f1ceca97"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/maturity_events.npz": {
+      "bytes": 83743,
+      "sha256": "b9311a9aeb55f411bd736dbe3c6293d4fd39b7da7e13b8767eab2a033d04a580"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/per_seed.csv": {
+      "bytes": 1109,
+      "sha256": "0af7bfde0933a38febe40e5c204db9a6e6643f1f546631cceda08001a79a72c3"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/phase_per_seed.csv": {
+      "bytes": 4781,
+      "sha256": "330bd700c56664f06471bd3c427c076e0b11c1aa126a1d3e44165c5c30b4a721"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/predictions.npz": {
+      "bytes": 801202,
+      "sha256": "2c00e98fb09aabce5b08d87c319007f8ac364728f6d82ec0a40b4a5cddd63e1a"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/state_per_seed.csv": {
+      "bytes": 3539,
+      "sha256": "8b92ad9c1d7639b8541997893de795c60f54f4615cb2066013dc785cc8153794"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/transitions.csv": {
+      "bytes": 218705,
+      "sha256": "3e8ce84094fdf1c5e860e4f7ee5aa473c3f3c8b4eba51a162e8cb41c7ec32ad4"
+    },
+    "energy-v15/artifacts/v15/market/development/DE_KN_residential4_seed26201610/weights.csv": {
+      "bytes": 764406,
+      "sha256": "9a3a5bb2705a46c1805afb95b6f9f17b4d404ecf7646e7cda7d88eb72903bf32"
+    },
+    "energy-v15/artifacts/v15/market/development/completion.json": {
+      "bytes": 2565,
+      "sha256": "e13503484e74bd2c45000a0418f13f2441cf509b779e7864becd80321fb5c31f"
+    },
+    "energy-v15/artifacts/v15/market/development/execution_lock.json": {
+      "bytes": 2886,
+      "sha256": "b91a5a133c999ddc57e355ca72e8929cdd12ed4950d57c212c00247924d9d3ee"
+    },
+    "energy-v15/artifacts/v15/market/development/harm_checks.csv": {
+      "bytes": 943,
+      "sha256": "54a021832ea2f53be3d6c63e7e2b93baf9fd8552f18e9b113dabee0bb5616fba"
+    },
+    "energy-v15/artifacts/v15/market/development/independent_verification.json": {
+      "bytes": 11888,
+      "sha256": "1a55e016a94365a07f65e7623978f71880cc4ef5d18fa069237eefdf87edc73b"
+    },
+    "energy-v15/artifacts/v15/market/development/paired_primary_rows.csv": {
+      "bytes": 2504,
+      "sha256": "3b2e9ab792466f8e2ad3c73afa69257dcc3ce0b106cb8c9452ad0fa7df3a2854"
+    },
+    "energy-v15/artifacts/v15/market/development/per_seed.csv": {
+      "bytes": 73820,
+      "sha256": "f5b40af2c5e03bc1aa6c849f1bd545c9ada63334e4f7165c8552b8ba007c0554"
+    },
+    "energy-v15/artifacts/v15/market/development/phase_per_seed.csv": {
+      "bytes": 273257,
+      "sha256": "0a4ee0c2c5af96cdc9b462fd0c7080f78995a716a95805d5d9d6df2f12d06186"
+    },
+    "energy-v15/artifacts/v15/market/development/primary_comparisons.csv": {
+      "bytes": 676,
+      "sha256": "cafb02548ff5ceb56201c59e67d262c9b8e20a75b823edd0cc37b271e18c2ed7"
+    },
+    "energy-v15/artifacts/v15/market/development/runtime_comparisons.csv": {
+      "bytes": 47148,
+      "sha256": "f9fc9e52cfb596355c4a76e8ecebac8727640061233b139e2eda76a60f2fd8fb"
+    },
+    "energy-v15/artifacts/v15/market/development/selection.json": {
+      "bytes": 3575,
+      "sha256": "de5ca8ac52dd1da25f2b508077b9475d8ac3a0611a4c64e0007102f288e864fe"
+    },
+    "energy-v15/artifacts/v15/market/development/state_per_seed.csv": {
+      "bytes": 198138,
+      "sha256": "523c2cc5a95e00af8c80efe0054d9a070a79e0bbaa722963e882a3f3911ea639"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/case_complete.json": {
+      "bytes": 3027,
+      "sha256": "d1ba6220f8e77de41af55aa8c8931d343b5179f0ea93f8fd9762296da91a3b1c"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/diagnostics.json": {
+      "bytes": 21617,
+      "sha256": "4cd673b7640fb241a1f18193170b385de680a3354f8a5183d0622a786e7903f9"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/issued_experts.npz": {
+      "bytes": 11114745,
+      "sha256": "593a1a5be170733f507b6255429ea56b22cd72107bccdaff68137871201557a2"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/per_seed.csv": {
+      "bytes": 1410,
+      "sha256": "e47cab067de0d5ea6be34691a689c34730ca7dc8014a85ac8cace6b8d3dfa7de"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/phase_per_seed.csv": {
+      "bytes": 4544,
+      "sha256": "b4b92427f9c9727e153dccdd689456a3c81d2dbd3ab77a800850e8ae16db0581"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/predictions.npz": {
+      "bytes": 3334687,
+      "sha256": "c5cd65bac3a53aaac63f943a2d4672491a47778db762a6dd4e3fa4efbfe49aad"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/state_per_seed.csv": {
+      "bytes": 3330,
+      "sha256": "b2b8d9af2c80b13e445d39613769c609431d01d4151cbac5fe284a657c237973"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/transitions.csv": {
+      "bytes": 94621,
+      "sha256": "af3c55d38104f7f68b85caeb5cf6bf93fe967faa59e52c44916fadcf3ff8ddf3"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200103/weights.csv": {
+      "bytes": 471918,
+      "sha256": "b9a8405c51f757fd87397cf5ef193015c24bc5e71e0bd0d67165c79a20b3649c"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/case_complete.json": {
+      "bytes": 3027,
+      "sha256": "a3bd95ea82f11ad2f09afef635ff78965889c8d7d432778a7ac05a78efa00ded"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/diagnostics.json": {
+      "bytes": 21634,
+      "sha256": "0ccdaf2de8cfec0251bd4c02f2f52fc18a75da7ddd0c34c681b6e96b4a4f9d73"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/issued_experts.npz": {
+      "bytes": 11085727,
+      "sha256": "1b051be23f62d9bff6dd032675c7253d171c81823eda7844157cf9d01ca15470"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/maturity_events.npz": {
+      "bytes": 332623,
+      "sha256": "c67bb199b174e4d294d5f02061654684fd8f634b0c8c45cda4c1d7a0540121e6"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/per_seed.csv": {
+      "bytes": 1411,
+      "sha256": "e052b661d32412e5268262a92cebd07fe14ac2ca9bdb629004e86289e7026242"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/phase_per_seed.csv": {
+      "bytes": 4539,
+      "sha256": "73b617de0cc2ab0a4ae9a66a1a1b4e2f2a24daf9c879a6c58b497f7b619400d2"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/predictions.npz": {
+      "bytes": 3336834,
+      "sha256": "db6633519a6c5a911afb4aa52cffe7142d52bae7f6fd87c2d5e4cffbe7847ebb"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/state_per_seed.csv": {
+      "bytes": 3327,
+      "sha256": "4ab565e10cb6c32a8795753af5d9e83d9b134e64987435ae6f7822313844184d"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/transitions.csv": {
+      "bytes": 95981,
+      "sha256": "9110fb9d46b19222e81d2d7a473f6ecca1cb6e1226832b7ce9033226f9172fd4"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200240/weights.csv": {
+      "bytes": 477868,
+      "sha256": "62c0836bcf2e4db4bf92de4232f8c2f8acb8927456e312b51cd5d7117aa8d572"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200377/case_complete.json": {
+      "bytes": 3027,
+      "sha256": "0cd841ea376ed84d652501314bd3c0d19729521efdcb1020fe71a2349a466f21"
+    },
+    "energy-v15/artifacts/v15/market/development/tetouan_zone1_seed26200377/diagnostics.json": {
+      "bytes": 21560,
+      "sha256": "cb61391358bae5ca48a45e18ed6e026f4a525698dfcb3ae6d599aa9cfb7190b9"
+    }
+  },
+  "project_evidence_files": 673,
+  "sha256": "c81211890257de97d026e3bec8fabb842aa754c4d8d002c8388b24326d4c28e5",
+  "uncompressed_evidence_bytes": 421397067,
+  "verified_utc": "2026-11-30T15:39:38.128836+00:00"
+}

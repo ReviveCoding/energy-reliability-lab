@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "all_anchors_exactly_zero": true,
+    "all_development_selection_input_boxes_and_conservative_state_envelopes": true,
+    "continuous_test_increment_constraints": true,
+    "convex_path_preserves_all_affine_efficiency_vertices": true,
+    "exact_gray7_endpoint_fallback": true,
+    "exact_singleton_t_critical_and_degrees_of_freedom": true,
+    "exclusive_final_receipt_refuses_overwrite": true,
+    "noise_contract_scope": true,
+    "observable_router_stability_support_and_invalid_input_fallback": true,
+    "original_allocation_and_144_pair_costs": true,
+    "plan_arrays_are_immutable": true,
+    "response_metric_equivalent_to_frozen_evaluator": true,
+    "runtime_APIs_exclude_true_strata_noise_and_audit_responses": true,
+    "seed_separation": true,
+    "unpurchased_audit_poison_invariance": true
+  },
+  "contract_test_seed": 17900103,
+  "final_seeds_used": false,
+  "n_checks": 15,
+  "passed": true,
+  "tested_at_utc": "2026-11-30T11:31:03.713957+00:00"
+}

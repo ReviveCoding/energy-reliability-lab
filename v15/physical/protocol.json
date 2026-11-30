@@ -1,0 +1,207 @@
+{
+  "version": "PhysicalTwin-Audit-v15",
+  "entropy": 202611301504,
+  "development_seeds": [
+    28200103,
+    28200240,
+    28200377,
+    28200514,
+    28200651,
+    28200788,
+    28200925,
+    28201062,
+    28201199,
+    28201336,
+    28201473,
+    28201610
+  ],
+  "calibration_seed": 28500103,
+  "calibration_trials": 20000,
+  "nominal_sigma": 0.04,
+  "alpha": 0.025,
+  "numerical_alpha": 0.0001,
+  "quantile_simulations": 65536,
+  "test_pairs": 1024,
+  "practical_menu_margin": 1e-05,
+  "practical_mae_relative_improvement": 0.01,
+  "mechanisms": {
+    "no_order": 0,
+    "weak_order": 1,
+    "strong_order": 3
+  },
+  "cells": [
+    "matched",
+    "temperature_only",
+    "degradation_only",
+    "temperature_and_degradation"
+  ],
+  "noise_modes": [
+    "gaussian_nominal",
+    "gaussian_scale150",
+    "gaussian_heteroscedastic",
+    "gaussian_correlated",
+    "student_t4_stress"
+  ],
+  "gray_box": {
+    "temperature_min": 8,
+    "temperature_max": 43,
+    "soc_min": 0.15,
+    "soc_max": 0.85,
+    "power_max": 3,
+    "cumulative_charge_max": 18,
+    "cumulative_discharge_max": 18
+  },
+  "cost_contract": "Audited primary policies cost exactly 144 pairs: IID target108+audit36; correlated target72+audit72. Legacy source72+target36+audit36 costs144. Original block3 diagnostics use source72+target36+audit36, target108+audit36, or target72+audit36 (108 total). Unchecked36/72/108/144 cost their exact target-fit pairs. Offline development supervision and calibration are separately disclosed.",
+  "statistical_contract": "Two primary contrasts; seed-level internal averages; two-sided paired t and exact sign tests with Holm; pointwise95 CI; family-Bonferroni one-sided95 practical1percent upper; no final retuning",
+  "information_contract": "Observable temperature and purchased fit coefficients only. Development teacher labels are independent post-audit validation MAE. Runtime candidate, grid weight and audit counts freeze before audit responses; audit selects lambda only.",
+  "certificate_contract": "Conditional fixed12point uniformly weighted menuMSE only. Original4candidate allocation unchanged. Singleton exact t(1-alpha,df); retained weighted baseline uses alpha weights .1/.7/.1/.1. IID unknown-common-variance Gaussian df24; correlated independent12DGaussian vectors with arbitrary within-vector covariance df5. Original block3 diagnostics df2. No continuousMAE or hardware certificate.",
+  "calibration_geometries": [
+    "beneficial",
+    "near_zero",
+    "adversarial"
+  ],
+  "cpu_only": true,
+  "selection_seeds": [
+    28300103,
+    28300240,
+    28300377,
+    28300514,
+    28300651,
+    28300788,
+    28300925,
+    28301062,
+    28301199,
+    28301336,
+    28301473,
+    28301610
+  ],
+  "final_seeds": [
+    28400103,
+    28400240,
+    28400377,
+    28400514,
+    28400651,
+    28400788,
+    28400925,
+    28401062,
+    28401199,
+    28401336,
+    28401473,
+    28401610,
+    28401747,
+    28401884,
+    28402021,
+    28402158,
+    28402295,
+    28402432,
+    28402569,
+    28402706,
+    28402843,
+    28402980,
+    28403117,
+    28403254
+  ],
+  "contract_test_seed": 28100103,
+  "stability_range": 0.25,
+  "minimum_development_seeds": 6,
+  "hard_stability_votes": 6,
+  "support_radius": 3.0,
+  "harmful_adoption_excess_tolerance": 0.005,
+  "primary_candidate": "selected_guarded_observable_tree",
+  "primary_reference": "v12_gray7",
+  "primary_family": "physical_v15_two_contracts",
+  "primary_contracts": {
+    "iid": [
+      "gaussian_nominal",
+      "gaussian_scale150"
+    ],
+    "corr": [
+      "gaussian_correlated"
+    ]
+  },
+  "historical_v13_source": "unavailable; exact replay pending",
+  "decision_inputs": "purchased fit observations and measured inputs only; no latent stratum or noise labels",
+  "development_rule": "12 new development seeds fit observable cost-sensitive trees; 12 selection seeds choose among two fixed guarded depths without refitting; 24 final seeds sealed until lock",
+  "baseline_aliases": {
+    "v12_iid_singleton": "iid/v12_gray7",
+    "v12_corr_singleton": "corr/v12_gray7",
+    "target108_joint": "iid/family_audit",
+    "target72_block6": "corr/family_audit",
+    "legacy_joint": "iid/legacy_joint",
+    "legacy_block3": "corr/legacy_block3",
+    "target108_block3": "corr/target108_block3",
+    "target72_block3": "corr/target72_block3",
+    "iid_weighted": "iid/v12_weighted",
+    "corr_weighted": "corr/v12_weighted",
+    "unchecked": "target36_unchecked,target72_unchecked,target108_unchecked,target144_unchecked (Gray7)"
+  },
+  "calibration_excess_bound": "One-sided simultaneous95 exact Clopper-Pearson upper for positive paired harm discordance probability, Bonferroni over all required geometry/weight/contract comparisons; conservatively ignores negative discordances.",
+  "debug_seeds": [
+    28100103,
+    28100240,
+    28100377,
+    28100514
+  ],
+  "calibration_seeds": [
+    28500103,
+    28500240,
+    28500377,
+    28500514
+  ],
+  "teacher_audit_draws": 8,
+  "selectable_variants": [
+    "safe_depth1",
+    "safe_depth2"
+  ],
+  "diagnostic_variants": [
+    "point_depth2"
+  ],
+  "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "teacher_audit_stream_base": 35000,
+  "learner": {
+    "weights": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "development_seeds": [
+      28200103,
+      28200240,
+      28200377,
+      28200514,
+      28200651,
+      28200788,
+      28200925,
+      28201062,
+      28201199,
+      28201336,
+      28201473,
+      28201610
+    ],
+    "minimum_leaf_records": 16,
+    "minimum_leaf_seeds": 8,
+    "minimum_leaf_win_fraction": 0.6666666666666666,
+    "leaf_alpha": 0.1,
+    "split_quantiles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "minimum_split_gain": 1e-12,
+    "stability_vote_fraction": 0.75,
+    "stability_range": 0.25,
+    "support_radius": 3.0
+  },
+  "selection_rule": "minimize maximum relative primary MAE across IID/correlated contracts; tie favors safe_depth1; no refit",
+  "historical_v14_registry": "artifacts/v14/physical/selected_parameters.json",
+  "prior_version_scope": "All baseline/evidence/v14 source and prior artifacts remain unchanged; v14 final findings motivated hypotheses only."
+}

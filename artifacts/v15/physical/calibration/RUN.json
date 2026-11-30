@@ -1,0 +1,10 @@
+{
+  "artifacts": {
+    "artifacts/v15/physical/calibration/PLAN_LOCK.json": "a3f19e41feb483ce4634cde43fc74f9e63985140520fd52cbfb91c38508b6e1a",
+    "artifacts/v15/physical/calibration/summary.csv": "b363ea2a8fdcf474c3c74335aa1b833b82e9ef3d865cc13a600f9b2677180db4",
+    "artifacts/v15/physical/calibration/trials.npz": "bd7152041acfa984ca7facf6466765d43b8fa9b30a179b0e51580ebb020b195e"
+  },
+  "completed_utc": "2026-11-30T14:53:46.110330+00:00",
+  "geometries_share_noise": true,
+  "independent_trials_per_noise": 20000
+}

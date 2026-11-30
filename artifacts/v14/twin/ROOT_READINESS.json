@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-30T11:58:18.085817+00:00",
+  "reviewer": "root",
+  "authorized_once_final": true,
+  "lock_sha256": "b80d58a71808bfda86114ae39b0c369cb7e87d661ff5e6268c14e572667ef218",
+  "final_targets_seen": false,
+  "checks": [
+    "full baseline digest immediately before final",
+    "11 timing/baseline/information contracts",
+    "3 missing-cell verifier tests",
+    "second-agent independent source and archive review",
+    "source/selection/prepared model hashes",
+    "two-site external and simulated-release scope"
+  ]
+}

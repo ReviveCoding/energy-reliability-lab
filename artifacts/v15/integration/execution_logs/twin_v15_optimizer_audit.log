@@ -1,0 +1,76 @@
+{
+  "created_utc": "2026-11-30T15:08:59.465687+00:00",
+  "audit_script_sha256": "45e61546cc90aaa1c2866b2b8e773fd764ceffb59c130610eeeb5974a83c28bf",
+  "source_lock_sha256": "b4ec67f8a219b37ea044a42702cd4fb25812fc7a2734d5ea809e3c91952e6179",
+  "no_runtime_imports": true,
+  "no_experiment_rerun": true,
+  "no_rows_removed_or_replaced": true,
+  "performance_impact_of_unsuccessful_exits": "NOT_IDENTIFIED_WITHOUT_A_SEPARATELY_PREREGISTERED_STUDY",
+  "interpretation": "finite issued intervals and verified scores do not establish global optimizer convergence",
+  "phases": {
+    "smoke": {
+      "offset_fits": 136,
+      "unsuccessful_offset_exits": 0,
+      "fraction_unsuccessful": 0.0,
+      "unsuccessful_status_counts": {},
+      "failure_objectives_finite": true,
+      "failures_retaining_previous_beta_exactly": 0,
+      "failures_accepted_zero": 0,
+      "largest_failure_objective_minus_zero": null,
+      "latent_fits": 2,
+      "unsuccessful_latent_fits": 0,
+      "latent_initial_starts": 4,
+      "unsuccessful_latent_starts": 0,
+      "global_optimality_claimed": false
+    },
+    "development": {
+      "offset_fits": 19248,
+      "unsuccessful_offset_exits": 11,
+      "fraction_unsuccessful": 0.0005714879467996675,
+      "unsuccessful_status_counts": {
+        "2": 11
+      },
+      "failure_objectives_finite": true,
+      "failures_retaining_previous_beta_exactly": 11,
+      "failures_accepted_zero": 0,
+      "largest_failure_objective_minus_zero": -0.01408462004097849,
+      "latent_fits": 60,
+      "unsuccessful_latent_fits": 0,
+      "latent_initial_starts": 120,
+      "unsuccessful_latent_starts": 0,
+      "global_optimality_claimed": false
+    },
+    "selection": {
+      "offset_fits": 19248,
+      "unsuccessful_offset_exits": 8,
+      "fraction_unsuccessful": 0.00041562759767248546,
+      "unsuccessful_status_counts": {
+        "2": 8
+      },
+      "failure_objectives_finite": true,
+      "failures_retaining_previous_beta_exactly": 8,
+      "failures_accepted_zero": 0,
+      "largest_failure_objective_minus_zero": -0.014564517670275112,
+      "latent_fits": 60,
+      "unsuccessful_latent_fits": 0,
+      "latent_initial_starts": 120,
+      "unsuccessful_latent_starts": 0,
+      "global_optimality_claimed": false
+    },
+    "final": {
+      "offset_fits": 38112,
+      "unsuccessful_offset_exits": 0,
+      "fraction_unsuccessful": 0.0,
+      "unsuccessful_status_counts": {},
+      "failure_objectives_finite": true,
+      "failures_retaining_previous_beta_exactly": 0,
+      "failures_accepted_zero": 0,
+      "largest_failure_objective_minus_zero": null,
+      "latent_fits": 120,
+      "unsuccessful_latent_fits": 0,
+      "latent_initial_starts": 240,
+      "unsuccessful_latent_starts": 0,
+      "global_optimality_claimed": false
+    }
+  }
+}

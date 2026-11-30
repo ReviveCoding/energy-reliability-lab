@@ -1,0 +1,21 @@
+{
+  "completed_utc": "2026-11-30T15:12:45.424808+00:00",
+  "decision": "retain_v12_gray7_globally",
+  "final_attempt": 1,
+  "independent_saved_data_verification_passed": true,
+  "locked_runtime_and_prefinal_bytes_unchanged": true,
+  "promotion_passed": false,
+  "scientific_execution_completed": true,
+  "scope": "24 new final simulator seeds; no scientific rerun; 63,360 internal performance rows are dependent within seeds",
+  "sha256": {
+    "FINAL_SUMMARY.json": "6a943bbd80a66feb3a91ef927c3f3a317573f63d20ea4c1a7fddd6dcc48b7e7f",
+    "ROOT_READINESS_REVIEW.json": "ba296304793e8ff639a4b789442763955304db964300270ddf6a972b12e73fb3",
+    "final/INDEPENDENT_VERIFICATION.json": "dcfe8d6e5a9ff5495513763460c361c6ea1482afa3dc5d9e32432bd151581f1c",
+    "final/RUN.json": "d45c331dadbec6a1cb365c88bf54aa2306362b3f51c528ff31f078bda4d11c85",
+    "final/primary_comparisons.csv": "f9393542c272047623fb3f88de964ec9dba164a2aaad621bd70a633f60c7eaa5",
+    "final/primary_per_seed.csv": "c3309206e8d5a3f09590ddd16dbf3a7e5a7db5248e279f42ed0446852cbbb287",
+    "final_run_started.json": "1be39aa507e260ed64d906f8c2c9f97b8af74b3d8c4b95ae94197c4987ed9797",
+    "protocol_lock.json": "9ef28b5a09fffb7f3b1021c18b6ff9b38366415ba171642456acb38201f12c88"
+  },
+  "source_commit": "ba957cdc506511e138b16ae0654f327d4a066d99"
+}

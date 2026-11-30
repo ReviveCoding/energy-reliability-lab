@@ -1,0 +1,23 @@
+{
+  "version": "11.0",
+  "authoritative_new_policy_configuration": "protocol.json:v11",
+  "inherited_sections": "study/v10 contain frozen generator/baseline parameters and historical descriptions; their old policies, statistics, macro and promotion prose are not the v11 analysis specification",
+  "primary_metric_column": "total_objective_mse_plus_price",
+  "primary_subset": {
+    "response_type": "heterogeneous",
+    "budget_per_case": 0.5,
+    "price": 0.02
+  },
+  "macro_conditions": 5,
+  "independent_units": 16,
+  "primary_families": {
+    "deployment_macro": 2,
+    "noquery_control": 5,
+    "mechanism_macro": 4
+  },
+  "costs": "initial_audit + deployment + monitoring_extra_query + unique_monitor_target_label; same purchased query and label not double charged",
+  "missing_used_at_clock": "pending monitor label; paid but not used in any earlier deployment decision",
+  "initial_audit_counterfactual_rows": "study generates common candidate evidence for policy comparison; actual policy screen/cost rows determine whether it uses/pays this evidence",
+  "mean_is_not_noninferiority_certificate": true,
+  "scientific_numbers_changed": false
+}

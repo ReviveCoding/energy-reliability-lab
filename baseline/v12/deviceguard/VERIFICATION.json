@@ -1,0 +1,144 @@
+{
+  "result_verification": {
+    "all_passed": true,
+    "checks": {
+      "full_grid_including_literal_null": true,
+      "complete_prespecified_seed_list": true,
+      "aggregate_grid": true,
+      "cost_ledger": true,
+      "objective": true,
+      "budget_cap": true,
+      "query_deadline": true,
+      "none_zero_cost": true,
+      "anchor_never_reopens": true,
+      "unchanged_updater": true,
+      "no_full_dp_claim": true,
+      "all_audit_receipts_including_null": true,
+      "audit_gain_identity": true,
+      "initial_audit_single_charge": true,
+      "all_price_budget_monitor_receipts": true,
+      "matured_only_updates": true,
+      "horizon_no_unusable_late_labels": true,
+      "stream_ledger_matches": true,
+      "paired_tests_CI_Holm_and_seed_directions": true
+    },
+    "raw_rows": 6720,
+    "aggregate_cells": 420,
+    "audit_groups": 720,
+    "audit_rows": 158824,
+    "monitor_rows": 282024,
+    "all_responses": [
+      "heterogeneous",
+      "homogeneous",
+      "null"
+    ],
+    "max_cost_error": 0.0,
+    "max_primary_numeric_error": 1.1102230246251565e-16,
+    "no_risk_certificate": true,
+    "not_new_real_data": true
+  },
+  "replay": {
+    "seed": 1220103,
+    "all_identical": true,
+    "full_generator_replayed": true,
+    "tables": 8,
+    "files": [
+      {
+        "file": "audit_allocations.csv",
+        "original_sha256": "653b4368711e9cbae8287ffc886ff7debf8e2b5ff9a4ca05ebfa82f5b17612db",
+        "replay_sha256": "653b4368711e9cbae8287ffc886ff7debf8e2b5ff9a4ca05ebfa82f5b17612db",
+        "byte_identical": true
+      },
+      {
+        "file": "audit_queries.csv",
+        "original_sha256": "31a82c42da250b4d33473da3a6a3c0e7cf84739ddc73abc53f134c7e672bee9c",
+        "replay_sha256": "31a82c42da250b4d33473da3a6a3c0e7cf84739ddc73abc53f134c7e672bee9c",
+        "byte_identical": true
+      },
+      {
+        "file": "model_audits.csv",
+        "original_sha256": "57d7db4369a367e9c56ee0ecd31a45a6e6fd1c1d9642e0e2986c9e88d29dffa6",
+        "replay_sha256": "57d7db4369a367e9c56ee0ecd31a45a6e6fd1c1d9642e0e2986c9e88d29dffa6",
+        "byte_identical": true
+      },
+      {
+        "file": "monitor_queries.csv",
+        "original_sha256": "5756fa331652fe121e20fb28c0351b9ebd2d5cab26e3946ad90ec9bb30ba1754",
+        "replay_sha256": "5756fa331652fe121e20fb28c0351b9ebd2d5cab26e3946ad90ec9bb30ba1754",
+        "byte_identical": true
+      },
+      {
+        "file": "monitor_updates.csv",
+        "original_sha256": "87d3146178da705053c028ae85cc0aa39276ba9efcad272e9bf5b4c0657f1961",
+        "replay_sha256": "87d3146178da705053c028ae85cc0aa39276ba9efcad272e9bf5b4c0657f1961",
+        "byte_identical": true
+      },
+      {
+        "file": "per_seed.csv",
+        "original_sha256": "c92403f507742e5db8d48d4fcb1665f2f53aa8c77b17e4690be22bb4e631a16a",
+        "replay_sha256": "c92403f507742e5db8d48d4fcb1665f2f53aa8c77b17e4690be22bb4e631a16a",
+        "byte_identical": true
+      },
+      {
+        "file": "receipts.csv",
+        "original_sha256": "fa4f53afd0a3a2a65390ec4efca28c0ecb3444b992a10d857288386e87b67457",
+        "replay_sha256": "fa4f53afd0a3a2a65390ec4efca28c0ecb3444b992a10d857288386e87b67457",
+        "byte_identical": true
+      },
+      {
+        "file": "stream_trace.csv",
+        "original_sha256": "e3fc19c7aa3ae251892778330abef26fd7a10f17e5388695f653a90f7d3659c5",
+        "replay_sha256": "e3fc19c7aa3ae251892778330abef26fd7a10f17e5388695f653a90f7d3659c5",
+        "byte_identical": true
+      }
+    ],
+    "locked_source_files": 354,
+    "source_lock_unchanged": true,
+    "scope": "One final seed, all five conditions, three responses, two budgets, two prices, seven policies. New generator and acquisition decisions; no extra independent evidence.",
+    "new_statistical_units": 0
+  },
+  "reference_equivalence": {
+    "passed": true,
+    "seed": 1210103,
+    "compared_rows": 240,
+    "policies": [
+      "none",
+      "sensitivity_optional",
+      "audit_gate_mean",
+      "conditional_adaptive_monitor"
+    ],
+    "max_absolute_errors": {
+      "mse_mean": 1.1102230246251565e-16,
+      "purchases": 0.0,
+      "actual_deployment_cost": 0.0,
+      "upfront_total_cost": 0.0,
+      "total_actual_cost": 0.0,
+      "price_component": 9.8879238130678e-17,
+      "total_objective_mse_plus_price": 1.1102230246251565e-16,
+      "monitor_extra_query_cost": 0.0,
+      "monitor_label_cost": 0.0,
+      "monitor_requested": 0.0,
+      "monitor_rows_used": 0.0,
+      "monitor_pending": 0.0,
+      "monitor_query_overlap": 0.0,
+      "deployment_launch_clock": 0.0
+    },
+    "untouched_v11_generator": true,
+    "all5conditions3responses4price_budget_settings": true,
+    "extra_performance_seeds": 0,
+    "purpose": "Verify inherited reference arms were not changed by v12 integration."
+  },
+  "tests_log": "TESTS_FINAL.log",
+  "source_lock_unchanged": true,
+  "errata_inputs_unchanged": true,
+  "final_results_frozen": true,
+  "all_passed": true,
+  "unit_tests_passed": 10,
+  "independent_review": {
+    "passed": true,
+    "checks": 23,
+    "file": "review/INDEPENDENT_REVIEW.json",
+    "sha256": "7be80ecd4395c1a1263484504d5cc8188a171b0a87e1effcc2a925a12d3eef68"
+  },
+  "report_scope_clarifications": "REPORT_CLARIFICATIONS.json"
+}

@@ -1,0 +1,33 @@
+test_both_cumulative_endpoints_must_be_clean (test_external.ExternalContracts.test_both_cumulative_endpoints_must_be_clean) ... ok
+test_development_never_parses_2017_values (test_external.ExternalContracts.test_development_never_parses_2017_values) ... ok
+test_disconnected_observations_keep_original_clock (test_external.ExternalContracts.test_disconnected_observations_keep_original_clock) ... ok
+test_final_numeric_read_refused_without_permission (test_external.ExternalContracts.test_final_numeric_read_refused_without_permission) ... ok
+test_future_meter_values_cannot_change_earlier_features (test_external.ExternalContracts.test_future_meter_values_cannot_change_earlier_features) ... ok
+test_imputed_values_cannot_enter_features (test_external.ExternalContracts.test_imputed_values_cannot_enter_features) ... ok
+test_reset_is_excluded (test_external.ExternalContracts.test_reset_is_excluded) ... ok
+test_training_scalers_and_purged_stages (test_external.ExternalContracts.test_training_scalers_and_purged_stages) ... ok
+test_all_variants_anchor_convexity_and_finite_outputs (test_methods.TimeContracts.test_all_variants_anchor_convexity_and_finite_outputs) ... ok
+test_exact_physical_time_mass_under_resampling (test_methods.TimeContracts.test_exact_physical_time_mass_under_resampling) ... ok
+test_future_forecasts_cannot_change_prefix (test_methods.TimeContracts.test_future_forecasts_cannot_change_prefix) ... ok
+test_future_target_cannot_change_pre_maturity_forecast (test_methods.TimeContracts.test_future_target_cannot_change_pre_maturity_forecast) ... ok
+test_gate_must_be_matured (test_methods.TimeContracts.test_gate_must_be_matured) ... ok
+test_inactive_direct_ablation_exact_zero_weight (test_methods.TimeContracts.test_inactive_direct_ablation_exact_zero_weight) ... ok
+test_invalid_active_expert_exact_legacy_fallback (test_methods.TimeContracts.test_invalid_active_expert_exact_legacy_fallback) ... ok
+test_invalid_weight_state_exact_legacy (test_methods.TimeContracts.test_invalid_weight_state_exact_legacy) ... ok
+test_long_gap_expires_bias_and_does_not_manufacture_mass (test_methods.TimeContracts.test_long_gap_expires_bias_and_does_not_manufacture_mass) ... ok
+test_maturity_once_and_native_hour_accounting (test_methods.TimeContracts.test_maturity_once_and_native_hour_accounting) ... ok
+test_recent_age_bound_is_hours (test_methods.TimeContracts.test_recent_age_bound_is_hours) ... ok
+test_zero_correction_is_raw_endpoint (test_methods.TimeContracts.test_zero_correction_is_raw_endpoint) ... ok
+test_completed_or_started_final_cannot_be_overwritten (test_lock_statistics.LockAndStatistics.test_completed_or_started_final_cannot_be_overwritten) ... ok
+test_constant_difference_and_exact_sign (test_lock_statistics.LockAndStatistics.test_constant_difference_and_exact_sign) ... ok
+test_final_refuses_missing_lock (test_lock_statistics.LockAndStatistics.test_final_refuses_missing_lock) ... ok
+test_final_refuses_source_poison (test_lock_statistics.LockAndStatistics.test_final_refuses_source_poison) ... ok
+test_final_refuses_without_explicit_unlock (test_lock_statistics.LockAndStatistics.test_final_refuses_without_explicit_unlock) ... ok
+test_holm_order_and_monotonicity (test_lock_statistics.LockAndStatistics.test_holm_order_and_monotonicity) ... ok
+test_lock_scope_includes_plan_and_data_contract (test_lock_statistics.LockAndStatistics.test_lock_scope_includes_plan_and_data_contract) ... ok
+test_paired_t_and_seed_count_match_scipy (test_lock_statistics.LockAndStatistics.test_paired_t_and_seed_count_match_scipy) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.175s
+
+OK

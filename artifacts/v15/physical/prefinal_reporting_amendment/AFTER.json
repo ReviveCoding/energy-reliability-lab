@@ -1,0 +1,12 @@
+{
+  "verifier_changes_only": true,
+  "runtime_source_unchanged_since_training": true,
+  "source_sha256": {
+    "v15/physical/verify.py": "1d14afc9b6cdb34c44c8e90a4e0d6fd7bce2820c693a0dc40a15b4a556c6d345",
+    "v15/physical/methods.py": "282629dfb52cb4ef5a50d413c11cb0f66537acc19c69bfc53d89e9de3463ceef",
+    "v15/physical/run.py": "3565d86db6e8414a9c33a2b889c5779cb2af8a3d5688741195001c2097b80853",
+    "v15/physical/protocol.json": "4d3a593d7d9913a8dd89a01df6a8bb73d5505260a75d542e3fedce0203a605ef"
+  },
+  "phase_execution_receipts_preserved": true,
+  "final_results_seen": false
+}

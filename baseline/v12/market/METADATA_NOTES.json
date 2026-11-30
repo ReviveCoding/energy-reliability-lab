@@ -1,0 +1,6 @@
+{
+  "checkpoint_metadata_total_seconds": "Measured immediately before writing predictions.npz; includes model saving but excludes final prediction-archive serialization.",
+  "complete_checkpoint_wall_seconds": "The returned seconds in results/PROGRESS.json includes prediction-archive serialization and is reported separately.",
+  "timing_comparison_scope": "Shared host, CPU threads1. Same HGB row/parameter budget, not a controlled deployment-latency benchmark.",
+  "raw_results_or_scientific_source_modified": false
+}

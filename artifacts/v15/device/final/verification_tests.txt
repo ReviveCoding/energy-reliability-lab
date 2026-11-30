@@ -1,0 +1,18 @@
+test_closed_anchor_never_reopens (__main__.ContractTests.test_closed_anchor_never_reopens) ... ok
+test_future_payloads_do_not_change_earlier_choices (__main__.ContractTests.test_future_payloads_do_not_change_earlier_choices) ... ok
+test_posterior_only_changes_on_given_rows (__main__.ContractTests.test_posterior_only_changes_on_given_rows) ... ok
+test_query_overlap_unique_labels_and_total_cap (__main__.ContractTests.test_query_overlap_unique_labels_and_total_cap) ... ok
+test_strict_maturity_boundary (__main__.ContractTests.test_strict_maturity_boundary) ... ok
+test_unpurchased_payloads_do_not_affect_policy (__main__.ContractTests.test_unpurchased_payloads_do_not_affect_policy) ... ok
+test_unsupported_safe_exactly_matches_original (__main__.ContractTests.test_unsupported_safe_exactly_matches_original) ... ok
+test_value_decomposition_matches_normal_integral (__main__.ContractTests.test_value_decomposition_matches_normal_integral) ... ok
+test_closed_anchor_and_costs (__main__.FreshEvidenceTests.test_closed_anchor_and_costs) ... ok
+test_future_and_unpurchased_payload_poisoning (__main__.FreshEvidenceTests.test_future_and_unpurchased_payload_poisoning) ... ok
+test_household_clustering_and_time_expiration (__main__.FreshEvidenceTests.test_household_clustering_and_time_expiration) ... ok
+test_negative_fresh_evidence_suspends_positive_does_not (__main__.FreshEvidenceTests.test_negative_fresh_evidence_suspends_positive_does_not) ... ok
+test_unsupported_is_exact_v12 (__main__.FreshEvidenceTests.test_unsupported_is_exact_v12) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.099s
+
+OK

@@ -1,0 +1,206 @@
+{
+  "version": "11.0",
+  "project": "ENERGY SignalForge",
+  "sentinel": {
+    "contexts": 4,
+    "target_bins": 4,
+    "release_events": 3,
+    "fit_episodes": 1600,
+    "stream_episodes": 640,
+    "event1_delay": 1,
+    "event2_delay": 4,
+    "target_delay": 24,
+    "forgetting_factor": 0.995,
+    "pseudocount": 1.0,
+    "shift_fraction": 0.5,
+    "projection_tolerance": 1e-10,
+    "pending_prior_count": 64.0,
+    "inverse_ridge": 0.01,
+    "singular_threshold": 0.06,
+    "prior_l1_cap": 0.2,
+    "confidence_global_delta": 0.05,
+    "check_every": 8,
+    "law_window": 1600,
+    "gate_alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "practical_margin": 1e-06,
+    "operators": [
+      "weak_original",
+      "strong_control"
+    ],
+    "historical_per_class": [
+      2048
+    ],
+    "event_budgets": [
+      2048
+    ],
+    "current_label_budgets": [
+      0,
+      32,
+      128,
+      512,
+      2048
+    ],
+    "test_samples": 4096,
+    "risk_delta": 0.05,
+    "identification_delta": 0.05,
+    "candidate_shrinks": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "smoothing": 1.0,
+    "minimum_gain": 1e-06,
+    "forecast_batch_size": 1024,
+    "policy_caps": [
+      512,
+      2048
+    ],
+    "partial_law_fraction": 0.5,
+    "combined_law_fraction": 0.5,
+    "practical_improvement_nats": 0.01
+  },
+  "offset": 2640000000,
+  "development_seeds": [
+    72103,
+    72240,
+    72377,
+    72514,
+    72651,
+    72788,
+    72925,
+    73062,
+    73199,
+    73336,
+    73473,
+    73610,
+    73747,
+    73884,
+    74021,
+    74158,
+    74295,
+    74432,
+    74569,
+    74706,
+    74843,
+    74980,
+    75117,
+    75254,
+    75391,
+    75528,
+    75665,
+    75802,
+    75939,
+    76076,
+    76213,
+    76350
+  ],
+  "selection_seeds": [
+    77103,
+    77240,
+    77377,
+    77514,
+    77651,
+    77788,
+    77925,
+    78062,
+    78199,
+    78336,
+    78473,
+    78610,
+    78747,
+    78884,
+    79021,
+    79158
+  ],
+  "test_seeds": [
+    83103,
+    83240,
+    83377,
+    83514,
+    83651,
+    83788,
+    83925,
+    84062,
+    84199,
+    84336,
+    84473,
+    84610,
+    84747,
+    84884,
+    85021,
+    85158
+  ],
+  "debug_seed": 99973003,
+  "budgets": [
+    0,
+    32,
+    128,
+    512,
+    2048
+  ],
+  "caps": [
+    512
+  ],
+  "delays": [
+    0,
+    24,
+    96
+  ],
+  "price": 0.1,
+  "horizon": 1024,
+  "estimated_p0_labels": 256,
+  "references": [
+    "https://proceedings.mlr.press/v238/adachi24b.html",
+    "https://link.springer.com/article/10.1007/s10994-022-06253-1",
+    "https://arxiv.org/abs/1810.08240"
+  ],
+  "primary_family": {
+    "name": "signal_v11_primary4",
+    "references": [
+      "frozen_v10",
+      "refit_v9",
+      "fixed_certified",
+      "fixed_supervised"
+    ],
+    "candidate": "v11_combined",
+    "cap": 512,
+    "delay": 0,
+    "metric": "objective",
+    "practical_margin": 0.01,
+    "aggregation": "equal ten operator-world cells within seed; paired n16"
+  },
+  "theory": "Frozen v9 independent betting, same eight candidates and five looks, risk_delta .05 per policy episode. Even fitting and odd audit for current-fitted candidates; all-prefix audit for fixed p0_only/spectral. No arbitrary current-label reuse. Upper bound guarantees risk against baseline, not cost.",
+  "training": "Frozen v10 64-seed training paths reused plus32 newly generated training seeds. Separate16 new development-selection seeds. Candidate-specific targets use simulation truth only in offline training. Existing v9 baseline refit on the same96 training seeds. Selection considers only rich/split candidate configurations; feature/decomposition2x2 controls use identical chosen penalty and regret weighting.",
+  "statistical_contract": "16 new seeds; paired t and exact sign separately Holm4 on cap512 delay0 J. Practical mean difference must be <=-.01. Other delays, cells,2x2 and action ablations exploratory. Repeated cells and deterministic reproduction are not additional independent n.",
+  "stopping": "Only0,32,128,512 active; certificate delta remains allocated over8candidates x original5looks including unused2048. At each paid prefix compare stopping with one-step jumps to every later prefix and replan after arrival. Not globally optimal stopping.",
+  "latency": "Frozen-v10 path fixed early-service ablation changes only service snapshots. Batch-only waits on baseline; combined serves the current certified immutable snapshot until a new prefix arrives, which gets its own original certificate. No input-dependent model gating, no inheritance of a certificate by a fitted update.",
+  "cost": "J=episode-average expected conditional log loss +.1*current_labels/1024. Historical8192channel labels and independent256p0 bank recorded separately and not charged as newly purchased per policy. Supervised fixed has no historical bank requirement. Otherprices are frozen-policy repricing, not retraining.",
+  "scope": "Finite synthetic36-outcome family only. No external data, globaloptimality, guaranteed totalcost improvement, or real population prevalence claim.",
+  "active_budgets": [
+    0,
+    32,
+    128,
+    512
+  ],
+  "practical_margin": 0.01,
+  "penalties": [
+    10.0,
+    100.0
+  ],
+  "regret_weights": [
+    0.0,
+    1.0
+  ],
+  "probe_margins": [
+    0.0,
+    0.002
+  ],
+  "reuse_training_file": "v10/signal/development/training_cases.json.gz",
+  "implementation": "One-step candidate information/fitting value heads to all later existing prefixes; regret-weighted ridge surrogate; adaptive batch jump; immutable current certified snapshot while buying; bounded n32 probe selected on development only."
+}

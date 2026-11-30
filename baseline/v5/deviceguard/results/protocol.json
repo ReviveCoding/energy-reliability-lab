@@ -1,0 +1,258 @@
+{
+  "name": "DeviceGuard v5 target-risk selection and predictor-sensitive acquisition",
+  "version": "5.0",
+  "rng_namespace": 2026112405,
+  "final_seeds": [
+    6101,
+    6151,
+    6203,
+    6257,
+    6311,
+    6367,
+    6421,
+    6473
+  ],
+  "debug_seeds": [
+    96101
+  ],
+  "households": {
+    "public_fit": 128,
+    "public_channel": 128,
+    "public_calibration": 128,
+    "public_selection": 128,
+    "public_audit": 128,
+    "private_train": 256,
+    "private_test": 128
+  },
+  "windows_per_household": 4,
+  "cases_per_window": 24,
+  "forecast_lead": 6,
+  "base_information_contract": "The synthetic past-load/calendar/proxy covariates are stipulated available at each case's cutoff. Only weather is modeled as a timestamped sensing channel. This is not a validated end-to-end forecast pipeline on operational meter data.",
+  "observed_training_ages": [
+    1,
+    2,
+    3
+  ],
+  "test_ages": [
+    6,
+    9,
+    12
+  ],
+  "maximum_covariance_lag": 18,
+  "processes": {
+    "ar1_rho": 0.88,
+    "ar2_phi1": 1.1,
+    "ar2_phi2": -0.55,
+    "seasonal_period": 12,
+    "seasonal_variance_fraction": 0.7,
+    "seasonal_noise_rho": 0.4,
+    "ar2_burn_in": 160
+  },
+  "observation": {
+    "normal_noise_sd": 0.18,
+    "stale_noise_sd": 0.2,
+    "shifted_stale_noise_sd": 0.8
+  },
+  "population": {
+    "public_intercept": 3.0,
+    "private_intercept": 3.2,
+    "public_weather_beta": 0.75,
+    "private_weather_beta": 0.85,
+    "past_beta": 0.65,
+    "outside_span_past_beta": 0.95,
+    "outcome_noise_sd": 0.2
+  },
+  "predictors": [
+    "ar1",
+    "empirical_covariance",
+    "age_regression"
+  ],
+  "channel": {
+    "covariance_shrinkage": 0.05,
+    "age_knots": [
+      0,
+      3,
+      6,
+      9,
+      12
+    ],
+    "age_curvature_penalty": 0.5,
+    "variance_floor": 1e-06,
+    "family_labels_used_by_predictor": false,
+    "numerical_parameters_from_private_data": false,
+    "calibration": "Three state-specific residual-MSE/raw-variance ratios fitted on independent public_calibration households with observed ages 1/2/3. No conditional coverage guarantee."
+  },
+  "same_information": "All three predictors receive the same public_channel latent weather histories, observed noisy readings, exact age and forecast lead. Public latent histories contain lags up to 18. This is observed-age holdout, not absence of long-lag latent information.",
+  "private_mechanism": {
+    "adjacency": "add/remove entire household",
+    "poisson_probability": 0.125,
+    "fixed_public_normalizer": 32.0,
+    "noise_multiplier": 2.0,
+    "clip_C": 1.0,
+    "steps": 160,
+    "learning_rate": 0.08,
+    "delta": 1e-06
+  },
+  "train_state_weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "ridge_penalty": 0.001,
+  "shrink_alphas": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "acquisition": {
+    "conditions": [
+      "ar1",
+      "seasonal",
+      "regime_shift"
+    ],
+    "predictor": "empirical_covariance",
+    "model": "dp_full",
+    "budget_units_per_case": [
+      0.2,
+      0.5
+    ],
+    "policies": [
+      "none",
+      "periodic",
+      "age",
+      "variance",
+      "expected_gain",
+      "oracle_covariance_greedy",
+      "placebo"
+    ],
+    "deadline_after_cutoff": 1.0,
+    "sources": [
+      {
+        "name": "fast_coarse",
+        "cost": 1,
+        "noise_sd": 0.5,
+        "arrival_delay": 0.25
+      },
+      {
+        "name": "slow_accurate",
+        "cost": 3,
+        "noise_sd": 0.15,
+        "arrival_delay_local": 0.75,
+        "arrival_delay_remote": 2.0,
+        "remote_fraction": 0.5
+      }
+    ],
+    "measurement_time": "Both sources observe W at the current cutoff, six time units before the target. No source exposes future target weather or energy outcome. Arrival must precede deadline.",
+    "policy": "Batch metadata ranking, one query at most per counterfactual case, exact common total cost. Age/variance/periodic use fast source. Expected-gain and oracle use a greedy benefit-per-cost ranking; no global knapsack optimality claim. Oracle covariance sees known process parameters, never realized outcomes. Placebo uses expected-gain selections but re-reveals existing information. Heterogeneity is a declared synthetic scenario assumption, not a measured deployment fact."
+  },
+  "primary_metric": "unweighted mean state household MSE in public-outcome standardized square units",
+  "inference": "Eight paired seed Student-t intervals, descriptive and unadjusted. Synthetic independent households within seed for selection assumptions; method/state/price rows are not independent replications. All seeded artifacts are reproducibility pilots, not actual protected DP releases.",
+  "limits": [
+    "All data synthetic",
+    "No guarantee under arbitrary public/private shift",
+    "Public uncertainty calibration may fail under conditional shift",
+    "Nominal privacy is per randomized recipe with secret randomness, not the public-seed artifact",
+    "Comparative training arms use independent noise; jointly releasing distinct fitted models composes privacy",
+    "Private labels are not used to fit channel or public shrink selector",
+    "No unimplemented uniform risk/coverage guarantee"
+  ],
+  "private_selection": {
+    "conditions": [
+      "ar1",
+      "seasonal",
+      "response_shift",
+      "regime_shift"
+    ],
+    "predictor": "empirical_covariance",
+    "training_households": 256,
+    "validation_households": 128,
+    "test_households": 128,
+    "total_protected_households": 384,
+    "train_ages": [
+      1,
+      2,
+      3
+    ],
+    "validation_and_test_ages": [
+      6,
+      9,
+      12
+    ],
+    "alpha_grid": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "bounded_loss_cap": 2.0,
+    "confidence_failure_probability": 0.05,
+    "practical_margin": 0.001,
+    "private_validation_epsilon": "same as 160-step q=.125 sigma=2 baseline; independent household partition gives parallel maximum for an individual alternative pipeline",
+    "methods": [
+      "full_split_256",
+      "residual_split_256",
+      "full_total_384",
+      "residual_total_384",
+      "public_selected",
+      "private_exponential",
+      "private_gaussian_argmin",
+      "private_gaussian_certified",
+      "validation_nonprivate",
+      "test_oracle_diagnostic"
+    ],
+    "gaussian_release": "Four per-household clipped-MSE contrasts to alpha=1, fixed public denominator 128, l2 sensitivity cap*sqrt(4)/128 under add/remove adjacency; one Gaussian vector, sigma solved by finite-order RDP upper bound.",
+    "certificate": "Union bound of one-sided Hoeffding across four independent-household means and Gaussian noise tails; .025 failure each. Accept only UCB below -.001; fallback alpha=1. Guarantee targets expected clipped square loss, not raw MSE or covariate/response shift after validation.",
+    "selection_only": "All alpha variants postprocess one full_split_256 fit. Exponential selection, Gaussian argmin/certified and nonprivate validation use the same independent target-validation cohort. Alternative mechanisms are not jointly assigned a single epsilon.",
+    "full_total_control": "Same 384 unique households and all available labels: concatenates 256 training-age households with 128 operational-age households. Split controls use only 256 fitting households; full_total isolates total-data cost and may exploit operational-age labels in fitting.",
+    "weight_ablation": "Public starting model fixed at [.6,.2,.2]; protected training compared at old weights and equal weights using independently drawn DP noise. All primary test means equally weight three states."
+  },
+  "acquisition_v5": {
+    "families": [
+      "ar1",
+      "seasonal",
+      "regime_shift"
+    ],
+    "response_types": {
+      "homogeneous": 0.0,
+      "heterogeneous": 0.65
+    },
+    "fit_households": 384,
+    "public_value_calibration_households": 128,
+    "test_households": 128,
+    "private_state_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "budget_units_per_case": [
+      0.2,
+      0.5
+    ],
+    "prices_per_query_unit": [
+      0.0,
+      0.02,
+      0.1,
+      0.2
+    ],
+    "policies": [
+      "none",
+      "variance_forced",
+      "sensitivity_forced",
+      "signed_forced",
+      "sensitivity_optional",
+      "signed_optional",
+      "lcb_optional",
+      "placebo"
+    ],
+    "utility_calibration": "Independent public-source households observed at operational ages, all eligible source measurements collected before evaluation. Household means of squared-loss improvement grouped by state, stale age and calendar quadrant, separately for source. The same cohort and paid calibration-query ledger are available to every arm.",
+    "confidence": "One-sided Student-t 95% pointwise lower bounds on household group means; empirical heuristic only, no simultaneous, shift-robust or finite-sample certificate.",
+    "no_query": "Always available at utility 0 and cost 0. Optional policies admit only positive score-cost*price and spend at most the common cap. Ratio-greedy heuristic, not a global optimum.",
+    "calibration_information": "Public-source calibration has public response intercept/weather coefficient and source process; private test can have AR2 process under regime_shift. No target test labels are used for ranking. Calibration transport is unguaranteed.",
+    "sensitivity": "Exact derivative of standardized fitted linear energy prediction w.r.t posterior weather mean, including weather-calendar and weather-state interactions. The old public scalar beta cannot rank heterogeneous cases.",
+    "price_objective": "raw standardized MSE + price*deployment_actual_cost/number_of_counterfactual_cases. Common one-time calibration query cost reported separately; no assumed amortization."
+  },
+  "freeze_rule": "Tests and debug seed 96101, then source/protocol hashes locked before final seeds. Any later correction preserves failed source/results and is disclosed; no final-seed hyperparameter tuning."
+}

@@ -1,0 +1,12 @@
+{
+  "reviewed_utc": "2026-11-30T14:54:21.003167+00:00",
+  "reviewer": "root",
+  "authorized_command": "python -B v15/twin/run.py final --confirm-locked-final",
+  "protocol_lock_sha256": "b4ec67f8a219b37ea044a42702cd4fb25812fc7a2734d5ea809e3c91952e6179",
+  "source_digests_matched": 13,
+  "prepared_development_digests_matched": 7,
+  "selected_parameters_and_registry_matched": true,
+  "final_started_before_review": false,
+  "new_final_population_count": 2,
+  "scientific_reselection_after_start_allowed": false
+}

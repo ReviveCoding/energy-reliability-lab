@@ -1,0 +1,615 @@
+{
+  "all_contracts_passed": false,
+  "completed_utc": "2026-11-30T15:42:59.660869+00:00",
+  "contracts_run": 94,
+  "environment": {
+    "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "machine": "AMD64",
+    "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.2.6",
+      "pandas": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.16.3",
+      "threadpoolctl": "3.6.0",
+      "torch": "2.15.0+cpu"
+    },
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+    "system": "Windows",
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "evidence_files": {
+    "device\\CONTRACT_RESULTS.json": {
+      "bytes": 2520,
+      "sha256": "456ed0810f04f17bdce6c24339f9f7c6a74d05265240ebb266bec8b3eb8e66ca"
+    },
+    "device\\PROJECT_VERIFICATION.json": {
+      "bytes": 3562,
+      "sha256": "3af91b00fe84fef899090100ea723416029a45e3489e18eee5f30425e38422dd"
+    },
+    "device\\TRACKED_FILES_AFTER.json": {
+      "bytes": 206697,
+      "sha256": "3cdf7e963eab61de81c537c2e1a528f82494029fd69890d8e2fa7afec1e634ce"
+    },
+    "device\\TRACKED_FILES_BEFORE.json": {
+      "bytes": 206697,
+      "sha256": "3cdf7e963eab61de81c537c2e1a528f82494029fd69890d8e2fa7afec1e634ce"
+    },
+    "device\\stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "device\\stdout.log": {
+      "bytes": 1924,
+      "sha256": "b224532f6dbd3c9b10a907fa822dff10565a577e9777d493912b63b2dd660493"
+    },
+    "market\\CONTRACT_RESULTS.json": {
+      "bytes": 6247,
+      "sha256": "a020a64a213eece66b817658c9fba6a5fe76753088a0f93960d9979cc605e0cb"
+    },
+    "market\\PROJECT_VERIFICATION.json": {
+      "bytes": 7330,
+      "sha256": "3f743f69e847ebc44f21aed4f7b248ef69697456f79f5594b487960f49ae3deb"
+    },
+    "market\\TRACKED_FILES_AFTER.json": {
+      "bytes": 241389,
+      "sha256": "2722121a3257b47a180d308186cfb6bb40697701e0d8640f6665b35337a8690b"
+    },
+    "market\\TRACKED_FILES_BEFORE.json": {
+      "bytes": 241389,
+      "sha256": "2722121a3257b47a180d308186cfb6bb40697701e0d8640f6665b35337a8690b"
+    },
+    "market\\stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "market\\stdout.log": {
+      "bytes": 6417,
+      "sha256": "228d3b90a33e3f77ee9e1474c0b07cdc65f3a30dbee295d513f2a0bd53222246"
+    },
+    "physical\\CONTRACT_RESULTS.json": {
+      "bytes": 5210,
+      "sha256": "b6848b3b1d293c602d724089ac03a511154bae2f3da99c4fedea5a7be5ce0a31"
+    },
+    "physical\\PROJECT_VERIFICATION.json": {
+      "bytes": 6281,
+      "sha256": "9129bba4b8f284f503705ed9c16e165c0b1e005b675594b5ff09fe0deebf96e6"
+    },
+    "physical\\TRACKED_FILES_AFTER.json": {
+      "bytes": 210875,
+      "sha256": "cf2618c0d245928db66ca122734fa0371f0adc920c953f731c675d899b42e769"
+    },
+    "physical\\TRACKED_FILES_BEFORE.json": {
+      "bytes": 210875,
+      "sha256": "cf2618c0d245928db66ca122734fa0371f0adc920c953f731c675d899b42e769"
+    },
+    "physical\\stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "physical\\stdout.log": {
+      "bytes": 5019,
+      "sha256": "dc6d8b3f355814e564a24b532e32920d7b6c2d1c74e58c5c5e37ce3bd6b4953b"
+    },
+    "physical\\temporary\\tmplgn6pd91\\seed_28100103.npz": {
+      "bytes": 49975,
+      "sha256": "80fdf4e2560da8c66d71c2d191dd68f041acef4cde0436dc1011e7525e25fcfe"
+    },
+    "signal\\CONTRACT_RESULTS.json": {
+      "bytes": 2490,
+      "sha256": "1cab052ccd41af035dc35beb942a31b0f8df94d0fe8ff37180985d915de88e35"
+    },
+    "signal\\PROJECT_VERIFICATION.json": {
+      "bytes": 3532,
+      "sha256": "905d57e56d2737be1264107695719f2f77c651a76d56b2e49478f01b15980aa6"
+    },
+    "signal\\TRACKED_FILES_AFTER.json": {
+      "bytes": 204227,
+      "sha256": "e114b925ca11525575156d673d4ca80b7202b45dc1d5fdbb0530cf8a9f78fb59"
+    },
+    "signal\\TRACKED_FILES_BEFORE.json": {
+      "bytes": 204227,
+      "sha256": "e114b925ca11525575156d673d4ca80b7202b45dc1d5fdbb0530cf8a9f78fb59"
+    },
+    "signal\\stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "signal\\stdout.log": {
+      "bytes": 1943,
+      "sha256": "db3cb15241bd6076c5e15bbf6c7d271194bfbb88227f7070574bcb1e3aa90bf4"
+    },
+    "twin\\CONTRACT_RESULTS.json": {
+      "bytes": 3086,
+      "sha256": "3b8f8f6b8a3e0e2578888d83327788c6023eca6a660869353ae733ea830d12c9"
+    },
+    "twin\\PROJECT_VERIFICATION.json": {
+      "bytes": 4138,
+      "sha256": "d7ebd690197efa2d7d9336e1370c250a6dff06d22ae97df5a27726f7d94eac7a"
+    },
+    "twin\\TRACKED_FILES_AFTER.json": {
+      "bytes": 210842,
+      "sha256": "3c9a51fe1f2941d56ea96b1d05e297056d7bb516e5fa66a3ee455b3cbb9cb6ad"
+    },
+    "twin\\TRACKED_FILES_BEFORE.json": {
+      "bytes": 210842,
+      "sha256": "3c9a51fe1f2941d56ea96b1d05e297056d7bb516e5fa66a3ee455b3cbb9cb6ad"
+    },
+    "twin\\stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "twin\\stdout.log": {
+      "bytes": 2862,
+      "sha256": "feb433f389a33df6db7ca733bf4b2c5ed462b3e50b8b0a068ff2f9cb6b786dd4"
+    }
+  },
+  "expected_contracts": 94,
+  "final_evaluation_rerun": false,
+  "output": "E:\\Project11\\energy-v15-delivery\\20261130\\portability",
+  "projects": {
+    "device": {
+      "baseline_after": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "baseline_before": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "command": [
+        "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "E:\\Project11\\energy-v15\\scripts\\verify_v15_windows.py",
+        "--child",
+        "device",
+        "--root",
+        "E:\\Project11\\energy-v15-worktrees\\device",
+        "--output",
+        "E:\\Project11\\energy-v15-delivery\\20261130\\portability\\device"
+      ],
+      "contract_results": {
+        "completed_utc": "2026-11-30T15:41:59.129801+00:00",
+        "environment": {
+          "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "machine": "AMD64",
+          "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+          "packages": {
+            "joblib": "1.5.3",
+            "numpy": "2.2.6",
+            "pandas": "2.3.2",
+            "scikit-learn": "1.9.1",
+            "scipy": "1.16.3",
+            "threadpoolctl": "3.6.0",
+            "torch": "2.15.0+cpu"
+          },
+          "platform": "Windows-10-10.0.26100-SP0",
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+          "system": "Windows",
+          "thread_environment": {
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1"
+          }
+        },
+        "errors": [],
+        "expected_contracts": 13,
+        "failures": [],
+        "final_evaluation_rerun": false,
+        "passed": true,
+        "project": "device",
+        "seconds": 13.813785499893129,
+        "skipped": [],
+        "started_utc": "2026-11-30T15:41:45.313538+00:00",
+        "test_ids": [
+          "device_portability_contracts.ContractTests.test_closed_anchor_never_reopens",
+          "device_portability_contracts.ContractTests.test_future_payloads_do_not_change_earlier_choices",
+          "device_portability_contracts.ContractTests.test_posterior_only_changes_on_given_rows",
+          "device_portability_contracts.ContractTests.test_query_overlap_unique_labels_and_total_cap",
+          "device_portability_contracts.ContractTests.test_strict_maturity_boundary",
+          "device_portability_contracts.ContractTests.test_unpurchased_payloads_do_not_affect_policy",
+          "device_portability_contracts.ContractTests.test_unsupported_safe_exactly_matches_original",
+          "device_portability_contracts.ContractTests.test_value_decomposition_matches_normal_integral",
+          "device_portability_contracts.FreshEvidenceTests.test_closed_anchor_and_costs",
+          "device_portability_contracts.FreshEvidenceTests.test_future_and_unpurchased_payload_poisoning",
+          "device_portability_contracts.FreshEvidenceTests.test_household_clustering_and_time_expiration",
+          "device_portability_contracts.FreshEvidenceTests.test_negative_fresh_evidence_suspends_positive_does_not",
+          "device_portability_contracts.FreshEvidenceTests.test_unsupported_is_exact_v12"
+        ],
+        "tests_run": 13
+      },
+      "expected_contracts": 13,
+      "passed": true,
+      "returncode": 0,
+      "tracked_bytes_and_git_state_unchanged": true,
+      "worktree": "E:\\Project11\\energy-v15-worktrees\\device"
+    },
+    "market": {
+      "baseline_after": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "baseline_before": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "command": [
+        "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "E:\\Project11\\energy-v15\\scripts\\verify_v15_windows.py",
+        "--child",
+        "market",
+        "--root",
+        "E:\\Project11\\energy-v15-worktrees\\market",
+        "--output",
+        "E:\\Project11\\energy-v15-delivery\\20261130\\portability\\market"
+      ],
+      "contract_results": {
+        "completed_utc": "2026-11-30T15:42:16.476045+00:00",
+        "environment": {
+          "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "machine": "AMD64",
+          "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+          "packages": {
+            "joblib": "1.5.3",
+            "numpy": "2.2.6",
+            "pandas": "2.3.2",
+            "scikit-learn": "1.9.1",
+            "scipy": "1.16.3",
+            "threadpoolctl": "3.6.0",
+            "torch": "2.15.0+cpu"
+          },
+          "platform": "Windows-10-10.0.26100-SP0",
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+          "system": "Windows",
+          "thread_environment": {
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1"
+          }
+        },
+        "errors": [],
+        "expected_contracts": 28,
+        "failures": [
+          {
+            "test": "test_lock_statistics.LockAndStatistics.test_lock_scope_includes_plan_and_data_contract",
+            "traceback": "Traceback (most recent call last):\n  File \"E:\\Project11\\energy-v15-worktrees\\market\\v15\\market\\test_lock_statistics.py\", line 55, in test_lock_scope_includes_plan_and_data_contract\n    self.assertIn(name, paths)\nAssertionError: 'plans/v15-market-time-aware-direct.md' not found in {'baseline\\\\v12\\\\requirements_v12.txt': '9acc457aff7a05718b8869947b3b11cf89e5b64dbab9dff9a8fc8ec7e75cddbb', 'config\\\\frozen_files.json': 'd43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8', 'config\\\\v15_external_contract.json': 'fe8c092ed942cde2a73e94694189f803ed1bf7c8398c7a7cddc11c6aa1c7d756', 'config\\\\v15_external_eligibility.json': '700a281b115d2aca4c2a851b0a027411bd8eb4f3cfac4dd6d41232156cff449c', 'config\\\\v15_prior_evidence_snapshot.json': 'e327425058ddb8827be89e75b129b0ca6667704f6e4b8bb7c5e0e36eb18d199e', 'config\\\\v15_seed_registry.json': '06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4', 'plans\\\\v15-market-time-aware-direct.md': '7012580e044ae84262d0339ff014b146b7e631261ebeb5b5eddf90c227b279a2', 'v14\\\\market\\\\methods.py': 'e95e1bf4b9a6af75723b88560a167719708ae821f948df682be499c87df2a214', 'v14\\\\market\\\\protocol.json': '36c4ab8aa256bf25789951baa1141a955e69e19f344ad66afb08091584ecb745', 'v14\\\\market\\\\selected_parameters.json': '6f61e5926f1727dc675af1aac233768811728554e2df8be1a586c327fbd42367', 'v15\\\\market\\\\external_adapter.py': 'f9021837c93d97846bf348621cd20d0b1ee5c962e0ec912ea010e333eafce7a1', 'v15\\\\market\\\\handoff.py': '0eb9d2e7d04b580949d595a55c03a2f757cfba445be265f12c1de148e385ccd5', 'v15\\\\market\\\\methods.py': '0deee91be08523f0edde963a60b38e9238f75015e246f6c363e137827cdee7e6', 'v15\\\\market\\\\protocol.json': '114d0f3efe4799862eb47ae393085b00fc2f273191b79631431f30b575d181cc', 'v15\\\\market\\\\README.md': 'ed947ed252765e6bfa0a1143eadedc0acb5d5fea9bc52f8ad72493bfcd7b13ea', 'v15\\\\market\\\\run.py': '1fde682992551f849afe05b93d230bb1331ac5dc6e22905433e35f98ebff451d', 'v15\\\\market\\\\selected_parameters.json': '267b98245ed54c42f674619a1df30998fbc0615c9880109b086a33daa5c7bd08', 'v15\\\\market\\\\test_external.py': 'cee960ed79af527c03a5d2fb5e920858e1449326eb55c9a327a0d341cc64bf3b', 'v15\\\\market\\\\test_lock_statistics.py': '73c7bd5344cd14cf0f0c311ef17151fccb32299dcf780cc785b3095905664894', 'v15\\\\market\\\\test_methods.py': 'a8378f5afd8a7a530cbd5497a8eadc6ac901464e0a6e76040a6252938c9a8018', 'v15\\\\market\\\\verify.py': '3315e544805230e6d89072a06227e34bb032da7a45060afa13810d5d85c18300'}\n"
+          }
+        ],
+        "final_evaluation_rerun": false,
+        "passed": false,
+        "project": "market",
+        "seconds": 9.052618199959397,
+        "skipped": [],
+        "started_utc": "2026-11-30T15:42:07.410169+00:00",
+        "test_ids": [
+          "test_external.ExternalContracts.test_both_cumulative_endpoints_must_be_clean",
+          "test_external.ExternalContracts.test_development_never_parses_2017_values",
+          "test_external.ExternalContracts.test_disconnected_observations_keep_original_clock",
+          "test_external.ExternalContracts.test_final_numeric_read_refused_without_permission",
+          "test_external.ExternalContracts.test_future_meter_values_cannot_change_earlier_features",
+          "test_external.ExternalContracts.test_imputed_values_cannot_enter_features",
+          "test_external.ExternalContracts.test_reset_is_excluded",
+          "test_external.ExternalContracts.test_training_scalers_and_purged_stages",
+          "test_lock_statistics.LockAndStatistics.test_completed_or_started_final_cannot_be_overwritten",
+          "test_lock_statistics.LockAndStatistics.test_constant_difference_and_exact_sign",
+          "test_lock_statistics.LockAndStatistics.test_final_refuses_missing_lock",
+          "test_lock_statistics.LockAndStatistics.test_final_refuses_source_poison",
+          "test_lock_statistics.LockAndStatistics.test_final_refuses_without_explicit_unlock",
+          "test_lock_statistics.LockAndStatistics.test_holm_order_and_monotonicity",
+          "test_lock_statistics.LockAndStatistics.test_lock_scope_includes_plan_and_data_contract",
+          "test_lock_statistics.LockAndStatistics.test_paired_t_and_seed_count_match_scipy",
+          "test_methods.TimeContracts.test_all_variants_anchor_convexity_and_finite_outputs",
+          "test_methods.TimeContracts.test_exact_physical_time_mass_under_resampling",
+          "test_methods.TimeContracts.test_future_forecasts_cannot_change_prefix",
+          "test_methods.TimeContracts.test_future_target_cannot_change_pre_maturity_forecast",
+          "test_methods.TimeContracts.test_gate_must_be_matured",
+          "test_methods.TimeContracts.test_inactive_direct_ablation_exact_zero_weight",
+          "test_methods.TimeContracts.test_invalid_active_expert_exact_legacy_fallback",
+          "test_methods.TimeContracts.test_invalid_weight_state_exact_legacy",
+          "test_methods.TimeContracts.test_long_gap_expires_bias_and_does_not_manufacture_mass",
+          "test_methods.TimeContracts.test_maturity_once_and_native_hour_accounting",
+          "test_methods.TimeContracts.test_recent_age_bound_is_hours",
+          "test_methods.TimeContracts.test_zero_correction_is_raw_endpoint"
+        ],
+        "tests_run": 28
+      },
+      "expected_contracts": 28,
+      "passed": false,
+      "returncode": 1,
+      "tracked_bytes_and_git_state_unchanged": true,
+      "worktree": "E:\\Project11\\energy-v15-worktrees\\market"
+    },
+    "physical": {
+      "baseline_after": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "baseline_before": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "command": [
+        "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "E:\\Project11\\energy-v15\\scripts\\verify_v15_windows.py",
+        "--child",
+        "physical",
+        "--root",
+        "E:\\Project11\\energy-v15-worktrees\\physical",
+        "--output",
+        "E:\\Project11\\energy-v15-delivery\\20261130\\portability\\physical"
+      ],
+      "contract_results": {
+        "completed_utc": "2026-11-30T15:42:37.873537+00:00",
+        "environment": {
+          "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "machine": "AMD64",
+          "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+          "packages": {
+            "joblib": "1.5.3",
+            "numpy": "2.2.6",
+            "pandas": "2.3.2",
+            "scikit-learn": "1.9.1",
+            "scipy": "1.16.3",
+            "threadpoolctl": "3.6.0",
+            "torch": "2.15.0+cpu"
+          },
+          "platform": "Windows-10-10.0.26100-SP0",
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+          "system": "Windows",
+          "thread_environment": {
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1"
+          }
+        },
+        "errors": [
+          {
+            "test": "physical_portability_contracts.Contracts.test_teacher_saved_postaudit_loss_and_distinct_streams",
+            "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\shutil.py\", line 632, in _rmtree_unsafe\n    os.unlink(fullname)\nPermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'E:\\\\Project11\\\\energy-v15-delivery\\\\20261130\\\\portability\\\\physical\\\\temporary\\\\tmplgn6pd91\\\\seed_28100103.npz'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"E:\\Project11\\energy-v15-worktrees\\physical\\v15\\physical\\tests.py\", line 152, in test_teacher_saved_postaudit_loss_and_distinct_streams\n    with tempfile.TemporaryDirectory() as tmp,patch.object(run,\"rng\",side_effect=track):\n  File \"C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tempfile.py\", line 943, in __exit__\n    self.cleanup()\n  File \"C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tempfile.py\", line 947, in cleanup\n    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)\n  File \"C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tempfile.py\", line 929, in _rmtree\n    _shutil.rmtree(name, onerror=onerror)\n  File \"C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\shutil.py\", line 787, in rmtree\n    return _rmtree_unsafe(path, onerror)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\shutil.py\", line 634, in _rmtree_unsafe\n    onerror(os.unlink, fullname, sys.exc_info())\n  File \"C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tempfile.py\", line 893, in onerror\n    _os.unlink(path)\nPermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'E:\\\\Project11\\\\energy-v15-delivery\\\\20261130\\\\portability\\\\physical\\\\temporary\\\\tmplgn6pd91\\\\seed_28100103.npz'\n"
+          }
+        ],
+        "expected_contracts": 18,
+        "failures": [],
+        "final_evaluation_rerun": false,
+        "passed": false,
+        "project": "physical",
+        "seconds": 3.973577699973248,
+        "skipped": [],
+        "started_utc": "2026-11-30T15:42:33.894027+00:00",
+        "test_ids": [
+          "physical_portability_contracts.Contracts.test_actual_observable_partition_minimizes_routed_loss",
+          "physical_portability_contracts.Contracts.test_all_allowed_paths_preserve_vertices_and_exact_anchors",
+          "physical_portability_contracts.Contracts.test_api_excludes_latent_labels_and_audit_truth",
+          "physical_portability_contracts.Contracts.test_confidence_guard_rejects_unconvincing_shrinkage",
+          "physical_portability_contracts.Contracts.test_determinism_and_router_immutability",
+          "physical_portability_contracts.Contracts.test_exact_endpoint_is_not_diluted_by_other_leaves",
+          "physical_portability_contracts.Contracts.test_exact_gray7_on_numerical_ties",
+          "physical_portability_contracts.Contracts.test_exclusive_final_refuses_missing_review_and_repeat",
+          "physical_portability_contracts.Contracts.test_foreign_and_missing_training_seeds_are_rejected",
+          "physical_portability_contracts.Contracts.test_invalid_and_unsupported_observations_use_gray7",
+          "physical_portability_contracts.Contracts.test_original_noise_contract_scope",
+          "physical_portability_contracts.Contracts.test_original_singleton_counts_critical_and_exact_fallback",
+          "physical_portability_contracts.Contracts.test_registered_namespaces_and_raw_rng_streams_are_distinct",
+          "physical_portability_contracts.Contracts.test_seed_holdout_removes_all_rows_of_that_seed",
+          "physical_portability_contracts.Contracts.test_stability_fallback_is_exact",
+          "physical_portability_contracts.Contracts.test_teacher_saved_postaudit_loss_and_distinct_streams",
+          "physical_portability_contracts.Contracts.test_unpurchased_audit_response_poison_invariance",
+          "physical_portability_contracts.Contracts.test_v14_historical_registry_and_primitive_are_unchanged"
+        ],
+        "tests_run": 18
+      },
+      "expected_contracts": 18,
+      "passed": false,
+      "returncode": 1,
+      "tracked_bytes_and_git_state_unchanged": true,
+      "worktree": "E:\\Project11\\energy-v15-worktrees\\physical"
+    },
+    "signal": {
+      "baseline_after": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "baseline_before": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "command": [
+        "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "E:\\Project11\\energy-v15\\scripts\\verify_v15_windows.py",
+        "--child",
+        "signal",
+        "--root",
+        "E:\\Project11\\energy-v15-worktrees\\signal",
+        "--output",
+        "E:\\Project11\\energy-v15-delivery\\20261130\\portability\\signal"
+      ],
+      "contract_results": {
+        "completed_utc": "2026-11-30T15:42:28.097215+00:00",
+        "environment": {
+          "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "machine": "AMD64",
+          "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+          "packages": {
+            "joblib": "1.5.3",
+            "numpy": "2.2.6",
+            "pandas": "2.3.2",
+            "scikit-learn": "1.9.1",
+            "scipy": "1.16.3",
+            "threadpoolctl": "3.6.0",
+            "torch": "2.15.0+cpu"
+          },
+          "platform": "Windows-10-10.0.26100-SP0",
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+          "system": "Windows",
+          "thread_environment": {
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1"
+          }
+        },
+        "errors": [],
+        "expected_contracts": 13,
+        "failures": [],
+        "final_evaluation_rerun": false,
+        "passed": true,
+        "project": "signal",
+        "seconds": 4.246787199983373,
+        "skipped": [],
+        "started_utc": "2026-11-30T15:42:23.849719+00:00",
+        "test_ids": [
+          "signal_portability_contracts.Contracts.test_candidate_value_decomposition",
+          "signal_portability_contracts.Contracts.test_cluster_error_uses_distinct_seeds",
+          "signal_portability_contracts.Contracts.test_effective_rng_streams_are_phase_disjoint",
+          "signal_portability_contracts.Contracts.test_exact_disabled_and_unsupported_fallback",
+          "signal_portability_contracts.Contracts.test_four_components_reconstruct_every_path_difference",
+          "signal_portability_contracts.Contracts.test_frozen_v14_bytes_and_controller_are_preserved",
+          "signal_portability_contracts.Contracts.test_original_fit_audit_independence_and_fixed_candidates",
+          "signal_portability_contracts.Contracts.test_paid_requests_and_immutable_service_snapshots",
+          "signal_portability_contracts.Contracts.test_prefix_whitelist_and_runtime_signature",
+          "signal_portability_contracts.Contracts.test_privileged_risk_and_identity_poisoning",
+          "signal_portability_contracts.Contracts.test_seed_splits_are_disjoint_from_reused_training",
+          "signal_portability_contracts.Contracts.test_unrequested_future_prefix_poisoning",
+          "signal_portability_contracts.Contracts.test_weighted_cvar_and_belief_are_finite"
+        ],
+        "tests_run": 13
+      },
+      "expected_contracts": 13,
+      "passed": true,
+      "returncode": 0,
+      "tracked_bytes_and_git_state_unchanged": true,
+      "worktree": "E:\\Project11\\energy-v15-worktrees\\signal"
+    },
+    "twin": {
+      "baseline_after": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "baseline_before": {
+        "files_verified": 762,
+        "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+        "passed": true
+      },
+      "command": [
+        "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "E:\\Project11\\energy-v15\\scripts\\verify_v15_windows.py",
+        "--child",
+        "twin",
+        "--root",
+        "E:\\Project11\\energy-v15-worktrees\\twin",
+        "--output",
+        "E:\\Project11\\energy-v15-delivery\\20261130\\portability\\twin"
+      ],
+      "contract_results": {
+        "completed_utc": "2026-11-30T15:42:56.723769+00:00",
+        "environment": {
+          "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "machine": "AMD64",
+          "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+          "packages": {
+            "joblib": "1.5.3",
+            "numpy": "2.2.6",
+            "pandas": "2.3.2",
+            "scikit-learn": "1.9.1",
+            "scipy": "1.16.3",
+            "threadpoolctl": "3.6.0",
+            "torch": "2.15.0+cpu"
+          },
+          "platform": "Windows-10-10.0.26100-SP0",
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+          "system": "Windows",
+          "thread_environment": {
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1"
+          }
+        },
+        "errors": [],
+        "expected_contracts": 22,
+        "failures": [],
+        "final_evaluation_rerun": false,
+        "passed": true,
+        "project": "twin",
+        "seconds": 12.93425930000376,
+        "skipped": [],
+        "started_utc": "2026-11-30T15:42:43.789479+00:00",
+        "test_ids": [
+          "test_contracts.AggregationContracts.test_clipping_only_changes_update",
+          "test_contracts.AggregationContracts.test_convex_support_floor_and_original_score",
+          "test_contracts.AggregationContracts.test_future_final_first_affected_clock",
+          "test_contracts.AggregationContracts.test_hint_replacement_and_expiry",
+          "test_contracts.AggregationContracts.test_missing_targets_preserve_time",
+          "test_contracts.AggregationContracts.test_nonoptimistic_never_reads_provisionals",
+          "test_contracts.AggregationContracts.test_unreleased_provisional_first_affected_clock",
+          "test_contracts.AggregationContracts.test_updates_use_original_issued_intervals",
+          "test_contracts.SourceContracts.test_exact_frozen_references_and_source_poisoning",
+          "test_contracts.SourceContracts.test_meter_endpoint_mask",
+          "test_contracts.SourceContracts.test_predictor_lag_availability",
+          "test_contracts.TailContracts.test_continuous_fraction_tail_feasibility",
+          "test_contracts.TailContracts.test_crossing_repair_preserves_direct_path",
+          "test_contracts.TailContracts.test_future_final_boundary",
+          "test_contracts.TailContracts.test_independent_endpoint_acceptance",
+          "test_contracts.TailContracts.test_lower_only_upper_exact_and_direct_fallback",
+          "test_contracts.TailContracts.test_maturity_uniqueness_and_missing_clock",
+          "test_contracts.TailContracts.test_original_issued_candidate_only",
+          "test_contracts.TailContracts.test_outward_tail_monotonicity_for_arbitrary_outcomes",
+          "test_verifier.MissingEvidenceContracts.test_deleted_phase_cells_cannot_disappear_from_mean",
+          "test_verifier.MissingEvidenceContracts.test_empty_phase_fails_without_nan_json",
+          "test_verifier.MissingEvidenceContracts.test_missing_full_cell_blocks_primary_and_tail_claim"
+        ],
+        "tests_run": 22
+      },
+      "expected_contracts": 22,
+      "passed": true,
+      "returncode": 0,
+      "tracked_bytes_and_git_state_unchanged": true,
+      "worktree": "E:\\Project11\\energy-v15-worktrees\\twin"
+    }
+  },
+  "scope": "Existing development/synthetic contract tests only; no final-seed evaluation or parameter changes",
+  "started_utc": "2026-11-30T15:41:42.050926+00:00",
+  "status": "FAILED",
+  "verifier_sha256": "4d2ab04f5257a48022f0467a70bdee927368ada01a3e38b1d488f3e13494e7ae",
+  "windows_portability_verified": false,
+  "windows_test_environment": true
+}

@@ -1,0 +1,20 @@
+{
+  "final_seeds_used": false,
+  "passed": true,
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v15_seed_registry.json": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4",
+    "plans/v15-signal-component-value.md": "4c3c0aba1955e9e6d52231f732a2984b03c85d14d3d3f11e4fd0e72bcc66277c",
+    "v14/signal/methods.py": "038319b355dfa97b5c62591c709200fdb3f288ebba83eadc61334497cb10d0b7",
+    "v15/signal/frozen_v14/PROVENANCE.json": "04ae7bd773eb0808104415a9b07f0f18972309bdd080f124eacc565d243bdc84",
+    "v15/signal/frozen_v14/model.json.gz": "1cd54be4dbd2b08a12cf99f2f6b7dc27426f8d6de052e5d37fb09797e9566ea5",
+    "v15/signal/frozen_v14/selection.json": "16090d62c9ac974e39a3efaa39ab36846864e539f1df390afb70961b84c9c664",
+    "v15/signal/methods.py": "738ad1698c2ce4c518f320d62f33c75090ed70ff8b614b4887fa2af3c367bed2",
+    "v15/signal/protocol.json": "5c75bd9779cc2164c0edb0ed525928e456dd4ecf8c2d1213acf204ae40d0481d",
+    "v15/signal/run.py": "72912e7365c9135b3c9371aac019a55846c45c81363a889679c727d87bd5c597",
+    "v15/signal/test_contracts.py": "21f48a8e8178da52d08988f632336fbaae7902ade1a610bb4ced6199dc46db15",
+    "v15/signal/verify.py": "c06e1319561a299f19692cf973e2095535558cb1ab1c0392181b54b6e76a71f4"
+  },
+  "test_count": 13,
+  "utc": "2026-11-30T14:54:35.840114+00:00"
+}

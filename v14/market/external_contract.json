@@ -1,0 +1,28 @@
+{
+  "dataset": "Open Power System Data household_data", "version": "2020-04-15",
+  "url": "https://data.open-power-system-data.org/household_data/2020-04-15/",
+  "license": "CC-BY-4.0", "independent_of_prior_energy_studies": true,
+  "csv_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "measurement": "Publisher hourly output is last cumulative kWh reading in each hour. Difference adjacent readings; availability is bucket start plus one hour.",
+  "start": "2016-01-01T00:00:00Z", "train_end": "2017-01-01T00:00:00Z",
+  "dev_end": "2018-01-01T00:00:00Z", "test_end": "2019-01-01T00:00:00Z",
+  "site_candidates": ["DE_KN_residential1", "DE_KN_residential2", "DE_KN_residential3", "DE_KN_residential4", "DE_KN_residential5", "DE_KN_residential6"],
+  "selection_rule": "First two sites in declared order with >=1000 valid feature/target origins in each train, validation, held-out partition. Quality and timestamps only; no target descriptive statistics or losses.",
+  "minimum_valid_origins_per_partition": 1000,
+  "auxiliary_channels": {
+    "DE_KN_residential1": ["dishwasher", "freezer", "heat_pump", "pv", "washing_machine"],
+    "DE_KN_residential2": ["circulation_pump", "dishwasher", "freezer", "washing_machine", null],
+    "DE_KN_residential3": ["circulation_pump", "dishwasher", "freezer", "refrigerator", "washing_machine"],
+    "DE_KN_residential4": ["dishwasher", "ev", "freezer", "heat_pump", "pv"],
+    "DE_KN_residential5": ["dishwasher", "refrigerator", "washing_machine", null, null],
+    "DE_KN_residential6": ["circulation_pump", "dishwasher", "freezer", "pv", "washing_machine"]
+  },
+  "history_rule": "Build contiguous UTC hourly grid. Mask publisher-interpolated, missing or negative/reset increments before causal forward fill. No target fill. Compute lags on complete timestamp grid before selecting valid origins.",
+  "target_rule": "Current hour cumulative difference; both cumulative endpoints must be finite, unmarked, and difference nonnegative. Target observed at origin+1 hour.",
+  "input_budget": {"raw_features": 14, "network_features": 16, "hgb_features": 19, "source_slots": 5},
+  "raw_features": ["log1p last-hour load", "log1p six-hours-old load", "log1p previous-day load", "log1p previous-six-hour mean", "log1p previous-day mean", "hour sine", "hour cosine", "weekend", "previous-hour measurement missing", "five past auxiliary increments"],
+  "availability": {"fresh_auxiliary": "previous completed hour", "delayed_auxiliary": "seven completed hours ago", "unavailable": "training mean", "outage_period_hours": 48, "outage_start_hour": 8, "outage_end_hour": 24},
+  "horizon_steps": 1, "horizon_purge": 5,
+  "eligibility_locked_before_quality_audit": true,
+  "final_targets_for_algorithm_selection": false
+}

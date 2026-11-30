@@ -1,0 +1,589 @@
+{
+  "complete_preserved_baseline": true,
+  "preserved_baseline_file_count": 2625,
+  "complete_v12_primary_and_development_results": true,
+  "all_final_prediction_arrays_included": true,
+  "failed_initial_sources_logs_and_corrected_reports_included": true,
+  "omitted_files": [
+    {
+      "path": "v12/deviceguard/replay_first/COMPLETION.json",
+      "sha256": "0d5aafa7fa189f2228941583f40a6034393976740480c8bf7becc28cdc8b8060",
+      "bytes": 2376,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/PROGRESS.json",
+      "sha256": "8fc071eaf4187302c0b31e71bca864550c73d985326092da466bad0bf18a83c8",
+      "bytes": 320,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/RUN_START.json",
+      "sha256": "5176bc5668768d2a42513768043e352199d4d95d707cf2f4c0ed17a48c4197e7",
+      "bytes": 37836,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/SUMMARY.json",
+      "sha256": "3db23304bb575ab9d403c8f41bce00bc16edb492c253ce8d308894053016488b",
+      "bytes": 1198,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/TIMING.json",
+      "sha256": "5707ab0d2365ce55e31afef6d2288af482b8be90eea0691864f1ee7f41bdfe2f",
+      "bytes": 133,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/aggregate.csv",
+      "sha256": "805f4786c48298b7d665e4932aeb21b667a0773545204a9346734d81606588ff",
+      "bytes": 51835,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/audit_allocations.csv",
+      "sha256": "653b4368711e9cbae8287ffc886ff7debf8e2b5ff9a4ca05ebfa82f5b17612db",
+      "bytes": 137935,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/audit_queries.csv",
+      "sha256": "31a82c42da250b4d33473da3a6a3c0e7cf84739ddc73abc53f134c7e672bee9c",
+      "bytes": 3378658,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/checkpoints/1220103/audit_allocations.csv",
+      "sha256": "653b4368711e9cbae8287ffc886ff7debf8e2b5ff9a4ca05ebfa82f5b17612db",
+      "bytes": 137935,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/checkpoints/1220103/audit_queries.csv",
+      "sha256": "31a82c42da250b4d33473da3a6a3c0e7cf84739ddc73abc53f134c7e672bee9c",
+      "bytes": 3378658,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/checkpoints/1220103/model_audits.csv",
+      "sha256": "57d7db4369a367e9c56ee0ecd31a45a6e6fd1c1d9642e0e2986c9e88d29dffa6",
+      "bytes": 4754,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/checkpoints/1220103/monitor_queries.csv",
+      "sha256": "5756fa331652fe121e20fb28c0351b9ebd2d5cab26e3946ad90ec9bb30ba1754",
+      "bytes": 5380319,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/checkpoints/1220103/monitor_updates.csv",
+      "sha256": "87d3146178da705053c028ae85cc0aa39276ba9efcad272e9bf5b4c0657f1961",
+      "bytes": 254375,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/checkpoints/1220103/per_seed.csv",
+      "sha256": "c92403f507742e5db8d48d4fcb1665f2f53aa8c77b17e4690be22bb4e631a16a",
+      "bytes": 186238,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/checkpoints/1220103/receipts.csv",
+      "sha256": "fa4f53afd0a3a2a65390ec4efca28c0ecb3444b992a10d857288386e87b67457",
+      "bytes": 3346,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/checkpoints/1220103/stream_trace.csv",
+      "sha256": "e3fc19c7aa3ae251892778330abef26fd7a10f17e5388695f653a90f7d3659c5",
+      "bytes": 484170,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/macro_per_seed.csv",
+      "sha256": "afefff82b182e84f9b577c8da5afcfba86e8f140b43d76cc45605c92730b1edf",
+      "bytes": 360,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/model_audits.csv",
+      "sha256": "57d7db4369a367e9c56ee0ecd31a45a6e6fd1c1d9642e0e2986c9e88d29dffa6",
+      "bytes": 4754,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/monitor_queries.csv",
+      "sha256": "5756fa331652fe121e20fb28c0351b9ebd2d5cab26e3946ad90ec9bb30ba1754",
+      "bytes": 5380319,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/monitor_updates.csv",
+      "sha256": "87d3146178da705053c028ae85cc0aa39276ba9efcad272e9bf5b4c0657f1961",
+      "bytes": 254375,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/per_seed.csv",
+      "sha256": "c92403f507742e5db8d48d4fcb1665f2f53aa8c77b17e4690be22bb4e631a16a",
+      "bytes": 186238,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/primary_comparisons.csv",
+      "sha256": "8f264252fc9db135001b3adac6a5bbd0f3ace51a4144b837a8e359429843cd3f",
+      "bytes": 2265,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/receipts.csv",
+      "sha256": "fa4f53afd0a3a2a65390ec4efca28c0ecb3444b992a10d857288386e87b67457",
+      "bytes": 3346,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/deviceguard/replay_first/stream_trace.csv",
+      "sha256": "e3fc19c7aa3ae251892778330abef26fd7a10f17e5388695f653a90f7d3659c5",
+      "bytes": 484170,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/PROGRESS.json",
+      "sha256": "ee0a6abe2dfd2c993100851f675e350a21a97f5001b24d0c853d21904ab70668",
+      "bytes": 178,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2009_seed1240103/gates.csv",
+      "sha256": "46a742df8f19eddd01e9d4e61421eda7e96036dc98da91dd22d81a3c0bb8e843",
+      "bytes": 2464,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2009_seed1240103/metadata.json",
+      "sha256": "5b0a3951bab378a235376ac80e1ee54e1594bb3df5eaaeb74d0d9693d169d129",
+      "bytes": 11448,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2009_seed1240103/model_lock.json",
+      "sha256": "021e70757e16f3dd0e780e61cd3c690ec5d08c3d98b3555647ab534cedfbc746",
+      "bytes": 878,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2009_seed1240103/models.joblib",
+      "sha256": "a5c08c4ca978cb1841559636c4521132ac64f80aff533a77e5ed51e78730701e",
+      "bytes": 65109,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2009_seed1240103/per_seed.csv",
+      "sha256": "84870bd27f6445fe962cfe12491e138613e964ec1620fe62f248d7706f54d600",
+      "bytes": 738,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2009_seed1240103/predictions.npz",
+      "sha256": "4b5a8e9e82028eb06bef16e72d807a0234b4e96ff6b23fe6ac255f37945cc318",
+      "bytes": 14069731,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2009_seed1240103/state_per_seed.csv",
+      "sha256": "5c6520e819269d80dca434c682479d37c49ba647c2e637302506f8bcc53e1292",
+      "bytes": 3766,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2010_seed1240103/gates.csv",
+      "sha256": "33a293a26dd8ba2b9dbac54c081b5cb48b894d08cde1d6947c5cb33f2324fb56",
+      "bytes": 2443,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2010_seed1240103/metadata.json",
+      "sha256": "d377d9f5cf772d0c53998a4d1e5e6e3174d46ab39c0fed443556e2f07acd9ec2",
+      "bytes": 11472,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2010_seed1240103/model_lock.json",
+      "sha256": "bc4a8316bca2891afb6bd318b8bc7cec512792ad27cc88f73c8d587f29a5ebf5",
+      "bytes": 878,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2010_seed1240103/models.joblib",
+      "sha256": "b9a135529faba33d329b7b04c92a5bb307a874fdc8647a51d60c010f3d110600",
+      "bytes": 65137,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2010_seed1240103/per_seed.csv",
+      "sha256": "17b871bceecdc7f55a5366b07552fa27164fa9d965e713cc15c61a0edcd0b66c",
+      "bytes": 746,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2010_seed1240103/predictions.npz",
+      "sha256": "b08a7bf0b4e641b759f2aced877a49c48b2183e87f4d048a3007435483721ec9",
+      "bytes": 12306727,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/checkpoints/year2010_seed1240103/state_per_seed.csv",
+      "sha256": "bef13db616949da0eaf1e22ea2e15a1fa0f5a38d2c5e289b4e8f0ae91b83a1a6",
+      "bytes": 3633,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/execution_lock.json",
+      "sha256": "024da9c4e2cd8d5454666692065ac9e78980b906baed3ee84f27f8bce4b8923f",
+      "bytes": 683,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/gates.csv",
+      "sha256": "af4574176e2d9d3b9d1a51b653d0c66026eadee329c3b33fe12ecbb96640be5b",
+      "bytes": 4493,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/per_seed.csv",
+      "sha256": "5ea1610a57e2ea6823fd9796d6cb766bc06ba9ac9858d5532429af9b8b7f2952",
+      "bytes": 1430,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/market/reproduce/state_per_seed.csv",
+      "sha256": "0c1e62531419a863dfa12f0aa62cb835731e133b9589d8afb7f23f2740af1e2d",
+      "bytes": 7167,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/RUN.json",
+      "sha256": "0aebc5f22bcfa7a7cac83aaa92fb6beba5282bc019d8977645fe57a2f9e5eb61",
+      "bytes": 1669,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/aggregate.csv",
+      "sha256": "088a5e3d51a95129fcaa7af85bcd1c8d8aaafd619a809b167fcc5f94c6d8c067",
+      "bytes": 11946,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/audit_plans.csv",
+      "sha256": "816a78d43253bceace5a8ca89a38668c2364a9567aae0825caf9fdef7627fa7a",
+      "bytes": 31253,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/calibration_plan_lock.json",
+      "sha256": "261df69d590665c0bca129cd752c02baf29d0781a51056ae72e3596733a82e2d",
+      "bytes": 8077,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/calibration_trials.csv.gz",
+      "sha256": "c54b8d5771bf62745ec3c7cd1d05b43712cc7b6d692e29584dd4b7927ad9e437",
+      "bytes": 10149543,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/candidate_bounds.csv",
+      "sha256": "902a7aa28d66ea6aa05e00a6d551ba8704a3b897165e38eec67cf2bad5a08fbe",
+      "bytes": 401218,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/certificates.csv",
+      "sha256": "ffdbaacb92821016c254eb514b73f95c3d400420cb1f913323d1f8f3851c2128",
+      "bytes": 189227,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/independent_calibration.csv",
+      "sha256": "a67b72d4218e3689e6ee2e2c8d5f85d4621abd7abb029265655fd06235a87fe6",
+      "bytes": 17530,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/macro_per_seed.csv",
+      "sha256": "3c69da84c9d46b6be9faac567b4c051f6906a9709e0ae536cf2b37be8a992d9d",
+      "bytes": 11816,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/menu_audit.csv",
+      "sha256": "83e618224a36639d6c0114eb37e5702122b588a917788414d21bc05606c09bf2",
+      "bytes": 1516704,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/model_locks/seed_1290103.json",
+      "sha256": "14b584f1d5e392d532b9ac9f24c87daa668e099da731bea0f6e7488a06128459",
+      "bytes": 207998,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/models.json",
+      "sha256": "878a16b02d8c15f1bf637775613e7b9ee6c042257e438a6268681f9ece6d9bb9",
+      "bytes": 288101,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/per_seed.csv",
+      "sha256": "00500479edf03904c9334932a5b67b844873544ab44092fd15adf09a8f6d772b",
+      "bytes": 156041,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/policy_footprints.csv.gz",
+      "sha256": "0eafcf967b1dbf753c44eda33b2508c232635cac2b86283a6953a51393808238",
+      "bytes": 48233,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/physical/reproduction_first/query_ledger.csv.gz",
+      "sha256": "0dd3be423b99530f012edd0bd56e4bf6d02c7942cf9afe83a959b950d011c799",
+      "bytes": 90888,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/RUN_START.json",
+      "sha256": "7b89cb2ad9d008d98187b357f368c1fb38b4ce665673c595629fca2e69d3a117",
+      "bytes": 179,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/common_state_prediction_rows.csv",
+      "sha256": "4c18291acd93fc3ebc7fa613be8baea628c0af3ad5c1e47970fce844f646fb21",
+      "bytes": 32675,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/evaluation_audit_rows.csv",
+      "sha256": "9593692ba8c4dd6524c716207e276fd0e4d5197f7a463d9603349fafef06f178",
+      "bytes": 40475,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/evaluation_cases.json.gz",
+      "sha256": "5c9471b136553374dbc7163bedc740105b3fc8282bb096391b014d6542712cbf",
+      "bytes": 37322,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/evaluation_raw_observations.json.gz",
+      "sha256": "9bc5c3ad5cf542d6c0727253a6d6d3fe7f2434299faf2a6a0ca1ff6e3b874bd2",
+      "bytes": 8680,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/exploratory_comparisons.csv",
+      "sha256": "8c849d43c1b1eefaba346b26a8cdf2459f05b53192a8f4d445782243f1ba6e1a",
+      "bytes": 2476,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/overall_summary.csv",
+      "sha256": "78e57bdea14d3c0503d6814e02fd269c50f66f4b45f0bc53d1c8d475510192ad",
+      "bytes": 5515,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/per_seed.csv",
+      "sha256": "d46371b93d364a9d748f88bacd5fefc1f23cbcb0133d87bb7d219c058cfc8c49",
+      "bytes": 5808,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/policy_rows.csv",
+      "sha256": "7feb404a8a1be19015963fcdb7b8f06a392f03ab2df285534875f5291350756c",
+      "bytes": 111020,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/policy_summary.csv",
+      "sha256": "f023a4b4a1dea8123a2081749c97edfe6f2e263214aba83e53e76eda2082c4a7",
+      "bytes": 51689,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/policy_traces.json.gz",
+      "sha256": "05687df37e064c29347e6924fbbf071032b319e931710b65a2501aef0dfa2340",
+      "bytes": 20056,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/primary_comparisons.csv",
+      "sha256": "e3e79e02bc7417829cd73c1dd7173802fea8de288162eebf64291820c8ac7420",
+      "bytes": 4823,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/provider_checks.json.gz",
+      "sha256": "bd7c2f50c9e81c3c8bcdb924b3180119e091872ae749a42554f30811f7895ca0",
+      "bytes": 1553,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/result_sha256.json",
+      "sha256": "544bb9f0f927d55bc633b0cb93b441c445ce590219dcfcd3f4fcf9c90a439902",
+      "bytes": 766,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/signal/reproduction/runtime.json",
+      "sha256": "37911156949c453a5f4a0dc29ca641fe79406d49853333efb6d84abd62bfc890",
+      "bytes": 102,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/PROGRESS.json",
+      "sha256": "d858dd3a690975588dd0580a1f09e4bd88b0aaf8f61456524ceaa27176f11f4f",
+      "bytes": 147,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/distribution_fits.csv",
+      "sha256": "431a842b228215ca5d5f2113ca3bb3d46615add770023db00c54dc9b5da5670a",
+      "bytes": 10826,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/gate_decisions.csv",
+      "sha256": "135419d49361e346d1d99a4dca4841359f96a522fa349eadf166aa5d8d889b57",
+      "bytes": 64933,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/household_2009_winter__independent.npz",
+      "sha256": "e2850a47f4324160bd6ca84c8a7b3658aa7fb361e682ce2d33ee15682c85affa",
+      "bytes": 133494,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/household_2009_winter__release_bias_shift.npz",
+      "sha256": "53231fd606510e93e580c1b3cca6368d4c957b41576055ad5e3540ed12e77771",
+      "bytes": 133589,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/household_2010_summer__independent.npz",
+      "sha256": "075580a14176ab786c03aa5ef5cf405a603d58140d04fd2a5986fa5f50b2fa39",
+      "bytes": 132982,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/household_2010_summer__release_bias_shift.npz",
+      "sha256": "d531dbffe5081cd7dd2df0e5a048f7e79daa3bc1d18680d952f7af38db2a3f81",
+      "bytes": 132994,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/optimizer.csv",
+      "sha256": "e2a23f3b99d11c410d79fab8aa71d2352459a7e6199955e086599688c52dbc5b",
+      "bytes": 240173,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/per_seed.csv",
+      "sha256": "0c9a89b0022c74a6f95cccfd1be12851a9fc79ee23ed266515dfa148413c2684",
+      "bytes": 36259,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/phase_per_seed.csv",
+      "sha256": "2fb14f1bda2ffd35542a49a9fc6b529a6f7c7587686416f918337a51790adcb7",
+      "bytes": 245490,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/rho_0.8__independent.npz",
+      "sha256": "51cee05a3e7d7d3e135e65f2fe65302e4381b822feedadb5bff0fd809f48d58e",
+      "bytes": 128894,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/rho_0.8__release_bias_shift.npz",
+      "sha256": "241cfcbbb87ff9d87717987e067cb67b5b65c1356737029907382f90aa2a80a4",
+      "bytes": 129035,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/rho_0.95__independent.npz",
+      "sha256": "dcec4b66ce2a9db845b98d7cc3c63e52703a03c3c6dc901be68c3f590bc95547",
+      "bytes": 129328,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/rho_0.95__release_bias_shift.npz",
+      "sha256": "c4e8498a3ee7c80f81d459e5df7a0a9ce22929e2834e5cbb24ab501d1b788155",
+      "bytes": 129464,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/rho_0__independent.npz",
+      "sha256": "efc0dc9c03400c807a5e53d1b2ed75375d4d74471870de534aa567d87d88e694",
+      "bytes": 120747,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/rho_0__release_bias_shift.npz",
+      "sha256": "bee282ee87636143ae883d96dc3f134c5f36ba80778088c3b947b6813f429c41",
+      "bytes": 120649,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/checkpoints/seed1310103/summary.json",
+      "sha256": "fa2adc384c3caa054026a77b529bbcc9097e22955475251f7e3213ddf928cc1e",
+      "bytes": 129,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/distribution_fits.csv",
+      "sha256": "68bad8d74fbf5ee7b3e1cd9f96f5368834acba374927792ca4fe412442077942",
+      "bytes": 10754,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/execution_lock.json",
+      "sha256": "4ae04dc88d08212a3121fbdfc738f2a75b4f3781fe1c6940ceb31d4b591cbbca",
+      "bytes": 4631,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/gate_decisions.csv",
+      "sha256": "b54b3defb95cfa019aebad139d62a25f2ecbd603264c3200075a4f43ea330052",
+      "bytes": 64582,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/optimizer.csv",
+      "sha256": "cc6926fff7331dcfe6130eddaa2ee6b009a0a3a0018d8f91633f82f735d66166",
+      "bytes": 237913,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/per_seed.csv",
+      "sha256": "3075f738ddc962aae70ce1d16e5061d177c0748496774a44fa2421782a3e90fa",
+      "bytes": 35368,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    },
+    {
+      "path": "v12/twinresolve/reproduce/phase_per_seed.csv",
+      "sha256": "a923162fd8126100470180310c46128e3c56503f6c70a08b931d68a6302a8d6d",
+      "bytes": 238945,
+      "reason": "Successful independent replay directory; original numerical results and replay verification retained. Runtime metadata may differ."
+    }
+  ],
+  "omitted_bytes": 62249743,
+  "omission_scope": "Only named v12 successful replay directories and bytecode caches. All prior-version baseline files are included unchanged.",
+  "replay_commands": "See each v12 project REPRODUCE.md; regenerate into a new path.",
+  "preview_generated": false
+}

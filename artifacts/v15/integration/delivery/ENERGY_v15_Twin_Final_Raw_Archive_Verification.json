@@ -1,0 +1,1780 @@
+{
+  "bytes": 419157515,
+  "complete_member_hash_verification": true,
+  "embedded_inventory": "delivery_inventories/ENERGY_v15_Twin_Final_Raw_CONTENTS.json",
+  "file_name": "ENERGY_v15_Twin_Final_Raw.zip",
+  "files": {
+    "energy-v15/artifacts/v15/twin/final/COMPLETION.json": {
+      "bytes": 2237,
+      "sha256": "c12531ca42456d3432d154753e4abf8c8c9377232673209aadaaa309cf3c8521"
+    },
+    "energy-v15/artifacts/v15/twin/final/PROGRESS.json": {
+      "bytes": 430,
+      "sha256": "d70152c781a674e24871b6efadcb0b05a4f3ecfba369d9c0ae4f1a127f7c4655"
+    },
+    "energy-v15/artifacts/v15/twin/final/RUN_START.json": {
+      "bytes": 7817,
+      "sha256": "5af15e30136de6356481b0b11cda1d3135e7412def43abfc4f6b082d04da8e12"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "450998a61105b1bb9502052e3450ab3e8cc996828bcb88b2b3a9d69779e51b23"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/DE_KN_residential3__independent.npz": {
+      "bytes": 3673053,
+      "sha256": "89592d3af5b4159a6d255d3030c37965acc10dfc72aa40171a3415bac5c025f5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3674453,
+      "sha256": "35c11900a2b86adf27fcdcd2e44dabd72fea6130ed979fcdd86e0c80f988e3a3"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/DE_KN_residential4__independent.npz": {
+      "bytes": 3706621,
+      "sha256": "3a64c0da2c137757792c6c1f7141fdf597b4f9953a8a65da8361989c9dbbbf51"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3708232,
+      "sha256": "8108cdc23ff872dfb204db63cb46ee918311187727e801a947c64886e601c19f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/diagnostics.csv.gz": {
+      "bytes": 2838,
+      "sha256": "7b7f5ca2ee52b0655b9622f16a79b5e2ed10562188b0765ccabeaa5e771c282b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/fits.csv.gz": {
+      "bytes": 865,
+      "sha256": "b97e6f1f7dab941c70919806fc6dd65d963511fabc680944d9fccc7b6d741f0b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/gate_decisions.csv.gz": {
+      "bytes": 31076,
+      "sha256": "8c00fb845e2f0b8615801211044889fb07b490c5a5c14a84824a6540632766b5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/optimizer.csv.gz": {
+      "bytes": 106284,
+      "sha256": "72cd6c475df6c2a11ed7833edfd98950844e16ce6804bd96a388be8e922c76a0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/per_seed.csv.gz": {
+      "bytes": 9598,
+      "sha256": "db9a28ffda3bde612125c548d0163b1af3c41ad8502a625c9466104dcd5e33b3"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/phase_per_seed.csv.gz": {
+      "bytes": 135328,
+      "sha256": "d300470cd5bda77cb248ee5d4c861e547e32e182125e7390b17d3c811a5ba4a4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/rho_0.8__independent.npz": {
+      "bytes": 422546,
+      "sha256": "73d791bc51613ce253153aca856b83148e29934aaee1a02206eedba98bf32088"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/rho_0.8__release_bias_shift.npz": {
+      "bytes": 395513,
+      "sha256": "b075d0f5504a9a72a56f88d8501e603290b4838cb3a23a99f308767ec51b9d4f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/rho_0.95__independent.npz": {
+      "bytes": 439627,
+      "sha256": "6c85cf08820addc3022b443fcb794ee91be0e0c2beb2bcc1485c5fb6295217e9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/rho_0.95__release_bias_shift.npz": {
+      "bytes": 405354,
+      "sha256": "47ea33d77d5b3ebbd3dd52bace980de0647e94e6520edff642ca510b07782079"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/rho_0__independent.npz": {
+      "bytes": 290521,
+      "sha256": "6a50395e3e30a911bf056639d90f64a7e5aa7428086ba8be377265bcda6a34cd"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/rho_0__release_bias_shift.npz": {
+      "bytes": 290203,
+      "sha256": "f6a9587ca6c7226ab06d9c95df619a5b479e24d5d4caba693f918b405c62f8ae"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400103/tail_gates.csv.gz": {
+      "bytes": 158959,
+      "sha256": "2f2cefa84d5260180e3a445ce6b1fad45af128329f933cbfd7a7191b2e7fe785"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "a64f24e74eabedda89be3c678a2a82ed75851915e89ddd8933d1218790cdff73"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/DE_KN_residential3__independent.npz": {
+      "bytes": 3695800,
+      "sha256": "01e3c576507f0bf5e3f94d97c0ca675cb567a8a535fff2334636d960b8610f6d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3693686,
+      "sha256": "75a3a9c54b80dffad4f06cfa877a0bc55410fb362137958a9db88923bbce7dbb"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/DE_KN_residential4__independent.npz": {
+      "bytes": 3704415,
+      "sha256": "4e4158384235a35d2ef09781a22005e46c86ed3f02d620e625d1539f75988a9e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3704229,
+      "sha256": "bf3e4c4efdfd6a11702daf3627b4368d5b6c389b7df928b7ff137fc24ac012a4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/diagnostics.csv.gz": {
+      "bytes": 2506,
+      "sha256": "778896c89f349bccbaa9ae5da0c710e494a843c57438706d90f8e1e58f3abba7"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/fits.csv.gz": {
+      "bytes": 870,
+      "sha256": "0f46c469b6e8873157a977c22e980c61ac1061dba95fb41ec007d9dab8cc6353"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/gate_decisions.csv.gz": {
+      "bytes": 29676,
+      "sha256": "f8ed7cb56cf17c0fa2020fbf62862f3a4e5c1843e8a57b9ff52325fb70924aab"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/optimizer.csv.gz": {
+      "bytes": 106519,
+      "sha256": "0bbda354ed0370671fa7103c41f89c6b5b053ffe7ef729cff9938a10cac47b1a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/per_seed.csv.gz": {
+      "bytes": 9253,
+      "sha256": "73f8a4627f632dd2e1c56e1205e3800cfde38689155abae9d3cced16de2fb303"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/phase_per_seed.csv.gz": {
+      "bytes": 135088,
+      "sha256": "1fe1ddaea9ee49a56e0d44ff3085b49a60b99b77a4ae8e6119dbb4cf8254eddb"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/rho_0.8__independent.npz": {
+      "bytes": 389176,
+      "sha256": "813ec4918f17a9b9f58b6717e4baa3d2501211577d6fd5ec712bec6b34945037"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/rho_0.8__release_bias_shift.npz": {
+      "bytes": 393134,
+      "sha256": "c50311817587294906b4eb6fbb217b9366f6ce9f1fddc6a1449701d31bea04a0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/rho_0.95__independent.npz": {
+      "bytes": 389676,
+      "sha256": "fc69a2619bd4c306d95281c5a9291fac51086d87271b61b5066fea8091800854"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/rho_0.95__release_bias_shift.npz": {
+      "bytes": 405795,
+      "sha256": "fcb7ef0ba06fa033ed3a459d793f5c96e3d035f4c3262e10d573a3955af4037e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/rho_0__independent.npz": {
+      "bytes": 349892,
+      "sha256": "46c2a9cd25d713104b8fe708677e2305289ab6cba702a2bb72ce996079000ea2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/rho_0__release_bias_shift.npz": {
+      "bytes": 349775,
+      "sha256": "cc5440b2c556dc67002bb393d6876cdb505c45401b2e613d9cd4b67172c197ad"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400240/tail_gates.csv.gz": {
+      "bytes": 157394,
+      "sha256": "cbd88d7408230a304eff152298de9b220883e6a48f45bc46b2b66ca55601b449"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "72860e5d396949b0f2f0d29dde9d213455f80615c267d023d63b26b0a69d07a2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/DE_KN_residential3__independent.npz": {
+      "bytes": 3670559,
+      "sha256": "dc895c13b4cf391539275aa8f3adebd40202a0cff199fef25b875d30da9986cf"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3669483,
+      "sha256": "edbae96fe72b3a9e284c064441cfb462c0b135863b87e069dc91da5f8f1c8b5b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/DE_KN_residential4__independent.npz": {
+      "bytes": 3711254,
+      "sha256": "97f3bb9773130b51f964ffa5a6b58dd086b9ef7d10bc7842910d739df5116155"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3710815,
+      "sha256": "e75b22ce5304d1ec4f402e8a5616ad92143d307d7c5a77caca1626a7b652e358"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/diagnostics.csv.gz": {
+      "bytes": 2647,
+      "sha256": "cf8c2c6f8dd583993f49837e98cf67067f005cb59daa3f273a9d9a0ea7eeb1c8"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/fits.csv.gz": {
+      "bytes": 859,
+      "sha256": "cf784eba6d7a0a881c74777541b7023cd2c72da18ea44fe9e3e0289113725f01"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/gate_decisions.csv.gz": {
+      "bytes": 30777,
+      "sha256": "4a5011acb50a7eb80342bf991023fb221a340631228c30a1393199235f56c3ad"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/optimizer.csv.gz": {
+      "bytes": 106762,
+      "sha256": "a420d8010078fed3216d818e5046e6173e59ad5ea5cdc9a3a51e7170415bb8e4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/per_seed.csv.gz": {
+      "bytes": 9234,
+      "sha256": "93ecb043207cdf3598e8b2ab4c6c3b766a4932dd0c8bfed893561579d4384daf"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/phase_per_seed.csv.gz": {
+      "bytes": 135420,
+      "sha256": "dc31f7e31db18361c9c772e86d0bec648b741b816ca0f0c4236643fa7ef3d216"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/rho_0.8__independent.npz": {
+      "bytes": 374647,
+      "sha256": "7a8b96d0c43ac33cd68d5aa0e51c9463bfc5272316228d6d1592f529c6163fb4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/rho_0.8__release_bias_shift.npz": {
+      "bytes": 290034,
+      "sha256": "31c531bb32c972d06ff0f538fc70887783ccd4b716c23e52de5a5e2a1b5f9483"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/rho_0.95__independent.npz": {
+      "bytes": 412951,
+      "sha256": "5bc16eddc5a1cbed921a1831f2a0586ff7338a5be6a3b6c66c105cef3f013813"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/rho_0.95__release_bias_shift.npz": {
+      "bytes": 408878,
+      "sha256": "372cdc57a643fa75dcd4f48ec23abf68365416d7183452e493081c7d8c8d0f15"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/rho_0__independent.npz": {
+      "bytes": 344049,
+      "sha256": "fa5d33cbd6513d2c5fa0f146f424f269becd564e3bc246b4903ceb16a9581bdd"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/rho_0__release_bias_shift.npz": {
+      "bytes": 344133,
+      "sha256": "e5414d5abf1af4096a0d80b5ee1e8e4a0fbb2f7b7cac54efe407dbb51184d7c8"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400377/tail_gates.csv.gz": {
+      "bytes": 159399,
+      "sha256": "7c138916248942d38b26dd632eab3212308627601ac1720fb3be86faafaf7697"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "5cd5d946ce9cb2de10d3e3715c7412f023a3b7c90f66ac37471f8ae2076fcf38"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/DE_KN_residential3__independent.npz": {
+      "bytes": 3713105,
+      "sha256": "a78c3c99109cf85bbfc39054f10ae958c336b910f3feccf8fc2a59ad00d44218"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3711670,
+      "sha256": "866dadb6e016ab9ac27ec6545c71969eab9a812deccec791cbe24a1bb70d9bf9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/DE_KN_residential4__independent.npz": {
+      "bytes": 3708092,
+      "sha256": "d40453e33105599541607f9692f7659f102163bba4a0fe7ca8db44fe9594ddcf"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3709153,
+      "sha256": "5a195c86f6dc35cf4e0fe798fcec5954b47857c5e40602ee3592aaa16988e6c7"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/diagnostics.csv.gz": {
+      "bytes": 2726,
+      "sha256": "77bb9fcb2e835d35ec1b5cb09ab3453738e7f313769981489d16c01eb04d0d86"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/fits.csv.gz": {
+      "bytes": 876,
+      "sha256": "bbf02a53c96796459a81625a35b175237412a401f5057033bc29d7385447cbf6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/gate_decisions.csv.gz": {
+      "bytes": 31350,
+      "sha256": "fef35a0153f5e5a90e8df02fba5ef0bdb459be1bcc41ab21139ebf28e476299f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/optimizer.csv.gz": {
+      "bytes": 106522,
+      "sha256": "c473e30adea482bd6c2c0e766c936c4f955903fc9726d4b13ac38a000f0c9347"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/per_seed.csv.gz": {
+      "bytes": 9133,
+      "sha256": "38e9c2dce48e9480c0ecd578953c6ec4ad5336b61ab1a3d8e19dcf11d8d45fc9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/phase_per_seed.csv.gz": {
+      "bytes": 133939,
+      "sha256": "e0ef590f13e4032ccc60a88b9dc788b978d32ad7b519b95627143b5dec6fbe67"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/rho_0.8__independent.npz": {
+      "bytes": 335521,
+      "sha256": "982d3927e40810ff87913263bf4a9cfcc496e1a69890ca0ed3ed91c64ebd9533"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/rho_0.8__release_bias_shift.npz": {
+      "bytes": 293560,
+      "sha256": "a73e68044ad651c263a9ae79091137e6aeebd61a751a2d96b08333bcf05c744c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/rho_0.95__independent.npz": {
+      "bytes": 395856,
+      "sha256": "ab4e6606eddab26100fd777b1a8912b4e94cf2dbe38fca03ddc0da974e708d4a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/rho_0.95__release_bias_shift.npz": {
+      "bytes": 435654,
+      "sha256": "951b35bf1ef923d519a1685b875a4d550bb9dc41bf1f4669966e4fab6ec193e0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/rho_0__independent.npz": {
+      "bytes": 376524,
+      "sha256": "bd8bd541cc97e4e6dd063245a240a22bf5473a61e8a71925341d2c68abb51dd5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/rho_0__release_bias_shift.npz": {
+      "bytes": 375492,
+      "sha256": "4806abae7d0e3623c3b41ea40dc8a5c196c1d8067a33ed61df14994676baf83a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400514/tail_gates.csv.gz": {
+      "bytes": 157792,
+      "sha256": "a352fec32b48fc789954c12ba1d421d05ea8dfa6baa99ffd8d16d22e8069725b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "16467976a49c62e7c926ecea76e218abaf8f093719f7d40634c4f97e2c3e19f1"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/DE_KN_residential3__independent.npz": {
+      "bytes": 3675829,
+      "sha256": "0629ec448201b777243614c46dcef46526ea3e1d52b2f1d9355cb21963d9c53a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3674416,
+      "sha256": "28b14cda1aabe553c5b93501c12aa3404494562541d60b485dbe9d457c12462a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/DE_KN_residential4__independent.npz": {
+      "bytes": 3707822,
+      "sha256": "a0eb82d67c4ca6ef36b16ab84ec4cf65effad72a97f05049fb681940a64cd7ee"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3708161,
+      "sha256": "e3d92526515cd522c21f5215d82eb3bfc1dc43cc07710b5ec887a7013f222c0d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/diagnostics.csv.gz": {
+      "bytes": 2574,
+      "sha256": "8a2c9e4869a11ffe0d52d2efa960af07009b4ebe472b342b68106ade8ba9b7f2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/fits.csv.gz": {
+      "bytes": 867,
+      "sha256": "8edb7beb662394110108c759504cfbfec0fa8c6db86dbaf4233b172820645018"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/gate_decisions.csv.gz": {
+      "bytes": 30182,
+      "sha256": "0abb99eddaed0f9352c3a82db473d9b03ab9bcc79a32645c43ee0a9a01f9814e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/optimizer.csv.gz": {
+      "bytes": 106423,
+      "sha256": "da2e931c764905892aced4adb8afafc7c5ebc204e3c75d29e883ff993b997ee8"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/per_seed.csv.gz": {
+      "bytes": 8911,
+      "sha256": "85fb5668828e63ab6c674b4a17259b4ec24bb31029feffc5b025c707ff993772"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/phase_per_seed.csv.gz": {
+      "bytes": 133519,
+      "sha256": "fbfb19c3b7c02247e9aa9179a297affa6126697264b142fefc1b3260316eb418"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/rho_0.8__independent.npz": {
+      "bytes": 420060,
+      "sha256": "99859c19796a6710471cd6da8ded4ec17b6c62f7e9ae8305a5b8b1cf77711492"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/rho_0.8__release_bias_shift.npz": {
+      "bytes": 402404,
+      "sha256": "cd148da5c590360ce4829f8a2e0bed2e6a34afe16f1c20f5be822e1097efe91f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/rho_0.95__independent.npz": {
+      "bytes": 410979,
+      "sha256": "7f46da336d39a5685d19f3808366fc9fdf43285885bdb39b8919db64da3b7851"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/rho_0.95__release_bias_shift.npz": {
+      "bytes": 400214,
+      "sha256": "a4fa0c28e26b47247b751571c451be69f736d8ce725fec3f5e8d9bc7ef817551"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/rho_0__independent.npz": {
+      "bytes": 360601,
+      "sha256": "f56188972fff2edb81aa94fd14ba490f1fa43582b1018501f8955ac3c226c5e2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/rho_0__release_bias_shift.npz": {
+      "bytes": 360350,
+      "sha256": "68adf46c85259d24aec82341b6a77f61b9c87a684b4040948ad1101713190fd3"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400651/tail_gates.csv.gz": {
+      "bytes": 158228,
+      "sha256": "b9e14fa753ed88c0a3628b2fd94757ecc24e0ff6b21587d5fd97a92620a44300"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "698bb23744202d5395a82a2dd811f0edfe3f0908f579515d71a237e76ecc3630"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/DE_KN_residential3__independent.npz": {
+      "bytes": 3658835,
+      "sha256": "bd81f74918f1b10273a44cbe71142bb6d4b49b6265f45880fd9d070261ebd458"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3660657,
+      "sha256": "7bb5bbe8ae3500473d3d6c9acacc54613df0e7e3c29be1619f31eb81a5980457"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/DE_KN_residential4__independent.npz": {
+      "bytes": 3711911,
+      "sha256": "3d9ec1e4a4810a750ef6561aba96daa2e9b3af55957b8154e00f61ef9174da40"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3710737,
+      "sha256": "cf23d51240e1146d4e742f3d60e8de3d8cfa2d6bfba60aa4876f25c9c831021c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/diagnostics.csv.gz": {
+      "bytes": 2698,
+      "sha256": "00e857b0632617846ad6b66d36edf1dc6696f844dbf9818f634f90b051247d7c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/fits.csv.gz": {
+      "bytes": 862,
+      "sha256": "3d832f376ed71e7561c17ac9316c388be94379b136c6ce09f1d1e6b404a21f90"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/gate_decisions.csv.gz": {
+      "bytes": 32188,
+      "sha256": "7c50915440481585f3abf5d884a9884fc74fc4062d8bbfc4d4faa0f6e2767c82"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/optimizer.csv.gz": {
+      "bytes": 106527,
+      "sha256": "b55661f4354eb8c48a65198144b82375cf01595e794326b2672a9f2fb05ea678"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/per_seed.csv.gz": {
+      "bytes": 9582,
+      "sha256": "6f3c78cb0b3f7f0601aaa81457e05d2f3238c90a62b5b1b7a9c9db0f6102732a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/phase_per_seed.csv.gz": {
+      "bytes": 136039,
+      "sha256": "13224bc27c35158c78101fc6ece0a5ddc2b30adcc2280d676d86469c2359b088"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/rho_0.8__independent.npz": {
+      "bytes": 368849,
+      "sha256": "2d060fe1387349c3fa935996bf8f174a1630fa394d98846d4defab9e04ffbd57"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/rho_0.8__release_bias_shift.npz": {
+      "bytes": 294681,
+      "sha256": "83c80dacd285085f41f4dada9fb4c374a04f02307ad0579c69e53c0049be4cf7"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/rho_0.95__independent.npz": {
+      "bytes": 409301,
+      "sha256": "9a8866678b9360ecaa172314502603bfdbf48e225a0551b517ff77e066623eb4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/rho_0.95__release_bias_shift.npz": {
+      "bytes": 400154,
+      "sha256": "584fd55f778a74f9043b4dacf734f912c4d891fd264fe3b6b1561be5f6a16e0d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/rho_0__independent.npz": {
+      "bytes": 350566,
+      "sha256": "6badde95b4db97c35de3caec6fdb001ed0eac25f03a66e039d4a80d24588a930"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/rho_0__release_bias_shift.npz": {
+      "bytes": 350871,
+      "sha256": "c8ed05a027d1fd271aa29031e1353e345fce973e5304d4a0fdeebb1b4708b16f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400788/tail_gates.csv.gz": {
+      "bytes": 158476,
+      "sha256": "c5efb08f6eac18579bfd203239fe989de1c8d4884ad3d9cbe1e39f101c086da4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "0ef76e4a33d2c39c82abfc001e05f0bde626baa7d82463a0b21fc82d93f0af57"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/DE_KN_residential3__independent.npz": {
+      "bytes": 3686809,
+      "sha256": "0589fa03ceba85c2a85fd132ff3737a34e7061d3291f04e410c8190cc2b8d730"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3689274,
+      "sha256": "5fb5d416d75b7698cf3e71405af92dae5c3c3bddc282dae76ed659b9c1e72664"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/DE_KN_residential4__independent.npz": {
+      "bytes": 3714159,
+      "sha256": "7f5900b0c002f9883dd389536ee1935c645f6609f68fa5643f0caddc7d797988"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3714866,
+      "sha256": "238fed53bb06aa0f73ec40e12bde8b99ec6fa981f8541f5ee4f15f88e09151a3"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/diagnostics.csv.gz": {
+      "bytes": 2772,
+      "sha256": "d6271bf444f2d59f75cb56fa5be46a5c34ad4adcc5fc4be591807891f591cc84"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/fits.csv.gz": {
+      "bytes": 867,
+      "sha256": "954a6110c510bd240862a151d1571e6cee23e1af0ab34c182eef33fac9e27381"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/gate_decisions.csv.gz": {
+      "bytes": 30757,
+      "sha256": "38e05868a44ce356040c9d10bd367b0e7769efd175efa1db7fd87faebc3cfc94"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/optimizer.csv.gz": {
+      "bytes": 106581,
+      "sha256": "c45a930b3b8fed21fd45291634892ebf987436645c362d0e23418fdafe7caf96"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/per_seed.csv.gz": {
+      "bytes": 9777,
+      "sha256": "02a193093b3b100e0a4034b5932b90098f0ac5f3349ba2aceab3b6dadb1158d0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/phase_per_seed.csv.gz": {
+      "bytes": 135502,
+      "sha256": "1e91b44ac8bafd745a86d854086788eae60f952918e8982dbd1a7803b6c26eab"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/rho_0.8__independent.npz": {
+      "bytes": 404652,
+      "sha256": "b5dce1de84a2530691f9b5dcd11574b5befc16fe6b43836fd84903fa3460109f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/rho_0.8__release_bias_shift.npz": {
+      "bytes": 407641,
+      "sha256": "136720c409a5bfe99667ac17750f4697a4584d5271f21f18f225eeb785f34f99"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/rho_0.95__independent.npz": {
+      "bytes": 407013,
+      "sha256": "7803785d5efb2d0c14e5886914e7466abe3928db8be62f6b538269d876935dd4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/rho_0.95__release_bias_shift.npz": {
+      "bytes": 412944,
+      "sha256": "bdae52032fc4381480f13654e442856c10f1a2ab5887126d5ed40b81ae07d6ff"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/rho_0__independent.npz": {
+      "bytes": 381854,
+      "sha256": "40ac77c31a0c4a27f9528f9dc75c4f3a696cb4a6d3098bba0fe91ba845905dd2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/rho_0__release_bias_shift.npz": {
+      "bytes": 381984,
+      "sha256": "ba7ea8d4b5ec97bb356fd6457e07e72d99444717f177640994f4627a9bf4aaa2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29400925/tail_gates.csv.gz": {
+      "bytes": 158700,
+      "sha256": "13bab4433034d14f9c544841f47d9c8fa7ec94ebe95d09e9b14f9e2f6303380d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "b1d32590602af6c591e9652f6729f283266e14ef43b6125781040e19ef9b42c0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/DE_KN_residential3__independent.npz": {
+      "bytes": 3664893,
+      "sha256": "4eb2d5a91def8156b635114d1b055355f8b035b1beb1c58956f0a55b880bfb5f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3664641,
+      "sha256": "7a77f7b3f85e0559cbbfb74b490b25c78919a48af58fce8eb9ab1b235dd9ddb7"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/DE_KN_residential4__independent.npz": {
+      "bytes": 3708593,
+      "sha256": "e92a79e00dc8f6b4f49e243fed24f8470e38d01cd2ee8cc7ccbbd3f612044192"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3707505,
+      "sha256": "9cdfbcf313c97a4c3511e753feb87617f4d09fab68295e2661f1b4244927158a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/diagnostics.csv.gz": {
+      "bytes": 2626,
+      "sha256": "1bad50308354f93576f079a946051e87ff290afcbd98823ba7a04d42183b9d63"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/fits.csv.gz": {
+      "bytes": 848,
+      "sha256": "92d412286bec2d99d9cfb81b5aed888d2674ebdee9434c381b885262e85fb4a4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/gate_decisions.csv.gz": {
+      "bytes": 32006,
+      "sha256": "4aed73881b8a916b8e292381df93fe73618a09f1bd126ac0f950dc74bca3ca9a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/optimizer.csv.gz": {
+      "bytes": 106034,
+      "sha256": "217580cffd50a088cd600a6710980a6da9ec89b42382fde9a407baed7d267f42"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/per_seed.csv.gz": {
+      "bytes": 9023,
+      "sha256": "17d4ce68836dbf24de408648fcc9e61ec7695d1393e4a04b7d3f25fcc31bb627"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/phase_per_seed.csv.gz": {
+      "bytes": 134560,
+      "sha256": "8c7acf533f654a1e4ece07fe5296ae6abbecba637352105c9b12c2e3464b273b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/rho_0.8__independent.npz": {
+      "bytes": 390168,
+      "sha256": "6c03c31db15eebec63369b35d98bda4ff813312d45b157283674c5fb63cd47fd"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/rho_0.8__release_bias_shift.npz": {
+      "bytes": 395790,
+      "sha256": "57439c8ac1f62fe6168a9ed6cea591f9ca7b19a6514d39aa669b07933383f850"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/rho_0.95__independent.npz": {
+      "bytes": 373466,
+      "sha256": "851006380a3096fe4d25e3b576ecdc424ae341e1916ec4da0d77e16e82bf6408"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/rho_0.95__release_bias_shift.npz": {
+      "bytes": 407389,
+      "sha256": "96ea9f30352a493a188d069d6f125dc60b5f6ca6534cf7d6eab1d162cbd548ea"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/rho_0__independent.npz": {
+      "bytes": 230066,
+      "sha256": "8cb97705915f5a37fcfefff7f3817f8b7d1db08025b22fdd79c1882c0fa5a0c8"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/rho_0__release_bias_shift.npz": {
+      "bytes": 230151,
+      "sha256": "3ea6317814115a1c9857db3230f4cccfd8da05bc8efbdd07a4859f964c18dcc9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401062/tail_gates.csv.gz": {
+      "bytes": 158125,
+      "sha256": "2db517451de9fbf00e7dac5e0bac7573978a16b12a559ebb3d4e78f003437e5d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "5ce77bd97bfefad9294098d33f21e5a212845364ff6c336ae54781e2e6e39edd"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/DE_KN_residential3__independent.npz": {
+      "bytes": 3699582,
+      "sha256": "67f72ec9e1a8f167bbd021d911ebc701915b2901dfb61010b4f6c6e2a3a7fee2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3699187,
+      "sha256": "74b076b7ef093889858a99f82593910bfdf8c2dce1b5fa5e2c7d780e15da341a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/DE_KN_residential4__independent.npz": {
+      "bytes": 3715182,
+      "sha256": "0c723fba509ad0a26521f1b574d4145990239caada023e8d9144e95336176490"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3716096,
+      "sha256": "ba4a11ef866ea345b1f5cef2e23a12f59480e958b2842cf84fbe53abf8d45063"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/diagnostics.csv.gz": {
+      "bytes": 2625,
+      "sha256": "47ed83ee0195ec5d723473e5bb5addc2d1cfffe13f474f45a703a458dedbcc0e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/fits.csv.gz": {
+      "bytes": 865,
+      "sha256": "4cd506c5e62742541d6417b6a895468c4add127d076a6825903f836a00a77337"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/gate_decisions.csv.gz": {
+      "bytes": 31660,
+      "sha256": "bf93a590ec4c03e9e495a7a8f91a5463a21a907888904d50f933e17f66f5bee7"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/optimizer.csv.gz": {
+      "bytes": 106757,
+      "sha256": "e64f4962d3770507c1a9d4c49e3e95aec9ec2d17999360a3af9222081eec0e60"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/per_seed.csv.gz": {
+      "bytes": 9187,
+      "sha256": "ebbb3182921889ab7ce5aee20db7bf36bb9e68220e5135519a02b2440f789093"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/phase_per_seed.csv.gz": {
+      "bytes": 134184,
+      "sha256": "ff92ed8403e2452da334784012a233eedc075d1fef5f9880ca8a2a4d78c5ffb5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/rho_0.8__independent.npz": {
+      "bytes": 396984,
+      "sha256": "8d7e3ad5e74921160518cf7c96783c180eb3c63452a311a8bc16fc817d39ed34"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/rho_0.8__release_bias_shift.npz": {
+      "bytes": 416746,
+      "sha256": "1584cd03efb659bbe3719d8500de7924c5e254408ec1e50d2781e70beeafd7dc"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/rho_0.95__independent.npz": {
+      "bytes": 319221,
+      "sha256": "803c5738a7cb8dd8faf7ae9644a9b35a56c9075fd74ce4518ff44cecc779cba4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/rho_0.95__release_bias_shift.npz": {
+      "bytes": 405635,
+      "sha256": "e4dc1edd56df60fe98c8801e16be40ed5eabe3cb476719927b5d26330169b912"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/rho_0__independent.npz": {
+      "bytes": 376004,
+      "sha256": "abf5e231142414cb1bcd8edefabf0e4c7bd32f0b8a1857025bb05a7da1fb86a8"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/rho_0__release_bias_shift.npz": {
+      "bytes": 376570,
+      "sha256": "5f6e226e89e8694d97fea244f8d7b9871772808b5de89cd49b96122a5cb42b41"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401199/tail_gates.csv.gz": {
+      "bytes": 158302,
+      "sha256": "5d792556fb898172c1f2f766c968e1ef4abc7ad8eda54cc80b3d7ec00e620472"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "70355d39cda0ffb84b5b54ebc0e062cf737480688f7036756e1c3c55fe2144e6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/DE_KN_residential3__independent.npz": {
+      "bytes": 3648981,
+      "sha256": "99dbcf2e9a2b6ac851cfee52a4e746d18ade8dd36b712411a172024b402dc377"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3649620,
+      "sha256": "5ed55a19a5d06b74f338041e6972bce77ce06a0152d1105fed994fd21c6bbfb6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/DE_KN_residential4__independent.npz": {
+      "bytes": 3714950,
+      "sha256": "585b5b4f85d7f399b39d09bcc72b82629222b98f010000645ab26f9b921ab593"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3713182,
+      "sha256": "75ab4d118dc4c1672c9eb110dee5c0c3418972005167f85f7877cae75668c359"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/diagnostics.csv.gz": {
+      "bytes": 2557,
+      "sha256": "72a8b868ddff5decd368a5bbd3dfeb5e2b14493489fb5c8fd356fe3efd162149"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/fits.csv.gz": {
+      "bytes": 875,
+      "sha256": "f7ceed77d7a326176a1d8e68e46d92113617410db84bc55591c27a29b7ee7fd6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/gate_decisions.csv.gz": {
+      "bytes": 29922,
+      "sha256": "4277aa3593adfce2d8fbf25a0afba85d6a3789c143eaccd3f9dc75152ee2ab86"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/optimizer.csv.gz": {
+      "bytes": 106496,
+      "sha256": "6bdffc2660664d0e8b7ddeb756e711801964661c58f1029a47be3f02820a142c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/per_seed.csv.gz": {
+      "bytes": 9050,
+      "sha256": "bbe87c90f2dd6b5ae268cd19980c27c82dc7d93a8673160115b18481a033043a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/phase_per_seed.csv.gz": {
+      "bytes": 133808,
+      "sha256": "1f3729f6fd31c436a71720baff45afb44692d5b0e0b66c7298e24f056207768c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/rho_0.8__independent.npz": {
+      "bytes": 363294,
+      "sha256": "0cf8f900bec11db76ac4979cff27314b90853e6c90f254479d8651d87ecac1e5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/rho_0.8__release_bias_shift.npz": {
+      "bytes": 292131,
+      "sha256": "41afa61821ba9a24be0159147b54e9c55e999fd156c5467a9d7d157ea08e22f2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/rho_0.95__independent.npz": {
+      "bytes": 330525,
+      "sha256": "3ec86c28049922665a72d29f43c1ddfa783c10ab5595cb468da8b9d9490e65c6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/rho_0.95__release_bias_shift.npz": {
+      "bytes": 378041,
+      "sha256": "d640bcf1cf763a569a1581c8fc402f9b5f99fddeb6b556827de83ed46c70ad4e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/rho_0__independent.npz": {
+      "bytes": 378687,
+      "sha256": "94bddd09cbc53d00726d29b4e0e1903ed9721090480e020d5cb03a365c39f56e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/rho_0__release_bias_shift.npz": {
+      "bytes": 378850,
+      "sha256": "a3cf7b452010e6daea906a1b8712ce3429b738b457e29ff7e32ab8d4470707eb"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401336/tail_gates.csv.gz": {
+      "bytes": 158791,
+      "sha256": "a9c13cf287152b199af0686d76adda95ab2ebbaee9acf1c1249f8323e459b595"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "f05a5998a7de168a7b0f57598e349641f5433e886af3489de32a387b48a10d67"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/DE_KN_residential3__independent.npz": {
+      "bytes": 3671361,
+      "sha256": "eb74e8e1283f3d418a8f9d4693934a230cffa029be07ebe56058d97443fb9101"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3671083,
+      "sha256": "86646df63a2f0ec8e935a257da318dbcb4b63947cf300f4ec6395a832fd47b2a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/DE_KN_residential4__independent.npz": {
+      "bytes": 3712279,
+      "sha256": "08452e67e7efbd3624cbeca49c83f8e13eb16a70e3ae088239ab6cfbee899d85"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3711545,
+      "sha256": "8e5d71e51dc4fbd4fea68951a47956d5b2ca53739de00672df57142c79583b93"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/diagnostics.csv.gz": {
+      "bytes": 2591,
+      "sha256": "919840238a6c6ab35b4a8d4cc18e299b59cfaa867e21670c284fd1a78c0b212a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/fits.csv.gz": {
+      "bytes": 839,
+      "sha256": "8c3d2411b91dbc3d1c23a0c1fae81971d1eae1c31dce251fbc2a532f824a39a4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/gate_decisions.csv.gz": {
+      "bytes": 31550,
+      "sha256": "6a878cf369095d988eeb63046093c5d764092c4e196aa7f2120f1cf93dced3ca"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/optimizer.csv.gz": {
+      "bytes": 106220,
+      "sha256": "ee19bc163e13921e1a2f22a7929723d09c38913cd2a8cc9745186b58a77672b2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/per_seed.csv.gz": {
+      "bytes": 8942,
+      "sha256": "cec05502f5f577c6fa81a75ce28f541bd598c5d246e5be02979e52f5cbd0be2e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/phase_per_seed.csv.gz": {
+      "bytes": 132387,
+      "sha256": "07e11f1b1cd62c66ab5a84d44125e5bbc22e15e1550f9755840a69c39840b1db"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/rho_0.8__independent.npz": {
+      "bytes": 384091,
+      "sha256": "e29bfd057b763994de66ae4037f482558c9281eb34c0984ddd0edeb69ac2e0a1"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/rho_0.8__release_bias_shift.npz": {
+      "bytes": 415765,
+      "sha256": "23e0ff0a755f21e7114f501c40d195c9a2f18ee7403b9b5e1ba7bce693fc3247"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/rho_0.95__independent.npz": {
+      "bytes": 314117,
+      "sha256": "66952e710dcb65a3e3efa466b68d39b01b918c72f72760e9eb45d830dc1f7888"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/rho_0.95__release_bias_shift.npz": {
+      "bytes": 362154,
+      "sha256": "51dbdb97eb4a71d341f9da387cc3eade87c61679c8102bd7a35a20c38f0f32b9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/rho_0__independent.npz": {
+      "bytes": 132990,
+      "sha256": "33d2d9fe93488855a99ac6940492b8b6bfc6445437f063477c23172dda07877d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/rho_0__release_bias_shift.npz": {
+      "bytes": 132843,
+      "sha256": "2112998ce32bba8db457e9bc316a8a620c3b75498c55c081cc62e59377426377"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401473/tail_gates.csv.gz": {
+      "bytes": 157801,
+      "sha256": "07d4dd661c39d36ec7dfaa27f80328c5cee08c38e6f02972baec1bca2fafc167"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "6ff6511e792abae2a7037c261ad99dac27f6753bf7e7eb4dfb9996b0051024b5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/DE_KN_residential3__independent.npz": {
+      "bytes": 3697794,
+      "sha256": "7d3a7be1fbd12a6813326fe1fdf1e980ab921fe9849ca38344177e8cbbce8bbf"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3699533,
+      "sha256": "00da273c2774f17b420ab5ddb10334e07282639a3ca66bcc4a5d6f0c8068c77b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/DE_KN_residential4__independent.npz": {
+      "bytes": 3711214,
+      "sha256": "2ce37fcdae493095f2f0603d460798cd7b033b9bae8e758b0113d8b1e969ea37"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3711572,
+      "sha256": "62041eb38d4572597ee4d37fed3f55569114cc4cc1912883f48ea450c092c051"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/diagnostics.csv.gz": {
+      "bytes": 2715,
+      "sha256": "6d1cd42351ee5b82284e0fb354a08eb6749815c5377abb5fd974d258a186caff"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/fits.csv.gz": {
+      "bytes": 875,
+      "sha256": "0421939008109042576e0ae4960265a01d1bfbac4257547ea32d5a443d191bba"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/gate_decisions.csv.gz": {
+      "bytes": 30724,
+      "sha256": "9f04a415e8d90f36cadaf2fc46a258b596980a8b59049896c9daae7e4d9c5252"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/optimizer.csv.gz": {
+      "bytes": 106561,
+      "sha256": "2d9d51ba00f04ab5f84cc790a346ae2022b1c78844c79717988102567812e330"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/per_seed.csv.gz": {
+      "bytes": 9500,
+      "sha256": "d165ec4f058c87c2608ccb4c8237f76c2e684fcafb346a44f6ca61ff81abc506"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/phase_per_seed.csv.gz": {
+      "bytes": 134905,
+      "sha256": "2ac9da1653a96e5a7953495789ca02a3745a379df53a150f06cb482c9fc7cd35"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/rho_0.8__independent.npz": {
+      "bytes": 317724,
+      "sha256": "7cd25378ef143b27b0ef442c2c3fe42e110dcb491bc683abe72fd2abc475a991"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/rho_0.8__release_bias_shift.npz": {
+      "bytes": 350311,
+      "sha256": "fdf5cbfb6e456908ff5d263ecdcc1ec4be9e147e2d3e2e581e0acf2b8048f571"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/rho_0.95__independent.npz": {
+      "bytes": 360545,
+      "sha256": "e641baf2801d83585b05d798f46520f420163ea0a0725ac511cfd45c7c69dd40"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/rho_0.95__release_bias_shift.npz": {
+      "bytes": 404037,
+      "sha256": "645453c29281fb386b94f61245df41d415be55e80f1aa30895bc6d9d98c482a9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/rho_0__independent.npz": {
+      "bytes": 373195,
+      "sha256": "225849fb7089026b022643fc8ec77a715dedff6970f110b0c13e7b2163a21526"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/rho_0__release_bias_shift.npz": {
+      "bytes": 374334,
+      "sha256": "d1886f4648050ecceb07614662e2759e7ca79c3b3f3e40d350e68ff0177bdfac"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401610/tail_gates.csv.gz": {
+      "bytes": 158849,
+      "sha256": "b579d9b65954227f0f2acaa458c608e8a1a90d541938048a3e84545f96c70410"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "afec1016906db775ac8622bd8b4308bb67798e143bcaeb57f5623a4fd7905217"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/DE_KN_residential3__independent.npz": {
+      "bytes": 3666879,
+      "sha256": "704229a54161d6fbf1fb8fa234b7eef761776166d343287775391cc27e8a0891"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3665967,
+      "sha256": "126f1c922e9942f8f6c2b0c07515b8f3f9f0cfdfc78ab43f3e51f3efb812561f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/DE_KN_residential4__independent.npz": {
+      "bytes": 3711056,
+      "sha256": "54bae2d5d1b02ec30c49774a0f753f30230dbb048fcf70318eaefa9e2b71de9c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3711381,
+      "sha256": "28f12867aeb45121ed8ed6bd46916094f82458265df7f00552ae194f84fa1990"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/diagnostics.csv.gz": {
+      "bytes": 2656,
+      "sha256": "62d8d7f40fad866b8db9dad0c06e36ca4cccd1b41b46b86edd538ecab5d2b711"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/fits.csv.gz": {
+      "bytes": 868,
+      "sha256": "021ddd6c8ce3ad2a5ea6089a3b989e7bd66ce31e8b3d76e88f1f8d0b58e9e75d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/gate_decisions.csv.gz": {
+      "bytes": 31495,
+      "sha256": "4711707f8f421fc3f82b9dd9155e901d13483be623cd317b953feb5e8030a445"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/optimizer.csv.gz": {
+      "bytes": 106544,
+      "sha256": "d003d47f25c7ed30fe87f6e1ef9390eba4845219203114ef9d8745869288f736"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/per_seed.csv.gz": {
+      "bytes": 9669,
+      "sha256": "254c139fefd0d2475819211a197442d8593be803ec19d48167d138fbb527b003"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/phase_per_seed.csv.gz": {
+      "bytes": 135801,
+      "sha256": "8c835e67b0965969e89aa4022b79c34ef4f879e6a3006674789de9845f3c95ff"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/rho_0.8__independent.npz": {
+      "bytes": 409821,
+      "sha256": "339c87e2feb73813c4cb3a394c47cb6f712d270e159fe7ef03f0af3b2dde9d46"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/rho_0.8__release_bias_shift.npz": {
+      "bytes": 403880,
+      "sha256": "51f2c6dacfe31547214e489f965e3f4702c10ccb97c473bf42efa0ce993c6595"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/rho_0.95__independent.npz": {
+      "bytes": 406707,
+      "sha256": "f35f4d21e842a5d4a0012b51c1de86e27c72ebd5cd4d44eda039a0c46e74f222"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/rho_0.95__release_bias_shift.npz": {
+      "bytes": 407435,
+      "sha256": "0b07e6f2bb1132d6aae524f369082d6d013c725594f4f501af217f1c67a5165c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/rho_0__independent.npz": {
+      "bytes": 380808,
+      "sha256": "7d793d59e98ce147c6cdd65c22d7e6bcad30f83b4c45f6cabba8ea7f30bc7415"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/rho_0__release_bias_shift.npz": {
+      "bytes": 381613,
+      "sha256": "e9a1112c02c86495fdc6fc098e530b892dcd11a7dee173d787da5c91b1cef6ee"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401747/tail_gates.csv.gz": {
+      "bytes": 158146,
+      "sha256": "f65da24d889c324e0f655c92c6746ac878c728d45925548aa87b43cb27ef465b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "35fad4bbc2271ec2b7e6fc6fe5bcc53bce7ea2810e3c787ae77ecd74f38cf37a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/DE_KN_residential3__independent.npz": {
+      "bytes": 3639961,
+      "sha256": "20aedda899930313e7593737d0a694e7f776940d8402e5031a0463389d7df136"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3638139,
+      "sha256": "f97178ac7b7e594a9894e3a49734afdfa545aef0149e12c572979deae136dc32"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/DE_KN_residential4__independent.npz": {
+      "bytes": 3711485,
+      "sha256": "e53e63b16937a093df84d3bc463fe7c2f9cf32b4fadd29bffc69ce97ae9e88b5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3712234,
+      "sha256": "f794a62c2ac94b2a36173e8876691999ab7a380147a883541a81a3ec2c58ab3f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/diagnostics.csv.gz": {
+      "bytes": 2764,
+      "sha256": "94b65ebf2c468603ae749868a8bfa5ef327ea1bad644dc14933510eb2e42948a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/fits.csv.gz": {
+      "bytes": 848,
+      "sha256": "d081212c0147eebdb4e12da46facca75265b69893bd3c2dfe4f1f948a1a907ac"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/gate_decisions.csv.gz": {
+      "bytes": 32377,
+      "sha256": "959afa5ceff5b29299d27a6d44b142ffdd6f3a19d61dc3abb4f15558b6c7f7db"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/optimizer.csv.gz": {
+      "bytes": 106201,
+      "sha256": "7a86f94f56cc68e6aebcb1dc063ca7f9a86e0bfb1b3fd40e338bd1d44a5232f4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/per_seed.csv.gz": {
+      "bytes": 9520,
+      "sha256": "10a239b87bca5b72062c65d65ae6eed09d1649dcef158a365d77c00e1ce3f5b7"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/phase_per_seed.csv.gz": {
+      "bytes": 135987,
+      "sha256": "69cae0cba8df9fab4eff7334a583e19e51b50054210fb87117b63192af64e02a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/rho_0.8__independent.npz": {
+      "bytes": 411926,
+      "sha256": "912cc50ba242cdff1c0bb39cf2e086d8b250859696b3b6eef3a3606ea27678a1"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/rho_0.8__release_bias_shift.npz": {
+      "bytes": 430311,
+      "sha256": "babf16f8d152178fc6fa757bf00e9ef93d1326ffd8bf3e869a7afba3bbf41395"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/rho_0.95__independent.npz": {
+      "bytes": 400520,
+      "sha256": "b1b9d90670462b7c29570bd43f68d8578b1fddf64b8707d0d44889774d4f184f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/rho_0.95__release_bias_shift.npz": {
+      "bytes": 422342,
+      "sha256": "0e4015cddca28e714735437c40bf5a92800e12931279917b834fd74aab1cd3de"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/rho_0__independent.npz": {
+      "bytes": 197419,
+      "sha256": "d934783603f57bc9a04d14c58d94e5aa9e6ee06f097dee5a2d7c09a4dd2407c2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/rho_0__release_bias_shift.npz": {
+      "bytes": 197313,
+      "sha256": "ea3f1bcc5543b2dc1b1a0037476b01f33ea8c79adc165f4a8ac22201af321f22"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29401884/tail_gates.csv.gz": {
+      "bytes": 158194,
+      "sha256": "43021e1bf8154675ecaa3c96069db4a44f3e9d34aa8bab4c11bf4ecb6b7ae35c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/COMPLETION.json": {
+      "bytes": 1923,
+      "sha256": "9f0e8694ee0d7a79687229ea17d016163e66eb16812ede8fa9ced9fd99c11b68"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/DE_KN_residential3__independent.npz": {
+      "bytes": 3677624,
+      "sha256": "b4775748923962372b4196e371c71e53e314f42b19ac8334d863ddbf9aaebe07"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3676045,
+      "sha256": "d9e77b330d11787efadcc47698db9d718456149af7773388372081d58d6f9f41"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/DE_KN_residential4__independent.npz": {
+      "bytes": 3710306,
+      "sha256": "d88b18df37d4f192f9372489ce98934086f08a565d03c62d47642959a264d88c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3711584,
+      "sha256": "5760c632063f976a0962d0173c2a7ac7dee5e3e464514841b254b94cd6643727"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/diagnostics.csv.gz": {
+      "bytes": 2764,
+      "sha256": "6f0ca27c26bd222047deadbc4e6b5cd814bf76359518d0208dca41634625937c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/fits.csv.gz": {
+      "bytes": 841,
+      "sha256": "ff4698be1595a2c6291de4fdbec97ecf2bb4c69405a3e146a95c6463d6eaaa7d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/gate_decisions.csv.gz": {
+      "bytes": 29740,
+      "sha256": "f4624d734a0632ead993e15b9d8ecb7480cdedb27457874fa4bd1f278d0f9740"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/optimizer.csv.gz": {
+      "bytes": 106077,
+      "sha256": "e1d8b79d892eebd135f942d6680d62e0f7a3b482fb5f2d8080262e34271c8a97"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/per_seed.csv.gz": {
+      "bytes": 9245,
+      "sha256": "95a1ed8046f6dc9acf6ce2da9a4da91a289c6a5076e6c04a4b9fade01258ad67"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/phase_per_seed.csv.gz": {
+      "bytes": 133710,
+      "sha256": "94a119440886a6391380fef1e536101aef36b3e82378c72e00bfd9ad556688ab"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/rho_0.8__independent.npz": {
+      "bytes": 388819,
+      "sha256": "25cd8446c45c4e81cced292c3931e43bbb04fd75071c16aedcbe12f29c5bd158"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/rho_0.8__release_bias_shift.npz": {
+      "bytes": 399185,
+      "sha256": "02a644f68316bd049b61cd4483bac57b6a2902330d46a535723d95ff39de5fe5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/rho_0.95__independent.npz": {
+      "bytes": 391308,
+      "sha256": "773f6a36acbb98229155cbf807c5b1ef9c8d976e6f9246f971a6513f6d9f2a9c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/rho_0.95__release_bias_shift.npz": {
+      "bytes": 407834,
+      "sha256": "a903752e46efce8210ff669ac90bbbcc9ed4e5ea037737d08271f2c42bbaf6bf"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/rho_0__independent.npz": {
+      "bytes": 127060,
+      "sha256": "bf1b39b98050ef026665f2863fcbf26f173ff5afa30c979c0353c306215c0ca4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/rho_0__release_bias_shift.npz": {
+      "bytes": 126907,
+      "sha256": "f411b82358159cdbc4cb359df752582b2b6b2ecd70e768423ba70b952034a460"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402021/tail_gates.csv.gz": {
+      "bytes": 157043,
+      "sha256": "ee0abb59b0024fcf3467963d33e0a44125ab368bcc8493eec95af450ad16c625"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "32f216b0cb4d2e7ab7004e021dbd42a45942f381b5eaf15aee6303f1a73ea2fc"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/DE_KN_residential3__independent.npz": {
+      "bytes": 3705758,
+      "sha256": "0f5a82a8415ecc6f456606a818837dfe508aefac9f49c3c7454db23f8b38bf78"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3704132,
+      "sha256": "bf0afe786a4f5a984abc13c6777d8211bee5b19ac1bdd78344c8d57ba84ada77"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/DE_KN_residential4__independent.npz": {
+      "bytes": 3708884,
+      "sha256": "03d858c9639b62a51a0d1037e9a8fae71048aee69a0257e701ffcb82fc920f61"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3707222,
+      "sha256": "b2b701aecda2fdf3f3e09ddffdcdaea19b40dc73bf455ab26fa15badcfd0493d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/diagnostics.csv.gz": {
+      "bytes": 2456,
+      "sha256": "2415af413e9571437cf0902da8f1a2e18123a408098ef6967dbd1fb09c2fabe9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/fits.csv.gz": {
+      "bytes": 849,
+      "sha256": "3b4c6ae82b5fcf79d54d6ff05d052d5b80f7522ef0fb904203debc7806ccb2d4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/gate_decisions.csv.gz": {
+      "bytes": 30094,
+      "sha256": "5588b91ee483d86628ec596455f00fe4e7c221a7975c38d7c7baa5926cfffd64"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/optimizer.csv.gz": {
+      "bytes": 106212,
+      "sha256": "1011120702894e2345146990cc31ed1c14d6f593730815c0badbcec2fc33889f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/per_seed.csv.gz": {
+      "bytes": 8432,
+      "sha256": "ebe90117e1ac63ec4875b46aad435415661c7a0ec9c42bfc8e4642f5b1985536"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/phase_per_seed.csv.gz": {
+      "bytes": 131215,
+      "sha256": "6af920d8111e006bbe402ad5ccbdc75e249b2470cb9c8a446e0485d74ea49627"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/rho_0.8__independent.npz": {
+      "bytes": 393014,
+      "sha256": "59bea2fce2cdfd6769ef1d6362420482ca03e3214a64193e5d5c3633575fae4d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/rho_0.8__release_bias_shift.npz": {
+      "bytes": 390281,
+      "sha256": "99f64bb7ab83abdec893f7e672df209dd68b3fb80bb84e1da938f58040d81d6d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/rho_0.95__independent.npz": {
+      "bytes": 290713,
+      "sha256": "aeeb204ca3788e0f6c1f6c38811d92a93c3f8fd200c755f544e8f2045174a116"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/rho_0.95__release_bias_shift.npz": {
+      "bytes": 380422,
+      "sha256": "a666d678bbab294ab6a0d26408bf68966652c67c1794fa88a4446e2a6c0f279b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/rho_0__independent.npz": {
+      "bytes": 179671,
+      "sha256": "9e70d3b9afd20ff3dc4d39be79823556396da6716e3eac1bbe5ec2f35185f199"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/rho_0__release_bias_shift.npz": {
+      "bytes": 179675,
+      "sha256": "6fda86555002f45565c42fca96781f144cefe4179d749c25df34a668a6218fe2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402158/tail_gates.csv.gz": {
+      "bytes": 157162,
+      "sha256": "067b86bb7f2e3c93841a6b578928b31a220a4c2db71dd668acf603d62aaf7f89"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "abebd0381b8546d357d32d4c5db3944f5be416430433d7fdfc6ad58f2b2b894d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/DE_KN_residential3__independent.npz": {
+      "bytes": 3662057,
+      "sha256": "d466f8ef73d372841fbba3ef0bba64a041c60a23225912e39e78e8cab349ff7c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3662591,
+      "sha256": "93928e911d39e0cca3151814de9c94bfa43a61df4bc66c9fdf719f8438d467ad"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/DE_KN_residential4__independent.npz": {
+      "bytes": 3708470,
+      "sha256": "733059d903f52a97a6a33f14d26600c31eb41a0b182a27462f760fa2aa015c84"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3707650,
+      "sha256": "ab68781fff99f18f271e0c859fb84b79d071239789b76d901a9ea479aa59b391"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/diagnostics.csv.gz": {
+      "bytes": 2668,
+      "sha256": "993e7d8fa1d082f2dd3771a8d2454f62fef43cc90a5cafed2c663316706d76d4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/fits.csv.gz": {
+      "bytes": 854,
+      "sha256": "dadddf9809e487c1525caf33caebd2e76cec3d95751e37aab390c307d9b919f8"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/gate_decisions.csv.gz": {
+      "bytes": 31053,
+      "sha256": "a87b8ac1e911e118212eaa7c43d9e2d9917745d08490b174f36bec43db6b1c55"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/optimizer.csv.gz": {
+      "bytes": 106367,
+      "sha256": "42d9f7e82a5989088c215dd8440799a083b2cc2f89f0b2d348992b55ab189311"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/per_seed.csv.gz": {
+      "bytes": 9451,
+      "sha256": "26cb3791e1350940bd99e3c941989c38bb2c3aee5561137b07355243cb91abd0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/phase_per_seed.csv.gz": {
+      "bytes": 134369,
+      "sha256": "c19332bec7344fbd2c143fc9d28c669debddf4065352a00b0ac00df6420c98e2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/rho_0.8__independent.npz": {
+      "bytes": 311747,
+      "sha256": "d1ccb19c9c5b9e35ebd54d3bdb78efc6cb3f1d6a93331463c009ff201e645c96"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/rho_0.8__release_bias_shift.npz": {
+      "bytes": 372434,
+      "sha256": "b8757c221a5cece1248e9a4b26af757620a1f22aca522cdda4628a5dc3a07538"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/rho_0.95__independent.npz": {
+      "bytes": 401789,
+      "sha256": "d8c0dc45deb136e67ec3255f58f158a3aaeda997c6ad1401452e23b9e25b93ff"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/rho_0.95__release_bias_shift.npz": {
+      "bytes": 422189,
+      "sha256": "af95de58e36bcfb0283448e4a3e2e9f60183fa6bb5760fa7e78af29ec3d2b870"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/rho_0__independent.npz": {
+      "bytes": 92382,
+      "sha256": "9cf46c0dd03f5117edd737c5113def80d4bdc3efc9beeee973a443235e4945cc"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/rho_0__release_bias_shift.npz": {
+      "bytes": 92372,
+      "sha256": "e456c6881b8dd788845c510c710159fcecc7217ff7755d7691927a63a7dfed77"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402295/tail_gates.csv.gz": {
+      "bytes": 157930,
+      "sha256": "170320aa4c45c6ac8a0997744eca9c3298e464449fb7d9fc63f7240f7368ee27"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "4373b183f1c4dd2f3a36581c929862a965aadeda4bc38c56762118c44d0e230d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/DE_KN_residential3__independent.npz": {
+      "bytes": 3712355,
+      "sha256": "bf34a8e73688b960d7880fb0449398b92b0a880e00f4f160214213c05cd139bb"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3710901,
+      "sha256": "a73275e316c6497e416b31bba42a998197a4d89c44aeaa3b4e64542fce60374f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/DE_KN_residential4__independent.npz": {
+      "bytes": 3708794,
+      "sha256": "50517451c193687ce1788bc9b7b67bfe176e20321d7a0e258cace174a31719f5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3708814,
+      "sha256": "36829cfa8baa9af4e2c3c65050b25d98e11b8093ca584cdadfdd2899e200e3f9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/diagnostics.csv.gz": {
+      "bytes": 2822,
+      "sha256": "0e9c284594d6bb6f8c2247783b31224598606d073ad0561bb2545bbad7a02cd3"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/fits.csv.gz": {
+      "bytes": 857,
+      "sha256": "437cc38c15e3ab6dbe6a5e956043ded81fe9fd495d424a78dc477794cc8be224"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/gate_decisions.csv.gz": {
+      "bytes": 33304,
+      "sha256": "5dde48e1958fafd6df5be297e1cdef223718d58adc4ec8814ac7e85c6684cc29"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/optimizer.csv.gz": {
+      "bytes": 106388,
+      "sha256": "5c7ef9098a3e7f8b1aec2f6af7c783c1b72db86ddea16da5be33a7ffaf573240"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/per_seed.csv.gz": {
+      "bytes": 9854,
+      "sha256": "d108238783c857ad1a19dd51f755a31a295613ed35974b029289751c820f19ce"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/phase_per_seed.csv.gz": {
+      "bytes": 138458,
+      "sha256": "b7b308fbe39cf888c913088f4dbf9826b5f729bc16a15e61526d8d479ac66f8d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/rho_0.8__independent.npz": {
+      "bytes": 409520,
+      "sha256": "a773d64b49397510cb61462254d1370461cc11be37fb6e46cade789a72d85f74"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/rho_0.8__release_bias_shift.npz": {
+      "bytes": 428541,
+      "sha256": "ad04da871917471c09e513b40f2c4898776f5a515987dc88abc98cdc130aa6e4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/rho_0.95__independent.npz": {
+      "bytes": 408313,
+      "sha256": "262b4c28e6caaca2f0fe18c2b03c4a2c70ec603f808299393a40f76aa95f73ef"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/rho_0.95__release_bias_shift.npz": {
+      "bytes": 433457,
+      "sha256": "d3e6ad1cbcbbb1a050c0261cf87c10ae98a7910956b35451545b9996eb933aed"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/rho_0__independent.npz": {
+      "bytes": 346006,
+      "sha256": "5cdf896f49e005c903a4cf67dc4551dbff9df1b59c318793a72c883923755fdf"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/rho_0__release_bias_shift.npz": {
+      "bytes": 348018,
+      "sha256": "1d2b7343206d36f9a9da5a5aec9c4eb0bb8f59b781f2f71d0f922b0133f0b5ee"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402432/tail_gates.csv.gz": {
+      "bytes": 159321,
+      "sha256": "5472efb30320e4da512ec9f980a2593f1f57ac8e7fc4f1f8d163bd291f31583a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/COMPLETION.json": {
+      "bytes": 1923,
+      "sha256": "0f95aba57c90fea5940b57e30146b95f3a581e30c86a0081b6fb1a1514d169af"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/DE_KN_residential3__independent.npz": {
+      "bytes": 3655770,
+      "sha256": "ac3cf6d49a5f7efca2e317ab8098d1e1441f20fc36fdb9a44259a6b58932f42a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3654443,
+      "sha256": "3e7e4b677c616a3242acb34e2cc12e4d5162995b53376dff532edbedf7d52f59"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/DE_KN_residential4__independent.npz": {
+      "bytes": 3713370,
+      "sha256": "b83615092292a03b508ab62dfe3b346a6f119503ada2704aee4d5fb891d45590"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3711598,
+      "sha256": "ebabb680b524c7494c42d15f60f70728e50dd89bad83d3ff46bed5a2b0721dcc"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/diagnostics.csv.gz": {
+      "bytes": 2700,
+      "sha256": "ec72311034bc7a0d20746c01b2e9e0a2a9f9d3e6bfdeccff803ee4f3b712b6ce"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/fits.csv.gz": {
+      "bytes": 850,
+      "sha256": "3068af0651eafd9bb07e00adddef13fbbe363c8a373dd3ec5a29a16b0c9d2593"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/gate_decisions.csv.gz": {
+      "bytes": 30810,
+      "sha256": "074534566f81f5756597e918d6d8b14064760c3b8d32013f5ec4b8f656d784e2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/optimizer.csv.gz": {
+      "bytes": 106061,
+      "sha256": "3abca65da16f5e7f9742eb9d9892f0c1c0557ae1021d26ae57f2048e10d976d9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/per_seed.csv.gz": {
+      "bytes": 9290,
+      "sha256": "23e942e048475b55667b73b89bb5e36b262cd94906f6575167ff884f344dceed"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/phase_per_seed.csv.gz": {
+      "bytes": 134031,
+      "sha256": "e8b0a73c868cee94e7d1c66ae094683f5c589762c6e1ab956f439edc8eb98dfe"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/rho_0.8__independent.npz": {
+      "bytes": 395201,
+      "sha256": "75ba8df91fbc5c884aacaf8f70dbe4891a300d3639935c954d827d3dc855e0c6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/rho_0.8__release_bias_shift.npz": {
+      "bytes": 405872,
+      "sha256": "f9507f8eb1a5045c1844b2996b3e3ebebc64fded5a90403318e7fefc94ca93c9"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/rho_0.95__independent.npz": {
+      "bytes": 300209,
+      "sha256": "bafe2ad2ce49c9d7f88be02b852101fd6b11e27a547f42bf40c6c16f10ebd905"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/rho_0.95__release_bias_shift.npz": {
+      "bytes": 363723,
+      "sha256": "10c4f3c8fd6337c20c1f2dc7a82f14822d2a7d2a9dd755d6d579d047f42a77a6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/rho_0__independent.npz": {
+      "bytes": 197536,
+      "sha256": "eeaa57b41c0245f0280a7b2e4dcc851dccca1355adeb8bfcd554c0674f4bf45f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/rho_0__release_bias_shift.npz": {
+      "bytes": 197522,
+      "sha256": "409b73f9db8e2f94dd0b48fd20d523d7ac488073300bae4ed84630a92f619cb5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402569/tail_gates.csv.gz": {
+      "bytes": 157576,
+      "sha256": "e7b1e76e2194ec79dc13937e1c05668b617efe2ea7c3b352254714edb52cc008"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "f4f8c5880f3af672be9cfcc5a031e10f334b79d46edfb04cf04bf2ed378db541"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/DE_KN_residential3__independent.npz": {
+      "bytes": 3692566,
+      "sha256": "974b5b135d961eb96098feb628ad16e433d98feaccac7473134afe2972fc9c92"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3691368,
+      "sha256": "aa048ca65f8ed605b22347828d0b9140c76e2a40226ae569f1fecee0f9ce2da5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/DE_KN_residential4__independent.npz": {
+      "bytes": 3705588,
+      "sha256": "2add09e3c1c6b66599de3c326b5c6769858c70e4441fe18fa4fc17b53ec4b4ca"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3706242,
+      "sha256": "22a43a729100d1002e76f292fc220ead9b1e689ec2e2b955c0a473f66b5454fb"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/diagnostics.csv.gz": {
+      "bytes": 2640,
+      "sha256": "5692312520559ef1fb80c4ad6babc9639563daaa62c782876732d9bcb7477d2b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/fits.csv.gz": {
+      "bytes": 831,
+      "sha256": "de0ca660391000f78e597413f8f70d4227506e7dc7db939d179537541b2d6657"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/gate_decisions.csv.gz": {
+      "bytes": 30038,
+      "sha256": "6e1c8afe884fe202b85153a40e3e4eb1c0dac9e8dbb77c1418cc4aa8820d563d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/optimizer.csv.gz": {
+      "bytes": 106191,
+      "sha256": "7dff4f0b67509849cf72a02ea85f4f18c9469640cde3f7e67d92f40120674f20"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/per_seed.csv.gz": {
+      "bytes": 9012,
+      "sha256": "90eddb0dc7152f68393bc052011ce441ab5d3f811c26cc1a1ddcabb57b46db96"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/phase_per_seed.csv.gz": {
+      "bytes": 134128,
+      "sha256": "2da57a4ed3b9a3753543bca6d9b06aceaf99d678a352aa8ddfd4320cd238312f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/rho_0.8__independent.npz": {
+      "bytes": 396690,
+      "sha256": "26272b5594bdedb29a0c80f8423c10e3e8f3986eb0fd32155241174b924c47c3"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/rho_0.8__release_bias_shift.npz": {
+      "bytes": 394240,
+      "sha256": "dc6e7a3f3fbc5702e8e57c62582d9ae88c747af008896a57e128621e91c07c24"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/rho_0.95__independent.npz": {
+      "bytes": 405946,
+      "sha256": "8efb0dda597326031921f2751141d451e3dfd7103b89d83f650e3147157fcfbf"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/rho_0.95__release_bias_shift.npz": {
+      "bytes": 406892,
+      "sha256": "a3063c49b0567b1abe3ba917270b5bc876f8733a3d072d5dadf3647934d6c42e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/rho_0__independent.npz": {
+      "bytes": 202186,
+      "sha256": "a8590168e67da105c331321e26f7b9f9a5eb4317a389eda589bb1be2e8df5a50"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/rho_0__release_bias_shift.npz": {
+      "bytes": 202240,
+      "sha256": "145d7717aaa9331768b567bfe9b4e3fdb3f031e3273c82fa1bc3dbf9996aa262"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402706/tail_gates.csv.gz": {
+      "bytes": 158126,
+      "sha256": "d4301cad24271566c04e0ac5220446885051417aa5903901d144281317a03e9f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "188f247dd696eb1588d9dce1c38ef2cd20e84a0bd4be1ab91e800f79e20e1670"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/DE_KN_residential3__independent.npz": {
+      "bytes": 3675824,
+      "sha256": "384ed09100137e41b013b16339ae187437363281f08150278ceecf08d6fb1fd5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3675809,
+      "sha256": "62984bbf0c4844c9bd0e24eada85e1113b9e61521b8cf3a2890d13167e91a8cd"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/DE_KN_residential4__independent.npz": {
+      "bytes": 3706276,
+      "sha256": "570d5763682072ae0a11ca0bf195bc7c43a753132fe039e51bc5b4047e6ac92e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3708446,
+      "sha256": "8a3ad92deda9048c1f8bd0c796549b8b0c1b5285526bd64bc008ea3306eb40a3"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/diagnostics.csv.gz": {
+      "bytes": 2386,
+      "sha256": "7f1efd246e89f03443ea37bd7089dd688d4ebf05e851bb84d789f243e71b64cc"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/fits.csv.gz": {
+      "bytes": 864,
+      "sha256": "32a3695fb6242ad83ca66a2744127e640a374eacd4771aaf7567e4860b84243a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/gate_decisions.csv.gz": {
+      "bytes": 31442,
+      "sha256": "45129de9aa0026342746550570568713cb582e280f0d61879159cea75afd489f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/optimizer.csv.gz": {
+      "bytes": 106432,
+      "sha256": "662a0f66e942b6e620a9921bcb81529eb4b4ac4dd51615b59ead8f6309f23376"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/per_seed.csv.gz": {
+      "bytes": 8479,
+      "sha256": "d24be4597482fbf7ee04f0a2016da76a717ca4bea47b1e4536d3945d5948473f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/phase_per_seed.csv.gz": {
+      "bytes": 131715,
+      "sha256": "c4a561988c2806f63e3e360d5e4e0f5b41010025d4f85183d1ea60bf22d89665"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/rho_0.8__independent.npz": {
+      "bytes": 385880,
+      "sha256": "4f866257cebe077f81f30ad0302bb1566b9fd2806ba4489bd71e2a9f7805666c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/rho_0.8__release_bias_shift.npz": {
+      "bytes": 404620,
+      "sha256": "11d901a6edc745c5be060f2a92f3b70a0a70b909b8b3e8b6acbbb52c44620379"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/rho_0.95__independent.npz": {
+      "bytes": 377380,
+      "sha256": "c5a1ec16f45af69ac131dcc9c808ce9f41563087ff6ceca76f3a5b8c60499d90"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/rho_0.95__release_bias_shift.npz": {
+      "bytes": 412610,
+      "sha256": "8ab285378f04617efe7c343ae535158c969f4e9add4f8a4a1decdc274e601548"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/rho_0__independent.npz": {
+      "bytes": 260772,
+      "sha256": "846532b85e9445c92dcde923843ad865335e2f164b334d0896e40a5e97b6aef4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/rho_0__release_bias_shift.npz": {
+      "bytes": 260808,
+      "sha256": "e58d03fd3d44bb14cdde4c929f445fa4bbc01a814b468b12ac47bdfe6a639a77"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402843/tail_gates.csv.gz": {
+      "bytes": 158108,
+      "sha256": "1723a0031dc30bd379f9c5ccf13ddb27ca3e2c5e8b9c79c0c9a50ba26026026d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "13a9847970d14c45857aa36400288c6e213f5f5d44f16fa2aa2f1fd898dfa690"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/DE_KN_residential3__independent.npz": {
+      "bytes": 3671316,
+      "sha256": "c5703773e05ca8d00927d18281aaadd85411d4ad193356ef46c7821c889e4c7a"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3670036,
+      "sha256": "a77ee641039582e3f5e2aedad48bfe4826810a6960cac21c1ee3afcf210a21f6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/DE_KN_residential4__independent.npz": {
+      "bytes": 3711671,
+      "sha256": "6d48ed135b4f52cac3ef457fa5c7b1a65d5b86dcf929ec63b9dddcf7c5393018"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3712206,
+      "sha256": "697a3ef337aaa94d203f9050a1e3871e15d68a65a28cfaaab95d5e5ee96e2166"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/diagnostics.csv.gz": {
+      "bytes": 2567,
+      "sha256": "f185f058a570bb2799e7b4d45991d12f8e95f39957337189e4e796de60d20568"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/fits.csv.gz": {
+      "bytes": 839,
+      "sha256": "5343ae01c4d460708e1f36c53c303960ebc204025afb9b9bc33e9392f602d8e0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/gate_decisions.csv.gz": {
+      "bytes": 31128,
+      "sha256": "1092e9d83ec5be6ec3dddc91d45f1281478a169b47585549167c7061b129ad1b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/optimizer.csv.gz": {
+      "bytes": 106149,
+      "sha256": "8c9cbd4c568578452d13e37c2fc4dc4f56a8b1788bb0117276792a15080b16be"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/per_seed.csv.gz": {
+      "bytes": 8850,
+      "sha256": "a3326f252f10df6b142a30ec4482a2413fe18b5dcb14ef1506769b5dd1796fbc"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/phase_per_seed.csv.gz": {
+      "bytes": 134410,
+      "sha256": "917c6a4e24b24b9b112ee430b407b3a1ece466b3460784361b7ede67203d0794"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/rho_0.8__independent.npz": {
+      "bytes": 378903,
+      "sha256": "9050e1378c4a93672b1709ad7a2d3c39277a8d555d9ae81c1ba7bd5d714d851d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/rho_0.8__release_bias_shift.npz": {
+      "bytes": 418301,
+      "sha256": "f36f26cc84a9b3f7e7a6d2e8344fb25022d1ad5ed7f9cefa8eca09f307b320ed"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/rho_0.95__independent.npz": {
+      "bytes": 363299,
+      "sha256": "1d1d7b2349aa11b9e4eb37efbe5b7689596edb5ced3649bd5ab3a7103dfef682"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/rho_0.95__release_bias_shift.npz": {
+      "bytes": 414196,
+      "sha256": "116e57d3b9d45d517416c67a54516969f8a824ce32c3267621baf4a060ca77a5"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/rho_0__independent.npz": {
+      "bytes": 217912,
+      "sha256": "58d9cd3620eb9c23f115c282fcd59fdf0fa99b8e3c285baf79ece3fcaf356e92"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/rho_0__release_bias_shift.npz": {
+      "bytes": 217986,
+      "sha256": "2effeca0b68db32587c14336159e3f9c58af73c862e6f6b68337ed9dd82da999"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29402980/tail_gates.csv.gz": {
+      "bytes": 157611,
+      "sha256": "81ccb96fd10fab630fe8e2928a9af24a7494ad5c02e73c87d904abf53391ea82"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/COMPLETION.json": {
+      "bytes": 1925,
+      "sha256": "7b05eab6a6c80e156e0ac693f2c26844f83bb4b1f05f07413f6fd190189cd573"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/DE_KN_residential3__independent.npz": {
+      "bytes": 3665152,
+      "sha256": "4f1d96238881e605c83966ef8a419198dbdff6fb1cc3fe5fa69c398979579a7f"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3663885,
+      "sha256": "59587ba5fdfb08a87f81f24257e13281c603ef4a64ea99118f6b4db716400cc0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/DE_KN_residential4__independent.npz": {
+      "bytes": 3712974,
+      "sha256": "2eefc16035f066a0e7eb2e4e7d43dd05c6cd839069f5042cdb49044a43eee768"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3712546,
+      "sha256": "c4f358d5b603d0644cc6bb63800329b2530a23ac9243ec343a431c0e4911a8b8"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/diagnostics.csv.gz": {
+      "bytes": 2413,
+      "sha256": "769d53af9bc40567c2593112deef80caed56ab3b61fd140c776dd88f3818b6a2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/fits.csv.gz": {
+      "bytes": 864,
+      "sha256": "fd3c6efe7f835bd9c15a9f23aa7c8c26be8850b6019953dddc77e86b5e602f96"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/gate_decisions.csv.gz": {
+      "bytes": 30779,
+      "sha256": "6bc972245e99533f9256841374b395d23b6a0b53e610053f43b45ac08698ca34"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/optimizer.csv.gz": {
+      "bytes": 106378,
+      "sha256": "e3b71e658f23bc3f383b9e8f170c3d79c6132c7b49095b242704ca7411274de7"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/per_seed.csv.gz": {
+      "bytes": 8697,
+      "sha256": "0af6aa5ed99488b72895c279a576004ef17023371a502dc6ec860c21b43822c0"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/phase_per_seed.csv.gz": {
+      "bytes": 132724,
+      "sha256": "218ef439141859950f254f702f1e7ee3b432495fea242e89c5310ec23d0ac5aa"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/rho_0.8__independent.npz": {
+      "bytes": 395778,
+      "sha256": "5ccdcdf6929e9b99b3da6a58709064ad7ec2dc523994ea219e21bb06c60c452e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/rho_0.8__release_bias_shift.npz": {
+      "bytes": 379838,
+      "sha256": "66d1766b361f5f015cbfbdfe25f3abb072cd8f567b5b3985da8e0447766c336e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/rho_0.95__independent.npz": {
+      "bytes": 410925,
+      "sha256": "7084105945d44af54f34cc1bac87d42ed1bc6516213218515812053026180019"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/rho_0.95__release_bias_shift.npz": {
+      "bytes": 403018,
+      "sha256": "4bcb247a5fdfd13040b47fb2ba4d4d4133936d967f51afd7d17a12c4be52cd68"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/rho_0__independent.npz": {
+      "bytes": 281661,
+      "sha256": "2a49257bde5d4757899aaad21bb65679821381596a6d7be5b0943fc2c845f2f4"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/rho_0__release_bias_shift.npz": {
+      "bytes": 281388,
+      "sha256": "756cf5a6a5ed5fc0cbf90ccb2fc7f6f57d09e0ff97ee1e6e0242b0e7e7d37b64"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403117/tail_gates.csv.gz": {
+      "bytes": 158459,
+      "sha256": "b687480859244d925cd6dd66daa7fd8f1d751f81e16c568d878a9bf762518533"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/COMPLETION.json": {
+      "bytes": 1924,
+      "sha256": "9c5f132aaf25d3e2cea3b90ac8eb75b2a8b3ec88d1eb03ea40f3cdf1e9f446e3"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/DE_KN_residential3__independent.npz": {
+      "bytes": 3689847,
+      "sha256": "dd886e33d657db5e089925b5551f820050ed1568a113a49f5ad0e13acd633a94"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/DE_KN_residential3__release_bias_shift.npz": {
+      "bytes": 3691238,
+      "sha256": "6bf20ef84a290a7530fdbfaa28c4b0c5c1dde2dec6e065bebfbdf40bd106e275"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/DE_KN_residential4__independent.npz": {
+      "bytes": 3715647,
+      "sha256": "78001b5b8841859b29d4c3efad4244469099b8b62e34637d9452538b5299273e"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/DE_KN_residential4__release_bias_shift.npz": {
+      "bytes": 3715276,
+      "sha256": "16f1af2a7394fa785d9768b044bfd51642b47748f7bb8d0e68f7794f827e4f7d"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/diagnostics.csv.gz": {
+      "bytes": 2401,
+      "sha256": "07c35c1acfb1635ea3c009cccb7879c9bb8da8a297662e89f465c0a04dd96001"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/fits.csv.gz": {
+      "bytes": 852,
+      "sha256": "eeadd70ab326be32a5b67a70b69ba0dccb3a2ba77ee391a3b0b7b74b795bf75c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/gate_decisions.csv.gz": {
+      "bytes": 30371,
+      "sha256": "b8f58adec644affc06954f64d164bd17aba5ec7d088ef2f322ca672a583e97c2"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/optimizer.csv.gz": {
+      "bytes": 106386,
+      "sha256": "e1e93f9e6055e99583ec263b04bd5fbb7b40903d6dfb34023273ecca546de826"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/per_seed.csv.gz": {
+      "bytes": 8634,
+      "sha256": "f62f1489cc3aa7e5dd431749fb684a771c43072f19ac545b01d0fc17ed575e2b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/phase_per_seed.csv.gz": {
+      "bytes": 132112,
+      "sha256": "edbfc394f000c4d816878546d37d9ab546d6e5d4fb3e76fadf2b24af70add97b"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/rho_0.8__independent.npz": {
+      "bytes": 359680,
+      "sha256": "76c837218171208bdb37b481e16c1a910c59947eccedf020addaa91a483a6c8c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/rho_0.8__release_bias_shift.npz": {
+      "bytes": 291907,
+      "sha256": "e434964220e9972e21b323aced830590b5fa2399b5fadc41d303a467598adbd6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/rho_0.95__independent.npz": {
+      "bytes": 349094,
+      "sha256": "7bfa850aa608e0f705f1166c823d411c0cc2f8e934b46e627e27498d481902e6"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/rho_0.95__release_bias_shift.npz": {
+      "bytes": 353469,
+      "sha256": "93e21dc1248a9b48b37c0c43c599fef5202c5d4d0c83da1fb0d57c8fdd56df5c"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/rho_0__independent.npz": {
+      "bytes": 194115,
+      "sha256": "b9486bfdb97ded8f7068db3e05d325262c7886c5fd916308881c99fadc8485cf"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/rho_0__release_bias_shift.npz": {
+      "bytes": 194060,
+      "sha256": "750520fdef17f7d5756ff529c9b46e72a5fba8561a2a696248d5d16ab5bd4cad"
+    },
+    "energy-v15/artifacts/v15/twin/final/checkpoints/29403254/tail_gates.csv.gz": {
+      "bytes": 157340,
+      "sha256": "59b651002537fba26722917f9a516458cfc290b9c3e8649569981f83ee0238f0"
+    },
+    "energy-v15/artifacts/v15/twin/final/comparisons.csv": {
+      "bytes": 3523,
+      "sha256": "374c4dc4f3d55b353f6fdd32c8613c5d698c32e9334eec9be23da16a9d538466"
+    },
+    "energy-v15/artifacts/v15/twin/final/diagnostics.csv": {
+      "bytes": 363129,
+      "sha256": "b8aa4b4a08930bc13ba9625b2b9b649bf19a9f637347b565e9ec782042daa8a0"
+    },
+    "energy-v15/artifacts/v15/twin/final/harm_checks.csv": {
+      "bytes": 1048,
+      "sha256": "dfaaf82e4890ed6ab323cc246e30ba08e3ffcb37e950de46069fa6cbdd2ec5f8"
+    },
+    "energy-v15/artifacts/v15/twin/final/independent_verification.json": {
+      "bytes": 56140,
+      "sha256": "39b72e8c477eb87813b18463d3faa1ce3829c8154722508798b51f93d932a438"
+    },
+    "energy-v15/artifacts/v15/twin/final/per_seed.csv": {
+      "bytes": 954102,
+      "sha256": "2a50dd49bec6c6a902ded118d509f7e423728b49cf41229c71bf1dcc4b19daaa"
+    },
+    "energy-v15/artifacts/v15/twin/final/phase_per_seed.csv": {
+      "bytes": 19464945,
+      "sha256": "641d53374cfe506ee7309e7018980de3f524f8028b7a369b91323e225dab4f99"
+    },
+    "energy-v15/artifacts/v15/twin/final/verification_tests.txt": {
+      "bytes": 2805,
+      "sha256": "b9677f7eaa6ef396895d1961a0bb19b48b6d551b8edb6b4317def793da01ea06"
+    }
+  },
+  "project_evidence_files": 442,
+  "sha256": "ad5d56c08e6055ad35aca7d13162364079be8567ed85cb686dd084ca7c762c9f",
+  "uncompressed_evidence_bytes": 436402455,
+  "verified_utc": "2026-11-30T15:34:11.283228+00:00"
+}

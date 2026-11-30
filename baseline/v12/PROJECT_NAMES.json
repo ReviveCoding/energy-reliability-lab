@@ -1,0 +1,11 @@
+{
+  "version": "v12",
+  "names": {
+    "deviceguard": "DeviceGuard-Sense",
+    "market": "MarketForge-QTR-Energy",
+    "signal": "SignalForge-QX-Acquire",
+    "physical": "PhysicalTwin-Audit",
+    "twinresolve": "TwinResolve-Interval"
+  },
+  "lineage": "Independent ENERGY method research branch inspired by earlier project names; not a claim of direct original finance/ETF/ACN repository inheritance."
+}

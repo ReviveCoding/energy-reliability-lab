@@ -1,0 +1,904 @@
+{
+  "baseline_check": "Verified 762 historical files and 5 project entry points.",
+  "comparison_families": {
+    "mechanism": 8,
+    "primary": 2
+  },
+  "comparisons": [
+    {
+      "candidate": "ew_eta0p1",
+      "candidate_mean": 3.125027671122825,
+      "difference": -0.0013969537313380798,
+      "exact_sign_p": 0.2890625,
+      "family": "primary",
+      "holm_p": 0.16410756344122873,
+      "losses": 2,
+      "missing_cells": [],
+      "n": 8,
+      "name": "selected_vs_direct_controlled",
+      "paired_values": [
+        {
+          "candidate": 3.2175859941668907,
+          "difference": -0.0006054445343157688,
+          "reference": 3.2181914387012065,
+          "seed": 18200103
+        },
+        {
+          "candidate": 3.0719535900624586,
+          "difference": -0.0005966707581133157,
+          "reference": 3.072550260820572,
+          "seed": 18200240
+        },
+        {
+          "candidate": 3.057136795687453,
+          "difference": 5.844194641468903e-05,
+          "reference": 3.0570783537410384,
+          "seed": 18200377
+        },
+        {
+          "candidate": 3.078393169834589,
+          "difference": -0.007601505114944729,
+          "reference": 3.085994674949534,
+          "seed": 18200514
+        },
+        {
+          "candidate": 3.209399628795845,
+          "difference": -0.0007970776101231536,
+          "reference": 3.210196706405968,
+          "seed": 18200651
+        },
+        {
+          "candidate": 3.245679420345389,
+          "difference": -0.0012011207088118425,
+          "reference": 3.246880541054201,
+          "seed": 18200788
+        },
+        {
+          "candidate": 3.072606666650423,
+          "difference": -0.0005151839152843785,
+          "reference": 3.073121850565707,
+          "seed": 18200925
+        },
+        {
+          "candidate": 3.0474661034395516,
+          "difference": 8.293084447386079e-05,
+          "reference": 3.0473831725950777,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": 0.0007285639002860321,
+      "pointwise_ci_low": -0.0035224713629621917,
+      "practical_family_size": 2,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": 0.016847780646676237,
+      "reference": "latent_direct",
+      "reference_mean": 3.126424624854163,
+      "relative_change": -0.00044682149706495573,
+      "status": "VERIFIED",
+      "t_p": 0.16410756344122873,
+      "ties": 0,
+      "track": "controlled",
+      "verified": true,
+      "wins": 6
+    },
+    {
+      "candidate": "fixed_share_eta0p1",
+      "candidate_mean": 3.1252703187510003,
+      "difference": 0.00024264762817499674,
+      "exact_sign_p": 0.2890625,
+      "family": "mechanism",
+      "holm_p": 0.45162155370369317,
+      "losses": 6,
+      "missing_cells": [],
+      "n": 8,
+      "name": "fixed_share_vs_ew_controlled",
+      "paired_values": [
+        {
+          "candidate": 3.217422866892791,
+          "difference": -0.00016312727409983907,
+          "reference": 3.2175859941668907,
+          "seed": 18200103
+        },
+        {
+          "candidate": 3.0719670421746383,
+          "difference": 1.3452112179734854e-05,
+          "reference": 3.0719535900624586,
+          "seed": 18200240
+        },
+        {
+          "candidate": 3.05713689545701,
+          "difference": 9.976955706036961e-08,
+          "reference": 3.057136795687453,
+          "seed": 18200377
+        },
+        {
+          "candidate": 3.080523589402066,
+          "difference": 0.002130419567476949,
+          "reference": 3.078393169834589,
+          "seed": 18200514
+        },
+        {
+          "candidate": 3.2094123456554158,
+          "difference": 1.271685957071611e-05,
+          "reference": 3.209399628795845,
+          "seed": 18200651
+        },
+        {
+          "candidate": 3.2457734530071627,
+          "difference": 9.403266177354652e-05,
+          "reference": 3.245679420345389,
+          "seed": 18200788
+        },
+        {
+          "candidate": 3.0724462665303682,
+          "difference": -0.00016040012005458237,
+          "reference": 3.072606666650423,
+          "seed": 18200925
+        },
+        {
+          "candidate": 3.047480090888548,
+          "difference": 1.3987448996388707e-05,
+          "reference": 3.0474661034395516,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": 0.0008847595714752751,
+      "pointwise_ci_low": -0.00039946431512528165,
+      "practical_family_size": null,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": null,
+      "reference": "ew_eta0p1",
+      "reference_mean": 3.125027671122825,
+      "relative_change": 7.764655347445715e-05,
+      "status": "VERIFIED",
+      "t_p": 0.4012292273790801,
+      "ties": 0,
+      "track": "controlled",
+      "verified": true,
+      "wins": 2
+    },
+    {
+      "candidate": "optimistic_eta0p1",
+      "candidate_mean": 3.125433755281011,
+      "difference": 0.0001634365300107743,
+      "exact_sign_p": 0.0078125,
+      "family": "mechanism",
+      "holm_p": 0.45162155370369317,
+      "losses": 8,
+      "missing_cells": [],
+      "n": 8,
+      "name": "hints_vs_fixed_share_controlled",
+      "paired_values": [
+        {
+          "candidate": 3.217555551217376,
+          "difference": 0.0001326843245852416,
+          "reference": 3.217422866892791,
+          "seed": 18200103
+        },
+        {
+          "candidate": 3.0721593680167665,
+          "difference": 0.0001923258421281382,
+          "reference": 3.0719670421746383,
+          "seed": 18200240
+        },
+        {
+          "candidate": 3.0571491706764977,
+          "difference": 1.2275219487545286e-05,
+          "reference": 3.05713689545701,
+          "seed": 18200377
+        },
+        {
+          "candidate": 3.0812961540295163,
+          "difference": 0.000772564627450123,
+          "reference": 3.080523589402066,
+          "seed": 18200514
+        },
+        {
+          "candidate": 3.209486301228015,
+          "difference": 7.395557259926022e-05,
+          "reference": 3.2094123456554158,
+          "seed": 18200651
+        },
+        {
+          "candidate": 3.245883819030849,
+          "difference": 0.00011036602368630355,
+          "reference": 3.2457734530071627,
+          "seed": 18200788
+        },
+        {
+          "candidate": 3.0724542522962626,
+          "difference": 7.985765894336083e-06,
+          "reference": 3.0724462665303682,
+          "seed": 18200925
+        },
+        {
+          "candidate": 3.0474854257528032,
+          "difference": 5.33486425524643e-06,
+          "reference": 3.047480090888548,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": 0.00037673341502109244,
+      "pointwise_ci_low": -4.986035499954388e-05,
+      "practical_family_size": null,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": null,
+      "reference": "fixed_share_eta0p1",
+      "reference_mean": 3.1252703187510003,
+      "relative_change": 5.229516596698456e-05,
+      "status": "VERIFIED",
+      "t_p": 0.11290538842592329,
+      "ties": 0,
+      "track": "controlled",
+      "verified": true,
+      "wins": 0
+    },
+    {
+      "candidate": "fixed_share_eta0p1_unclipped",
+      "candidate_mean": 3.1251983049705547,
+      "difference": -7.201378044524587e-05,
+      "exact_sign_p": 0.2890625,
+      "family": "mechanism",
+      "holm_p": 0.45162155370369317,
+      "losses": 2,
+      "missing_cells": [],
+      "n": 8,
+      "name": "unclipped_vs_clipped_controlled",
+      "paired_values": [
+        {
+          "candidate": 3.2174233905499836,
+          "difference": 5.236571927191846e-07,
+          "reference": 3.217422866892791,
+          "seed": 18200103
+        },
+        {
+          "candidate": 3.071974275539475,
+          "difference": 7.233364836878309e-06,
+          "reference": 3.0719670421746383,
+          "seed": 18200240
+        },
+        {
+          "candidate": 3.0571302477195608,
+          "difference": -6.647737449405611e-06,
+          "reference": 3.05713689545701,
+          "seed": 18200377
+        },
+        {
+          "candidate": 3.0801865560094828,
+          "difference": -0.0003370333925833968,
+          "reference": 3.080523589402066,
+          "seed": 18200514
+        },
+        {
+          "candidate": 3.20929769121475,
+          "difference": -0.00011465444066560693,
+          "reference": 3.2094123456554158,
+          "seed": 18200651
+        },
+        {
+          "candidate": 3.245684802220588,
+          "difference": -8.86507865747177e-05,
+          "reference": 3.2457734530071627,
+          "seed": 18200788
+        },
+        {
+          "candidate": 3.0724199096736577,
+          "difference": -2.6356856710485488e-05,
+          "reference": 3.0724462665303682,
+          "seed": 18200925
+        },
+        {
+          "candidate": 3.04746956683694,
+          "difference": -1.052405160795189e-05,
+          "reference": 3.047480090888548,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": 2.487114702081818e-05,
+      "pointwise_ci_low": -0.00016889870791130993,
+      "practical_family_size": null,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": null,
+      "reference": "fixed_share_eta0p1",
+      "reference_mean": 3.1252703187510003,
+      "relative_change": -2.3042416527356853e-05,
+      "status": "VERIFIED",
+      "t_p": 0.12222872844096666,
+      "ties": 0,
+      "track": "controlled",
+      "verified": true,
+      "wins": 6
+    },
+    {
+      "candidate": "v12_common",
+      "candidate_mean": 3.121798286294835,
+      "difference": -0.004626338559328036,
+      "exact_sign_p": 0.2890625,
+      "family": "mechanism",
+      "holm_p": 0.45162155370369317,
+      "losses": 2,
+      "missing_cells": [],
+      "n": 8,
+      "name": "v12common_vs_direct_controlled",
+      "paired_values": [
+        {
+          "candidate": 3.2162750563715985,
+          "difference": -0.0019163823296080018,
+          "reference": 3.2181914387012065,
+          "seed": 18200103
+        },
+        {
+          "candidate": 3.071302240327681,
+          "difference": -0.0012480204928908556,
+          "reference": 3.072550260820572,
+          "seed": 18200240
+        },
+        {
+          "candidate": 3.058775912999607,
+          "difference": 0.001697559258568404,
+          "reference": 3.0570783537410384,
+          "seed": 18200377
+        },
+        {
+          "candidate": 3.0644229122562443,
+          "difference": -0.021571762693289642,
+          "reference": 3.085994674949534,
+          "seed": 18200514
+        },
+        {
+          "candidate": 3.205766798881269,
+          "difference": -0.004429907524699406,
+          "reference": 3.210196706405968,
+          "seed": 18200651
+        },
+        {
+          "candidate": 3.240204689237586,
+          "difference": -0.006675851816615008,
+          "reference": 3.246880541054201,
+          "seed": 18200788
+        },
+        {
+          "candidate": 3.0687138326679917,
+          "difference": -0.004408017897715499,
+          "reference": 3.073121850565707,
+          "seed": 18200925
+        },
+        {
+          "candidate": 3.0489248476167035,
+          "difference": 0.0015416750216257213,
+          "reference": 3.0473831725950777,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": 0.0015996893478713876,
+      "pointwise_ci_low": -0.01085236646652746,
+      "practical_family_size": null,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": null,
+      "reference": "latent_direct",
+      "reference_mean": 3.126424624854163,
+      "relative_change": -0.0014797537489149729,
+      "status": "VERIFIED",
+      "t_p": 0.1223248180250216,
+      "ties": 0,
+      "track": "controlled",
+      "verified": true,
+      "wins": 6
+    },
+    {
+      "candidate": "ew_eta0p1",
+      "candidate_mean": 0.7272633228980432,
+      "difference": -0.054997340712311965,
+      "exact_sign_p": 0.0078125,
+      "family": "primary",
+      "holm_p": 1.5692672131726898e-17,
+      "losses": 0,
+      "missing_cells": [],
+      "n": 8,
+      "name": "selected_vs_direct_external",
+      "paired_values": [
+        {
+          "candidate": 0.7267236964570857,
+          "difference": -0.05470357816801641,
+          "reference": 0.7814272746251021,
+          "seed": 18200103
+        },
+        {
+          "candidate": 0.7286336062723711,
+          "difference": -0.05535425399047578,
+          "reference": 0.7839878602628468,
+          "seed": 18200240
+        },
+        {
+          "candidate": 0.7273736824952013,
+          "difference": -0.054855555341769335,
+          "reference": 0.7822292378369706,
+          "seed": 18200377
+        },
+        {
+          "candidate": 0.7260445350167428,
+          "difference": -0.05537552312556493,
+          "reference": 0.7814200581423077,
+          "seed": 18200514
+        },
+        {
+          "candidate": 0.7271898827252368,
+          "difference": -0.0548330929020292,
+          "reference": 0.782022975627266,
+          "seed": 18200651
+        },
+        {
+          "candidate": 0.728298515922065,
+          "difference": -0.05492820431240264,
+          "reference": 0.7832267202344676,
+          "seed": 18200788
+        },
+        {
+          "candidate": 0.727691433538744,
+          "difference": -0.05483079459022755,
+          "reference": 0.7825222281289715,
+          "seed": 18200925
+        },
+        {
+          "candidate": 0.7261512307568981,
+          "difference": -0.05509772326800988,
+          "reference": 0.781248954024908,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": -0.05478622503195943,
+      "pointwise_ci_low": -0.0552084563926645,
+      "practical_family_size": 2,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": -0.05083339020339437,
+      "reference": "latent_direct",
+      "reference_mean": 0.7822606636103551,
+      "relative_change": -0.07030564525446495,
+      "status": "VERIFIED",
+      "t_p": 7.846336065863449e-18,
+      "ties": 0,
+      "track": "external",
+      "verified": true,
+      "wins": 8
+    },
+    {
+      "candidate": "fixed_share_eta0p1",
+      "candidate_mean": 0.7343859366373549,
+      "difference": 0.007122613739311792,
+      "exact_sign_p": 0.0078125,
+      "family": "mechanism",
+      "holm_p": 1.1538271036516004e-15,
+      "losses": 8,
+      "missing_cells": [],
+      "n": 8,
+      "name": "fixed_share_vs_ew_external",
+      "paired_values": [
+        {
+          "candidate": 0.7338024015483148,
+          "difference": 0.007078705091229098,
+          "reference": 0.7267236964570857,
+          "seed": 18200103
+        },
+        {
+          "candidate": 0.735813318118,
+          "difference": 0.007179711845628933,
+          "reference": 0.7286336062723711,
+          "seed": 18200240
+        },
+        {
+          "candidate": 0.7344318158333761,
+          "difference": 0.0070581333381748435,
+          "reference": 0.7273736824952013,
+          "seed": 18200377
+        },
+        {
+          "candidate": 0.733234500959381,
+          "difference": 0.00718996594263821,
+          "reference": 0.7260445350167428,
+          "seed": 18200514
+        },
+        {
+          "candidate": 0.734255092610749,
+          "difference": 0.00706520988551218,
+          "reference": 0.7271898827252368,
+          "seed": 18200651
+        },
+        {
+          "candidate": 0.7354428047048933,
+          "difference": 0.007144288782828356,
+          "reference": 0.728298515922065,
+          "seed": 18200788
+        },
+        {
+          "candidate": 0.7348277328042692,
+          "difference": 0.00713629926552517,
+          "reference": 0.727691433538744,
+          "seed": 18200925
+        },
+        {
+          "candidate": 0.7332798265198557,
+          "difference": 0.007128595762957546,
+          "reference": 0.7261512307568981,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": 0.007164854716759796,
+      "pointwise_ci_low": 0.007080372761863789,
+      "practical_family_size": null,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": null,
+      "reference": "ew_eta0p1",
+      "reference_mean": 0.7272633228980432,
+      "relative_change": 0.009793720534302715,
+      "status": "VERIFIED",
+      "t_p": 1.6483244337880006e-16,
+      "ties": 0,
+      "track": "external",
+      "verified": true,
+      "wins": 0
+    },
+    {
+      "candidate": "optimistic_eta0p1",
+      "candidate_mean": 0.7323339214779442,
+      "difference": -0.0020520151594106972,
+      "exact_sign_p": 0.0078125,
+      "family": "mechanism",
+      "holm_p": 3.075813532802467e-11,
+      "losses": 0,
+      "missing_cells": [],
+      "n": 8,
+      "name": "hints_vs_fixed_share_external",
+      "paired_values": [
+        {
+          "candidate": 0.7317509129362108,
+          "difference": -0.0020514886121040243,
+          "reference": 0.7338024015483148,
+          "seed": 18200103
+        },
+        {
+          "candidate": 0.7336808758135804,
+          "difference": -0.0021324423044195573,
+          "reference": 0.735813318118,
+          "seed": 18200240
+        },
+        {
+          "candidate": 0.7324611922437683,
+          "difference": -0.001970623589607867,
+          "reference": 0.7344318158333761,
+          "seed": 18200377
+        },
+        {
+          "candidate": 0.731246507872505,
+          "difference": -0.0019879930868760276,
+          "reference": 0.733234500959381,
+          "seed": 18200514
+        },
+        {
+          "candidate": 0.7322487396191504,
+          "difference": -0.00200635299159857,
+          "reference": 0.734255092610749,
+          "seed": 18200651
+        },
+        {
+          "candidate": 0.7333946407344537,
+          "difference": -0.0020481639704396093,
+          "reference": 0.7354428047048933,
+          "seed": 18200788
+        },
+        {
+          "candidate": 0.7327543555432455,
+          "difference": -0.0020733772610236345,
+          "reference": 0.7348277328042692,
+          "seed": 18200925
+        },
+        {
+          "candidate": 0.7311341470606394,
+          "difference": -0.0021456794592162876,
+          "reference": 0.7332798265198557,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": -0.001998650503561973,
+      "pointwise_ci_low": -0.0021053798152594213,
+      "practical_family_size": null,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": null,
+      "reference": "fixed_share_eta0p1",
+      "reference_mean": 0.7343859366373549,
+      "relative_change": -0.002794191796218992,
+      "status": "VERIFIED",
+      "t_p": 5.126355888004112e-12,
+      "ties": 0,
+      "track": "external",
+      "verified": true,
+      "wins": 8
+    },
+    {
+      "candidate": "fixed_share_eta0p1_unclipped",
+      "candidate_mean": 0.7348417361850033,
+      "difference": 0.00045579954764841946,
+      "exact_sign_p": 0.0078125,
+      "family": "mechanism",
+      "holm_p": 1.5787683211728747e-10,
+      "losses": 8,
+      "missing_cells": [],
+      "n": 8,
+      "name": "unclipped_vs_clipped_external",
+      "paired_values": [
+        {
+          "candidate": 0.734220489802148,
+          "difference": 0.00041808825383327086,
+          "reference": 0.7338024015483148,
+          "seed": 18200103
+        },
+        {
+          "candidate": 0.7362759399916916,
+          "difference": 0.00046262187369161545,
+          "reference": 0.735813318118,
+          "seed": 18200240
+        },
+        {
+          "candidate": 0.7348822019474054,
+          "difference": 0.0004503861140292553,
+          "reference": 0.7344318158333761,
+          "seed": 18200377
+        },
+        {
+          "candidate": 0.7337106760087284,
+          "difference": 0.00047617504934738264,
+          "reference": 0.733234500959381,
+          "seed": 18200514
+        },
+        {
+          "candidate": 0.7347289490783818,
+          "difference": 0.0004738564676328716,
+          "reference": 0.734255092610749,
+          "seed": 18200651
+        },
+        {
+          "candidate": 0.7358985726658449,
+          "difference": 0.0004557679609515919,
+          "reference": 0.7354428047048933,
+          "seed": 18200788
+        },
+        {
+          "candidate": 0.7352904015259639,
+          "difference": 0.0004626687216947589,
+          "reference": 0.7348277328042692,
+          "seed": 18200925
+        },
+        {
+          "candidate": 0.7337266584598623,
+          "difference": 0.000446831940006609,
+          "reference": 0.7332798265198557,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": 0.00047117223291945023,
+      "pointwise_ci_low": 0.0004404268623773887,
+      "practical_family_size": null,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": null,
+      "reference": "fixed_share_eta0p1",
+      "reference_mean": 0.7343859366373549,
+      "relative_change": 0.000620653970765642,
+      "status": "VERIFIED",
+      "t_p": 3.1575366423457494e-11,
+      "ties": 0,
+      "track": "external",
+      "verified": true,
+      "wins": 0
+    },
+    {
+      "candidate": "v12_common",
+      "candidate_mean": 0.6920986642682831,
+      "difference": -0.09016199934207192,
+      "exact_sign_p": 0.0078125,
+      "family": "mechanism",
+      "holm_p": 1.0991216193681503e-16,
+      "losses": 0,
+      "missing_cells": [],
+      "n": 8,
+      "name": "v12common_vs_direct_external",
+      "paired_values": [
+        {
+          "candidate": 0.691679878104406,
+          "difference": -0.08974739652069608,
+          "reference": 0.7814272746251021,
+          "seed": 18200103
+        },
+        {
+          "candidate": 0.6932104922637773,
+          "difference": -0.09077736799906955,
+          "reference": 0.7839878602628468,
+          "seed": 18200240
+        },
+        {
+          "candidate": 0.692161282689596,
+          "difference": -0.09006795514737465,
+          "reference": 0.7822292378369706,
+          "seed": 18200377
+        },
+        {
+          "candidate": 0.690642478008,
+          "difference": -0.0907775801343077,
+          "reference": 0.7814200581423077,
+          "seed": 18200514
+        },
+        {
+          "candidate": 0.6921346072283416,
+          "difference": -0.08988836839892433,
+          "reference": 0.782022975627266,
+          "seed": 18200651
+        },
+        {
+          "candidate": 0.6932178718278803,
+          "difference": -0.0900088484065873,
+          "reference": 0.7832267202344676,
+          "seed": 18200788
+        },
+        {
+          "candidate": 0.6929126961156589,
+          "difference": -0.08960953201331268,
+          "reference": 0.7825222281289715,
+          "seed": 18200925
+        },
+        {
+          "candidate": 0.6908300079086049,
+          "difference": -0.09041894611630308,
+          "reference": 0.781248954024908,
+          "seed": 18201062
+        }
+      ],
+      "pointwise_ci_high": -0.08978706216654364,
+      "pointwise_ci_low": -0.0905369365176002,
+      "practical_family_size": null,
+      "practical_improvement_fraction": 0.005,
+      "practical_simultaneous_upper": null,
+      "reference": "latent_direct",
+      "reference_mean": 0.7822606636103551,
+      "relative_change": -0.1152582553824817,
+      "status": "VERIFIED",
+      "t_p": 1.3739020242101879e-17,
+      "ties": 0,
+      "track": "external",
+      "verified": true,
+      "wins": 8
+    }
+  ],
+  "decision": "retain_latent_direct",
+  "development_eligible": false,
+  "exact_v13_replay": "NOT_VERIFIED_MISSING_SOURCE",
+  "external_calendar_period": "2017",
+  "external_independent_households": 2,
+  "external_inference": "conditional on the fixed two real households and predictor; seeds randomize simulated releases only",
+  "gates": {
+    "baseline_preserved": true,
+    "both_tracks_mean_improvement_at_least_0_5_percent": false,
+    "both_tracks_primary_holm_below_0_05": false,
+    "both_tracks_simultaneous_practical_bound_below_zero": false,
+    "direct_fallback_available": true,
+    "every_required_phase_and_tail_cell_observed": true,
+    "first120_later_harm_within_1_percent": true,
+    "lower_upper_tail_harm_within_1_percent": false,
+    "timing_poisoning_original_score_and_convex_support": true
+  },
+  "harm_checks": [
+    {
+      "candidate": 0.5176635080155735,
+      "metric": "lower_tail_penalty",
+      "missing_cells": [],
+      "passed": true,
+      "phase": "all",
+      "reference": 0.5203532132408599,
+      "relative_change": -0.005168998973859393,
+      "required_cells": 96,
+      "status": "VERIFIED",
+      "tolerance": 0.01,
+      "track": "controlled"
+    },
+    {
+      "candidate": 0.41120675487094344,
+      "metric": "upper_tail_penalty",
+      "missing_cells": [],
+      "passed": true,
+      "phase": "all",
+      "reference": 0.41138025130891304,
+      "relative_change": -0.00042174226258449767,
+      "required_cells": 96,
+      "status": "VERIFIED",
+      "tolerance": 0.01,
+      "track": "controlled"
+    },
+    {
+      "candidate": 2.9544243302916633,
+      "metric": "mean_interval_score",
+      "missing_cells": [],
+      "passed": true,
+      "phase": "first120",
+      "reference": 2.9544243302916633,
+      "relative_change": 0.0,
+      "required_cells": 96,
+      "status": "VERIFIED",
+      "tolerance": 0.01,
+      "track": "controlled"
+    },
+    {
+      "candidate": 3.1676785063306157,
+      "metric": "mean_interval_score",
+      "missing_cells": [],
+      "passed": true,
+      "phase": "later",
+      "reference": 3.169424698494788,
+      "relative_change": -0.0005509492511374929,
+      "required_cells": 96,
+      "status": "VERIFIED",
+      "tolerance": 0.01,
+      "track": "controlled"
+    },
+    {
+      "candidate": 0.06842367697931251,
+      "metric": "lower_tail_penalty",
+      "missing_cells": [],
+      "passed": true,
+      "phase": "all",
+      "reference": 0.11499453250498479,
+      "relative_change": -0.40498321538594473,
+      "required_cells": 64,
+      "status": "VERIFIED",
+      "tolerance": 0.01,
+      "track": "external"
+    },
+    {
+      "candidate": 0.16382833307371944,
+      "metric": "upper_tail_penalty",
+      "missing_cells": [],
+      "passed": false,
+      "phase": "all",
+      "reference": 0.15915707419248615,
+      "relative_change": 0.029349992169269368,
+      "required_cells": 64,
+      "status": "VERIFIED",
+      "tolerance": 0.01,
+      "track": "external"
+    },
+    {
+      "candidate": 0.99580327571849,
+      "metric": "mean_interval_score",
+      "missing_cells": [],
+      "passed": true,
+      "phase": "first120",
+      "reference": 0.99580327571849,
+      "relative_change": 0.0,
+      "required_cells": 64,
+      "status": "VERIFIED",
+      "tolerance": 0.01,
+      "track": "external"
+    },
+    {
+      "candidate": 0.7235336013310925,
+      "metric": "mean_interval_score",
+      "missing_cells": [],
+      "passed": true,
+      "phase": "later",
+      "reference": 0.779294793997742,
+      "relative_change": -0.07155340071065731,
+      "required_cells": 64,
+      "status": "VERIFIED",
+      "tolerance": 0.01,
+      "track": "external"
+    }
+  ],
+  "independent_runtime_imports": false,
+  "independent_unit": "simulation/release seed after equal averaging within track",
+  "original_metric_rows_recomputed": 1200,
+  "phase": "development",
+  "promote": false,
+  "real_publication_archive": false,
+  "seed_count": 8,
+  "selected_method": "ew_eta0p1",
+  "shared_households_with_market": true,
+  "streams_checked": 80,
+  "unique_matured_updates_checked": 2457600,
+  "verified": true
+}

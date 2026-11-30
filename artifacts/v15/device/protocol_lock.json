@@ -1,0 +1,151 @@
+{
+  "baseline_check": "Verified 762 historical files and 5 project entry points.",
+  "baseline_protocol_sha256": "02678cca50e9d77e9624d4986115caf3bc6ab28a5b96137d923ad948d03e9748",
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "exact_v13_replay": "PENDING_ORIGINAL_SOURCE",
+  "final_gate": "root readiness review required before final command",
+  "final_seeds_untouched": true,
+  "locked_utc": "2026-11-30T14:55:51.288797+00:00",
+  "mechanism_family": [
+    "fresh_vs_v14_safe",
+    "fresh_recent_vs_cumulative"
+  ],
+  "primary_family": [
+    "fresh_vs_anchor_monitor_horizon_macro",
+    "fresh_vs_sensitivity_optional_macro",
+    "fresh_vs_none_macro"
+  ],
+  "scope": "synthetic registered primary budget/price; all three response types diagnostic",
+  "seed_registry": {
+    "calibration": [
+      25500103,
+      25500240,
+      25500377,
+      25500514
+    ],
+    "debug": [
+      25100103,
+      25100240,
+      25100377,
+      25100514
+    ],
+    "development": [
+      25200103,
+      25200240,
+      25200377,
+      25200514,
+      25200651,
+      25200788,
+      25200925,
+      25201062,
+      25201199,
+      25201336,
+      25201473,
+      25201610
+    ],
+    "final": [
+      25400103,
+      25400240,
+      25400377,
+      25400514,
+      25400651,
+      25400788,
+      25400925,
+      25401062,
+      25401199,
+      25401336,
+      25401473,
+      25401610,
+      25401747,
+      25401884,
+      25402021,
+      25402158,
+      25402295,
+      25402432,
+      25402569,
+      25402706,
+      25402843,
+      25402980,
+      25403117,
+      25403254
+    ],
+    "note": "v15 only; no reuse of v14 final samples; calibration and debugging are not inferential units",
+    "selection": [
+      25300103,
+      25300240,
+      25300377,
+      25300514,
+      25300651,
+      25300788,
+      25300925,
+      25301062,
+      25301199,
+      25301336,
+      25301473,
+      25301610
+    ]
+  },
+  "selected_parameters": {
+    "development_eligible": true,
+    "development_macro_J": {
+      "fresh_cumulative": 0.5447272823349,
+      "fresh_recent": 0.5446235044494132
+    },
+    "development_seeds": [
+      25200103,
+      25200240,
+      25200377,
+      25200514,
+      25200651,
+      25200788,
+      25200925,
+      25201062,
+      25201199,
+      25201336,
+      25201473,
+      25201610
+    ],
+    "final_seeds_evaluated": false,
+    "primary_policy": "fresh_recent",
+    "rule": "minimum development macro J among stable-harm eligible candidates; otherwise minimum worst stable harm; ties alphabetical",
+    "selected_policy": "fresh_recent",
+    "selected_process_rate": 0.01,
+    "selected_utc": "2026-11-30T14:37:39.362498+00:00",
+    "stable_harm": {
+      "fresh_cumulative": 0.005382485673393944,
+      "fresh_recent": 0.006765658433699695
+    }
+  },
+  "selected_parameters_sha256": "83ceb6ba270ed2662134a73ee85dd4ef0dc4e44938d2c9524a3439680636ad67",
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v15_seed_registry.json": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v15-device-stale-evidence.md": "14c0a79e82d9b741bf5f11e59ed65cd70ede20b1b8a1ca4ebbb763fbb4ff7666",
+    "v15/device/methods.py": "a514052d25b821ef7f5197cf6857634aa95fdf8a59e922339fe293349cb17832",
+    "v15/device/run.py": "eb8ab82377dc0995a8cd05abec0841e6b82346624363bc45a2830a1dfab3d352",
+    "v15/device/test_contracts.py": "0d32c7dbc20a257bec9961747d1ea632fc34650a19d6588969cede2826a29ea6",
+    "v15/device/verify.py": "8c6bd12775958a343574c3d2fd052791d05bacb288074d78dce60e01505ccad9"
+  },
+  "state_harm_family": [
+    "ar1_vs_v12",
+    "ar1_vs_sensitivity",
+    "seasonal_vs_v12",
+    "seasonal_vs_sensitivity",
+    "regime_vs_none",
+    "post_sentinel_vs_none",
+    "after_audit_vs_none"
+  ],
+  "waiting_opportunity_cost_in_J": false
+}

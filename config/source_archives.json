@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "required": [
+    {
+      "name": "energy_methods_v12_code_results_1_of_3.zip",
+      "size": 418152912,
+      "sha256": "da6d0a3de085e701c6a85a4057af937bc24b4716f7cb81a05d2dad000e59f1b9",
+      "role": "v12_part1"
+    },
+    {
+      "name": "energy_methods_v12_code_results_2_of_3.zip",
+      "size": 415187413,
+      "sha256": "73e151f29add8eb5fe05db3dd6dc5752bae88b00a6d940a0053b5df220fc8596",
+      "role": "v12_part2"
+    },
+    {
+      "name": "energy_methods_v12_code_results_3_of_3.zip",
+      "size": 245128994,
+      "sha256": "163fd0239f41e6366fc9510e4ea1f49bb5d4cf32654c337bde2a79dd847d247c",
+      "role": "v12_part3"
+    },
+    {
+      "name": "energy_methods_v13_targeted_experiments_code_results.zip",
+      "size": 499332561,
+      "sha256": "cfede5d7be4969421df491898d5601574a3d47685592e0fea08c8bceb54654d2",
+      "role": "v13_overlay"
+    }
+  ]
+}

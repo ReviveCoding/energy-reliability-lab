@@ -1,0 +1,41 @@
+{
+  "ready_utc": "2026-11-30T15:19:59.750011+00:00",
+  "project": "MarketForge-QTR-Energy",
+  "branch": "v15/market",
+  "worktree": "/workspace/scratch/ff558324e430/energy_work/worktree-v15-market",
+  "scientific_source_commit": "b75f9bf3ce90fdc5e2a3fd8799d6bcabefeb01d0",
+  "source_lock_sha256": "b0863a2ecd84321c664da36532c07ce41d3626b4084a72258f909904db4b6a47",
+  "selected_parameters_sha256": "267b98245ed54c42f674619a1df30998fbc0615c9880109b086a33daa5c7bd08",
+  "selected_candidate": "time_direct_h168",
+  "tests_passed": 28,
+  "development_cases_verified": 60,
+  "selection_cases_verified": 60,
+  "conditional_seeds": {
+    "development": 12,
+    "selection": 12,
+    "final": 24
+  },
+  "independent_households": 2,
+  "final_households": [
+    "DE_KN_residential3",
+    "DE_KN_residential4"
+  ],
+  "final_target_window": "2017H1",
+  "final_started": false,
+  "final_targets_scored": false,
+  "preserved": {
+    "frozen_baseline_files": 762,
+    "prior_local_files_checked": 1121,
+    "prior_raw_files_not_present_in_worktree": 1736,
+    "full_original_prior_artifact_audit_owner": "integration"
+  },
+  "data_contract_sha256": "fe8c092ed942cde2a73e94694189f803ed1bf7c8398c7a7cddc11c6aa1c7d756",
+  "commands": [
+    "python -B v15/market/run.py --phase final --confirm-locked-final",
+    "python -B v15/market/verify.py --phase final",
+    "python -B v15/market/handoff.py --phase final"
+  ],
+  "review": "Root reviewed methods/adapter/runner/primary-family/guards; Twin agent independently reviewed core/adapter; no blockers reported",
+  "concurrency_evidence": "artifacts/v15/market/CONCURRENCY_VERIFICATION.json",
+  "runtime_scope": "artifacts/v15/market/RUNTIME_SCOPE.md"
+}

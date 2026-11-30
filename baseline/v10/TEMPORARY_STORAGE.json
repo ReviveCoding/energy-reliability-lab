@@ -1,0 +1,15 @@
+{
+  "physical_reproduction_path": "/tmp/energy_v10_physical_reproduction_175692e40ad2",
+  "reason": "separate temporary filesystem avoids pressure on project disk",
+  "all_v8_recovery_entries_present_identically_in_v9_archive_by_crc_and_size": true,
+  "v8_recovery_archive_retained": true,
+  "preserved_recovery_relocation": {
+    "original_path": "/workspace/scratch/175692e40ad2/v8_recovery/energy_methods_v8_code_results.zip",
+    "temporary_backing_path": "/tmp/energy_v10_preserved_recovery_175692e40ad2/energy_methods_v8_code_results.zip",
+    "size_bytes": 208737366,
+    "sha256": "2e32540f7bd6c76f38a5796aab2502b3816a119791d0df2a4a0d9d79210c3490",
+    "original_path_remains_accessible_by_symlink": true,
+    "contents_changed": false,
+    "original_project_directories_or_deliverables_modified": false
+  }
+}

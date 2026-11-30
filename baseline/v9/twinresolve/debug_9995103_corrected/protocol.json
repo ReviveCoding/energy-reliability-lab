@@ -1,0 +1,114 @@
+{
+  "version": "9.0",
+  "status": "fresh-seed exploratory initial experiment; source and protocol frozen before final execution",
+  "seeds": [
+    31103,
+    31240,
+    31377,
+    31514,
+    31651,
+    31788,
+    31925,
+    32062,
+    32199,
+    32336,
+    32473,
+    32610,
+    32747,
+    32884,
+    33021,
+    33158
+  ],
+  "debug_seed": 9995103,
+  "synthetic_seed_offset": 920000,
+  "revision_rng_offset": 9100000,
+  "alpha": 0.2,
+  "shared_eta": 0.06,
+  "tail_eta": 0.12,
+  "minimum_half_width": 0.05,
+  "release_lags": [
+    2,
+    8,
+    24
+  ],
+  "risk_window": 800,
+  "risk_refit_period": 24,
+  "mixture_eta": 1.0,
+  "mixture_etas": [
+    1.0
+  ],
+  "controlled_calibration_n": 100,
+  "controlled_test_n": 160,
+  "target_conditions": [
+    "stationary",
+    "drift"
+  ],
+  "target_mean_shifts": [
+    0.0,
+    0.8,
+    -0.6,
+    0.6
+  ],
+  "shock_fraction": 0.5,
+  "release_bias": 0.8,
+  "scenarios": [
+    "independent",
+    "release_bias_shift"
+  ],
+  "experts": [
+    "fixed_support",
+    "shared_wait_support",
+    "shared_replace_support",
+    "tail_replace_support",
+    "tail_both_support",
+    "tail_both_half_support"
+  ],
+  "trace_methods": [
+    "gradient_gaussian",
+    "gradient_endpoint",
+    "gradient_arrival",
+    "gradient_prior_oracle",
+    "gradient_conditional_oracle"
+  ],
+  "tail_window": 800,
+  "tail_refit_period": 32,
+  "tail_minimum": 20,
+  "tail_ridge": 0.02,
+  "tail_maxiter": 40,
+  "geometry_identity_fraction": 0.02,
+  "primary_families": {
+    "oracle_2": "positive rho controls; conditional future score vs prior future score and Gaussian",
+    "deployable_controlled_2": "all 6 controlled cells; adaptive-bias plugin score vs Gaussian and fixed",
+    "deployable_external_2": "3 zones x 2 releases averaged within seed; plugin score vs Gaussian and fixed"
+  },
+  "practical_improvement_fraction": 0.005,
+  "primary_unit": "independent RNG seed, n16; scenario observations are averaged within seed before inference",
+  "statistics": "Paired-t two-sided p and pointwise t95 interval; Holm within each prespecified family. Exact two-sided sign-test and Holm separately as robustness sensitivity, excluding numerical ties <=1e-12. No global FWER claim or postselection confidence interpretation.",
+  "arrival_loss": "M_ti=A_ti^T A_ti/2, A_ti=eta_t B_t^T(diag(w_t)-w_tw_t^T)J_i/s^2. B_t,w_t are the frozen Gaussian reference at the first forecast affected by the hint. Stage0 first affects i+1; stages1/2 first affect i+lag. Expert endpoints and realized update graph are held fixed. This is a one-step local sensitivity, not full dynamic regret.",
+  "common_training_bank": "Endpoint and arrival learners share original Gaussian-issued features, labels, model class, ridge, optimizer, training window and refit schedule. Only raw training metric differs. Arrival matrices are observed before the associated final target matures.",
+  "controlled_laws": "Latent stationary AR(1), latent variance .75, independent outcome noise variance .25. rho0 negative control, rho .8/.95 positive persistence. Same underlying draws across rho; independent releases or +.8 halfway bias.",
+  "oracle_scope": "Exact delayed Gaussian filtering with DGP parameters and arrived measurements, no latent realization. Shared expert hull can itself encode releases even when prior filter ignores them.",
+  "uci_scope": "Same pre-v8 UCI one-house target holdout, two simulated release conditions, new release seeds. No oracle or synthetic target drift on UCI. This is not new external validation.",
+  "checkpoint_rule": "Persist numerical CSV parts after each complete seed. Resume only when source lock, protocol and checkpoint hashes match exactly. A distinct-process full reproduction starts in a new directory.",
+  "deferred": [
+    "full recursive-controller gradient training",
+    "new coverage/regret theorem",
+    "real provisional-release operational dataset",
+    "model architecture expansion beyond separately labeled unrestricted quantile diagnostic"
+  ],
+  "state_seed_offset": 8100000,
+  "rhos": [
+    0.0,
+    0.8,
+    0.95
+  ],
+  "latent_variance": 0.75,
+  "outcome_noise_variance": 0.25,
+  "external_calibration_n": 100,
+  "external_test_n": 100,
+  "bias_window": 128,
+  "bias_prior_mass": 64,
+  "local_step": 0.2,
+  "external_scope": "First-use UCI Tetouan source data, 3 zones, historical50percent base fit, test first600hourly origins after70percent, calibration preceding600 with24origin purge; releases simulated; units unspecified source power.",
+  "signed_loss_scope": "Direct plug-in expected interval-score minimization and .2 local step within the fixed v8 expert hull. No full closed-loop differentiation; all actual future outcomes are evaluation only until mature."
+}

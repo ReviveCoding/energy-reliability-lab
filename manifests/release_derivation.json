@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "publication": "ENERGY Reliability Lab v15.0.0",
+  "archival_revision": "af4c572da9fd2aac94caa1fe48f2d084911e7356",
+  "policy": "Original experiment locks describe archival snapshots. Current distribution bytes are verified separately. No scientific source, data, result table, threshold, seed, or experiment lock was revised.",
+  "unchanged_scientific_source_and_data_files": 458,
+  "unchanged_result_tables": 120,
+  "unchanged_original_files": 1640,
+  "omitted_file_counts": {
+    "development_instructions_and_launchers": 16,
+    "historical_platform_file_inventories": 31
+  },
+  "modified_files": [
+    {
+      "path": ".gitattributes",
+      "archival_sha256": "34267287edeff2e11a3c3f0fac2fed50152d163cd45224327171aafe3e5ae09f",
+      "publication_sha256": "23fe1f861778d3a12916027365d85e5c3a19d81a6f0b464eeba4a8922fbe821d",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "README.md",
+      "archival_sha256": "b8fb9267db5d33edc6cc2d85638b2b8373e27cb9eb2ad3d4051323e40ec2b28a",
+      "publication_sha256": "b8d1fb750928d0082f714760de49a99a6739c61920732fed238e5807d0e3d95f",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "baseline/v10/integration/CROSS_REVIEW.json",
+      "archival_sha256": "fea2320858b07269bd35037d809196d72e233a1b1e3428c01b9b32be7ee14be0",
+      "publication_sha256": "209bb6db9ee6dae9c16783d28dc8b0c1a103b18986c51dd34154111de18cc43e",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "config/import_paths.json",
+      "archival_sha256": "2369d1402bc858ff05791e0793a4287e19bc15a46801d42ec6cc01246e9973d1",
+      "publication_sha256": "31e1ed878b92af3fc8b7399ff829e20ba82d0a14390d8f1af038b1b79cf833cb",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "config/v14_projects.json",
+      "archival_sha256": "c156b0f4b42909db8fc0cfcea839b291f1d0c4f9afbfab4a426a07a37f281783",
+      "publication_sha256": "cbb8d6956c6b49a6fd38942eab9e605da3810a1a9551c1ee22f1c3df96039c61",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "docs/E_DRIVE_AND_WSL_LAYOUT.md",
+      "archival_sha256": "4793937beb37217f8427d7f1d8a524479ebe4599d91877b175fcf3b7c7d2317a",
+      "publication_sha256": "4401bf6061815c2ebefd9d0a49111ed21fc77da0ede3329da7a4febba4c140f0",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "plans/00_repository_audit.md",
+      "archival_sha256": "a744519afeed387292a788555f406b15472f0f520f06d515f03463680d5cb46d",
+      "publication_sha256": "3be8312bca091c5bd1b27ae8cb6716af9bb869b28999019d491c057df0dba7b9",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "scripts/package_v15_source.py",
+      "archival_sha256": "dde762ede32c3b4452a86ebd000a2d003a9f6107af2b8a12835108b07dcac0ed",
+      "publication_sha256": "fad26fa7c58fde701654e4d4bdde0eb2a712bb9e4a841fc3b88414aae28b63f2",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "v14/README.md",
+      "archival_sha256": "4b7815372267bcd71e7b6f439a0ca1dc13d35e376d3ecb878188116eef98c9eb",
+      "publication_sha256": "069abb91b133f4c965f7ee58381ea9a77942a2336c8769566a2dc34a69dd6739",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "v15/README.md",
+      "archival_sha256": "72003b02f8c1f12101ff6acf7d64d551a08abe1622ae037c5090d090b02a1374",
+      "publication_sha256": "877e0eb7101907cb1975bbefff82d49b8f4eec29aa29e8dd5acdb004a3234ec8",
+      "change_kind": "distribution metadata or documentation"
+    },
+    {
+      "path": "v15/REPRODUCE.md",
+      "archival_sha256": "b3c74a410fe4640359d239633b193419478f9961ea42cccbe31b861b5bdef131",
+      "publication_sha256": "de011ae34d19867cc3b67eb9a7402b5a08c745ec38a5eeef93fe53f7b2144a99",
+      "change_kind": "distribution metadata or documentation"
+    }
+  ],
+  "archival_integrity_records_preserved": [
+    "config/frozen_files.json",
+    "config/v15_prior_evidence_snapshot.json"
+  ],
+  "notes": [
+    "Omitted development files are retained in the separate archival workspace.",
+    "The only edited frozen-baseline file is non-scientific review attribution metadata; findings and the external-institutional-audit status are unchanged.",
+    "Historical platform inventories are excluded from the distribution; their recorded test outcomes remain available."
+  ]
+}

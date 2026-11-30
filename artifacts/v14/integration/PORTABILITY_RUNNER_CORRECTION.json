@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "observed_failure": "Windows Git reports filesystem ownership metadata absent; initial portability discovery exited before any tests or repository writes.",
+  "initial_git_command": "git -C <explicit worktree> branch --show-current",
+  "corrected_git_command": "git -c safe.directory=<explicit worktree> -C <explicit worktree> branch --show-current",
+  "scope": "Only the explicitly authorized worktree is trusted for each read-only Git command; no global Git configuration changed.",
+  "initial_runner_sha256": "3bd8f57d5d8279375370f600048e235cd0f0c656e374b88c881649433266c817",
+  "corrected_runner_sha256": "48ba908acb72c37d9070b50e63badabf5f330e26d4600d5c55c4b45e15e0cc95",
+  "scientific_source_or_result_changed": false
+}

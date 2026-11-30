@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "independent_process": "All16 final performance seeds and all fixed-geometry calibration trials",
+  "byte_identical_files": 30,
+  "checks": {
+    "calibration_trials.csv.gz": true,
+    "per_seed.csv": true,
+    "calibration_plan_lock.json": true,
+    "query_ledger.csv.gz": true,
+    "models.json": true,
+    "policy_footprints.csv.gz": true,
+    "certificates.csv": true,
+    "primary_comparisons.csv": true,
+    "aggregate.csv": true,
+    "candidate_bounds.csv": true,
+    "macro_per_seed.csv": true,
+    "menu_audit.csv": true,
+    "audit_plans.csv": true,
+    "independent_calibration.csv": true,
+    "model_locks/seed_84514.json": true,
+    "model_locks/seed_85199.json": true,
+    "model_locks/seed_86158.json": true,
+    "model_locks/seed_84103.json": true,
+    "model_locks/seed_84925.json": true,
+    "model_locks/seed_85062.json": true,
+    "model_locks/seed_85336.json": true,
+    "model_locks/seed_84377.json": true,
+    "model_locks/seed_85473.json": true,
+    "model_locks/seed_85610.json": true,
+    "model_locks/seed_84651.json": true,
+    "model_locks/seed_85884.json": true,
+    "model_locks/seed_85747.json": true,
+    "model_locks/seed_86021.json": true,
+    "model_locks/seed_84788.json": true,
+    "model_locks/seed_84240.json": true
+  },
+  "source_or_parameter_changes": false,
+  "new_statistical_samples": false,
+  "excluded": [
+    "RUN.json contains runtime and completion timestamp"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "checks": {
+    "seed_collision": {
+      "no_collision": true,
+      "scanned_old_seed_values": 713,
+      "proposed_seeds": [
+        1280103,
+        1280240,
+        1280377,
+        1280514,
+        1290103,
+        1290240,
+        1290377,
+        1290514,
+        1290651,
+        1290788,
+        1290925,
+        1291062,
+        1291199,
+        1291336,
+        1291473,
+        1291610,
+        1291747,
+        1291884,
+        1292021,
+        1292158,
+        1297401
+      ],
+      "scope": "All integer values in seed-named fields of restored v1-v11 JSON files"
+    },
+    "same_candidate_menu_block3_block6_only_replication_difference": true,
+    "focused_marginal_t_and_Bonferroni_critical_values_exact": true,
+    "same_original_counts_and_unpurchased_observation_poison_invariance": true,
+    "decision_API_excludes_hidden_truth_and_test_targets": true,
+    "budgets_and_noise_contracts": true
+  },
+  "n_checks": 6
+}

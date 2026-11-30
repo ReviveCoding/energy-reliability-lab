@@ -1,0 +1,30 @@
+{
+  "version": "v14",
+  "projects": {
+    "device": {
+      "canonical_name": "DeviceGuard-Sense",
+      "branch": "v14/device",
+      "baseline": "v12 anchor-monitor-horizon"
+    },
+    "market": {
+      "canonical_name": "MarketForge-QTR-Energy",
+      "branch": "v14/market",
+      "baseline": "v11 input + raw residual endpoint diagnostics"
+    },
+    "signal": {
+      "canonical_name": "SignalForge-QX-Acquire",
+      "branch": "v14/signal",
+      "baseline": "v12 complete-plan policy"
+    },
+    "physical": {
+      "canonical_name": "PhysicalTwin-Audit",
+      "branch": "v14/physical",
+      "baseline": "v12 fixed Gray7 singleton"
+    },
+    "twin": {
+      "canonical_name": "TwinResolve-Interval",
+      "branch": "v14/twin",
+      "baseline": "latent direct"
+    }
+  }
+}

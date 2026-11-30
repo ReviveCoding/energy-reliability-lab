@@ -1,0 +1,3 @@
+contract,candidate,reference,phase,family,n,candidate_mean,reference_mean,difference,relative_change_percent,ci95_low,ci95_high,p_t,p_sign,wins,ties,losses,practical_margin,practical_simultaneous95_high,p_t_holm,p_sign_holm,performance_gate_passed
+iid,safe_depth1,v12_gray7,selection,physical_v15_two_contracts,12,0.02654654871917,0.02654654871917,0.0,0.0,0.0,0.0,1.0,1.0,0,12,0,0.01,0.00028453433985036933,1.0,1.0,False
+corr,safe_depth1,v12_gray7,selection,physical_v15_two_contracts,12,0.027986953744652196,0.027986953744652196,0.0,0.0,0.0,0.0,1.0,1.0,0,12,0,0.01,0.0003071291967993868,1.0,1.0,False

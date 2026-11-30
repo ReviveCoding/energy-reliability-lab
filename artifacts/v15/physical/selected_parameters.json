@@ -1,0 +1,41 @@
+{
+  "candidates": [
+    {
+      "relative_changes": {
+        "corr": 0.0,
+        "iid": 0.0
+      },
+      "variant": "safe_depth1",
+      "worst_relative_change": 0.0
+    },
+    {
+      "relative_changes": {
+        "corr": 0.0,
+        "iid": 0.0
+      },
+      "variant": "safe_depth2",
+      "worst_relative_change": 0.0
+    }
+  ],
+  "final_results_seen": false,
+  "selected_utc": "2026-11-30T14:54:46.334176+00:00",
+  "selected_variant": "safe_depth1",
+  "selection_results_sha256": "4cb7d9da1421d30b71ed6c80766b674a2f24dd13f2580e41729bbb952f199714",
+  "selection_rule": "minimize maximum relative primary MAE across IID/correlated contracts; tie favors safe_depth1; no refit",
+  "selection_seeds": [
+    28300103,
+    28300240,
+    28300377,
+    28300514,
+    28300651,
+    28300788,
+    28300925,
+    28301062,
+    28301199,
+    28301336,
+    28301473,
+    28301610
+  ],
+  "trained_registry_sha256": "b6cc230a7ae166d0ef49932903e23311c5848410a008b48338b3ab60f73642c7",
+  "trees_refitted_on_selection": false
+}

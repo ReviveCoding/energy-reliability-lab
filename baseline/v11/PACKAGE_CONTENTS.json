@@ -1,0 +1,514 @@
+{
+  "complete_primary_and_development_results": true,
+  "complete_restored_v10_bundle": true,
+  "includes_all_final_prediction_arrays": true,
+  "includes_failed_initial_sources_and_results": true,
+  "duplicate_replay_outputs_omitted": [
+    {
+      "path": "v11/market/reproduce/PROGRESS.json",
+      "sha256": "0843fad024e45eb24fe625b4bc1c9c161fa80ba9e4b8a3fabf89a79e02548bc8",
+      "bytes": 175,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2009_seed82103/gates.csv",
+      "sha256": "d4e3b849f38d45c7b150fd0a8bf66ec9c0dbc6d0008d4c09119c9eb26dac88fc",
+      "bytes": 1476,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2009_seed82103/metadata.json",
+      "sha256": "451a5787935f780c320da847adfd72c8baad7e47190a961c4c68891f39391963",
+      "bytes": 7978,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2009_seed82103/new_models.joblib",
+      "sha256": "c3211683df8f6ccd4866fd9063c14345654c5210dafb64012c8badfdb788c70a",
+      "bytes": 29430,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2009_seed82103/per_seed.csv",
+      "sha256": "dd7378b1d5d41e98b6d78156ed16fde4a6bdab7807e1e005b8c9be9789706876",
+      "bytes": 427,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2009_seed82103/predictions.npz",
+      "sha256": "0de8e67c7d332b6da7a50c665ce89ada3d01ab0b5fb459f21cd5855548170e54",
+      "bytes": 7697810,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2009_seed82103/state_per_seed.csv",
+      "sha256": "8775c4d9b047448f22d49fe7c7385836a445133b6dfe82335176ae14bcbddaea",
+      "bytes": 1853,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2010_seed82103/gates.csv",
+      "sha256": "bb37d746bafa2bcbfddcfb991b7866baca115221d2b3d82993182bd54582402c",
+      "bytes": 1477,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2010_seed82103/metadata.json",
+      "sha256": "0225bef7c09e4409b2fc4a752321b181b1bd776c3fba4560c5b7d3dac965c342",
+      "bytes": 7957,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2010_seed82103/new_models.joblib",
+      "sha256": "6d11aa0923f15c1838ae108dc9d84fe21ff7ca38dfcfcfa4eaf9546253eac613",
+      "bytes": 28601,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2010_seed82103/per_seed.csv",
+      "sha256": "a1c2e84649e7ccba0050cd4086827998b7c1f4fa0baf7fe2e15916791acf4adf",
+      "bytes": 424,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2010_seed82103/predictions.npz",
+      "sha256": "440025dfc4593208f9aabfa11ccc707fc355f86d64fd20d13fa17b991734da85",
+      "bytes": 6749394,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/checkpoints/year2010_seed82103/state_per_seed.csv",
+      "sha256": "bf407aa982753454b2e00d4dd0ddcf8b1c665e556404d666c4f959e9b52b722f",
+      "bytes": 1787,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/execution_lock.json",
+      "sha256": "d83b30c94008a52417dd245741f60a4b1011d00da17fab90756c60382c1a9ea2",
+      "bytes": 596,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/gates.csv",
+      "sha256": "f653d81a27bcc64a4065670662658b1d044e54c6e3979720120e2720f437ff8a",
+      "bytes": 2689,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/per_seed.csv",
+      "sha256": "e85b73ea2c9755df7a302ae244e9911a55095602c61f09d85eddaab320296a4f",
+      "bytes": 795,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/market/reproduce/state_per_seed.csv",
+      "sha256": "48c0b6693de6960fc8d4a83bdd533ef7e70e6687461bd1d1607d43c4d0e0f19a",
+      "bytes": 3473,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/RUN.json",
+      "sha256": "fd7a75005e11fcd5a209519fa1f9acf12b4481a59ef73c7d9bb72929bdfdda3e",
+      "bytes": 3472,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/aggregate.csv",
+      "sha256": "b22dc2f313726b6bcb77a98f888cf0a6908103220bbe4893267e66e12c7b23a9",
+      "bytes": 12757,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/audit_plans.csv",
+      "sha256": "6f520a563207860e77ff29160dc327255a542feb635e2607eda33b132ae6b5ae",
+      "bytes": 504983,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/calibration_plan_lock.json",
+      "sha256": "1d4ea05e4e442794709799d7beaa37867007014ba94d09cc4542e22258b87867",
+      "bytes": 5931,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/calibration_trials.csv.gz",
+      "sha256": "0721a68d3703a0b9470ef4f99f268498352c033321dc4117a4df908fd92c147e",
+      "bytes": 5320510,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/candidate_bounds.csv",
+      "sha256": "73f3e603baa7d21492703a08714278477893dbde1f3cc7e07f9121a6d0d70d64",
+      "bytes": 8861697,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/certificates.csv",
+      "sha256": "ebc6f4e1a37ac22a171bd16ce637dff0930508fb0464df074245685aba41bf0a",
+      "bytes": 3080965,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/independent_calibration.csv",
+      "sha256": "34bcf39bb387c162d583a07b6a50e344fb3d218edd45feebf1c7323e5f6e9771",
+      "bytes": 8762,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/macro_per_seed.csv",
+      "sha256": "c399357420def2239ad99265ddcb0414a2c884decb6b16fe75833949ac89ade0",
+      "bytes": 196962,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/menu_audit.csv",
+      "sha256": "7256fa456fc00a8fdf8a23f8f12d71bf77e6dc9e65abfe1dedea1b903d8abd5e",
+      "bytes": 29209766,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_84103.json",
+      "sha256": "14bc9189d261551d133bbeb1987248f648e3c7641ae5609eda0763cf88abbf8c",
+      "bytes": 244302,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_84240.json",
+      "sha256": "4b81192e1f1a87e5973addd4b9f093029332c2bea07f94bf27629fc393617c4b",
+      "bytes": 244259,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_84377.json",
+      "sha256": "1398d78e02aa8677224afbe5980a980eb2763bc8ed7ba294bd929d26bbdd0ec3",
+      "bytes": 244507,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_84514.json",
+      "sha256": "6b531aea68dc371693dc4c6afd9375a41303e22ad29c07348dd5970f24b29835",
+      "bytes": 244247,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_84651.json",
+      "sha256": "7e2c66237faec42d536cec28a8a3eda074d5306c936301ea9a7cbb152c2ed489",
+      "bytes": 244410,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_84788.json",
+      "sha256": "3ac606f5c4c45db216399d74115702922fd6d9f3a30011e4a53f7dbb47f73157",
+      "bytes": 244529,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_84925.json",
+      "sha256": "7bab286ead73fe959a73ecf5c639532f1ad9ee306125379c32b64447239fb7fd",
+      "bytes": 244742,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_85062.json",
+      "sha256": "cff634fec51d88b6c73ae146ea503ca6c154d75e5a9d87c820b04c0e5a9d1836",
+      "bytes": 244306,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_85199.json",
+      "sha256": "1b8f3af7a4e2e43fd1cef800e5861d5165642407505a51ee9412fcffc813abc7",
+      "bytes": 244287,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_85336.json",
+      "sha256": "ea38d7f82f6bbfc6ebfa027cd6e0d97b1d58a6c19215c12578f8499cf4a17256",
+      "bytes": 244559,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_85473.json",
+      "sha256": "bcf61ebcead6f5b5273b9e04a074f4e1d80827a04d12ddaee8edc6b70bf416fd",
+      "bytes": 244637,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_85610.json",
+      "sha256": "ea934e4e9307370c6825159bdea9143d61977609444fc3afed8e85fa8706d448",
+      "bytes": 244835,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_85747.json",
+      "sha256": "c98c8b2b75f65f90e7bf270ca5990ebe0daa363733f6c8cfd8c7634955b93282",
+      "bytes": 244842,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_85884.json",
+      "sha256": "5c928e1c7e0c0adf269dd45b8e030fc69330b2bb4effd5ffabb2a193e66ffc38",
+      "bytes": 244445,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_86021.json",
+      "sha256": "5359f2973a2fd574173fe6e41eec8a6bdfdec3d4a62afdbc32564f09969195e0",
+      "bytes": 244179,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/model_locks/seed_86158.json",
+      "sha256": "106462d9b00dc2dd51625e4ca75917546d6c0a6717659965d8d708298b05ba87",
+      "bytes": 244055,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/models.json",
+      "sha256": "de2a8081716b2b523225671ebb6e2d85e3dac2728932c2aa8447c9305d45c3fb",
+      "bytes": 5123615,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/per_seed.csv",
+      "sha256": "e6d718c745e1c2fedb17ab6e112cb6a7f797081aa9b2351b7c7729d476872f46",
+      "bytes": 2700410,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/policy_footprints.csv.gz",
+      "sha256": "b472a0167ebfff00a5e20629563e36f74b64fd5ef28fc325369a513fe2929219",
+      "bytes": 856424,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/primary_comparisons.csv",
+      "sha256": "51cf563f7adbd4fc26ebb3dd9cdacae126b175d2f0784f0452d9e85b90133fc2",
+      "bytes": 2089,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/physical/reproduction/query_ledger.csv.gz",
+      "sha256": "6483b18cf2e738f406abcaf1d085155a67b0662a3268f3f00e921cded2128735",
+      "bytes": 1433487,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/RUN_START.json",
+      "sha256": "ed14bfbdd199f180ef248c4188e938212350a0b4b2b5b7922b0d715211a45500",
+      "bytes": 174,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/action_regret_diagnostics.csv",
+      "sha256": "84b4dd2d3d716e70c81bfff9aee8e514bad1f105a31b597f3ec2ff0caeac348a",
+      "bytes": 33352,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/evaluation_audit_rows.csv",
+      "sha256": "456f812f3e836b4736e85188d162586bf1b3292479a762e92025a1a6fd39fa20",
+      "bytes": 39875,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/evaluation_cases.json.gz",
+      "sha256": "788ab74a565d620b78b2ff852c896510b3854a1e1b9154809863185590aef442",
+      "bytes": 38206,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/evaluation_checks.json",
+      "sha256": "b83e209e240745c3a859b1139ace40c8e5ea71f4c2bd91a519f13ba1e9c8abc2",
+      "bytes": 623,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/evaluation_raw_observations.json.gz",
+      "sha256": "76be9ced1c8b342020b77fa79b923c0d26008d9e7a3483014e45ba17c0e6595e",
+      "bytes": 8747,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/exploratory_comparisons.csv",
+      "sha256": "758b7c287ca812899db697117bd1fb2f986de5f88ac0c49e1cf3a46f45171489",
+      "bytes": 7642,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/per_seed.csv",
+      "sha256": "8c5060c9df34e9dfe7dba8a6121b10baa205957378bae648ef1f876a52ed9356",
+      "bytes": 4720,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/policy_rows.csv",
+      "sha256": "a1bd9908600b79be5d52f7e4bbf1de01f3423a5bc006ec10cef0e1dc4704a89e",
+      "bytes": 119965,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/policy_summary.csv",
+      "sha256": "3b131355396470eee4498e407751bc2802fb4081969d925fa5ec9336adceac5d",
+      "bytes": 50759,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/policy_traces.json.gz",
+      "sha256": "896ecfaafdf4e2e62750548636b8d40558f90a7382b795a2485c8a0c2e67dbf2",
+      "bytes": 22965,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/primary_comparisons.csv",
+      "sha256": "efd6753105e42837e7fbca8e8501c8f94b45263799cc4b28340d484861285108",
+      "bytes": 1148,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/provider_checks.json.gz",
+      "sha256": "3fdba7f96827029daee1d0cbbdf952fe1874421c6cccb6c4601b01b529c98579",
+      "bytes": 1672,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/result_sha256.json",
+      "sha256": "69698aa462d401f735071ff29ee1e78a8bb0a4fe4794cb36157f6be99713ddec",
+      "bytes": 670,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/signal/reproduction/runtime.json",
+      "sha256": "9c8b758cfe8463e1fdb9aee95f97a2cd5d35ae808adafab69155dc70396d4c90",
+      "bytes": 57,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/PROGRESS.json",
+      "sha256": "60d216f0f35fed8705cb9b6a8a190705b126128bc655a4c27ea99b92a28764b3",
+      "bytes": 118,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/distribution_fits.csv",
+      "sha256": "03391c5a7e37c07b0c60247bf5df87e24d7501e5abf25991111765d000ee74d0",
+      "bytes": 10875,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/household_2009_winter__independent.npz",
+      "sha256": "ca5397a6fdb87b54c1f7c2a288841f172b3548ae29d1bb845c4bb06bb65729a3",
+      "bytes": 93957,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/household_2009_winter__release_bias_shift.npz",
+      "sha256": "a9d5720e4eb76a6945d167e9c1e2c692de7a7cc1c67a9cdf35c289b83597f20c",
+      "bytes": 93975,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/household_2010_summer__independent.npz",
+      "sha256": "f4dcc3258f930002ed8a0c38afdcf7328b1bc1dee266588f35a2aab2d1d155f0",
+      "bytes": 93586,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/household_2010_summer__release_bias_shift.npz",
+      "sha256": "00b45732e661e99194b13f3b6de51c14a532b5d315a7afc4b3852461d85a4279",
+      "bytes": 93627,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/optimizer.csv",
+      "sha256": "37a823175c1befedbd31631bf01945b9ce1061f44955fcf4ec0a1015cdb259c8",
+      "bytes": 158871,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/per_seed.csv",
+      "sha256": "e1de25ac27c8f432edda0fce791e0f1bd32273ac98b32c4b7a1b5b93e1e80d08",
+      "bytes": 23626,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/phase_per_seed.csv",
+      "sha256": "0e1775f6645626e160d51834fd1f736041ff1243011e366f841523992feec5da",
+      "bytes": 91752,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/rho_0.8__independent.npz",
+      "sha256": "4e1b185eff0fe3296981957c9856e9c52abc4053705ef79005a0d7144c5fc32a",
+      "bytes": 89312,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/rho_0.8__release_bias_shift.npz",
+      "sha256": "fdfc9e0d2be7852d91b75c317e8704564c2cb0613e9023da3d342461c499d379",
+      "bytes": 89363,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/rho_0.95__independent.npz",
+      "sha256": "2b03bd15f2a0f5004f73a5719698fc166efc92cf5372ecdac6b29d0ef23be046",
+      "bytes": 89669,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/rho_0.95__release_bias_shift.npz",
+      "sha256": "c133c3082e7caf7d4fd094cdc87aee6b812067050ff8f7cff866d4ac36f6df99",
+      "bytes": 89699,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/rho_0__independent.npz",
+      "sha256": "ae7e5b28a3af9842c3c1c739cc9b323f1ed73d2b4053a4583205c6dff75d06b2",
+      "bytes": 84250,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/rho_0__release_bias_shift.npz",
+      "sha256": "5490b5c61b6c9b97b382b7af8e7e318621658d40f743b113625654ebd1c17193",
+      "bytes": 84224,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/checkpoints/seed85103/summary.json",
+      "sha256": "150ae3ac824e4ee991ed08b58110e1448d3291e5b02dad4713ebfdbc1fe8834e",
+      "bytes": 102,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/distribution_fits.csv",
+      "sha256": "6afed7dbfc1c81f38e338e234a6787798cf7f4809ba4b6ebb0b6b8c94310c167",
+      "bytes": 10635,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/execution_lock.json",
+      "sha256": "0f10c4cf548c2479e1754aa869b53c4417a83280cb53f7bf6a0cd41976f60546",
+      "bytes": 621,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/optimizer.csv",
+      "sha256": "c8b1d7d0e80941a29ca531366237ca04032366d08d7554d4c75e8cacd96c6469",
+      "bytes": 156869,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/per_seed.csv",
+      "sha256": "85c1de3055d7ed00a030a74b8190e60baae04352a1c4702f289677749776a73d",
+      "bytes": 23056,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    },
+    {
+      "path": "v11/twinresolve/reproduce/phase_per_seed.csv",
+      "sha256": "1931ffd4c6588a288c5b590f618acf9f280cf18b55dcd22a0d1ec17f6e6ca25e",
+      "bytes": 89734,
+      "reason": "identical independent replay copy; primary original, replay logs and verification retained"
+    }
+  ],
+  "omission_scope": "Only successful independent replay directories named reproduction/reproduce. The first Physical n1 diagnostic is retained. Reproduce commands regenerate omitted copies.",
+  "preview_generated": false
+}

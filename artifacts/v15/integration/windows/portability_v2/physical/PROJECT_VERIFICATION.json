@@ -1,0 +1,100 @@
+{
+  "baseline_after": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "baseline_before": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "command": [
+    "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "E:\\Project11\\energy-v15\\scripts\\verify_v15_windows.py",
+    "--child",
+    "physical",
+    "--root",
+    "E:\\Project11\\energy-v15-worktrees\\physical",
+    "--output",
+    "E:\\Project11\\energy-v15-delivery\\20261130\\portability_v2\\physical"
+  ],
+  "contract_results": {
+    "completed_utc": "2026-11-30T15:51:22.700477+00:00",
+    "environment": {
+      "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "machine": "AMD64",
+      "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+      "packages": {
+        "joblib": "1.5.3",
+        "numpy": "2.2.6",
+        "pandas": "2.3.2",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "torch": "2.15.0+cpu"
+      },
+      "platform": "Windows-10-10.0.26100-SP0",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+      "system": "Windows",
+      "thread_environment": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      }
+    },
+    "errors": [],
+    "expected_contracts": 18,
+    "failures": [],
+    "final_evaluation_rerun": false,
+    "passed": true,
+    "project": "physical",
+    "seconds": 3.816666500060819,
+    "skipped": [],
+    "started_utc": "2026-11-30T15:51:18.884247+00:00",
+    "test_ids": [
+      "physical_portability_contracts.Contracts.test_actual_observable_partition_minimizes_routed_loss",
+      "physical_portability_contracts.Contracts.test_all_allowed_paths_preserve_vertices_and_exact_anchors",
+      "physical_portability_contracts.Contracts.test_api_excludes_latent_labels_and_audit_truth",
+      "physical_portability_contracts.Contracts.test_confidence_guard_rejects_unconvincing_shrinkage",
+      "physical_portability_contracts.Contracts.test_determinism_and_router_immutability",
+      "physical_portability_contracts.Contracts.test_exact_endpoint_is_not_diluted_by_other_leaves",
+      "physical_portability_contracts.Contracts.test_exact_gray7_on_numerical_ties",
+      "physical_portability_contracts.Contracts.test_exclusive_final_refuses_missing_review_and_repeat",
+      "physical_portability_contracts.Contracts.test_foreign_and_missing_training_seeds_are_rejected",
+      "physical_portability_contracts.Contracts.test_invalid_and_unsupported_observations_use_gray7",
+      "physical_portability_contracts.Contracts.test_original_noise_contract_scope",
+      "physical_portability_contracts.Contracts.test_original_singleton_counts_critical_and_exact_fallback",
+      "physical_portability_contracts.Contracts.test_registered_namespaces_and_raw_rng_streams_are_distinct",
+      "physical_portability_contracts.Contracts.test_seed_holdout_removes_all_rows_of_that_seed",
+      "physical_portability_contracts.Contracts.test_stability_fallback_is_exact",
+      "physical_portability_contracts.Contracts.test_teacher_saved_postaudit_loss_and_distinct_streams",
+      "physical_portability_contracts.Contracts.test_unpurchased_audit_response_poison_invariance",
+      "physical_portability_contracts.Contracts.test_v14_historical_registry_and_primitive_are_unchanged"
+    ],
+    "test_portability_adapters": [
+      {
+        "adapter": "E:\\Project11\\energy-v15\\portability\\v15\\physical_test_adapter.py",
+        "adapter_sha256": "cb7db79bfe34447367b3b64b9b4d5491a735d1baa38b327cd2b4ff371f8495ec",
+        "assertions_or_thresholds_relaxed": false,
+        "original_test_sha256": "eb1d2de9977b6d36849638e82af7fdb8cba38980d525a4d7f4f5b16cad9d57b0",
+        "original_test_source": "E:\\Project11\\energy-v15-worktrees\\physical\\v15\\physical\\tests.py",
+        "overridden_method": "test_teacher_saved_postaudit_loss_and_distinct_streams",
+        "project": "physical",
+        "scientific_source_modified": false,
+        "scope": "Close test-only NPZ before temporary directory cleanup"
+      }
+    ],
+    "tests_run": 18
+  },
+  "expected_contracts": 18,
+  "passed": true,
+  "returncode": 0,
+  "tracked_bytes_and_git_state_unchanged": true,
+  "worktree": "E:\\Project11\\energy-v15-worktrees\\physical"
+}

@@ -1,0 +1,330 @@
+{
+  "name": "DeviceGuard v9 paid ranking-update factorial",
+  "version": "9.0",
+  "rng_namespace": 2026112408,
+  "final_seeds": [
+    28103,
+    28240,
+    28377,
+    28514,
+    28651,
+    28788,
+    28925,
+    29062,
+    29199,
+    29336,
+    29473,
+    29610,
+    29747,
+    29884,
+    30021,
+    30158
+  ],
+  "debug_seeds": [
+    9993103
+  ],
+  "households": {
+    "public_fit": 128,
+    "public_channel": 128,
+    "public_calibration": 128,
+    "public_selection": 128,
+    "public_audit": 128,
+    "private_train": 256,
+    "private_test": 128
+  },
+  "windows_per_household": 4,
+  "cases_per_window": 24,
+  "forecast_lead": 6,
+  "base_information_contract": "The synthetic past-load/calendar/proxy covariates are stipulated available at each case's cutoff. Only weather is modeled as a timestamped sensing channel. This is not a validated end-to-end forecast pipeline on operational meter data.",
+  "observed_training_ages": [
+    1,
+    2,
+    3
+  ],
+  "test_ages": [
+    6,
+    9,
+    12
+  ],
+  "maximum_covariance_lag": 18,
+  "processes": {
+    "ar1_rho": 0.88,
+    "ar2_phi1": 1.1,
+    "ar2_phi2": -0.55,
+    "seasonal_period": 12,
+    "seasonal_variance_fraction": 0.7,
+    "seasonal_noise_rho": 0.4,
+    "ar2_burn_in": 160
+  },
+  "observation": {
+    "normal_noise_sd": 0.18,
+    "stale_noise_sd": 0.2,
+    "shifted_stale_noise_sd": 0.8
+  },
+  "population": {
+    "public_intercept": 3.0,
+    "private_intercept": 3.2,
+    "public_weather_beta": 0.75,
+    "private_weather_beta": 0.85,
+    "past_beta": 0.65,
+    "outside_span_past_beta": 0.95,
+    "outcome_noise_sd": 0.2
+  },
+  "predictors": [
+    "ar1",
+    "empirical_covariance",
+    "age_regression"
+  ],
+  "channel": {
+    "covariance_shrinkage": 0.05,
+    "age_knots": [
+      0,
+      3,
+      6,
+      9,
+      12
+    ],
+    "age_curvature_penalty": 0.5,
+    "variance_floor": 1e-06,
+    "family_labels_used_by_predictor": false,
+    "numerical_parameters_from_private_data": false,
+    "calibration": "Three state-specific residual-MSE/raw-variance ratios fitted on independent public_calibration households with observed ages 1/2/3. No conditional coverage guarantee."
+  },
+  "same_information": "All three predictors receive the same public_channel latent weather histories, observed noisy readings, exact age and forecast lead. Public latent histories contain lags up to 18. This is observed-age holdout, not absence of long-lag latent information.",
+  "private_mechanism": {
+    "adjacency": "add/remove entire household",
+    "poisson_probability": 0.125,
+    "fixed_public_normalizer": 48.0,
+    "noise_multiplier": 2.0,
+    "clip_C": 1.0,
+    "steps": 160,
+    "learning_rate": 0.08,
+    "delta": 1e-06
+  },
+  "train_state_weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "ridge_penalty": 0.001,
+  "acquisition": {
+    "deadline_after_cutoff": 1.0,
+    "sources": [
+      {
+        "name": "fast_coarse",
+        "cost": 1,
+        "noise_sd": 0.5,
+        "arrival_delay": 0.25
+      },
+      {
+        "name": "slow_accurate",
+        "cost": 3,
+        "noise_sd": 0.15,
+        "arrival_delay_local": 0.75,
+        "arrival_delay_remote": 2.0,
+        "remote_fraction": 0.5
+      }
+    ],
+    "measurement_time": "Both sources observe W at the current cutoff, six time units before the target. No source exposes future target weather or energy outcome. Arrival must precede deadline."
+  },
+  "primary_metric": "unweighted mean state household MSE in public-outcome standardized square units",
+  "study": {
+    "scenarios": {
+      "ar1": {
+        "source_family": "ar1",
+        "fit_family": "ar1",
+        "sentinel_family": "ar1",
+        "test_family": "ar1"
+      },
+      "seasonal": {
+        "source_family": "seasonal",
+        "fit_family": "seasonal",
+        "sentinel_family": "seasonal",
+        "test_family": "seasonal"
+      },
+      "regime_shift": {
+        "source_family": "ar1",
+        "fit_family": "ar2",
+        "sentinel_family": "ar2",
+        "test_family": "ar2"
+      },
+      "post_sentinel_shift": {
+        "source_family": "ar1",
+        "fit_family": "ar1",
+        "sentinel_family": "ar1",
+        "test_family": "ar2"
+      }
+    },
+    "response_types": {
+      "homogeneous": {
+        "interaction": 0.0,
+        "null_target_weather": false
+      },
+      "heterogeneous": {
+        "interaction": 0.65,
+        "null_target_weather": false
+      },
+      "null": {
+        "interaction": 0.0,
+        "null_target_weather": true
+      }
+    },
+    "fit_households": 384,
+    "test_households": 128,
+    "state_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "pilot_fit_households": 16,
+    "pilot_audit_households": 16,
+    "target_label_cost": 2.0,
+    "budget_units_per_case": [
+      0.2,
+      0.5
+    ],
+    "prices_per_unit": [
+      0.0,
+      0.02
+    ],
+    "deploy_policies": [
+      "none",
+      "sensitivity_optional",
+      "paid_old_fitted",
+      "paid_old_coherent",
+      "paid_new_fitted",
+      "paid_new_coherent",
+      "paid_new_coherent_fast",
+      "structured_residual"
+    ],
+    "policy_roles": {
+      "none": "operational_reference",
+      "sensitivity_optional": "operational_reference",
+      "paid_old_fitted": "matched_pilot_diagnostic",
+      "paid_old_coherent": "matched_pilot_diagnostic",
+      "paid_new_fitted": "matched_pilot_diagnostic",
+      "paid_new_coherent": "matched_pilot_diagnostic",
+      "paid_new_coherent_fast": "matched_pilot_diagnostic",
+      "structured_residual": "operational_reference"
+    },
+    "channel_residual_ridge": 0.01,
+    "multiplier_ridge": 0.01,
+    "value_ridge": 0.0001,
+    "multiplier_clip": 2.0,
+    "gain_scale_clip": 4.0,
+    "channel_features": [
+      "normal_intercept",
+      "stale_intercept",
+      "missing_intercept",
+      "normal_old_centered",
+      "stale_old_centered",
+      "stale_old_centered_times_age_centered"
+    ],
+    "multiplier_features": [
+      "normal",
+      "stale",
+      "missing",
+      "stale_times_age_centered"
+    ],
+    "age_center": 9.0,
+    "age_scale": 3.0,
+    "pilot_plan": "Uniform eligible query per household/source/state/calendar quadrant. 32 disjoint target households; first16 fit channel and multiplier, final16 fit 6 source/state value scales. Cases randomized before readings and target labels; duplicate labels charged once.",
+    "channel_fit": "Ridge toward zero for query reading minus fitted conditional mean on six observable features. No latent weather/history or condition label.",
+    "residual_update_fit": "Ridge toward multiplier[1,1,1,0] for normalized target residual on fitted sensitivity * fitted k * corrected innovation times 4 metadata features. Case multiplier clipped[-2,2].",
+    "value_fit": "On independent audit households, zero-intercept ridge regression of exact paired loss gain on existing s^2*Delta_v separately for source/state; coefficients clipped[-4,4]. No confidence certificate.",
+    "candidate_score": "source/state gain scale times original fitted sensitivity squared times original fitted conditional variance reduction. Preserves calendar and exact-age structure within source/state.",
+    "decision_freeze": "All 32-household observations, fitted parameters and gain scales fixed before test cohort generation. Rank inputs exclude outcomes, latent weather/history, unread sensor measurements and scenario label.",
+    "trace_rows_per_policy": 8,
+    "privacy_scope": "Only fixed training cohort DP fit has nominal epsilon accounting. Target sentinel labels are used without a privacy mechanism, so the complete pipeline is not household-DP for sentinel participants. Public seeds/raw synthetic diagnostics are not actual protected releases.",
+    "counterfactual_scope": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+    "null_scope": "private fitting, target sentinel and heldout test have exactly zero weather response; public source retains .75 coefficient. This is a target-weather null, not an outcome-noise-free or no-public-shift condition.",
+    "total_budget_scope": "Always-pilot coherent and v7 structured pay all32 pilot query and distinct-label costs even if no query is selected. Screened branch pays zero only when the pre-pilot source-only screen rejects. Its rejected decision is no-query, not sensitivity. Worst-case pilot cost3072 is used only for screening; actual deduplicated cost for accounting.",
+    "objective": "public-outcome standardized raw MSE + price*(deployment query cost + all policy pilot query and target label cost)/test decision cases",
+    "deferred": [
+      "Private target pilot and complete DP mechanism.",
+      "Finite-sample simultaneous or shift-robust value certificate.",
+      "Real operational meter data or optimal knapsack guarantee.",
+      "Larger or reverse-sign q classes and learned postpilot drift detection."
+    ],
+    "coherent_q_ridge": 0.1,
+    "coherent_q_bounds": [
+      0.0,
+      1.0
+    ],
+    "coherent_moments": "First16 pilot households fit source/state q=clip(a_fit/(b_fit+0.1),0,1), with a=E[r delta0]/base_score and b=E[delta0^2]/base_score estimated by zero-intercept ridge on the existing age/calendar base_score. Last16 independent households estimate a_audit,b_audit. The exact same q used for the update gives score=(2q*a_audit-q^2*b_audit)*base_score. This is a working model estimate, not a confidence bound.",
+    "pilot_screen": "Before target pilot readings/labels exist, source public-calibration metadata and fitted sensitivity forecast acquisition value after reserving the known worst-case pilot cost: all768 query costs1536 plus at most768 distinct labels at2, total3072. Proceed only if modeled gross selected score exceeds price*(selected query cost+3072). Same cap and case count. This is a source-model screen, not a true upper bound or shift-robust guarantee.",
+    "oracle_policies": [
+      "oracle_optional_true_centered",
+      "oracle_optional_true_response"
+    ],
+    "oracle_contract": "Both use known test covariance and response law, never realized target Y or latent weather. The first preserves fitted sensitivity s and score (2*s*beta-s^2)*true_dv. The second updates with beta and scores beta^2*true_dv. All decisions use optional greedy positive net gain with deadline and cap; no globally optimal knapsack claim. Privileged law has no acquisition cost; not deployable.",
+    "ablation_updaters": [
+      "fitted",
+      "mean_only",
+      "multiplier_only",
+      "corrected",
+      "zero",
+      "coherent"
+    ],
+    "ablation_contract": "At budget0.5 price0.02 create one fitted-score mask after exact pilot charge; freeze its SHA. Evaluate six updaters on exactly this mask, identical baseline and query readings; zero-update also pays the same cost. This isolates updater behavior, not a deployable selection rule.",
+    "primary_families": {
+      "device_identification_8": {
+        "conditions": [
+          "ar1",
+          "seasonal",
+          "regime_shift",
+          "post_sentinel_shift"
+        ],
+        "contrasts": [
+          [
+            "paid_new_coherent",
+            "paid_old_coherent"
+          ],
+          [
+            "paid_new_coherent_fast",
+            "paid_new_coherent"
+          ]
+        ],
+        "metric": "total_objective_mse_plus_price",
+        "response_type": "heterogeneous",
+        "budget_per_case": 0.5,
+        "price": 0.02,
+        "total_tests": 8
+      },
+      "device_deployment_4": {
+        "conditions": [
+          "ar1",
+          "seasonal",
+          "regime_shift",
+          "post_sentinel_shift"
+        ],
+        "contrasts": [
+          [
+            "paid_new_coherent_fast",
+            "sensitivity_optional"
+          ]
+        ],
+        "metric": "total_objective_mse_plus_price",
+        "response_type": "heterogeneous",
+        "budget_per_case": 0.5,
+        "price": 0.02,
+        "total_tests": 4
+      }
+    },
+    "statistics": "16 independent fresh RNG seeds; paired t with Holm separately in8 deployable and4 privileged-oracle contrasts. Two-sided exact sign test with ties omitted and separate Holm in the same families is a robustness sensitivity. Pointwise t95 intervals are not multiplicity-adjusted. No global FWER over both families or exploratory rows.",
+    "practical_improvement_fraction": 0.005
+  },
+  "inference": "16 independent RNG seeds. Paired two-sided t and exact sign sensitivity; separate Holm within the prespecified 8 and 4 contrast families. Pointwise 95 percent CIs. No global FWER or 6144 independent observations claim.",
+  "freeze_rule": "Debug and invariants first; freeze protocol and source hashes before all fresh final seeds; no final tuning.",
+  "parent_protocol_sha256": "103f25f84336fc6ed9b1c0d2240c6852e77bcd1481d057fc46608ad220cffd10",
+  "v9_contracts": {
+    "parent_rng_namespace_retained": true,
+    "all_masks_frozen_before_hindsight": true,
+    "hindsight_is_realized_not_expected_regret": true,
+    "amortization_is_fixed_behavior_diagnostic": true,
+    "no_condition_label_in_policy": true,
+    "target_pilot_is_dp": false,
+    "primary_practical_improvement_fraction": 0.005,
+    "expansion_gate": "Require a Holm-significant >=0.5 percent objective improvement over sensitivity in stable conditions and no degradation versus no-query on shifts before expanding a deployable learner. Otherwise stop and preserve the strong reference."
+  }
+}

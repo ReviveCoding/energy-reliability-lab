@@ -1,0 +1,23 @@
+{
+  "reviewed_utc": "2026-11-30T14:55:50.222661+00:00",
+  "reviewer": "root with independent physical-agent source review",
+  "passed": true,
+  "final_evaluation_authorized_by_user": true,
+  "final_untouched": true,
+  "lock_sha256": "a0a3c9cb742ae24229069e45fbac1acada3ccb1b08e546a2297fb0e632a95991",
+  "source_commit": "0639c6078ca564dd6c57ac85905b06d74fce8569",
+  "source_review": [
+    "four path components telescope to exact objective differences",
+    "whole seed exclusion in every neighbor head and outer probe continuation",
+    "fixed candidate fitting gain zero",
+    "paid observable prefix only",
+    "exact frozen v14 bytes and fallback preserved",
+    "derived RNG phase streams disjoint after correction",
+    "initial arithmetic RNG runs retained as diagnostics only"
+  ],
+  "tests": 13,
+  "development_seeds": 12,
+  "selection_seeds": 12,
+  "final_seeds": 24,
+  "postselection_source_change": "Only fit-audit poisoning test uses registered isolated debug bank; runtime and selection unchanged"
+}

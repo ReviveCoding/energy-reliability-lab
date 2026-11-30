@@ -1,0 +1,71 @@
+{
+  "selected": "conditional_adaptive_monitor",
+  "any_stable_eligible": false,
+  "records": [
+    {
+      "policy": "conditional_fixed",
+      "J": 0.551168826165722,
+      "stable_max_harm_percent": 1.0237667984096532,
+      "eligible": false,
+      "stable_slices": {
+        "ar1": 0.4683033057299335,
+        "seasonal": 1.0237667984096532
+      }
+    },
+    {
+      "policy": "conditional_adaptive",
+      "J": 0.5501542553725007,
+      "stable_max_harm_percent": 1.1006620902078712,
+      "eligible": false,
+      "stable_slices": {
+        "ar1": 0.18338893851126414,
+        "seasonal": 1.1006620902078712
+      }
+    },
+    {
+      "policy": "conditional_adaptive_monitor",
+      "J": 0.5494395149921429,
+      "stable_max_harm_percent": 1.0204780450128181,
+      "eligible": false,
+      "stable_slices": {
+        "ar1": 0.3391169724690446,
+        "seasonal": 1.0204780450128181
+      }
+    },
+    {
+      "policy": "conditional_adaptive_monitor_trigger",
+      "J": 0.5494704962810382,
+      "stable_max_harm_percent": 1.0309554909534446,
+      "eligible": false,
+      "stable_slices": {
+        "ar1": 0.23656237979940986,
+        "seasonal": 1.0309554909534446
+      }
+    }
+  ],
+  "selection_seeds": [
+    75103,
+    75240,
+    75377,
+    75514
+  ],
+  "final_seeds_untouched": [
+    81103,
+    81240,
+    81377,
+    81514,
+    81651,
+    81788,
+    81925,
+    82062,
+    82199,
+    82336,
+    82473,
+    82610,
+    82747,
+    82884,
+    83021,
+    83158
+  ],
+  "final_tuning": false
+}

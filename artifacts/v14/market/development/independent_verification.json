@@ -1,0 +1,72 @@
+{
+  "project": "MarketForge-QTR-Energy",
+  "phase": "development",
+  "selected_candidate": "exponential_eta0.1",
+  "decision": "DEVELOPMENT ONLY; final promotion NOT VERIFIED",
+  "gates": {
+    "practical_vs_v11": true,
+    "raw_residual_harm": true,
+    "both_primary_holm": true,
+    "domain_state_harm": true,
+    "matched_direct_hgb": true,
+    "maturity_checks": true,
+    "fresh_external_population": false,
+    "source_protocol_locked": false
+  },
+  "failed_gates": [
+    "fresh_external_population",
+    "source_protocol_locked"
+  ],
+  "independent_units": 8,
+  "unit": "paired computational seed conditional on the fixed domains",
+  "domain_count": 3,
+  "independent_new_households": 0,
+  "cross_project_household_dependence": false,
+  "immutable_files_verified": 762,
+  "verified_case_count": 24,
+  "verified_update_events": 1508112,
+  "original_v13_replay": "NOT VERIFIED: original source unavailable",
+  "primary": [
+    {
+      "n": 8,
+      "candidate_mean": 558.7878441739149,
+      "reference_mean": 675.9326777209079,
+      "mean_difference": -117.14483354699306,
+      "ci95_low": -130.7709069267294,
+      "ci95_high": -103.5187601672567,
+      "paired_t_p": 1.7469286912711102e-07,
+      "exact_sign_p": 0.0078125,
+      "wins": 8,
+      "ties": 0,
+      "losses": 0,
+      "improvement_fraction": 0.17330843352917769,
+      "candidate": "exponential_eta0.1",
+      "reference": "v11_input",
+      "holm_p": 3.4938573825422204e-07,
+      "holm_pass": true,
+      "practical_threshold_fraction": 0.005,
+      "practical_pass": true
+    },
+    {
+      "n": 8,
+      "candidate_mean": 558.7878441739149,
+      "reference_mean": 681.8519984492768,
+      "mean_difference": -123.06415427536193,
+      "ci95_low": -145.7379370837543,
+      "ci95_high": -100.39037146696955,
+      "paired_t_p": 4.045112177012721e-06,
+      "exact_sign_p": 0.0078125,
+      "wins": 8,
+      "ties": 0,
+      "losses": 0,
+      "improvement_fraction": 0.18048514128468407,
+      "candidate": "exponential_eta0.1",
+      "reference": "residual_endpoint",
+      "holm_p": 4.045112177012721e-06,
+      "holm_pass": true,
+      "practical_threshold_fraction": -0.001,
+      "practical_pass": true
+    }
+  ],
+  "maximum_registered_harm_fraction": -0.09101511825000586
+}

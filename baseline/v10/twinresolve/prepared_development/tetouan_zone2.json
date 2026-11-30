@@ -1,0 +1,22 @@
+{
+  "track": "development_external",
+  "condition": "tetouan_zone2",
+  "zone": 2,
+  "source_file": "/workspace/scratch/175692e40ad2/work/energy_method_lab/v9/external_data/tetouan_power_consumption.csv",
+  "source_sha256": "ca8b2f30cf07dd872cb7f2aa45dac110ee38dbe5fc5910a6ff4bcc530dae3a40",
+  "unit": "source_power_units_unspecified_by_UCI",
+  "base_training_origins": 4344,
+  "calibration_origins": 600,
+  "warmup_origins": 24,
+  "evaluation_origins": 600,
+  "calibration_last_origin_time": "2017-09-12 08:00:00",
+  "test_start_time": "2017-09-13 09:00:00",
+  "test_end_time": "2017-10-08 08:50:00",
+  "scale": 1878.3802792150568,
+  "bias": 661.7465374818275,
+  "power_feature_maturity_lag": 24,
+  "exogenous": "calendar and previous ten-minute weather measurements, assumed immediately observable",
+  "project_prior_exposure": true,
+  "used_only_for_development": true,
+  "releases_simulated": true
+}

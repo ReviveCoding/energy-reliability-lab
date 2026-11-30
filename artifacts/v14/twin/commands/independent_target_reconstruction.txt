@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "sites": [
+    {
+      "site": "DE_KN_residential5",
+      "valid_evaluation_targets": 5962,
+      "missing_evaluation_targets": 2798,
+      "maximum_absolute_native_reconstruction_error": 1.1102230246251565e-16,
+      "exact_validity_mask_match": true,
+      "exact_utc_axis_match": true
+    },
+    {
+      "site": "DE_KN_residential6",
+      "valid_evaluation_targets": 2351,
+      "missing_evaluation_targets": 6409,
+      "maximum_absolute_native_reconstruction_error": 4.440892098500626e-16,
+      "exact_validity_mask_match": true,
+      "exact_utc_axis_match": true
+    }
+  ]
+}

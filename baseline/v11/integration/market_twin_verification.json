@@ -1,0 +1,28 @@
+{
+  "market": {
+    "passed": true,
+    "prediction_metric_checks": 1536,
+    "independent_statistic_checks": 64,
+    "locked_files": 6,
+    "exact_reproduction_checks": 28,
+    "original_full_legacy_preserved": true,
+    "new_and_reference_same_test_targets": true,
+    "scope": "fixed one-household series; computational seed uncertainty",
+    "metadata_erratum": "inherited data metadata primary_metric is stale MSE text; numerical objective verified native MAE(kW)"
+  },
+  "twinresolve": {
+    "passed": true,
+    "prediction_metric_checks": 17920,
+    "independent_statistic_checks": 128,
+    "locked_files": 6,
+    "exact_reproduction_checks": 134,
+    "optimizer_rows": 10560,
+    "optimizer_failures": 0,
+    "all_updates_matured_and_issued": true,
+    "warnings": [
+      "conditional versus global also changes penalty; not pure feature ablation",
+      "development choice failed external transfer; retain latent direct",
+      "inherited unused protocol fields clarified separately"
+    ]
+  }
+}

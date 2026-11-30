@@ -1,0 +1,39 @@
+{
+  "selected_iid": "singleton",
+  "selected_corr": "singleton",
+  "selection_source": "development_only",
+  "development_seeds": [
+    1280103,
+    1280240,
+    1280377,
+    1280514
+  ],
+  "final_results_seen": false,
+  "selection_scores": [
+    {
+      "contract": "iid",
+      "strategy": "singleton",
+      "method": "iid_singleton",
+      "mean_response_mae_kwh": 0.027661783369059112
+    },
+    {
+      "contract": "iid",
+      "strategy": "weighted",
+      "method": "iid_weighted",
+      "mean_response_mae_kwh": 0.028159414769453762
+    },
+    {
+      "contract": "corr",
+      "strategy": "singleton",
+      "method": "corr_singleton",
+      "mean_response_mae_kwh": 0.02698424865075086
+    },
+    {
+      "contract": "corr",
+      "strategy": "weighted",
+      "method": "corr_weighted",
+      "mean_response_mae_kwh": 0.027338144102911775
+    }
+  ],
+  "development_per_seed_sha256": "2a4e9df0f7d79268cb1555cbb0a00af66678165d315526b3a4e82e707c0606e2"
+}

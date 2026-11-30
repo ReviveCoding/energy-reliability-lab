@@ -1,0 +1,55 @@
+{
+  "baseline_protocol_sha256": "02678cca50e9d77e9624d4986115caf3bc6ab28a5b96137d923ad948d03e9748",
+  "command": [
+    "v14/device/run.py",
+    "final",
+    "--confirm-locked-final"
+  ],
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "no_repeated_final_samples": true,
+  "phase": "final",
+  "rates": [
+    0.01
+  ],
+  "seeds": [
+    14400103,
+    14400240,
+    14400377,
+    14400514,
+    14400651,
+    14400788,
+    14400925,
+    14401062,
+    14401199,
+    14401336,
+    14401473,
+    14401610,
+    14401747,
+    14401884,
+    14402021,
+    14402158
+  ],
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v14-device-mpv.md": "c895bb1fd4ff33d8dc8662acde08adb71f1e865b18d39ab030de0eb26dbd0c3a",
+    "v14/device/methods.py": "a24572e365dc8959c7106213961cc184ac6d0db269a27f1709eaf3c3f4a76885",
+    "v14/device/run.py": "d92d48393cdff51238c1b15f83f6a0916a3995aaa2cd795474f93a75076ba0dd",
+    "v14/device/test_contracts.py": "21497a36ed8a9e4a300f41cdb5619f0ea6bec90341e35b7329def257e8298afe",
+    "v14/device/verify.py": "fcdf8f03b30bd3fa06b9967d75bb7511cf2badc5fa34faaa533e2ca1858484d2",
+    "v14/device/verify_reference.py": "941cb0cb5402445b80ce2f372c516581ea40b84e2866a06680b1a0f5ab2059c7"
+  },
+  "started_utc": "2026-11-30T11:27:50.614858+00:00"
+}

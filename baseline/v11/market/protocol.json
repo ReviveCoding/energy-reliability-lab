@@ -1,0 +1,152 @@
+{
+  "version": "11.0",
+  "market": {
+    "hidden_units": 8,
+    "warmup_checkpoints": [
+      6400,
+      12800,
+      25600,
+      51200
+    ],
+    "candidate_steps": 160,
+    "batch_size": 256,
+    "learning_rate": 0.025,
+    "auxiliary_loss_weight": 0.5,
+    "weight_decay": 0.0001,
+    "path_probabilities": [
+      0.85,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "ridge_penalties": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "moment_prior_origins": 64,
+    "moment_block_size": 48,
+    "moment_se_multiplier": 1.28,
+    "gamma_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "synthetic_rows": 7200,
+    "horizon_steps": 6,
+    "outage_period_steps": 288,
+    "outage_start": 48,
+    "outage_end": 144,
+    "oof_fraction_cuts": [
+      0.4,
+      0.7,
+      1.0
+    ],
+    "horizon_purge": 5,
+    "gate_prior_origins": 64.0,
+    "practical_improvement_fraction": 0.005,
+    "eligibility_tolerance": 1e-12
+  },
+  "offset": 810000000,
+  "folds": [
+    {
+      "name": "year2009",
+      "start": "2007-01-01",
+      "train_end": "2008-01-01",
+      "dev_end": "2009-01-01",
+      "test_end": "2010-01-01"
+    },
+    {
+      "name": "year2010",
+      "start": "2007-01-01",
+      "train_end": "2009-01-01",
+      "dev_end": "2010-01-01",
+      "test_end": "2010-11-27"
+    }
+  ],
+  "development_seeds": [
+    71103,
+    71240
+  ],
+  "final_seeds": [
+    82103,
+    82240,
+    82377,
+    82514,
+    82651,
+    82788,
+    82925,
+    83062,
+    83199,
+    83336,
+    83473,
+    83610,
+    83747,
+    83884,
+    84021,
+    84158
+  ],
+  "variants": {
+    "median3": {
+      "leaves": 3,
+      "iterations": 64,
+      "weekly": false
+    },
+    "median7": {
+      "leaves": 7,
+      "iterations": 96,
+      "weekly": false
+    },
+    "median7_weekly": {
+      "leaves": 7,
+      "iterations": 96,
+      "weekly": true
+    }
+  },
+  "primary_pairs": [
+    [
+      "residual_input",
+      "legacy_full"
+    ],
+    [
+      "residual_input",
+      "legacy_early"
+    ],
+    [
+      "residual_input",
+      "residual_state"
+    ],
+    [
+      "residual_state",
+      "residual_global"
+    ]
+  ],
+  "chronology": "Original bank trained on train only. Original full legacy untouched. Early legacy fitted through select. Original gate split45/30/25percent into residual-fit, router-fit, final-gate with5origin purge. Residual targets strictly follow frozen early upstream fit; this is chronological holdout, not rolling-refit OOF.",
+  "information": "Only original path-specific features plus optional past-load weekly lags. No unavailable auxiliary sensor access. Four availability paths share labels and are weighted, not independent samples.",
+  "cost": "Original51200updates/seed/fold preserved. Additional residual and router learning, inference and saved model sizes are reported; no zero-compute-cost claim.",
+  "statistics": "Average two rolling folds within each seed, n16computational seeds. Paired t, exact sign, Holm four contrasts. Practical.5percent simultaneous95interval and maxfold1percent/maxstate2percent safeguards.",
+  "novelty": "Engineering extension: native-MAE conditional median residual beyond original seven-direction class, honest frozen upstream and conditional mixture. No new boosting or confidence theorem.",
+  "exposure": "Household2009/2010targets previously scored in v10. Newly generated computational seeds, not new independent target data. Tetouan development only.",
+  "selection": "Global residual variant selected by Tetouan development only. Input router is prespecified deployment candidate. Retain full legacy unless candidate passes locked promotion rule. No final-result retuning.",
+  "zero_action": "alpha0exactlyreturns frozen early legacy. Strong full legacy compared separately, not falsely claimed to be that same fallback.",
+  "source_contract": "Onlyv11written; CPUonlythread1; allv1-v10immutable"
+}

@@ -1,0 +1,132 @@
+  case=rho_0 calendar=600 seconds=2.67
+  case=rho_0.8 calendar=600 seconds=2.14
+  case=rho_0.95 calendar=600 seconds=2.34
+  case=DE_KN_residential3 calendar=4416 seconds=19.72
+  case=DE_KN_residential4 calendar=4416 seconds=16.95
+development seed=29200103 seconds=44.27 metrics=180
+  case=rho_0 calendar=600 seconds=3.66
+  case=rho_0.8 calendar=600 seconds=2.06
+  case=rho_0.95 calendar=600 seconds=2.01
+  case=DE_KN_residential3 calendar=4416 seconds=15.23
+  case=DE_KN_residential4 calendar=4416 seconds=13.76
+development seed=29200240 seconds=37.01 metrics=180
+  case=rho_0 calendar=600 seconds=3.59
+  case=rho_0.8 calendar=600 seconds=2.45
+  case=rho_0.95 calendar=600 seconds=2.02
+  case=DE_KN_residential3 calendar=4416 seconds=14.40
+  case=DE_KN_residential4 calendar=4416 seconds=12.35
+development seed=29200377 seconds=35.08 metrics=180
+  case=rho_0 calendar=600 seconds=1.52
+  case=rho_0.8 calendar=600 seconds=1.41
+  case=rho_0.95 calendar=600 seconds=1.69
+  case=DE_KN_residential3 calendar=4416 seconds=13.25
+  case=DE_KN_residential4 calendar=4416 seconds=12.11
+development seed=29200514 seconds=30.33 metrics=180
+  case=rho_0 calendar=600 seconds=2.39
+  case=rho_0.8 calendar=600 seconds=2.24
+  case=rho_0.95 calendar=600 seconds=1.69
+  case=DE_KN_residential3 calendar=4416 seconds=17.32
+  case=DE_KN_residential4 calendar=4416 seconds=12.53
+development seed=29200651 seconds=36.48 metrics=180
+  case=rho_0 calendar=600 seconds=1.72
+  case=rho_0.8 calendar=600 seconds=1.70
+  case=rho_0.95 calendar=600 seconds=1.40
+  case=DE_KN_residential3 calendar=4416 seconds=13.90
+  case=DE_KN_residential4 calendar=4416 seconds=10.95
+development seed=29200788 seconds=29.93 metrics=180
+  case=rho_0 calendar=600 seconds=1.71
+  case=rho_0.8 calendar=600 seconds=1.69
+  case=rho_0.95 calendar=600 seconds=1.67
+  case=DE_KN_residential3 calendar=4416 seconds=13.55
+  case=DE_KN_residential4 calendar=4416 seconds=14.88
+development seed=29200925 seconds=33.93 metrics=180
+  case=rho_0 calendar=600 seconds=1.81
+  case=rho_0.8 calendar=600 seconds=2.31
+  case=rho_0.95 calendar=600 seconds=2.20
+  case=DE_KN_residential3 calendar=4416 seconds=21.02
+  case=DE_KN_residential4 calendar=4416 seconds=14.85
+development seed=29201062 seconds=42.63 metrics=180
+  case=rho_0 calendar=600 seconds=2.56
+  case=rho_0.8 calendar=600 seconds=2.27
+  case=rho_0.95 calendar=600 seconds=2.27
+  case=DE_KN_residential3 calendar=4416 seconds=15.12
+  case=DE_KN_residential4 calendar=4416 seconds=12.87
+development seed=29201199 seconds=35.33 metrics=180
+  case=rho_0 calendar=600 seconds=1.30
+  case=rho_0.8 calendar=600 seconds=1.56
+  case=rho_0.95 calendar=600 seconds=1.67
+  case=DE_KN_residential3 calendar=4416 seconds=13.86
+  case=DE_KN_residential4 calendar=4416 seconds=11.89
+development seed=29201336 seconds=30.68 metrics=180
+  case=rho_0 calendar=600 seconds=2.23
+  case=rho_0.8 calendar=600 seconds=1.52
+  case=rho_0.95 calendar=600 seconds=2.31
+  case=DE_KN_residential3 calendar=4416 seconds=14.72
+  case=DE_KN_residential4 calendar=4416 seconds=12.03
+development seed=29201473 seconds=33.20 metrics=180
+  case=rho_0 calendar=600 seconds=2.56
+  case=rho_0.8 calendar=600 seconds=1.63
+  case=rho_0.95 calendar=600 seconds=1.56
+  case=DE_KN_residential3 calendar=4416 seconds=11.42
+  case=DE_KN_residential4 calendar=4416 seconds=12.26
+development seed=29201610 seconds=29.77 metrics=180
+{
+  "selected_method": "tail_separate",
+  "development_eligible": true,
+  "scores": [
+    {
+      "method": "tail_separate",
+      "controlled_score_ratio": 0.999337916518578,
+      "controlled_lower_tail_penalty_ratio": 0.9843756426495606,
+      "controlled_upper_tail_penalty_ratio": 0.9989828612590405,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9991693347847335,
+      "external_score_ratio": 0.9417835807263912,
+      "external_lower_tail_penalty_ratio": 0.7850270745018518,
+      "external_upper_tail_penalty_ratio": 0.9721577135450918,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9407274199281506,
+      "objective": 0.9705607486224845,
+      "every_required_phase_observed": true,
+      "eligible": true
+    },
+    {
+      "method": "tail_outward",
+      "controlled_score_ratio": 0.9991127914706637,
+      "controlled_lower_tail_penalty_ratio": 0.9811196904323464,
+      "controlled_upper_tail_penalty_ratio": 0.9981505583558238,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9988868877042142,
+      "external_score_ratio": 0.9423949494562283,
+      "external_lower_tail_penalty_ratio": 0.7850270745018518,
+      "external_upper_tail_penalty_ratio": 0.9708493902005331,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9413483341550452,
+      "objective": 0.970753870463446,
+      "every_required_phase_observed": true,
+      "eligible": true
+    },
+    {
+      "method": "tail_lower_only",
+      "controlled_score_ratio": 0.9993260592616053,
+      "controlled_lower_tail_penalty_ratio": 0.9843756426495606,
+      "controlled_upper_tail_penalty_ratio": 1.0,
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9991544583964953,
+      "external_score_ratio": 0.9460755684170274,
+      "external_lower_tail_penalty_ratio": 0.7850270745018518,
+      "external_upper_tail_penalty_ratio": 1.0,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9451080896044388,
+      "objective": 0.9727008138393164,
+      "every_required_phase_observed": true,
+      "eligible": true
+    }
+  ],
+  "development_results_sha256": "e6f0d2cea541a3f4c2769dffa4dc33260e6a1a5e236250498600cba49bd400a1",
+  "selected_utc": "2026-11-30T14:42:59.437763+00:00",
+  "final_target_values_read": false,
+  "final_seeds_evaluated": false,
+  "default_until_all_gates_pass": "latent_direct",
+  "rule": "minimum eligible equal-track macro relative score; diagnostic minimum if none eligible"
+}

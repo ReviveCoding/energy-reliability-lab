@@ -1,0 +1,80 @@
+{
+  "version": "physical-v5",
+  "date": "2026-11-24",
+  "seed_entropy": 2026112405,
+  "seeds": [
+    8101,
+    8161,
+    8219,
+    8273,
+    8329,
+    8387,
+    8443,
+    8501
+  ],
+  "debug_seeds": [
+    98101
+  ],
+  "total_budgets": [
+    48,
+    96,
+    144
+  ],
+  "mechanisms": {
+    "no_order": 0.0,
+    "weak_order": 1.0,
+    "strong_order": 3.0
+  },
+  "pair_noise_std_kwh": 0.04,
+  "fit_bank_pairs": 144,
+  "unlabeled_design_pairs": 1024,
+  "test_pairs_per_cell": 1024,
+  "certificate_menu_size": 12,
+  "certificate_fit_fraction": 0.5,
+  "certificate_alpha": 0.025,
+  "practical_mse_margin_kwh2": 1e-05,
+  "direction2_grid_denominator": 20,
+  "area_penalty": 4.0,
+  "cd_penalty": 4.0,
+  "gray_box": {
+    "temperature_min": 8.0,
+    "temperature_max": 43.0,
+    "soc_min": 0.15,
+    "soc_max": 0.85,
+    "power_max": 3.0,
+    "cumulative_charge_max": 18.0,
+    "cumulative_discharge_max": 18.0
+  },
+  "structure_methods": [
+    "frozen_base",
+    "old_all_fit",
+    "old_area_all_fit",
+    "gray4_constrained",
+    "gray4_unconstrained",
+    "gray5_cd_constrained",
+    "gray6_soc_constrained",
+    "gray7_constrained",
+    "gray7_unconstrained"
+  ],
+  "certificate_methods": [
+    "frozen_gray7_uniform",
+    "frozen_gray7_contrast",
+    "direction1_uniform",
+    "direction2_uniform",
+    "direction2_trace"
+  ],
+  "source_distribution": "Initial SOC uniform .15..85, temperature uniform 8..32, feasible paired controls; all learning/noise on nominal nondegraded mechanism. Every fit method uses the same uniform-random pair prefix and common noise; no model-specific query selection.",
+  "certificate_contract": "Fit reference gray4 and candidates gray6/gray7 on B/2 independent source pairs. Menu is 12 independent fixed source pairs with equal weights. Allocate B/2 repetitions before any menu outcome, conditional on frozen fit predictions. Direct pair observation sigma=.04, independent Gaussian errors with known sigma. One prespecified look per method and B. q1/q2 ellipsoid uniform over frozen directions; familywise guarantee across budgets/methods is not claimed. No population or hot/degraded transport guarantee.",
+  "deployment_controls": "Certificate selections evaluated on an independent 1024-pair bank with four temperature/degradation cells. Split gray4, split unchecked gray7, and same-budget all-fit gray7 are retained. Test generation occurs after all model decisions.",
+  "constraint_contract": "Affine incremental charge efficiency and inverse discharge efficiency vertex constraints cover declared s0,T,Cprev,Dprev box for gray models. Controls satisfy conservative 1..9 kWh path bounds. Original finite anchors remain global equalities. Original .8 kW anchor ends9.464 kWh and is preserved as an unsafe legacy anchor, excluded from safe test-bank claims.",
+  "oracle_diagnostics": "Noiseless source least-squares dictionary floors on an independent diagnostic bank and anchor teacher mismatch are evaluation only; never passed to fits or selection.",
+  "preservation": "All v1-v4 files read-only. Fresh v5 seeds; debug separate. No final-seed tuning.",
+  "statistics": "Eight synthetic seed paired t intervals descriptive, unadjusted for many comparisons. Same budgets use prefixes, same cells share controls, and methods share noise. They are not independent replications.",
+  "references": [
+    "https://arxiv.org/abs/1603.03788",
+    "https://arxiv.org/abs/2110.01052",
+    "https://proceedings.mlr.press/v267/zecchin25a.html",
+    "https://proceedings.mlr.press/v266/almeida25a.html",
+    "https://proceedings.mlr.press/v329/lofstrom26b.html"
+  ]
+}

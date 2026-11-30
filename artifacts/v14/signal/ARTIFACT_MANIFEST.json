@@ -1,0 +1,238 @@
+{
+  "command": "python3 -B v14/signal/run.py final; python3 -B v14/signal/verify.py final",
+  "environment_sha256": "69726e10af9d85a36e528d69b4d171c5f4ae836f49d1281f7e51e3485653b8ed",
+  "files": [
+    {
+      "bytes": 218,
+      "path": "artifacts/v14/signal/DEVELOPMENT_COMPLETED.json",
+      "role": "experiment_evidence",
+      "sha256": "289715f3753d1bb176aa558b200ba27bc3532f6279130a43e1d6bf657c76c0c9"
+    },
+    {
+      "bytes": 277,
+      "path": "artifacts/v14/signal/FINAL_COMPLETED.json",
+      "role": "experiment_evidence",
+      "sha256": "82e4f5bb51318822148ce1b6357490efd119bdec932dcd86808993f66e1a7fde"
+    },
+    {
+      "bytes": 373,
+      "path": "artifacts/v14/signal/FINAL_STARTED.json",
+      "role": "experiment_evidence",
+      "sha256": "79bb359218812c4d5d511f2b49ff2a170864961b5e07f6b7ecefde850ee104a7"
+    },
+    {
+      "bytes": 577,
+      "path": "artifacts/v14/signal/INDEPENDENT_SOURCE_REVIEW.json",
+      "role": "experiment_evidence",
+      "sha256": "c71c4c53930c032a6748c1bfb3ed524888cedea320de90ce6046b05e101103e8"
+    },
+    {
+      "bytes": 218,
+      "path": "artifacts/v14/signal/SELECTION_COMPLETED.json",
+      "role": "experiment_evidence",
+      "sha256": "df30f67d17e0776a13ff22735f1ebeab1a4274cba7d41c2e7651ccf849965c81"
+    },
+    {
+      "bytes": 933,
+      "path": "artifacts/v14/signal/TESTS.json",
+      "role": "experiment_evidence",
+      "sha256": "5510c74ced596f056cee6136c9ba049cb64828422649fc903103c3b4f1fd8aeb"
+    },
+    {
+      "bytes": 1619,
+      "path": "artifacts/v14/signal/TRAINING_PROVENANCE.json",
+      "role": "experiment_evidence",
+      "sha256": "8867027203b6cd2d86c5668484725162c269033547771c76727173beb7ebd5cf"
+    },
+    {
+      "bytes": 479,
+      "path": "artifacts/v14/signal/development/GENERATION.json",
+      "role": "experiment_evidence",
+      "sha256": "cc07a531da1aa512fc1d663897838acaa7c98c1a0f57a0c57fc3afdd311d0de3"
+    },
+    {
+      "bytes": 297656,
+      "path": "artifacts/v14/signal/development/audit_rows.csv",
+      "role": "experiment_evidence",
+      "sha256": "a525bfd24dc28e7883ce0f893d1100be231717a74865d721a868f09c07010e30"
+    },
+    {
+      "bytes": 320035,
+      "path": "artifacts/v14/signal/development/cases.json.gz",
+      "role": "experiment_evidence",
+      "sha256": "7c49eb53819f602dbdacc0cfcac8831fa57c1180151a4cd84caa351df07b9e93"
+    },
+    {
+      "bytes": 1177,
+      "path": "artifacts/v14/signal/development/cell_harms.csv",
+      "role": "experiment_evidence",
+      "sha256": "9ccc6edfb0b04dd787f17aebd66c6615550854bf03b0dc4cd1987da31ef006ff"
+    },
+    {
+      "bytes": 1831,
+      "path": "artifacts/v14/signal/development/comparisons.csv",
+      "role": "experiment_evidence",
+      "sha256": "2c7a4b1e8ea936974fa5087e2a4a1e1620c7ab6c6767371c9787247721853fe0"
+    },
+    {
+      "bytes": 17467,
+      "path": "artifacts/v14/signal/development/independent_verification.json",
+      "role": "experiment_evidence",
+      "sha256": "c86fb1796fb54dcc174fe1d5e71f85eea20392d0fe093a2c2dd99d33a5d8cf86"
+    },
+    {
+      "bytes": 90496,
+      "path": "artifacts/v14/signal/development/per_seed.csv",
+      "role": "experiment_evidence",
+      "sha256": "f11772aeee1d2898ff8959ffde8b5ac165f394bf67f1dee75bbbf81a5df6d030"
+    },
+    {
+      "bytes": 1084673,
+      "path": "artifacts/v14/signal/development/rows.csv",
+      "role": "experiment_evidence",
+      "sha256": "89b3d9051ffb9eda57774300f2fb4beebe06b412a470cceaf6859083c873a05b"
+    },
+    {
+      "bytes": 316490,
+      "path": "artifacts/v14/signal/development/traces.json.gz",
+      "role": "experiment_evidence",
+      "sha256": "3d796542957090816a1c4ff4db1083281355ac233e0e998dba7d7713c1264eb1"
+    },
+    {
+      "bytes": 585,
+      "path": "artifacts/v14/signal/final/GENERATION.json",
+      "role": "experiment_evidence",
+      "sha256": "97c5a2aefd6706ba90045693996177cd7dc802678dfecb018f84641c2d0b0f1a"
+    },
+    {
+      "bytes": 595155,
+      "path": "artifacts/v14/signal/final/audit_rows.csv",
+      "role": "experiment_evidence",
+      "sha256": "751790e9e7eb50503bdcb45f9b1f7033bd0f1d7477d9ce67d7870251d773c1a6"
+    },
+    {
+      "bytes": 639771,
+      "path": "artifacts/v14/signal/final/cases.json.gz",
+      "role": "experiment_evidence",
+      "sha256": "321af36045ca2905828403793c702a38a6812c2c132eaeb6ee85827eadc60305"
+    },
+    {
+      "bytes": 1384,
+      "path": "artifacts/v14/signal/final/cell_harms.csv",
+      "role": "experiment_evidence",
+      "sha256": "835eccf909c4c098acadc4d94aeb80a4b4f5de7e780e111990c1b0139492f607"
+    },
+    {
+      "bytes": 1920,
+      "path": "artifacts/v14/signal/final/comparisons.csv",
+      "role": "experiment_evidence",
+      "sha256": "be38bcb1bd5477d8e15f9bd3dc7288d9ac0c36c794af45c9eb3602785869a3ca"
+    },
+    {
+      "bytes": 27203,
+      "path": "artifacts/v14/signal/final/independent_verification.json",
+      "role": "experiment_evidence",
+      "sha256": "fe4eb57c02b5f38e174961f2f209c07773c1bf73a74c5a3f55197331f81d3002"
+    },
+    {
+      "bytes": 182512,
+      "path": "artifacts/v14/signal/final/per_seed.csv",
+      "role": "experiment_evidence",
+      "sha256": "dbcd5533d2aa08cd38ae9cb90ef7f7c8c6b439f823180f18117c994dcccb0378"
+    },
+    {
+      "bytes": 2161515,
+      "path": "artifacts/v14/signal/final/rows.csv",
+      "role": "experiment_evidence",
+      "sha256": "7259373c5575501523a8ebd9fa8bde25e3c5acfc848ea594d24b14bcf811f33e"
+    },
+    {
+      "bytes": 643461,
+      "path": "artifacts/v14/signal/final/traces.json.gz",
+      "role": "experiment_evidence",
+      "sha256": "bd4b9a5a553f6bb1e36e404ac94a8d1aa2f287284504fa482710aa36724c7931"
+    },
+    {
+      "bytes": 1124823,
+      "path": "artifacts/v14/signal/model.json.gz",
+      "role": "experiment_evidence",
+      "sha256": "1cd54be4dbd2b08a12cf99f2f6b7dc27426f8d6de052e5d37fb09797e9566ea5"
+    },
+    {
+      "bytes": 477,
+      "path": "artifacts/v14/signal/selection/GENERATION.json",
+      "role": "experiment_evidence",
+      "sha256": "e08e73f7f9679b0a46ce2c85444bcb762054038b2b043c1418208e571b9900b0"
+    },
+    {
+      "bytes": 297593,
+      "path": "artifacts/v14/signal/selection/audit_rows.csv",
+      "role": "experiment_evidence",
+      "sha256": "22f8fe86f84683edf2577df701968d130e50952c750c615cd5edef0b3be91567"
+    },
+    {
+      "bytes": 320321,
+      "path": "artifacts/v14/signal/selection/cases.json.gz",
+      "role": "experiment_evidence",
+      "sha256": "2fc5375b7a3c28879c13bf5b39d5f5a78d36e379bd194905a26843057ef44ac7"
+    },
+    {
+      "bytes": 1375,
+      "path": "artifacts/v14/signal/selection/cell_harms.csv",
+      "role": "experiment_evidence",
+      "sha256": "0324606c35ed90fc29631aad39ab51fe65af4f749a17f22e8cb6f7eb96198ae1"
+    },
+    {
+      "bytes": 1819,
+      "path": "artifacts/v14/signal/selection/comparisons.csv",
+      "role": "experiment_evidence",
+      "sha256": "02423bdce209060e2a3999da0630964d160c1e823f19071386b875f1d8b03ab3"
+    },
+    {
+      "bytes": 17460,
+      "path": "artifacts/v14/signal/selection/independent_verification.json",
+      "role": "experiment_evidence",
+      "sha256": "f00df2a95b70527a1e09330067b2af2ab7472cef1d9ecb929edbcca6917dd19b"
+    },
+    {
+      "bytes": 90324,
+      "path": "artifacts/v14/signal/selection/per_seed.csv",
+      "role": "experiment_evidence",
+      "sha256": "606c0740508aeae1504f6c6de855c7474cf1ce44dab6724217f2e5bcd70343c6"
+    },
+    {
+      "bytes": 1082463,
+      "path": "artifacts/v14/signal/selection/rows.csv",
+      "role": "experiment_evidence",
+      "sha256": "617090373e9b9c68af0169b114dde4a4f5b670ed74ca9dc65e5feac46462e48f"
+    },
+    {
+      "bytes": 328589,
+      "path": "artifacts/v14/signal/selection/traces.json.gz",
+      "role": "experiment_evidence",
+      "sha256": "d3378e3a7feda1e529c5861d7113a1c1090a408d89060ac23f023c02db5765b9"
+    },
+    {
+      "bytes": 1059,
+      "path": "artifacts/v14/signal/selection.json",
+      "role": "experiment_evidence",
+      "sha256": "16090d62c9ac974e39a3efaa39ab36846864e539f1df390afb70961b84c9c664"
+    },
+    {
+      "bytes": 539176,
+      "path": "artifacts/v14/signal/training_value_decomposition.csv",
+      "role": "experiment_evidence",
+      "sha256": "97f2552dd82c30ed7b146a5b7ef3b1738ef0d74404b65a742793261e7a9a34e1"
+    }
+  ],
+  "final_complete": true,
+  "project": "SignalForge-QX-Acquire",
+  "seed_scope": {
+    "development": 8,
+    "final": 16,
+    "selection": 8
+  },
+  "source_commit": "9a14ebf53cda735ea3872ed339b0bd18dc09901c",
+  "utc": "2026-11-30T11:42:15.210270+00:00",
+  "version": "v14"
+}

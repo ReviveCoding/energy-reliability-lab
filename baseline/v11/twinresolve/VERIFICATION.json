@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "prediction_metric_checks": 17920,
+  "independent_statistic_checks": 128,
+  "locked_files": 6,
+  "exact_reproduction_checks": 134,
+  "optimizer_rows": 10560,
+  "optimizer_failures": 0,
+  "all_updates_matured_and_issued": true,
+  "warnings": [
+    "conditional versus global also changes penalty; not pure feature ablation",
+    "development choice failed external transfer; retain latent direct",
+    "inherited unused protocol fields clarified separately"
+  ]
+}

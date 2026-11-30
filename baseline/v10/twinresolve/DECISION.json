@@ -1,0 +1,40 @@
+{
+  "status": "completed_with_rejected_replacement_candidates",
+  "retained_components": [
+    "causal future conditioning",
+    "signed expected interval score",
+    "latent distribution and existing unrestricted quantile benchmark",
+    "same-information hull/direct ablations",
+    "correct maturity and gap release handling",
+    "missing-clock preservation",
+    "source/parameter/input lock and independent reproduction"
+  ],
+  "not_promoted_to_default": [
+    "global AR1 substitution",
+    "global empirical endpoint calibration selected on Tetouan development"
+  ],
+  "frozen_selected_strength": 0.5,
+  "frozen_selected_step": 1.0,
+  "final_test_used_for_retuning": false,
+  "primary_action_class_improvement_confirmed_in_both_tracks": true,
+  "candidate_outperforms_strong_latent_direct_reference": false,
+  "coverage_or_initial_harm_goal_fully_solved": false,
+  "best_existing_external_score_method": "latent_direct",
+  "all_simulated_release_paths": true,
+  "external_unique_observed_targets": 1197,
+  "external_blocks_observed": [
+    598,
+    599
+  ],
+  "external_independent_households": 1,
+  "simulation_seeds": 16,
+  "methodology_limit": "External inference conditional on fixed targets and base models. Positive fitted winter R is a working-model result, not proof of a true latent decomposition.",
+  "source_paths": [
+    "results/primary_comparisons.csv",
+    "results/per_seed.csv",
+    "PHASE_COMPARISONS.csv",
+    "POSTHOC_SCORE_DECOMPOSITION.csv",
+    "POSTHOC_PARAMETER_DIAGNOSTIC.csv",
+    "VERIFICATION.json"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "protocol_version": "physical-v2.0",
+  "locked_before_main_execution": true,
+  "seed_list": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "seed_entropy": 20261124,
+  "data": "Synthetic battery only. Fresh random streams, not the v1 evaluation banks.",
+  "original_reference_sha256": "9050091ef8cf4c014523f05d57a66d22cab68eda457d39bddecd0db489c9a5b1",
+  "battery": {
+    "capacity_kwh": 10.0,
+    "horizon_steps": 12,
+    "step_hours": 0.5,
+    "max_abs_power_kw": 3.0,
+    "operating_energy_kwh": [1.0, 9.0],
+    "efficiency_bounds": [0.80, 0.98],
+    "original_anchors_preserved": true,
+    "anchor_caveat": "The original 0.8 kW charging anchor exceeds the 9 kWh operating band. It is preserved for comparability, not certified safe."
+  },
+  "experiment": {
+    "candidate_pairs": 500,
+    "design_pairs": 300,
+    "test_pairs_per_cell": 500,
+    "query_budgets": [4, 8, 16, 32],
+    "primary_budget": 16,
+    "observation_noise_std_kwh": 0.04,
+    "training_cell": "matched",
+    "cells": ["matched", "temperature_only", "degradation_only", "temperature_and_degradation"],
+    "normal_temperature_c": [8, 32],
+    "hot_temperature_c": [33, 43],
+    "factorial_coupling": "All cells share initial SOC and both control paths. Hot temperature is an affine transform of the same uniform variate. Degradation changes only simulator efficiencies.",
+    "shared_query_start_count": 2,
+    "ridge_prior_precision": 1.0,
+    "area_feature_divisor": 10.0,
+    "area_formula": "A_t=sum_{i<j<=t}(dC_i*dD_j-dD_i*dC_j); appended feature A_t/10",
+    "fit_models": [
+      {"method": "original_uniform", "basis": "original", "selector": "uniform"},
+      {"method": "original_editable", "basis": "original", "selector": "original_ted"},
+      {"method": "area_on_original_queries", "basis": "area", "selector": "original_ted"},
+      {"method": "area_editable", "basis": "area", "selector": "area_ted"},
+      {"method": "area_uniform", "basis": "area", "selector": "uniform"},
+      {"method": "area_only_on_original_queries", "basis": "area_only", "selector": "original_ted"}
+    ],
+    "test_access": "Selection sees candidate/design features only. Model fitting sees selected noisy source responses only. Test arrays are created after all fits and calibration decisions for each seed."
+  },
+  "calibration": {
+    "source_pairs": 128,
+    "target_pairs_per_cell": 128,
+    "observation_noise_std_kwh": 0.04,
+    "lambda_grid": [0.0, 0.25, 0.5, 0.75, 1.0],
+    "family_alpha": 0.05,
+    "guard": "For each positive lambda, paired squared-loss difference lambda^2*h^2-2*lambda*h*r_observed; one-sided Student-t upper bound with Bonferroni correction over four positive candidates. Choose minimum upper bound below zero; otherwise lambda=0.",
+    "guarantee_scope": "A conservative calibration heuristic, not an exact finite-sample guarantee. The difference is unbiased for latent MSE difference under independent zero-mean observation noise. Student-t approximation, regime representativeness and independence are assumptions. No MAE guarantee is asserted.",
+    "arms": [
+      {"method": "area_source_mse_guard", "parent": "area_editable", "calibration_domain": "source"},
+      {"method": "area_target_mse_guard", "parent": "area_editable", "calibration_domain": "target"},
+      {"method": "original_target_mse_guard", "parent": "original_editable", "calibration_domain": "target"}
+    ],
+    "cost": "Each guarded deployment uses an additional 128 independent noisy calibration pairs. Target calibration is new label access in that deployment cell. It is not part of the 4/8/16/32 fitting budget. One pair represents two physical trajectories."
+  },
+  "witness": {
+    "initial_soc": 0.5,
+    "temperature_c": 20.0,
+    "families": ["unit_power_reversal", "geometry_larger_reversal"],
+    "unit_power_kw": 1.0,
+    "geometry_margin": 0.95,
+    "geometry_rule": "C=0.95*(9-5)/0.98, D=0.95*(5-1)*0.80; six charging and six discharging slots, then reverse order. Uses feasibility geometry, never simulated response for selecting the path.",
+    "replication_counts": [1, 4, 8, 16, 32, 64, 128, 256],
+    "noise_std_kwh": 0.04,
+    "two_sided_alpha": 0.05,
+    "target_power": 0.80,
+    "truths": ["constant_efficiency_null", "soc_dependent_alternative"],
+    "scope": "Separate diagnostic experiment, not used to fit or select transfer arms. Marginal per-contrast power curves; no simultaneous testing guarantee across all reported counts. Analytic power uses known simulator effect only for retrospective benchmark characterization."
+  },
+  "outcomes": {
+    "primary": "terminal paired-response MAE, kWh",
+    "secondary": ["response MSE", "trajectory MAE", "capacity violation rate", "operating band violation rate", "one-step efficiency-envelope violation rate", "finite-anchor maximum change"],
+    "summary": "10 independent simulation seeds; paired seed differences with descriptive Student-t 95% intervals; no correction across all performance comparisons",
+    "predeclared_contrasts": [
+      ["area_on_original_queries", "original_editable"],
+      ["area_editable", "original_editable"],
+      ["area_editable", "area_on_original_queries"],
+      ["area_uniform", "original_uniform"],
+      ["area_editable", "area_only_on_original_queries"],
+      ["area_source_mse_guard", "area_editable"],
+      ["area_target_mse_guard", "area_editable"],
+      ["area_target_mse_guard", "original_target_mse_guard"]
+    ]
+  },
+  "restrictions": {
+    "no_test_hyperparameter_selection": true,
+    "no_posthoc_protocol_change": true,
+    "no_output_clipping": true,
+    "no_claim_of_energy_balance_certification": true,
+    "blas_threads": 1
+  },
+  "sources": [
+    {"title": "Active Learning via Transductive Experimental Design", "url": "https://jinbo-bi.uconn.edu/wp-content/uploads/sites/2638/2018/12/experimentdesign_icml.pdf"},
+    {"title": "A Primer on the Signature Method in Machine Learning", "url": "https://arxiv.org/pdf/1603.03788"},
+    {"title": "Active Learning of Model Discrepancy with Bayesian Experimental Design", "url": "https://arxiv.org/abs/2502.05372"},
+    {"title": "AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models", "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/29c8c615b3187ee995029284702d3f43-Abstract-Conference.html"},
+    {"title": "Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control", "url": "https://people.eecs.berkeley.edu/~angelopoulos/publications/downloads/ltt.pdf"}
+  ]
+}

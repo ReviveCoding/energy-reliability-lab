@@ -1,0 +1,23 @@
+{
+  "selected_variant": "median3",
+  "development_scores": [
+    {
+      "variant": "median3",
+      "mean_ratio": 0.9868848042878019,
+      "max_fold_ratio": 1.157227364556758
+    },
+    {
+      "variant": "median7",
+      "mean_ratio": 0.993494373320066,
+      "max_fold_ratio": 1.1932556368148057
+    },
+    {
+      "variant": "median7_weekly",
+      "mean_ratio": 0.997993881792638,
+      "max_fold_ratio": 1.1892488583706977
+    }
+  ],
+  "selection_uses_only_tetouan": true,
+  "development_results_sha256": "1a11f98bb93829c5b4bc84acaac952f0797a8ca68d4ed8b95c601ab599f793ab",
+  "rule": "minimum equal seed/zone input-router MAE ratio versus unchanged full legacy; tie prefers fewer leaves then no weekly features"
+}

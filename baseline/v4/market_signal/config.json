@@ -1,0 +1,32 @@
+{
+  "version": "4.0",
+  "seeds": [2039,2081,2137,2203,2267,2333,2399,2467],
+  "offsets": {"market": 410000000, "diagnostic": 420000000, "offline": 430000000, "online": 440000000},
+  "market": {
+    "hidden_units": 8, "warmup_checkpoints": [6400,12800,25600,51200],
+    "candidate_steps": 160, "batch_size": 256, "learning_rate": 0.025,
+    "auxiliary_loss_weight": 0.5, "weight_decay": 0.0001,
+    "path_probabilities": [0.85,0.05,0.05,0.05], "ridge_penalties": [0.1,1.0,10.0,100.0],
+    "moment_prior_origins": 64, "moment_block_size": 48, "moment_se_multiplier": 1.28,
+    "gamma_grid": [0.0,0.05,0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95,1.0],
+    "synthetic_rows": 7200, "horizon_steps": 6, "outage_period_steps": 288, "outage_start": 48, "outage_end": 144
+  },
+  "diagnostic": {
+    "base_fit": 400, "recalibration_fit": 200, "residual_fit": 600, "gamma_calibration": 200,
+    "test_observations": 1600, "primary_noise_sd": 0.6, "auxiliary_noise_sd": 0.3,
+    "ridge_penalty": 1.0, "hidden_units": 2, "updates": 1600, "batch_size": 128,
+    "learning_rate": 0.02, "weight_decay": 0.0001, "auxiliary_loss_weight": 0.5
+  },
+  "offline": {
+    "contexts": 4, "target_bins": 4, "release_events": 3,
+    "fit_episodes": 1600, "contract_episodes": 320, "tune_episodes": 320, "select_episodes": 640, "test_episodes": 1600,
+    "smoothing_candidates": [0.01,0.1,1.0,5.0,20.0], "generative_shrinkage_candidates": [0.1,1.0,5.0,20.0,50.0],
+    "dependent_event_probability": 0.65, "history_prior_count": 64.0, "projection_tolerance": 1e-11
+  },
+  "online": {
+    "contexts": 4, "target_bins": 4, "release_events": 3, "fit_episodes": 1600, "stream_episodes": 640,
+    "event1_delay": 1, "event2_delay": 4, "target_delay": 24, "forgetting_factor": 0.995,
+    "pseudocount": 1.0, "shift_fraction": 0.5, "projection_tolerance": 1e-10,
+    "pending_prior_count": 64.0, "inverse_ridge": 0.01, "singular_threshold": 0.06, "prior_l1_cap": 0.2
+  }
+}

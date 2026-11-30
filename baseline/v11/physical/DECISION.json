@@ -1,0 +1,26 @@
+{
+  "target108_joint_iid": {
+    "promoted": true,
+    "reference": "legacy_joint",
+    "contract": "unknown common iid Gaussian audit variance",
+    "universal_accuracy_winner": false
+  },
+  "source_prior_selected_iid": {
+    "promoted": false,
+    "reference": "source_prior0_joint",
+    "selected_strength": 0.5,
+    "strongest_baseline_superiority_established": false
+  },
+  "target72_block6_correlated": {
+    "promoted": true,
+    "reference": [
+      "legacy_block3",
+      "target108_block3"
+    ],
+    "contract": "independent Gaussian replicate vectors; within-vector arbitrary covariance"
+  },
+  "all_v1_v10_baselines_retained": true,
+  "population_mae_or_hardware_safety_guarantee": false,
+  "allocation_redesign_deferred": "Existing v10 allocation retained; earlier unconfirmed joint-allocation proposal not renamed or repeated.",
+  "final_retuning": false
+}

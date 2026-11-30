@@ -1,0 +1,38 @@
+{
+  "all_old_branch_refs_unchanged": true,
+  "branch": "v15/integration",
+  "completed_utc": "2026-11-30T15:41:41.479999+00:00",
+  "frozen_baseline_files": 762,
+  "integration_commit": "d29a1e78e67c670a27dcb8c93c637d80706674f2",
+  "old_worktree_files_unchanged": 1167,
+  "passed": true,
+  "projects": {
+    "device": {
+      "files": 38,
+      "local_commit": "dbc56be99fb93a8cff83ccb1ce0c12cce4c5e2d4",
+      "remote_commit": "ccd7e712877fa4cc382a5cfae601915a8fa20d6a"
+    },
+    "market": {
+      "files": 213,
+      "local_commit": "c3f98a013a27333801cb541987dfc7feb99ce592",
+      "remote_commit": "b944f3104558abbfd59f3f802281c6cf94289317"
+    },
+    "physical": {
+      "files": 62,
+      "local_commit": "61f15a6fa69066a27cded66cfb2c0a5f5b0682af",
+      "remote_commit": "47061d1e5414bd511a806a01df71e8708be4942e"
+    },
+    "signal": {
+      "files": 25,
+      "local_commit": "cc50c3d316e57338fd1a9a38143d886ea4380386",
+      "remote_commit": "9a212ab44a584488dedb289ed9498291c2503e85"
+    },
+    "twin": {
+      "files": 63,
+      "local_commit": "8075de1d54665a72eab464d71ecb39db5f36ff32",
+      "remote_commit": "6123e4f64d0099edbac96e7e19e8b5f5dd2fd02c"
+    }
+  },
+  "raw_evidence_location": "Complete separately delivered archives",
+  "worktree": "E:\\Project11\\energy-v15"
+}

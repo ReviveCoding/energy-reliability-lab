@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-11-30T14:28:01.442610+00:00",
+  "source_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "contract_sha256": "fe8c092ed942cde2a73e94694189f803ed1bf7c8398c7a7cddc11c6aa1c7d756",
+  "quality_only": true,
+  "prediction_performance_seen": false,
+  "target_distribution_statistics_computed": false,
+  "rows": [
+    {
+      "site": "DE_KN_residential1",
+      "train": 4360,
+      "development": 4269,
+      "final": 1702,
+      "final_first_half": 1702,
+      "final_second_half": 0,
+      "development_calibration": 600,
+      "final_calibration": 600,
+      "twin_model_train": 3736,
+      "eligible": false
+    },
+    {
+      "site": "DE_KN_residential2",
+      "train": 3212,
+      "development": 4371,
+      "final": 759,
+      "final_first_half": 759,
+      "final_second_half": 0,
+      "development_calibration": 589,
+      "final_calibration": 600,
+      "twin_model_train": 2599,
+      "eligible": false
+    },
+    {
+      "site": "DE_KN_residential3",
+      "train": 2829,
+      "development": 4321,
+      "final": 4344,
+      "final_first_half": 2172,
+      "final_second_half": 2172,
+      "development_calibration": 600,
+      "final_calibration": 561,
+      "twin_model_train": 2205,
+      "eligible": true
+    },
+    {
+      "site": "DE_KN_residential4",
+      "train": 3519,
+      "development": 2673,
+      "final": 4288,
+      "final_first_half": 2116,
+      "final_second_half": 2172,
+      "development_calibration": 335,
+      "final_calibration": 269,
+      "twin_model_train": 3175,
+      "eligible": true
+    }
+  ],
+  "selected_sites": [
+    "DE_KN_residential3",
+    "DE_KN_residential4"
+  ],
+  "final_half_boundary": "2017-04-01 12:00:00+00:00"
+}

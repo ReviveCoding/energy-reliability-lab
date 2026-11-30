@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-30T11:38:00.390619+00:00",
+  "reviewer": "independent_physical_agent",
+  "read_only_review": true,
+  "blocking_findings": [],
+  "checked": [
+    "paid PrefixProvider only",
+    "seed-excluded inner training rollout",
+    "candidate fit/audit roles",
+    "immutable delayed service",
+    "exact baseline fallback",
+    "15 preserved comparison arms",
+    "exclusive final receipt"
+  ],
+  "improvements_applied_before_lock": [
+    "hash all development and selection artifacts",
+    "verify complete recorded environment"
+  ],
+  "final_results_seen": false
+}

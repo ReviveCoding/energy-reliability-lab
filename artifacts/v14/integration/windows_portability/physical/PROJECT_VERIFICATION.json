@@ -1,0 +1,125 @@
+{
+  "baseline_after": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "baseline_before": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "command": [
+    "E:\\Project11\\energy-v14\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "E:\\Project11\\energy-v14-delivery\\20261130\\verify_windows_portability.py",
+    "--child",
+    "physical",
+    "--root",
+    "E:\\Project11\\energy-v14-worktrees\\physical",
+    "--output",
+    "E:\\Project11\\energy-v14-delivery\\20261130\\portability\\physical"
+  ],
+  "contract_results": {
+    "completed_utc": "2026-11-30T12:36:18.604576+00:00",
+    "contract_checks": {
+      "all_anchors_exactly_zero": true,
+      "all_development_selection_input_boxes_and_conservative_state_envelopes": true,
+      "continuous_test_increment_constraints": true,
+      "convex_path_preserves_all_affine_efficiency_vertices": true,
+      "exact_gray7_endpoint_fallback": true,
+      "exact_singleton_t_critical_and_degrees_of_freedom": true,
+      "exclusive_final_receipt_refuses_overwrite": true,
+      "noise_contract_scope": true,
+      "observable_router_stability_support_and_invalid_input_fallback": true,
+      "original_allocation_and_144_pair_costs": true,
+      "plan_arrays_are_immutable": true,
+      "response_metric_equivalent_to_frozen_evaluator": true,
+      "runtime_APIs_exclude_true_strata_noise_and_audit_responses": true,
+      "seed_separation": true,
+      "unpurchased_audit_poison_invariance": true
+    },
+    "environment": {
+      "executable": "E:\\Project11\\energy-v14\\.venv\\Scripts\\python.exe",
+      "machine": "AMD64",
+      "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+      "packages": {
+        "joblib": "1.5.3",
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.0",
+        "threadpoolctl": "3.6.0",
+        "torch": null
+      },
+      "platform": "Windows-10-10.0.26100-SP0",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+      "system": "Windows",
+      "thread_environment": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      }
+    },
+    "errors": [],
+    "expected_contracts": 15,
+    "failures": [],
+    "final_evaluation_rerun": false,
+    "passed": true,
+    "physical_test_receipt": {
+      "checks": {
+        "all_anchors_exactly_zero": true,
+        "all_development_selection_input_boxes_and_conservative_state_envelopes": true,
+        "continuous_test_increment_constraints": true,
+        "convex_path_preserves_all_affine_efficiency_vertices": true,
+        "exact_gray7_endpoint_fallback": true,
+        "exact_singleton_t_critical_and_degrees_of_freedom": true,
+        "exclusive_final_receipt_refuses_overwrite": true,
+        "noise_contract_scope": true,
+        "observable_router_stability_support_and_invalid_input_fallback": true,
+        "original_allocation_and_144_pair_costs": true,
+        "plan_arrays_are_immutable": true,
+        "response_metric_equivalent_to_frozen_evaluator": true,
+        "runtime_APIs_exclude_true_strata_noise_and_audit_responses": true,
+        "seed_separation": true,
+        "unpurchased_audit_poison_invariance": true
+      },
+      "contract_test_seed": 17900103,
+      "final_seeds_used": false,
+      "n_checks": 15,
+      "passed": true,
+      "tested_at_utc": "2026-11-30T12:36:18.550368+00:00"
+    },
+    "project": "physical",
+    "seconds": 7.095193299930543,
+    "skipped": [],
+    "started_utc": "2026-11-30T12:36:11.509404+00:00",
+    "test_ids": [
+      "all_anchors_exactly_zero",
+      "all_development_selection_input_boxes_and_conservative_state_envelopes",
+      "continuous_test_increment_constraints",
+      "convex_path_preserves_all_affine_efficiency_vertices",
+      "exact_gray7_endpoint_fallback",
+      "exact_singleton_t_critical_and_degrees_of_freedom",
+      "exclusive_final_receipt_refuses_overwrite",
+      "noise_contract_scope",
+      "observable_router_stability_support_and_invalid_input_fallback",
+      "original_allocation_and_144_pair_costs",
+      "plan_arrays_are_immutable",
+      "response_metric_equivalent_to_frozen_evaluator",
+      "runtime_APIs_exclude_true_strata_noise_and_audit_responses",
+      "seed_separation",
+      "unpurchased_audit_poison_invariance"
+    ],
+    "tests_run": 15
+  },
+  "expected_contracts": 15,
+  "passed": true,
+  "returncode": 0,
+  "tracked_bytes_and_git_state_unchanged": true,
+  "worktree": "E:\\Project11\\energy-v14-worktrees\\physical"
+}

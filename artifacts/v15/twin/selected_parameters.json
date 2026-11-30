@@ -1,0 +1,60 @@
+{
+  "default_until_all_gates_pass": "latent_direct",
+  "development_eligible": true,
+  "development_results_sha256": "e6f0d2cea541a3f4c2769dffa4dc33260e6a1a5e236250498600cba49bd400a1",
+  "final_seeds_evaluated": false,
+  "final_target_values_read": false,
+  "rule": "minimum eligible equal-track macro relative score; diagnostic minimum if none eligible",
+  "scores": [
+    {
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9991693347847335,
+      "controlled_lower_tail_penalty_ratio": 0.9843756426495606,
+      "controlled_score_ratio": 0.999337916518578,
+      "controlled_upper_tail_penalty_ratio": 0.9989828612590405,
+      "eligible": true,
+      "every_required_phase_observed": true,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9407274199281506,
+      "external_lower_tail_penalty_ratio": 0.7850270745018518,
+      "external_score_ratio": 0.9417835807263912,
+      "external_upper_tail_penalty_ratio": 0.9721577135450918,
+      "method": "tail_separate",
+      "objective": 0.9705607486224845
+    },
+    {
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9988868877042142,
+      "controlled_lower_tail_penalty_ratio": 0.9811196904323464,
+      "controlled_score_ratio": 0.9991127914706637,
+      "controlled_upper_tail_penalty_ratio": 0.9981505583558238,
+      "eligible": true,
+      "every_required_phase_observed": true,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9413483341550452,
+      "external_lower_tail_penalty_ratio": 0.7850270745018518,
+      "external_score_ratio": 0.9423949494562283,
+      "external_upper_tail_penalty_ratio": 0.9708493902005331,
+      "method": "tail_outward",
+      "objective": 0.970753870463446
+    },
+    {
+      "controlled_first120_ratio": 1.0,
+      "controlled_later_ratio": 0.9991544583964953,
+      "controlled_lower_tail_penalty_ratio": 0.9843756426495606,
+      "controlled_score_ratio": 0.9993260592616053,
+      "controlled_upper_tail_penalty_ratio": 1.0,
+      "eligible": true,
+      "every_required_phase_observed": true,
+      "external_first120_ratio": 1.0,
+      "external_later_ratio": 0.9451080896044388,
+      "external_lower_tail_penalty_ratio": 0.7850270745018518,
+      "external_score_ratio": 0.9460755684170274,
+      "external_upper_tail_penalty_ratio": 1.0,
+      "method": "tail_lower_only",
+      "objective": 0.9727008138393164
+    }
+  ],
+  "selected_method": "tail_separate",
+  "selected_utc": "2026-11-30T14:42:59.437763+00:00"
+}

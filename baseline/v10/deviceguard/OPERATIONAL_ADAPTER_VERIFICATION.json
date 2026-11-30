@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "test_count": 4,
+  "reject_callback_calls": 0,
+  "accept_callback_calls": 1,
+  "unmatured_labels_rejected": true,
+  "same_locked_candidate_choice": true,
+  "deployed_service": false
+}

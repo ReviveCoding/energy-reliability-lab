@@ -1,0 +1,347 @@
+{
+  "baseline_check": "Verified 762 historical files and 5 project entry points.",
+  "baseline_protocol_sha256": "63c39d87455e9f75407646c580106a763c480d3bb3cae1afb3507791d635becf",
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "exact_v13_replay": "PENDING_MISSING_SOURCE",
+  "external_csv_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "final_gate": "root review before the once-only final command",
+  "final_seeds_untouched": true,
+  "final_targets_untouched": true,
+  "frozen_config": {
+    "alpha": 0.2,
+    "bias_prior_mass": 64,
+    "bias_window": 128,
+    "calibration_minimum": 64,
+    "calibration_window": 256,
+    "candidate_kinds": [
+      "ew",
+      "fixed_share",
+      "optimistic"
+    ],
+    "controlled_calibration_n": 600,
+    "controlled_test_n": 600,
+    "created_utc": "2026-11-27T09:38:50.944194+00:00",
+    "debug_seed": 13990103,
+    "development_gate_multipliers": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "development_seeds": [
+      1300103,
+      1300240,
+      1300377,
+      1300514
+    ],
+    "direct_floor": 0.5,
+    "exclude_initial_scored": 120,
+    "external_years": [
+      2017,
+      2018
+    ],
+    "final_seeds": [
+      1310103,
+      1310240,
+      1310377,
+      1310514,
+      1310651,
+      1310788,
+      1310925,
+      1311062,
+      1311199,
+      1311336,
+      1311473,
+      1311610,
+      1311747,
+      1311884,
+      1312021,
+      1312158
+    ],
+    "fixed_share": 0.01,
+    "gate_block_size": 24,
+    "gate_margin_fraction": 0.0025,
+    "gate_minimum": 48,
+    "gate_strengths": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "gate_windows": [
+      48,
+      144
+    ],
+    "hypotheses": [
+      "Discarding early filter-transient residuals can reduce stale calibration bias.",
+      "A two-window delayed prequential gate can retain direct forecasts when realized interval-score gains are absent.",
+      "Conditional features are compared at the same penalty .1, same gate threshold and same history."
+    ],
+    "information_contract": "Only original issued quantiles, scale and lag2 release feature; each target enters fitting and gate only at its issue+24. Calibration history excludes first120 scored issues. Gate history begins at first potentially corrected issue and is scored prequentially, never retroactively with current coefficients. Missing targets preserve clock and are skipped.",
+    "latent_maxiter": 500,
+    "latent_variance": 0.75,
+    "offset_cap": 0.6,
+    "offset_refit_period": 24,
+    "outcome_noise_variance": 0.25,
+    "phase_harm_tolerance": 0.01,
+    "practical_fraction": 0.005,
+    "prepared_development": "v10/twinresolve/prepared_development",
+    "prepared_final": "v10/twinresolve/prepared_final",
+    "preservation": "Read-only v1-v11; only v12/twinresolve writes. CPU and BLAS/OMP/MKL threads1; no final-result retuning.",
+    "primary_family_size": 2,
+    "primary_pairs": [
+      [
+        "selected",
+        "latent_direct"
+      ],
+      [
+        "selected",
+        "v11_global002"
+      ],
+      [
+        "guard_global",
+        "settled_global"
+      ],
+      [
+        "settled_global",
+        "global01"
+      ],
+      [
+        "guard_conditional",
+        "guard_global"
+      ]
+    ],
+    "prior": [
+      0.7,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "project": "TwinResolve-Interval",
+    "promotion": "Selected must beat direct by .5% simultaneous practical interval and Holm p<.05 in both controlled and reused external track. If not, direct remains default.",
+    "rates": [
+      0.03,
+      0.1
+    ],
+    "release_bias": 0.8,
+    "release_lags": [
+      2,
+      8,
+      24
+    ],
+    "revision_rng_offset": 9100000,
+    "rhos": [
+      0.0,
+      0.8,
+      0.95
+    ],
+    "scenarios": [
+      "independent",
+      "release_bias_shift"
+    ],
+    "scope": "New simulation/release seeds, reused fixed one-household winter/summer targets and Tetouan development targets. No new household/generalization claim; no formal coverage, noninferiority, risk or regret guarantee. Block SE is heuristic under temporal dependence.",
+    "selection": "First select a common SE multiplier using global gate development equal-track mean normalized score, with each-track full ratio<=1 and each-track disjoint 120-origin phase ratio<=1.02; if none feasible retain c=1 as diagnostic. With that SAME multiplier compare global and conditional gate plus exact direct; select eligible minimum equal-track ratio, ties prefer exact direct. Raw settled offsets are retained as ablations, not primary selection candidates.",
+    "shock_fraction": 0.5,
+    "sources": [
+      {
+        "scope": "Delayed loss availability precedent; v12 gate is not DORM+ and inherits no theorem.",
+        "title": "Online Learning with Optimism and Delay",
+        "url": "https://proceedings.mlr.press/v139/flaspohler21a.html"
+      },
+      {
+        "scope": "Online quantile correction precedent; assumptions/algorithm are not claimed reproduced.",
+        "title": "Online Conformal Prediction via Online Optimization",
+        "url": "https://proceedings.mlr.press/v267/areces25a.html"
+      }
+    ],
+    "state_seed_offset": 8100000,
+    "statistics": "Conditions and scenarios averaged within each of 16 independent simulation/release seeds. Separate Holm family of 5 paired t and sign contrasts per track. Practical .5% uses two-sided family-Bonferroni95 interval on candidate-.995reference. Alias selected denotes one fixed chosen policy and is not extra independent evidence.",
+    "tail_harm_tolerance": 0.01,
+    "update_clip": 10.0,
+    "version": "12.0",
+    "warmup_origins": 24
+  },
+  "locked_utc": "2026-11-30T11:56:50.720997+00:00",
+  "prepared_development_sha256": {
+    "prepared_development/DE_KN_residential5_2017.json": "332b8067d2711ed2f92eebb553b7373833ecca820d2681f0906803b4009f4e40",
+    "prepared_development/DE_KN_residential5_2017.npz": "481ae53520d88f7669c72ff590b8261206fa5352aaf14ea2d6865640aec3e2a4",
+    "prepared_development/DE_KN_residential5_2017_model.joblib": "0220fea3a1a878541fe1e5ba2f9255cca4fbf8ebce8ac1cde59f81faf0fa3d4b",
+    "prepared_development/DE_KN_residential6_2017.json": "aebb9d995f05f19caa58574598d0d90dc0b8f887f7c8f8e601063c0b500919c4",
+    "prepared_development/DE_KN_residential6_2017.npz": "9cac623d3030503540463ab58c2b456889a6c248e368bda958cb878644a38fa0",
+    "prepared_development/DE_KN_residential6_2017_model.joblib": "dde0aeeb9d80e584db5b83efea7a264e984d3caf013a5f73d201529dfe0f9c58",
+    "prepared_development/PREPARATION.json": "f25667579519658b74b5dd37c42288c382b91cea36e8c14d76e57b230d158c9b"
+  },
+  "primary_family": [
+    "selected_vs_direct_controlled",
+    "selected_vs_direct_external"
+  ],
+  "seed_registry": {
+    "development": [
+      18200103,
+      18200240,
+      18200377,
+      18200514,
+      18200651,
+      18200788,
+      18200925,
+      18201062
+    ],
+    "final": [
+      18400103,
+      18400240,
+      18400377,
+      18400514,
+      18400651,
+      18400788,
+      18400925,
+      18401062,
+      18401199,
+      18401336,
+      18401473,
+      18401610,
+      18401747,
+      18401884,
+      18402021,
+      18402158
+    ],
+    "note": "Reserved for v14. Do not recycle replay seeds as statistical samples.",
+    "selection": [
+      18300103,
+      18300240,
+      18300377,
+      18300514,
+      18300651,
+      18300788,
+      18300925,
+      18301062
+    ]
+  },
+  "selected_parameters": {
+    "default_until_all_gates_pass": "latent_direct",
+    "development_eligible": false,
+    "development_results_sha256": "d05f03ffe7a258ebd1dd666eacce0e55ec8b660f8f93ac126072b486bfe56fe8",
+    "final_seeds_evaluated": false,
+    "final_target_values_read": false,
+    "kind": "ew",
+    "rate": 0.1,
+    "rule": "minimum eligible equal-track macro relative score; diagnostic minimum if none eligible",
+    "scores": [
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.9995983797057976,
+        "controlled_lower_tail_penalty_ratio": 0.9963119781180161,
+        "controlled_score_ratio": 0.9996742847354148,
+        "controlled_upper_tail_penalty_ratio": 0.9994582526946963,
+        "eligible": false,
+        "external_first120_ratio": 1.0,
+        "external_later_ratio": 0.929312991802386,
+        "external_lower_tail_penalty_ratio": 0.598184185098577,
+        "external_score_ratio": 0.9305456390180947,
+        "external_upper_tail_penalty_ratio": 1.0269281094466831,
+        "method": "ew_eta0p03",
+        "objective": 0.9651099618767547
+      },
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.999636571984088,
+        "controlled_lower_tail_penalty_ratio": 0.9966364535410623,
+        "controlled_score_ratio": 0.9997052587877923,
+        "controlled_upper_tail_penalty_ratio": 0.9994342372168518,
+        "eligible": false,
+        "external_first120_ratio": 1.0,
+        "external_later_ratio": 0.9515072289827593,
+        "external_lower_tail_penalty_ratio": 0.712017566865425,
+        "external_score_ratio": 0.9523528508403049,
+        "external_upper_tail_penalty_ratio": 1.0142693713142683,
+        "method": "fixed_share_eta0p03",
+        "objective": 0.9760290548140486
+      },
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.9996537074012007,
+        "controlled_lower_tail_penalty_ratio": 0.9968426065152558,
+        "controlled_score_ratio": 0.999719155662525,
+        "controlled_upper_tail_penalty_ratio": 0.9992822312824869,
+        "eligible": false,
+        "external_first120_ratio": 0.9999999999999999,
+        "external_later_ratio": 0.948258979774759,
+        "external_lower_tail_penalty_ratio": 0.6930351513806442,
+        "external_score_ratio": 0.9491612449313246,
+        "external_upper_tail_penalty_ratio": 1.0148433170231514,
+        "method": "optimistic_eta0p03",
+        "objective": 0.9744402002969248
+      },
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.9994490507488625,
+        "controlled_lower_tail_penalty_ratio": 0.9948310010261406,
+        "controlled_score_ratio": 0.9995531785029349,
+        "controlled_upper_tail_penalty_ratio": 0.9995782577374155,
+        "eligible": false,
+        "external_first120_ratio": 1.0,
+        "external_later_ratio": 0.9284465992893427,
+        "external_lower_tail_penalty_ratio": 0.5950167846140553,
+        "external_score_ratio": 0.929694354745535,
+        "external_upper_tail_penalty_ratio": 1.0293499921692695,
+        "method": "ew_eta0p1",
+        "objective": 0.964623766624235
+      },
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.9995447493579391,
+        "controlled_lower_tail_penalty_ratio": 0.9957527221981818,
+        "controlled_score_ratio": 0.9996307903622601,
+        "controlled_upper_tail_penalty_ratio": 0.9994843032099758,
+        "eligible": false,
+        "external_first120_ratio": 1.0,
+        "external_later_ratio": 0.9377133607071746,
+        "external_lower_tail_penalty_ratio": 0.6323194016592225,
+        "external_score_ratio": 0.9387995214382318,
+        "external_upper_tail_penalty_ratio": 1.0219362876873255,
+        "method": "fixed_share_eta0p1",
+        "objective": 0.969215155900246
+      },
+      {
+        "controlled_first120_ratio": 1.0,
+        "controlled_later_ratio": 0.9996092076372635,
+        "controlled_lower_tail_penalty_ratio": 0.9964954705857206,
+        "controlled_score_ratio": 0.9996830662203479,
+        "controlled_upper_tail_penalty_ratio": 0.9989575860575197,
+        "eligible": false,
+        "external_first120_ratio": 0.9999999999999999,
+        "external_later_ratio": 0.9350436195694403,
+        "external_lower_tail_penalty_ratio": 0.6175046327485566,
+        "external_score_ratio": 0.9361763355171346,
+        "external_upper_tail_penalty_ratio": 1.0225473182981,
+        "method": "optimistic_eta0p1",
+        "objective": 0.9679297008687413
+      }
+    ],
+    "selected_method": "ew_eta0p1",
+    "selected_utc": "2026-11-30T11:43:47.563152+00:00"
+  },
+  "selected_parameters_sha256": "1fa85e15a4106cb0e5f0cf9c75aba3d0cf1caabc5eeb49ec3aea61e14a9f32f7",
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v14-twin-delayed-aggregation.md": "ff9f2156865ac4b77a0ebd877b108482463e71bd2f05430e85b8c0d9f316f1a5",
+    "v14/twin/external.py": "5a337cf969de282524e2fc55585e675058bac284e6b894a19c21838c05cb5bfb",
+    "v14/twin/external_contract.json": "50974581e9f6a27c407103f0c587f9d0faa4afc5b4f911e6b4b0a63edcd0626b",
+    "v14/twin/methods.py": "3f03e151215a3b7014f3a84ae1b90248a4f068cde12da856db2c1dde27979026",
+    "v14/twin/run.py": "ddc96bf0f414ddfa1311dfb077815403c701573b60f012cd52971e0b6c13b97d",
+    "v14/twin/test_contracts.py": "5c6a1972b40e42aec6b979987856d93bdb6f8baee3c44866990b5042822e62f7",
+    "v14/twin/test_verifier.py": "8071c10d867932db094bc70f7b0f71fcbed02e1c771986c09c5d8c983aab0846",
+    "v14/twin/verify.py": "b188ac7c419b0e09bf8b8be9c8fc8d5218e0f3ea7c1034e6d3aced54865eb63d"
+  }
+}

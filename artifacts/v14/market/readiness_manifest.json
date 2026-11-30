@@ -1,0 +1,158 @@
+{
+  "artifacts/v14/market/baseline_preservation.txt": {
+    "bytes": 58,
+    "sha256": "8dfa658416364b18f4eea4e4b3c2fe1d4512896e58edf57ebe37b39e2ed0b75e"
+  },
+  "artifacts/v14/market/contract_tests.txt": {
+    "bytes": 2429,
+    "sha256": "892e9e6210b9bb18a2a900942b3a3d8cc92c803b017711dd3f53d029ba5a7fb7"
+  },
+  "artifacts/v14/market/development/domain_state_harm.csv": {
+    "bytes": 3049,
+    "sha256": "4fc27eb2066de5236882b041bf39711d16f2cb2bd5250a8a687300edd81cdcdb"
+  },
+  "artifacts/v14/market/development/execution_lock.json": {
+    "bytes": 1584,
+    "sha256": "f8aff98d0509a88e45e277dad3dfc1bc2ea1f23c7c729e7223b8c6f01e097841"
+  },
+  "artifacts/v14/market/development/independent_verification.json": {
+    "bytes": 2260,
+    "sha256": "f95476e8517ae36565b6f7987c82ff3ae29d566cda9e33662cadc8fb27daa4d8"
+  },
+  "artifacts/v14/market/development/integrity_cases.csv": {
+    "bytes": 4133,
+    "sha256": "aa0b2d5c254e4acc3f99589673d4d3836987cba9636224bbe08bab9c6960cbe3"
+  },
+  "artifacts/v14/market/development/per_seed.csv": {
+    "bytes": 31657,
+    "sha256": "486691f5605d3dba4708f2a5f19bf4a77fc11d7cea2519b5167b914b4d16e4ef"
+  },
+  "artifacts/v14/market/development/primary_comparisons.csv": {
+    "bytes": 664,
+    "sha256": "2b89dffb786ebf56f16b56fb55ecbb040ad0c7066f00d4048663ba152f1cd159"
+  },
+  "artifacts/v14/market/development/primary_paired_seed_rows.csv": {
+    "bytes": 1675,
+    "sha256": "35439f164dbda48006cd8ed206e2e833059fdf9195a6707216d31fd70d299cf9"
+  },
+  "artifacts/v14/market/development/runtime_comparisons.csv": {
+    "bytes": 3489,
+    "sha256": "558342682bad59fe222469c65d7d97852a463aae271b2d5329c68ab5aa940b04"
+  },
+  "artifacts/v14/market/development/selection.json": {
+    "bytes": 1661,
+    "sha256": "9c40993198443c61a8194554ac71fa9c84018f773078aa13d9344ac7832a6274"
+  },
+  "artifacts/v14/market/development/state_per_seed.csv": {
+    "bytes": 74163,
+    "sha256": "a326012c6f4dc045322bcfdbebaf0cffa295e0cb52d9ccc59b8494461bf0c03d"
+  },
+  "artifacts/v14/market/external_adapter_synthetic_smoke.json": {
+    "bytes": 337,
+    "sha256": "5e37912959583a5326273e32efc0cbd1eaf58abc6c98dd265c2b214b384cf72d"
+  },
+  "artifacts/v14/market/selection/domain_state_harm.csv": {
+    "bytes": 3048,
+    "sha256": "4baeadef9f74d55753a7cc666daa293346edd015f1733a253cb9d352097c4810"
+  },
+  "artifacts/v14/market/selection/execution_lock.json": {
+    "bytes": 1582,
+    "sha256": "4542abfb231493044f7b1801001680a0f61a3861378844f6fc717fc63b08234b"
+  },
+  "artifacts/v14/market/selection/independent_verification.json": {
+    "bytes": 2255,
+    "sha256": "b59884c33b451602131c7ae7cf02a7ca785326ec77b31a051ba277ace01454ab"
+  },
+  "artifacts/v14/market/selection/integrity_cases.csv": {
+    "bytes": 4140,
+    "sha256": "27d37b9e2ae382c05cc0eb37d1eb6e84c7aa48066a273479f99fb56b5f0d4349"
+  },
+  "artifacts/v14/market/selection/per_seed.csv": {
+    "bytes": 31640,
+    "sha256": "9c9fa24aed534035434789351464b8104ac7ffa4e76ba1aef949d1e4ec270cb9"
+  },
+  "artifacts/v14/market/selection/primary_comparisons.csv": {
+    "bytes": 663,
+    "sha256": "d3fa8b4f319025221c529630f7e5cb5d3661e9eadcece5f55d56e7e0fec2b309"
+  },
+  "artifacts/v14/market/selection/primary_paired_seed_rows.csv": {
+    "bytes": 1674,
+    "sha256": "69f560b0ad48df19c8a1dde2017453f783776baccb6475e2df0f207f7d2d2d6b"
+  },
+  "artifacts/v14/market/selection/runtime_comparisons.csv": {
+    "bytes": 3496,
+    "sha256": "d2a0ec2d6911d156eb79e8724dcb7a8d3ee9653b6e9a91a59ebfc8268ab0ae1e"
+  },
+  "artifacts/v14/market/selection/selection.json": {
+    "bytes": 1660,
+    "sha256": "6f61e5926f1727dc675af1aac233768811728554e2df8be1a586c327fbd42367"
+  },
+  "artifacts/v14/market/selection/state_per_seed.csv": {
+    "bytes": 74207,
+    "sha256": "bc567238550611cc4e2c842abd2303545182db40944cd3d60aadc5869a7f68e7"
+  },
+  "plans/v14-market-residual-hedge.md": {
+    "bytes": 7990,
+    "sha256": "409819dd83c5705425b28cc4f8c87fbd08de0bf878ea8ce584417aeab9cb2cc3"
+  },
+  "v14/market/PRE_FINAL_HANDOFF.md": {
+    "bytes": 7652,
+    "sha256": "8657f01b0d74b3b3cd2d4a0d27a392469830d649814f6be7e146993867f24e2c"
+  },
+  "v14/market/READINESS.json": {
+    "bytes": 1027,
+    "sha256": "cd049d9a9f0e55704a60f50fd2a14cb779ff39548b741dbf9b6ef3b976a25a2f"
+  },
+  "v14/market/README.md": {
+    "bytes": 6378,
+    "sha256": "74edc83dbbf7d619092f7b4973475ced180a491b543e6b27ffc92814e4eef123"
+  },
+  "v14/market/external_adapter.py": {
+    "bytes": 6914,
+    "sha256": "dad90a2ae001affacab085a4671f2b0cd8ac47d59b666fc30afd7205efb929a5"
+  },
+  "v14/market/external_contract.json": {
+    "bytes": 2779,
+    "sha256": "730aba678aeb70d2cc3b8d5e501faf7727c80f58ccf74acc1cb4eef1a72f9cd7"
+  },
+  "v14/market/external_eligibility.json": {
+    "bytes": 1569,
+    "sha256": "b4d5a6efdd51bfe03e31c1d2f940ec32afb8a91d5ea0aef858813eb6b15598b0"
+  },
+  "v14/market/methods.py": {
+    "bytes": 7416,
+    "sha256": "e95e1bf4b9a6af75723b88560a167719708ae821f948df682be499c87df2a214"
+  },
+  "v14/market/pre_final_lock.json": {
+    "bytes": 4048,
+    "sha256": "7625ace3f80ba0985d1fefe065784ca56db7ced46fd94358c48a2336dfdc57d8"
+  },
+  "v14/market/protocol.json": {
+    "bytes": 3162,
+    "sha256": "36c4ab8aa256bf25789951baa1141a955e69e19f344ad66afb08091584ecb745"
+  },
+  "v14/market/run.py": {
+    "bytes": 16015,
+    "sha256": "a51c460a584cfd30c4265b0043d8495bf76ed32770d61c560fa4f09c6c251689"
+  },
+  "v14/market/selected_parameters.json": {
+    "bytes": 1660,
+    "sha256": "6f61e5926f1727dc675af1aac233768811728554e2df8be1a586c327fbd42367"
+  },
+  "v14/market/test_external.py": {
+    "bytes": 3088,
+    "sha256": "30be6bb8ae0e4fb989ebe851f6695a468e650dff1f90b9b787fa3f88df078669"
+  },
+  "v14/market/test_lock_and_statistics.py": {
+    "bytes": 3145,
+    "sha256": "70d893a833ce8fe0f403aeab79bd02b63c2888d056866d5823732c160150073a"
+  },
+  "v14/market/test_methods.py": {
+    "bytes": 2723,
+    "sha256": "9a2ee04039c89493291dc69cef60f3edf44ec966b22ba848d9228d20f42df0f5"
+  },
+  "v14/market/verify.py": {
+    "bytes": 11820,
+    "sha256": "81b2f24d4b25e16ab69cade278fc89669a191e3039b8c554cad8601476608001"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "configuration": "rich_split_p10_w1",
+  "probe_margin": 0.0,
+  "criterion": "equal16selection seeds x10cells x3delays at cap512",
+  "scores": [
+    {
+      "configuration": "rich_split_p100_w0",
+      "probe_margin": 0.0,
+      "objective": 1.1109319036012664
+    },
+    {
+      "configuration": "rich_split_p100_w0",
+      "probe_margin": 0.002,
+      "objective": 1.1109319036012664
+    },
+    {
+      "configuration": "rich_split_p100_w1",
+      "probe_margin": 0.0,
+      "objective": 1.1090008706232115
+    },
+    {
+      "configuration": "rich_split_p100_w1",
+      "probe_margin": 0.002,
+      "objective": 1.1090008706232115
+    },
+    {
+      "configuration": "rich_split_p10_w0",
+      "probe_margin": 0.0,
+      "objective": 1.1088485702679332
+    },
+    {
+      "configuration": "rich_split_p10_w0",
+      "probe_margin": 0.002,
+      "objective": 1.1088485702679332
+    },
+    {
+      "configuration": "rich_split_p10_w1",
+      "probe_margin": 0.0,
+      "objective": 1.1079044331538335
+    },
+    {
+      "configuration": "rich_split_p10_w1",
+      "probe_margin": 0.002,
+      "objective": 1.1079044331538335
+    }
+  ],
+  "features": "rich",
+  "decomposition": "split",
+  "penalty": 10.0,
+  "regret_weight": 1.0,
+  "test_results_seen": false,
+  "selected_before_test": true
+}

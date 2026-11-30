@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-11-26T16:48:20.608017+00:00",
+  "before_any_development_or_final_performance": true,
+  "source_and_protocol": {
+    "core.py": "c3acb89ffa085388e5ab9e211e7633dd51a1ca434ba88765bdb1fe92e78182fd",
+    "data.py": "3060e0a677bf7e3575ff8e66adbcc49e6fbca6e87f67ee37ce45656fd1991693",
+    "run.py": "8f24fe4d1668c7b125e1eb1ee8998632c34a16c39f3edc98640de8abdfb45229",
+    "test_core.py": "1fce1582da7ed1dbfbee2505951c6e53300a2949fe90c137f268bce44efa5152",
+    "bridge.py": "52ff14368dcc696b3441b1c3400f088a78bad840938b546e1e476553c57b5c5b",
+    "protocol.json": "33e2b8577a5e39e85006b350f25405dc1d96e03c6bd73234deb3b7d1492e1d16"
+  }
+}

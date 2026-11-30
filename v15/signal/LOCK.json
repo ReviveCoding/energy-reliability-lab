@@ -1,0 +1,242 @@
+{
+  "artifact_sha256": {
+    "artifacts/v15/signal/DEVELOPMENT_COMPLETED.json": "116a1f690d224302459544d315e628dc6e2eac0bb1a00009133a1f9132132255",
+    "artifacts/v15/signal/DEVELOPMENT_STARTED.json": "b0c87e27cd5a3ab8c8598bd388d2618477010ef6d86f0ac76b55f78b5ddd4cb3",
+    "artifacts/v15/signal/SELECTION_COMPLETED.json": "d11f432e9625f9ba6ce2d6e6ad2ccbdeeaceed5d37cbedc717cd97d2abb93aa6",
+    "artifacts/v15/signal/SELECTION_STARTED.json": "f871335a8a05979f911e68734c5694389a453e2b282c31799c1cbf09695dfc81",
+    "artifacts/v15/signal/TESTS.json": "d524b6433191dd616f2db6e012c3122e72bd250b2734a66a44a3865b019354f2",
+    "artifacts/v15/signal/TRAINING_PROVENANCE.json": "46d3194b974cb5818849d382517ee026458008bf5731866db5b018c6b9ded1ed",
+    "artifacts/v15/signal/development/GENERATION.json": "96d1cbbb13d0f754879ad6a86ba2f0e2ae7707dc21072881c88246e9dac19f0e",
+    "artifacts/v15/signal/development/audit_rows.csv": "2ef791615b0ebf34e98644f488b7eaf2fcec32a4c9e9d85a1f3ff38c33b1b2c2",
+    "artifacts/v15/signal/development/cases.json.gz": "09bb18df0803911919c8e36e98f76c716d08673a5000a9e9aa8b11f97cd7c3b4",
+    "artifacts/v15/signal/development/cell_harms.csv": "426750c8deea0eb334d4ac765aafa0e8831030a3c67927f38451df805cd77862",
+    "artifacts/v15/signal/development/comparisons.csv": "8d49d0e4d61f2a919d270b9e9849d0218fa6035482332f83e36149acbac8c553",
+    "artifacts/v15/signal/development/independent_verification.json": "8441840049d11abf9ea4f4e71de0edcf75565722c0571e42850c7a0b0b9f6cec",
+    "artifacts/v15/signal/development/per_seed.csv": "b3a5f83153ce94ab1164d5df5154304ec6dbd6d9f7368c43a4656fbacbfc604d",
+    "artifacts/v15/signal/development/rows.csv": "cc5a4d0a37416dd62aba82cc7d0db5264dfeec4a339cad21214440eb60854c82",
+    "artifacts/v15/signal/development/traces.json.gz": "4f218aee6667e057bad460767ec23aca888b064ce3af6cee3b105da3b081361f",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/DEVELOPMENT_COMPLETED.json": "04085f228025bd35118660eade218c9f8f10add77715944d202e145df176a47d",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/DEVELOPMENT_STARTED.json": "33c6bb8371189faf7e57aeb78be3c10ca3667cd3570341481d14c2d9d25577e6",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/SELECTION_COMPLETED.json": "40aa98156eb6e2fcc9149b3f3e80e332476870194845e2af9f96f59ceceabc42",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/SELECTION_STARTED.json": "0956ba8178f565ee6a2673137758d565050eae08e4e2820d126fb0e7d184faf3",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/TESTS.json": "ea667bde199283f92091e8932160c85af43ceb508c039d8d259eb748188283b4",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/TRAINING_PROVENANCE.json": "46d3194b974cb5818849d382517ee026458008bf5731866db5b018c6b9ded1ed",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/GENERATION.json": "f48be6c7d9b281945576d1b69fc7bd8b85dd92ee60dd5034db2d0adce47a947c",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/audit_rows.csv": "d86822f06bca6ed4a6cf6effb515460d7be7e967b2f37e2a7b7a85f0b79dc400",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/cases.json.gz": "3aa8211ab65e0d9dabe621928f800938a75287567781ee2e8805d4edbea6bce3",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/cell_harms.csv": "c812b885e167c293069e2ec85d445ae136068c92ae9aad9f3c7c287ab3ef1aab",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/comparisons.csv": "cf8db6591adf34406c587ac78141387705f6e16b314ad8a0c5424bec924ae954",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/independent_verification.json": "5a2cf0327627053300cb2002bfa1765ed7abf81aba4dc1046903eb906b86b6ce",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/per_seed.csv": "ff1d41fd69abccfac73145237cb44d9bd6386e442f5118fa68599052a55ab7b0",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/rows.csv": "4c6d166803eb878daf74a4467589893fdd09c340b4cddf570bc4320f4a1de90c",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/development/traces.json.gz": "63499df4b626e7a76c1f7c9009ccab3894fa5c800b1d71f877f1c2d302d0b00e",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/model.json.gz": "e0089d7c22a84343d7a2a3f65ea8d4e7f2ea3b6810d94f7f19677392a4a5cf94",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection.json": "f090e3bdbcd9cbd7c9ddfa183f4a7a5460bd9ece475e6d98971b9d0875e96919",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/GENERATION.json": "eacafb318a6c97688e89358a51d6a6b21a9f85aebdc5859656de2416ed38b9e8",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/audit_rows.csv": "2dfd4792b2b9c61098513f3dff4dc66e435eb345e85a1975e5653375dcecaec9",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/cases.json.gz": "9de2aa8b271e55f972297936bac24c5e5823a9a6937a82037ae276cdbbe00b22",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/cell_harms.csv": "c92b682b30ec530db9040f95c48c1a0846421cd252aedb74e76296ea56fe1bc5",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/comparisons.csv": "331a1cb48c5662a85e792f8bdf0600e8925d2feb04383f7d9873ecedadf380d0",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/independent_verification.json": "de0bdb97d687238dac4bfdef20934a7c4e38a5f84f8da7bc25ad47dd67329750",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/per_seed.csv": "de7b4df864083ce0c0a0e959a13ce9a41658812bd97a49d52f9b223f647c8e98",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/rows.csv": "b9ea9502a7138b1badc73d88656226b425beb442f1ec9576c5c4d2519aa04432",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/selection/traces.json.gz": "36615bf79db1f10ff6596a2fb864727cc2183b2690cc77eb3881fcad48a65f9d",
+    "artifacts/v15/signal/initial_arithmetic_rng_diagnostic/training_value_decomposition.csv": "6437fe4ad9ab3d9ec24e9bb26945e106b53acff8f605688ff1268de206cebf70",
+    "artifacts/v15/signal/model.json.gz": "b5a41537bfeee8b1986b78f5bf44b80dcf1b388debbd3465fadc5c15eea115e8",
+    "artifacts/v15/signal/selection.json": "b722ed04657e76a8f0513374331943359ccc8cc078704a661a862bb92ea59f3b",
+    "artifacts/v15/signal/selection/GENERATION.json": "b6fa8ee39f946f665098bc06a9a01aefc70acdf6b7e7841898524e484a46dbc7",
+    "artifacts/v15/signal/selection/audit_rows.csv": "5d4d986b4825a2c876d73cf83f8d0ba67b8bbd9a275a011bc086908cdb4b5d87",
+    "artifacts/v15/signal/selection/cases.json.gz": "242c965951960cce7e5e32a123e44236bc15d0b1727d7a83c4c52b465edd3a8d",
+    "artifacts/v15/signal/selection/cell_harms.csv": "6518b5f64f6ae966cdfff2f7521057d13792eaf4057ba97c3ecf10015a81daec",
+    "artifacts/v15/signal/selection/comparisons.csv": "8606909f34dd46c5dc36e036021a7b96e434ba3aa1c83fd5cba252daf3b03e7d",
+    "artifacts/v15/signal/selection/independent_verification.json": "635ed029f7cb4d206a4158e0b4fea494fb7e93be6672f580c1b0d770e6456f4e",
+    "artifacts/v15/signal/selection/per_seed.csv": "330212a3ca1a2018a82e387fce6c1e26b59f50fee4732639f13a483ceec0583f",
+    "artifacts/v15/signal/selection/rows.csv": "4fa0d2f87a61a0129b97f9c993be687cc4fb3599ce9b1587893f0a5fa9b72c96",
+    "artifacts/v15/signal/selection/traces.json.gz": "490d4c4a12f1e562fcc9ddc6c21283d8d74132d65e677e046b788427fce58e7b",
+    "artifacts/v15/signal/training_value_decomposition.csv": "3deeb2d459b6ef3de75c4ac33a0dd5d71f082b65a54d17b1c65ebaf1d187ac22"
+  },
+  "baseline": {
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "verified_files": 762
+  },
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "threads": 1
+  },
+  "final_results_seen": false,
+  "locked_utc": "2026-11-30T14:55:49.829714+00:00",
+  "seed_splits": {
+    "development": [
+      27200103,
+      27200240,
+      27200377,
+      27200514,
+      27200651,
+      27200788,
+      27200925,
+      27201062,
+      27201199,
+      27201336,
+      27201473,
+      27201610
+    ],
+    "final": [
+      27400103,
+      27400240,
+      27400377,
+      27400514,
+      27400651,
+      27400788,
+      27400925,
+      27401062,
+      27401199,
+      27401336,
+      27401473,
+      27401610,
+      27401747,
+      27401884,
+      27402021,
+      27402158,
+      27402295,
+      27402432,
+      27402569,
+      27402706,
+      27402843,
+      27402980,
+      27403117,
+      27403254
+    ],
+    "selection": [
+      27300103,
+      27300240,
+      27300377,
+      27300514,
+      27300651,
+      27300788,
+      27300925,
+      27301062,
+      27301199,
+      27301336,
+      27301473,
+      27301610
+    ]
+  },
+  "selection": {
+    "0": {
+      "candidate_J": 1.0906901687359436,
+      "eligible_modes": [],
+      "enabled": true,
+      "final_results_seen": false,
+      "max_cell_harms": {
+        "split_guard": 0.0007812499999999926,
+        "split_mean": 0.0
+      },
+      "mode": "v14",
+      "selection_seeds": [
+        27300103,
+        27300240,
+        27300377,
+        27300514,
+        27300651,
+        27300788,
+        27300925,
+        27301062,
+        27301199,
+        27301336,
+        27301473,
+        27301610
+      ],
+      "stable_full_law_J": {
+        "split_guard": 1.0370693561331386,
+        "split_mean": 1.035159398764417,
+        "voi_safe": 1.0350511269664717
+      },
+      "v14_J": 1.0906901687359436
+    },
+    "24": {
+      "candidate_J": 1.0983062091158824,
+      "eligible_modes": [],
+      "enabled": true,
+      "final_results_seen": false,
+      "max_cell_harms": {
+        "split_guard": 0.0007812499999999926,
+        "split_mean": 0.004056693062678797
+      },
+      "mode": "v14",
+      "selection_seeds": [
+        27300103,
+        27300240,
+        27300377,
+        27300514,
+        27300651,
+        27300788,
+        27300925,
+        27301062,
+        27301199,
+        27301336,
+        27301473,
+        27301610
+      ],
+      "stable_full_law_J": {
+        "split_guard": 1.0532503566436024,
+        "split_mean": 1.0518968583521424,
+        "voi_safe": 1.0489751769351268
+      },
+      "v14_J": 1.0983062091158824
+    },
+    "96": {
+      "candidate_J": 1.1176424662969329,
+      "eligible_modes": [],
+      "enabled": true,
+      "final_results_seen": false,
+      "max_cell_harms": {
+        "split_guard": 0.0,
+        "split_mean": 0.005080737103479264
+      },
+      "mode": "v14",
+      "selection_seeds": [
+        27300103,
+        27300240,
+        27300377,
+        27300514,
+        27300651,
+        27300788,
+        27300925,
+        27301062,
+        27301199,
+        27301336,
+        27301473,
+        27301610
+      ],
+      "stable_full_law_J": {
+        "split_guard": 1.0807493637901715,
+        "split_mean": 1.0789930665881065,
+        "voi_safe": 1.078470717956838
+      },
+      "v14_J": 1.1176424662969329
+    }
+  },
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v15_seed_registry.json": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4",
+    "plans/v15-signal-component-value.md": "4c3c0aba1955e9e6d52231f732a2984b03c85d14d3d3f11e4fd0e72bcc66277c",
+    "v14/signal/methods.py": "038319b355dfa97b5c62591c709200fdb3f288ebba83eadc61334497cb10d0b7",
+    "v15/signal/frozen_v14/PROVENANCE.json": "04ae7bd773eb0808104415a9b07f0f18972309bdd080f124eacc565d243bdc84",
+    "v15/signal/frozen_v14/model.json.gz": "1cd54be4dbd2b08a12cf99f2f6b7dc27426f8d6de052e5d37fb09797e9566ea5",
+    "v15/signal/frozen_v14/selection.json": "16090d62c9ac974e39a3efaa39ab36846864e539f1df390afb70961b84c9c664",
+    "v15/signal/methods.py": "738ad1698c2ce4c518f320d62f33c75090ed70ff8b614b4887fa2af3c367bed2",
+    "v15/signal/protocol.json": "5c75bd9779cc2164c0edb0ed525928e456dd4ecf8c2d1213acf204ae40d0481d",
+    "v15/signal/run.py": "72912e7365c9135b3c9371aac019a55846c45c81363a889679c727d87bd5c597",
+    "v15/signal/test_contracts.py": "21f48a8e8178da52d08988f632336fbaae7902ade1a610bb4ced6199dc46db15",
+    "v15/signal/verify.py": "c06e1319561a299f19692cf973e2095535558cb1ab1c0392181b54b6e76a71f4"
+  }
+}

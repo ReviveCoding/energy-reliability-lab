@@ -1,0 +1,682 @@
+{
+  "status": "complete",
+  "all_independent_recalculations_passed": true,
+  "primary_contrasts": 32,
+  "independent_statistic_checks": 466,
+  "preservation": {
+    "passed": true,
+    "restored_file_count": 1437,
+    "missing": [],
+    "changed": [],
+    "scope": "All1437files restored from the v10 delivered bundle; not all4422 files from the original earlier workspace"
+  },
+  "integration": {
+    "market": {
+      "passed": true,
+      "prediction_metric_checks": 1536,
+      "independent_statistic_checks": 64,
+      "locked_files": 6,
+      "exact_reproduction_checks": 28,
+      "original_full_legacy_preserved": true,
+      "new_and_reference_same_test_targets": true,
+      "scope": "fixed one-household series; computational seed uncertainty",
+      "metadata_erratum": "inherited data metadata primary_metric is stale MSE text; numerical objective verified native MAE(kW)"
+    },
+    "twinresolve": {
+      "passed": true,
+      "prediction_metric_checks": 17920,
+      "independent_statistic_checks": 128,
+      "locked_files": 6,
+      "exact_reproduction_checks": 134,
+      "optimizer_rows": 10560,
+      "optimizer_failures": 0,
+      "all_updates_matured_and_issued": true,
+      "warnings": [
+        "conditional versus global also changes penalty; not pure feature ablation",
+        "development choice failed external transfer; retain latent direct",
+        "inherited unused protocol fields clarified separately"
+      ]
+    },
+    "physical": {
+      "passed": true,
+      "raw_rows": 13440,
+      "primary_comparisons": 5,
+      "independent_statistic_checks": 75,
+      "all_fit_audit_pairs_charged": true,
+      "comparison_scope": "prespecified iid two-noise or correlated one-noise macros within seed"
+    },
+    "signal": {
+      "passed": true,
+      "raw_policy_rows": 7200,
+      "primary_comparisons": 4,
+      "independent_statistic_checks": 56,
+      "all_current_labels_charged": true,
+      "historical_cost_not_erased": true,
+      "no_live_truth_or_future_labels": true
+    },
+    "deviceguard": {
+      "passed": true,
+      "raw_rows": 7680,
+      "primary_comparisons": 11,
+      "independent_statistic_checks": 143,
+      "all_audit_monitor_deployment_costs_reconcile": true,
+      "scope": "all batch metadata predeclared known; new readings and labels still delayed; not strict chronological meter forecasting"
+    }
+  },
+  "project_verification": {
+    "deviceguard": {
+      "checks": {
+        "cost_ledger": true,
+        "objective": true,
+        "cap": true,
+        "late_queries_zero": true,
+        "baseline_none_cost_zero": true,
+        "unchanged_updater": true,
+        "initial_frozen": true,
+        "no_full_dp_claim": true,
+        "matured_only": true,
+        "update_maturity": true,
+        "queries_meet_deadline": true,
+        "monitor_labels_not_unrequested": true,
+        "audit_gain_identity": true,
+        "adaptive_prospective_batches": true,
+        "exact_rows": true,
+        "statistical_unit": true,
+        "primary_recomputed": true
+      },
+      "all_passed": true,
+      "raw_rows": 7680,
+      "seeds": [
+        81103,
+        81240,
+        81377,
+        81514,
+        81651,
+        81788,
+        81925,
+        82062,
+        82199,
+        82336,
+        82473,
+        82610,
+        82747,
+        82884,
+        83021,
+        83158
+      ],
+      "primary_comparisons": 11,
+      "replay_scope": "not assessed by this verifier; separate first-seed generator replay comparison required",
+      "unbounded_mse": true,
+      "confidence_certificate": false,
+      "actual_operational_service": false,
+      "independent_replay": {
+        "seed": 81103,
+        "independent_full_generator_replay": true,
+        "compared_numeric_csv": 8,
+        "all_identical": true,
+        "files": [
+          {
+            "file": "audit_allocations.csv",
+            "original_sha256": "91c67b982a8772e4ba56468cf459ebcdca82aa8b02687585813fb6ebd45627ab",
+            "replay_sha256": "91c67b982a8772e4ba56468cf459ebcdca82aa8b02687585813fb6ebd45627ab",
+            "byte_identical": true
+          },
+          {
+            "file": "audit_queries.csv",
+            "original_sha256": "5286e21b8f17f2773ee4c6833af3ddb17d9d023bdcd8abcab8a55cfba66cc2da",
+            "replay_sha256": "5286e21b8f17f2773ee4c6833af3ddb17d9d023bdcd8abcab8a55cfba66cc2da",
+            "byte_identical": true
+          },
+          {
+            "file": "model_audits.csv",
+            "original_sha256": "1bab43cb0ee4ffd82f07e9009e33fe7aa75bd2b0aafa737cfd864443f9e56002",
+            "replay_sha256": "1bab43cb0ee4ffd82f07e9009e33fe7aa75bd2b0aafa737cfd864443f9e56002",
+            "byte_identical": true
+          },
+          {
+            "file": "monitor_queries.csv",
+            "original_sha256": "2c6500dd1fbf407eeef30724bf330550104bf9f2ede5c9c3c9b3324a7cb57c41",
+            "replay_sha256": "2c6500dd1fbf407eeef30724bf330550104bf9f2ede5c9c3c9b3324a7cb57c41",
+            "byte_identical": true
+          },
+          {
+            "file": "monitor_updates.csv",
+            "original_sha256": "95a2770f4ff683da2174ed72cb609ca42ca85c774f054ec1525d9ca3290ace57",
+            "replay_sha256": "95a2770f4ff683da2174ed72cb609ca42ca85c774f054ec1525d9ca3290ace57",
+            "byte_identical": true
+          },
+          {
+            "file": "per_seed.csv",
+            "original_sha256": "ce34a5f5ec1bb6b275203cff775d3b0976de43204a5450d1124395169681ee9c",
+            "replay_sha256": "ce34a5f5ec1bb6b275203cff775d3b0976de43204a5450d1124395169681ee9c",
+            "byte_identical": true
+          },
+          {
+            "file": "receipts.csv",
+            "original_sha256": "b8c12ca18939254d8c6f0802bee4727698e582f1f2a2719a66c081fb5ff0495a",
+            "replay_sha256": "b8c12ca18939254d8c6f0802bee4727698e582f1f2a2719a66c081fb5ff0495a",
+            "byte_identical": true
+          },
+          {
+            "file": "stream_trace.csv",
+            "original_sha256": "49a6e9bec04e4e39cc92a62e3157b80ab6fbd596d756f7e408afc08e325d160a",
+            "replay_sha256": "49a6e9bec04e4e39cc92a62e3157b80ab6fbd596d756f7e408afc08e325d160a",
+            "byte_identical": true
+          }
+        ],
+        "scope": "first final seed only, all5conditions3responses4price-budgetsettings8policies; full generated observations and policy decisions rerun",
+        "new_statistical_units": 0,
+        "external_environment": false
+      },
+      "independent_code_and_information_review": {
+        "status": "passed_with_scope_limits",
+        "checks": {
+          "all7680_rows_total_cost_J_and_caps_recomputed": true,
+          "all_audit_receipts_unique_label_costs_and_prospective_batches": true,
+          "policy_upfront_fees_match_paid_bank_or_zero_rejection": true,
+          "primary_slice_monitor_query_overlap_label_dedup_and_pending_costs": true,
+          "settled_update_times_and_final_stream_ledger_match": true,
+          "paid_audit_and_monitor_actual_gain_identity": true,
+          "all_batch_metadata_available_contract_predates_v11": true,
+          "unrequested_private_payload_poison_invariant": true,
+          "future_private_payload_pre_maturity_invariant": true,
+          "locked_scientific_sources_unchanged": true
+        },
+        "n_checks": 10,
+        "raw_rows": 7680,
+        "audit_rows": 159616,
+        "monitor_logged_rows": 38880,
+        "max_receipt_error": 0.0,
+        "max_monitor_cost_error": 0.0,
+        "information_probes": {
+          "unrequested_private_payload_poison_invariant": true,
+          "future_private_payload_cannot_change_pre_maturity_decisions": true,
+          "unchanged_public_batch_metadata": true,
+          "requested_positions": 192,
+          "unique_purchased_labels": 96,
+          "total_cases": 9216,
+          "probe_is_not_extra_performance_seed": true
+        },
+        "batch_contract_evidence": {
+          "8": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+          "9": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+          "10": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+          "11": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases."
+        },
+        "findings": {
+          "initial_metadata_concern_resolved": "Review initially flagged all-future-metadata ranking as noncausal under strict streaming. v8/v9/v10 and the already locked v11 counterfactual_scope explicitly stipulate all batch metadata known; no posthoc contract expansion was made.",
+          "real_limit": "Known batch metadata includes later-case old readings/features; these results are not an end-to-end online meter service with metadata arriving only at its cutoff.",
+          "private_payload": "Query readings only requested positions; target y only requested pending labels after maturity. Controlled poison and future-value perturbation tests passed.",
+          "accounting_scope": "Monitor raw logs cover budget.5,price.02 for all response types; all7680 rows have arithmetic ledger checks, but non-primary monitor purchase IDs are not saved individually.",
+          "simulation_vs_service": "study_seed precomputes shared counterfactual audit banks and fits before per-policy screens; rejected policies are not charged or dependent on these values, but this is not a deployed callback-materialization service demonstration.",
+          "trigger_reservation": "remaining_monitor=3*(maximum_total_queries-actual_queries_so_far) conservatively keeps skipped past trigger queries reserved. It is budget-safe but does not fully recycle trigger savings; selected periodic policy is unaffected.",
+          "guarantees": "Ridge, EVSI allocation and household sandwich SE are heuristics. New target audit/monitor labels are not an end-to-end DP mechanism. Waiting opportunity cost excluded.",
+          "result_status": "Selected periodic monitored candidate fails locked promotion; no success/default claim. Retained baseline comparisons and all failures remain visible."
+        },
+        "final_summary": {
+          "candidate": "conditional_adaptive_monitor",
+          "raw_rows": 7680,
+          "seed_count": 16,
+          "primary_comparisons": 11,
+          "promotion_pass": false,
+          "stable_percent_vs_sensitivity": {
+            "ar1": 0.8410383614571693,
+            "seasonal": 1.1433464342976318
+          },
+          "current_and_after_audit_percent_vs_none": {
+            "post_sentinel_shift": 1.9307995507675813,
+            "after_current_audit_shift": 12.485727011777259
+          },
+          "selected_macro_J": 0.5527534958838939,
+          "sensitivity_macro_J": 0.5673094254530643,
+          "v10_macro_J": 0.5504250121673022,
+          "final_tuning": false,
+          "independent_unit": "RNG seed; 5 conditions averaged within seed",
+          "risk_certificate": false
+        }
+      }
+    },
+    "market": {
+      "passed": true,
+      "prediction_metric_checks": 1536,
+      "independent_statistic_checks": 64,
+      "locked_files": 6,
+      "exact_reproduction_checks": 28,
+      "original_full_legacy_preserved": true,
+      "new_and_reference_same_test_targets": true,
+      "scope": "fixed one-household series; computational seed uncertainty",
+      "metadata_erratum": "inherited data metadata primary_metric is stale MSE text; numerical objective verified native MAE(kW)"
+    },
+    "signal": {
+      "passed": 36,
+      "checks": [
+        "7200_policy_rows",
+        "16_new_seeds",
+        "unique_policy_keys",
+        "all_labels_paid",
+        "abstentions_charged",
+        "fixed_one_batch",
+        "noquery_free",
+        "no_truth_future_live",
+        "not_totalcost_certificate",
+        "audit_scopes",
+        "audit_delta_original_five",
+        "all_service_versions_certified_after_arrival",
+        "early_only_exact_same_purchases",
+        "early_only_exact_same_batches",
+        "early_only_delay0_exact",
+        "primary_difference_frozen_v10",
+        "primary_n_frozen_v10",
+        "primary_practical_frozen_v10",
+        "primary_difference_refit_v9",
+        "primary_n_refit_v9",
+        "primary_practical_refit_v9",
+        "primary_difference_fixed_certified",
+        "primary_n_fixed_certified",
+        "primary_practical_fixed_certified",
+        "primary_difference_fixed_supervised",
+        "primary_n_fixed_supervised",
+        "primary_practical_fixed_supervised",
+        "independent_Holm_recalculation",
+        "selected_model_retraining_exact",
+        "refit_v9_retraining_exact",
+        "first_seed_actual_regeneration_numeric",
+        "first_seed_actual_regeneration_metadata",
+        "first_seed_generated_cases_identical",
+        "first_seed_policy_traces_identical",
+        "source_and_inherited_hashes",
+        "locked_before_final"
+      ],
+      "utc": "2026-11-27T07:56:37.507286+00:00",
+      "final_seeds_generated": 16,
+      "final_cases_generated": 160,
+      "policy_rows": 7200,
+      "audit_rows": 5120,
+      "nonempty_bounds": 3840,
+      "observed_bound_failures": 0,
+      "observed_final_risk_harm_rows": 0,
+      "observed_service_harm_segments": 0,
+      "actual_independent_regeneration_seeds": [
+        83103
+      ],
+      "replay_scope": "one complete new-seed observation/audit generation and all policy outputs; selected/refit models retrained from stored development paths",
+      "external_validation": false
+    },
+    "physical": {
+      "status": "passed",
+      "checks": {
+        "unique_grain_and_all_16_final_seeds": true,
+        "budget_anchor_and_constraint_invariants": true,
+        "policy_footprint_counts_match_all_costs": true,
+        "all_final_audit_count_df_contracts": true,
+        "covered_event_implies_safe_menu_selection": true,
+        "no_population_mae_certificate_claim": true,
+        "every_model_and_plan_locked_before_audit": true,
+        "selection_is_locked_development_only": true,
+        "primary_unit_is_seed_not_raw_rows": true,
+        "harmful_and_zero_geometry_calibration_present": true,
+        "first_seed_and_all_calibration_independent_process_replay": true
+      },
+      "n_checks": 11,
+      "n_raw_performance_rows": 13440,
+      "n_certificate_rows": 8640,
+      "n_final_seeds": 16,
+      "n_primary_comparisons": 5,
+      "supported_contract_rows": 4608,
+      "supported_event_failures": 76,
+      "supported_harmful_adoptions": 0,
+      "replay_scope": "All16 final performance seeds and all calibration trials independently rerun; byte-identical numerical files",
+      "replay_checks": {
+        "per_seed.csv": true,
+        "certificates.csv": true,
+        "candidate_bounds.csv": true,
+        "audit_plans.csv": true,
+        "menu_audit.csv": true,
+        "query_ledger.csv.gz": true,
+        "policy_footprints.csv.gz": true,
+        "independent_calibration.csv": true,
+        "calibration_trials.csv.gz": true,
+        "calibration_plan_lock.json": true,
+        "model_locks/seed_84103.json": true
+      },
+      "locked_source_and_dependencies_unchanged": true,
+      "max_anchor_change": 0.0,
+      "minimum_constraint_slack": -5.551115123125783e-17,
+      "result_hashes": {
+        "RUN.json": "f8cff4fba3b01b81286d9e30f6308c998ac13f1dd05905b0e04c51d9c3370d4e",
+        "aggregate.csv": "b22dc2f313726b6bcb77a98f888cf0a6908103220bbe4893267e66e12c7b23a9",
+        "audit_plans.csv": "6f520a563207860e77ff29160dc327255a542feb635e2607eda33b132ae6b5ae",
+        "calibration_plan_lock.json": "1d4ea05e4e442794709799d7beaa37867007014ba94d09cc4542e22258b87867",
+        "calibration_trials.csv.gz": "0721a68d3703a0b9470ef4f99f268498352c033321dc4117a4df908fd92c147e",
+        "candidate_bounds.csv": "73f3e603baa7d21492703a08714278477893dbde1f3cc7e07f9121a6d0d70d64",
+        "certificates.csv": "ebc6f4e1a37ac22a171bd16ce637dff0930508fb0464df074245685aba41bf0a",
+        "independent_calibration.csv": "34bcf39bb387c162d583a07b6a50e344fb3d218edd45feebf1c7323e5f6e9771",
+        "macro_per_seed.csv": "c399357420def2239ad99265ddcb0414a2c884decb6b16fe75833949ac89ade0",
+        "menu_audit.csv": "7256fa456fc00a8fdf8a23f8f12d71bf77e6dc9e65abfe1dedea1b903d8abd5e",
+        "model_locks/seed_84103.json": "14bc9189d261551d133bbeb1987248f648e3c7641ae5609eda0763cf88abbf8c",
+        "model_locks/seed_84240.json": "4b81192e1f1a87e5973addd4b9f093029332c2bea07f94bf27629fc393617c4b",
+        "model_locks/seed_84377.json": "1398d78e02aa8677224afbe5980a980eb2763bc8ed7ba294bd929d26bbdd0ec3",
+        "model_locks/seed_84514.json": "6b531aea68dc371693dc4c6afd9375a41303e22ad29c07348dd5970f24b29835",
+        "model_locks/seed_84651.json": "7e2c66237faec42d536cec28a8a3eda074d5306c936301ea9a7cbb152c2ed489",
+        "model_locks/seed_84788.json": "3ac606f5c4c45db216399d74115702922fd6d9f3a30011e4a53f7dbb47f73157",
+        "model_locks/seed_84925.json": "7bab286ead73fe959a73ecf5c639532f1ad9ee306125379c32b64447239fb7fd",
+        "model_locks/seed_85062.json": "cff634fec51d88b6c73ae146ea503ca6c154d75e5a9d87c820b04c0e5a9d1836",
+        "model_locks/seed_85199.json": "1b8f3af7a4e2e43fd1cef800e5861d5165642407505a51ee9412fcffc813abc7",
+        "model_locks/seed_85336.json": "ea38d7f82f6bbfc6ebfa027cd6e0d97b1d58a6c19215c12578f8499cf4a17256",
+        "model_locks/seed_85473.json": "bcf61ebcead6f5b5273b9e04a074f4e1d80827a04d12ddaee8edc6b70bf416fd",
+        "model_locks/seed_85610.json": "ea934e4e9307370c6825159bdea9143d61977609444fc3afed8e85fa8706d448",
+        "model_locks/seed_85747.json": "c98c8b2b75f65f90e7bf270ca5990ebe0daa363733f6c8cfd8c7634955b93282",
+        "model_locks/seed_85884.json": "5c928e1c7e0c0adf269dd45b8e030fc69330b2bb4effd5ffabb2a193e66ffc38",
+        "model_locks/seed_86021.json": "5359f2973a2fd574173fe6e41eec8a6bdfdec3d4a62afdbc32564f09969195e0",
+        "model_locks/seed_86158.json": "106462d9b00dc2dd51625e4ca75917546d6c0a6717659965d8d708298b05ba87",
+        "models.json": "de2a8081716b2b523225671ebb6e2d85e3dac2728932c2aa8447c9305d45c3fb",
+        "per_seed.csv": "e6d718c745e1c2fedb17ab6e112cb6a7f797081aa9b2351b7c7729d476872f46",
+        "policy_footprints.csv.gz": "b472a0167ebfff00a5e20629563e36f74b64fd5ef28fc325369a513fe2929219",
+        "primary_comparisons.csv": "51cf563f7adbd4fc26ebb3dd9cdacae126b175d2f0784f0452d9e85b90133fc2",
+        "query_ledger.csv.gz": "6483b18cf2e738f406abcaf1d085155a67b0662a3268f3f00e921cded2128735"
+      },
+      "full_replay_verification": "FULL_REPLAY_VERIFICATION.json",
+      "full_replay_byte_identical_files": 30
+    },
+    "twinresolve": {
+      "passed": true,
+      "prediction_metric_checks": 17920,
+      "independent_statistic_checks": 128,
+      "locked_files": 6,
+      "exact_reproduction_checks": 134,
+      "optimizer_rows": 10560,
+      "optimizer_failures": 0,
+      "all_updates_matured_and_issued": true,
+      "warnings": [
+        "conditional versus global also changes penalty; not pure feature ablation",
+        "development choice failed external transfer; retain latent direct",
+        "inherited unused protocol fields clarified separately"
+      ]
+    }
+  },
+  "independent_reviews": {
+    "deviceguard": {
+      "status": "passed_with_scope_limits",
+      "checks": {
+        "all7680_rows_total_cost_J_and_caps_recomputed": true,
+        "all_audit_receipts_unique_label_costs_and_prospective_batches": true,
+        "policy_upfront_fees_match_paid_bank_or_zero_rejection": true,
+        "primary_slice_monitor_query_overlap_label_dedup_and_pending_costs": true,
+        "settled_update_times_and_final_stream_ledger_match": true,
+        "paid_audit_and_monitor_actual_gain_identity": true,
+        "all_batch_metadata_available_contract_predates_v11": true,
+        "unrequested_private_payload_poison_invariant": true,
+        "future_private_payload_pre_maturity_invariant": true,
+        "locked_scientific_sources_unchanged": true
+      },
+      "n_checks": 10,
+      "raw_rows": 7680,
+      "audit_rows": 159616,
+      "monitor_logged_rows": 38880,
+      "max_receipt_error": 0.0,
+      "max_monitor_cost_error": 0.0,
+      "information_probes": {
+        "unrequested_private_payload_poison_invariant": true,
+        "future_private_payload_cannot_change_pre_maturity_decisions": true,
+        "unchanged_public_batch_metadata": true,
+        "requested_positions": 192,
+        "unique_purchased_labels": 96,
+        "total_cases": 9216,
+        "probe_is_not_extra_performance_seed": true
+      },
+      "batch_contract_evidence": {
+        "8": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+        "9": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+        "10": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases.",
+        "11": "normal/stale/missing are counterfactual states; no end-to-end chronological meter forecasting claim. All batch metadata is stipulated known; no query reuse across evaluation cases."
+      },
+      "findings": {
+        "initial_metadata_concern_resolved": "Review initially flagged all-future-metadata ranking as noncausal under strict streaming. v8/v9/v10 and the already locked v11 counterfactual_scope explicitly stipulate all batch metadata known; no posthoc contract expansion was made.",
+        "real_limit": "Known batch metadata includes later-case old readings/features; these results are not an end-to-end online meter service with metadata arriving only at its cutoff.",
+        "private_payload": "Query readings only requested positions; target y only requested pending labels after maturity. Controlled poison and future-value perturbation tests passed.",
+        "accounting_scope": "Monitor raw logs cover budget.5,price.02 for all response types; all7680 rows have arithmetic ledger checks, but non-primary monitor purchase IDs are not saved individually.",
+        "simulation_vs_service": "study_seed precomputes shared counterfactual audit banks and fits before per-policy screens; rejected policies are not charged or dependent on these values, but this is not a deployed callback-materialization service demonstration.",
+        "trigger_reservation": "remaining_monitor=3*(maximum_total_queries-actual_queries_so_far) conservatively keeps skipped past trigger queries reserved. It is budget-safe but does not fully recycle trigger savings; selected periodic policy is unaffected.",
+        "guarantees": "Ridge, EVSI allocation and household sandwich SE are heuristics. New target audit/monitor labels are not an end-to-end DP mechanism. Waiting opportunity cost excluded.",
+        "result_status": "Selected periodic monitored candidate fails locked promotion; no success/default claim. Retained baseline comparisons and all failures remain visible."
+      },
+      "final_summary": {
+        "candidate": "conditional_adaptive_monitor",
+        "raw_rows": 7680,
+        "seed_count": 16,
+        "primary_comparisons": 11,
+        "promotion_pass": false,
+        "stable_percent_vs_sensitivity": {
+          "ar1": 0.8410383614571693,
+          "seasonal": 1.1433464342976318
+        },
+        "current_and_after_audit_percent_vs_none": {
+          "post_sentinel_shift": 1.9307995507675813,
+          "after_current_audit_shift": 12.485727011777259
+        },
+        "selected_macro_J": 0.5527534958838939,
+        "sensitivity_macro_J": 0.5673094254530643,
+        "v10_macro_J": 0.5504250121673022,
+        "final_tuning": false,
+        "independent_unit": "RNG seed; 5 conditions averaged within seed",
+        "risk_certificate": false
+      }
+    },
+    "market": {
+      "status": "passed_with_documentation_erratum",
+      "checks": {
+        "all32_checkpoint_native_MAE_and_state_contributions_recomputed": true,
+        "four_shared_label_paths_weighted_not_counted_as_independent": true,
+        "all32_recorded_chronology_and_target_purge_boundaries": true,
+        "full_legacy_exact_frozen_v10_function_identity_first_bank": true,
+        "first_bank_all_six_forecasts_independently_refit_exactly": true,
+        "test_label_perturbation_leaves_all_forecasts_identical": true,
+        "all_four_primary_contrasts_practical_bounds_and_Holm_independently_recomputed": true,
+        "router_native_MAE_identity_including_signed_and_zero_directions": true,
+        "locked_source_unchanged_after_independent_review": true
+      },
+      "n_checks": 9,
+      "checkpoints_checked": 32,
+      "primary_rows_checked": 4,
+      "max_saved_MAE_recalculation_error": 3.885780586188048e-15,
+      "max_state_recalculation_error": 5.551115123125783e-17,
+      "inherited_primary_metric_values": [
+        "standardized_target_MSE"
+      ],
+      "findings": {
+        "metadata_erratum": "Checkpoint data.primary_metric retains inherited standardized_target_MSE; actual saved/computed metric is next-hour mean-power native MAE in kW. Original metadata preserved.",
+        "router_attribution": "Residual input vs residual state does not show t-significant improvement and is slightly worse; state vs global is also slightly worse. The1.87% package gain versus full legacy is not isolated evidence for input routing.",
+        "final_labels": "Test native and standardized labels perturbed at fixed observable features; all six forecast arrays unchanged for independently rebuilt first bank.",
+        "upstream": "Full legacy uses original full gate; early legacy is frozen before residual fit. Null residual gate returns early, not full legacy.",
+        "honesty": "Chronological holdout residuals, not rolling-refit cross-fitting. No universal risk guarantee from block-SE heuristic gate.",
+        "external_validity": "One household, same2009/2010 targets already examined in v10;16 computational seeds conditional on fixed target series, four paths share labels.",
+        "selection": "Tetouan-only variant selection, but selected median3 development max-zone mean ratio1.1572 shows heterogeneous development outcomes; no all-zone robustness claim.",
+        "lock_scope": "Market source lock covers local source/protocol/selected parameters/stats; old dependencies and raw input immutability require the root restored-baseline hash audit.",
+        "review_scope": "All32 saved checkpoint losses and recorded boundaries; one full upstream refit and label-perturbation test, not32 independent retrainings.",
+        "final_changes": "No source, checkpoint or final performance/statistical output modified."
+      },
+      "source_hashes": {
+        "v11/market/methods.py": "89b53b0720bf4d902038201a60defb66e9678a1a88f88f5274548f194b5f314e",
+        "v11/market/run.py": "1679666848d07fcb1087aec13656515aae04f61fbc25036e263f3402178c2a03",
+        "v11/market/test_contracts.py": "627ef7b0bd4638385d05ab6acb704280a74d9fcdbc05506da0d24578e818de5c",
+        "v11/market/protocol.json": "e608d86377fbb975858769263bca97fc7e92209e5426bbc816521463aaf5dfdb",
+        "v11/integration/stats.py": "ed4e0d0676e55c5a1da2e7e0521c548ff4033915d0dd986b71cb5bedd25b3784",
+        "v11/market/selected_parameters.json": "d0b8f765f9d5655332a7667b814e57ff2a96d82834aabd01b330686f9590263a"
+      }
+    },
+    "twinresolve": {
+      "reviewer": "SignalForge implementation agent, separate readonly review of TwinResolve",
+      "reviewed_at_utc": "2026-11-27T08:04:22.351682+00:00",
+      "blocking_code_error_found": false,
+      "scientific_sources_or_final_results_modified": false,
+      "source_hashes_match": true,
+      "reviewed_source_hashes": {
+        "v11/twinresolve/methods.py": "d9e79976e0cde63aa76a7f3123a99117b33346b5ee4abad94fb9e783f28e799a",
+        "v11/twinresolve/run.py": "e578323d7751035491b81262e428d6f7c0b72a6e802b99c656e8087e3f971654",
+        "v11/twinresolve/test_contracts.py": "8f4491332c7bc3f52a1ac103971a95f1c33f6061f5a93660c89bc4dc8aab07d4",
+        "v11/twinresolve/protocol.json": "f27d20e41cc33aa1b8c3c2107276ebb1416e45ce05fc6d86c7f7346e655d5c28",
+        "v11/integration/stats.py": "ed4e0d0676e55c5a1da2e7e0521c548ff4033915d0dd986b71cb5bedd25b3784",
+        "v11/twinresolve/selected_parameters.json": "83674f1e786a99cec6bf0775f595b321836a9c039bb88ab1e4a30c3165191a8e"
+      },
+      "independent_fixture_checks": {
+        "seed": 1872026,
+        "rows_per_gradient_fixture": 47,
+        "finite_difference_step": 1e-07,
+        "gradient_max_abs_error_unconstrained": 2.0745738460448138e-10,
+        "gradient_max_abs_error_support_crossing_clipping": 5.210472053818194e-10,
+        "future_lag2_release_feature_poison_invariance": true,
+        "scope": "piecewise numerical derivative away from exact kinks; not global optimizer proof"
+      },
+      "confirmed_contracts": [
+        "native-unit pinball and penalty scaling",
+        "support then endpoint sorting",
+        "current lag2 release only",
+        "frozen issue-time endpoints/scale/features",
+        "mature final labels at24 clocks",
+        "minimum64valid actuallyissued labels",
+        "cold start exactzero",
+        "same-information latentdirect strong baseline",
+        "development-only parameter selection"
+      ],
+      "optimizer_evidence": {
+        "recorded_rows": 10560,
+        "distinct_rows_excluding_method_alias": 7040,
+        "reported_nonconvergence": 0,
+        "max_training_penalized_objective_minus_zero": -8.244589332684349e-06,
+        "future_performance_guarantee": false
+      },
+      "interpretation_limits": [
+        "conditional penalty.1 versus global penalty.02 confounds feature and regularization contributions",
+        "latent_selected and latent_pinball_global are identical cached method aliases",
+        "first fit clock111 means87initial scored predictions are uncorrected; first120guard mostly covers coldstart",
+        "fixed previous one-household target series and base models reused; only release/random seeds new",
+        "16seeds, conditions averaged withinseed, separate Holm4 by track; not independent rows",
+        "inherited protocol fields for oldseeds/v10write/minimumhalfwidth are stale or inactive; actualrun uses final_seeds andv11",
+        "alpha.2 fixed matches hard-coded pinball quantiles.1/.9; generic alpha behavior unverified"
+      ],
+      "recommendation": "retain latent_direct; do not retune selected method on final results; qualify conditional-v-global attribution",
+      "root_separate_validation": "full raw recomputation and first-seed regeneration performed/reported separately by integration owner"
+    }
+  },
+  "physical_full_replay": {
+    "status": "passed",
+    "independent_process": "All16 final performance seeds and all fixed-geometry calibration trials",
+    "byte_identical_files": 30,
+    "checks": {
+      "calibration_trials.csv.gz": true,
+      "per_seed.csv": true,
+      "calibration_plan_lock.json": true,
+      "query_ledger.csv.gz": true,
+      "models.json": true,
+      "policy_footprints.csv.gz": true,
+      "certificates.csv": true,
+      "primary_comparisons.csv": true,
+      "aggregate.csv": true,
+      "candidate_bounds.csv": true,
+      "macro_per_seed.csv": true,
+      "menu_audit.csv": true,
+      "audit_plans.csv": true,
+      "independent_calibration.csv": true,
+      "model_locks/seed_84514.json": true,
+      "model_locks/seed_85199.json": true,
+      "model_locks/seed_86158.json": true,
+      "model_locks/seed_84103.json": true,
+      "model_locks/seed_84925.json": true,
+      "model_locks/seed_85062.json": true,
+      "model_locks/seed_85336.json": true,
+      "model_locks/seed_84377.json": true,
+      "model_locks/seed_85473.json": true,
+      "model_locks/seed_85610.json": true,
+      "model_locks/seed_84651.json": true,
+      "model_locks/seed_85884.json": true,
+      "model_locks/seed_85747.json": true,
+      "model_locks/seed_86021.json": true,
+      "model_locks/seed_84788.json": true,
+      "model_locks/seed_84240.json": true
+    },
+    "source_or_parameter_changes": false,
+    "new_statistical_samples": false,
+    "excluded": [
+      "RUN.json contains runtime and completion timestamp"
+    ]
+  },
+  "device_full_first_seed_replay": {
+    "seed": 81103,
+    "independent_full_generator_replay": true,
+    "compared_numeric_csv": 8,
+    "all_identical": true,
+    "files": [
+      {
+        "file": "audit_allocations.csv",
+        "original_sha256": "91c67b982a8772e4ba56468cf459ebcdca82aa8b02687585813fb6ebd45627ab",
+        "replay_sha256": "91c67b982a8772e4ba56468cf459ebcdca82aa8b02687585813fb6ebd45627ab",
+        "byte_identical": true
+      },
+      {
+        "file": "audit_queries.csv",
+        "original_sha256": "5286e21b8f17f2773ee4c6833af3ddb17d9d023bdcd8abcab8a55cfba66cc2da",
+        "replay_sha256": "5286e21b8f17f2773ee4c6833af3ddb17d9d023bdcd8abcab8a55cfba66cc2da",
+        "byte_identical": true
+      },
+      {
+        "file": "model_audits.csv",
+        "original_sha256": "1bab43cb0ee4ffd82f07e9009e33fe7aa75bd2b0aafa737cfd864443f9e56002",
+        "replay_sha256": "1bab43cb0ee4ffd82f07e9009e33fe7aa75bd2b0aafa737cfd864443f9e56002",
+        "byte_identical": true
+      },
+      {
+        "file": "monitor_queries.csv",
+        "original_sha256": "2c6500dd1fbf407eeef30724bf330550104bf9f2ede5c9c3c9b3324a7cb57c41",
+        "replay_sha256": "2c6500dd1fbf407eeef30724bf330550104bf9f2ede5c9c3c9b3324a7cb57c41",
+        "byte_identical": true
+      },
+      {
+        "file": "monitor_updates.csv",
+        "original_sha256": "95a2770f4ff683da2174ed72cb609ca42ca85c774f054ec1525d9ca3290ace57",
+        "replay_sha256": "95a2770f4ff683da2174ed72cb609ca42ca85c774f054ec1525d9ca3290ace57",
+        "byte_identical": true
+      },
+      {
+        "file": "per_seed.csv",
+        "original_sha256": "ce34a5f5ec1bb6b275203cff775d3b0976de43204a5450d1124395169681ee9c",
+        "replay_sha256": "ce34a5f5ec1bb6b275203cff775d3b0976de43204a5450d1124395169681ee9c",
+        "byte_identical": true
+      },
+      {
+        "file": "receipts.csv",
+        "original_sha256": "b8c12ca18939254d8c6f0802bee4727698e582f1f2a2719a66c081fb5ff0495a",
+        "replay_sha256": "b8c12ca18939254d8c6f0802bee4727698e582f1f2a2719a66c081fb5ff0495a",
+        "byte_identical": true
+      },
+      {
+        "file": "stream_trace.csv",
+        "original_sha256": "49a6e9bec04e4e39cc92a62e3157b80ab6fbd596d756f7e408afc08e325d160a",
+        "replay_sha256": "49a6e9bec04e4e39cc92a62e3157b80ab6fbd596d756f7e408afc08e325d160a",
+        "byte_identical": true
+      }
+    ],
+    "scope": "first final seed only, all5conditions3responses4price-budgetsettings8policies; full generated observations and policy decisions rerun",
+    "new_statistical_units": 0,
+    "external_environment": false
+  },
+  "no_final_result_retuning": true,
+  "no_external_deployment": true,
+  "cpu_only": true,
+  "threads_per_process": 1,
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  },
+  "interpretation": [
+    "Repeated conditions are aggregated within seed",
+    "External household targets reused from v10",
+    "Physical fixed-menu MSE certificate is not continuous MAE/hardware guarantee",
+    "Device metadata entire batch predeclared known",
+    "Signal risk certification does not certify total cost",
+    "Twin selected/global are aliases,7040unique fits"
+  ],
+  "file_preview_generated": false
+}

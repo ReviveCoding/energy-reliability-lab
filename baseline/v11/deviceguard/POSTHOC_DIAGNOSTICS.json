@@ -1,0 +1,43 @@
+{
+  "posthoc": true,
+  "not_used_for_selection_or_tuning": true,
+  "post_sentinel_shift": [
+    {
+      "policy": "audit_gate_mean",
+      "purchase_seeds": 0,
+      "mean_purchases": 0.0,
+      "mean_MSE_difference_none": 0.0,
+      "mean_J_difference_none": 0.00041056315104164715,
+      "mean_price_component": 0.0004105631510416312
+    },
+    {
+      "policy": "conditional_fixed",
+      "purchase_seeds": 8,
+      "mean_purchases": 1589.5625,
+      "mean_MSE_difference_none": 0.010671316051075096,
+      "mean_J_difference_none": 0.011944272051509122,
+      "mean_price_component": 0.0012729560004339938
+    },
+    {
+      "policy": "conditional_adaptive",
+      "purchase_seeds": 8,
+      "mean_purchases": 2268.4375,
+      "mean_MSE_difference_none": 0.011076479283584267,
+      "mean_J_difference_none": 0.0125968989341919,
+      "mean_price_component": 0.0015204196506076002
+    },
+    {
+      "policy": "conditional_adaptive_monitor",
+      "purchase_seeds": 8,
+      "mean_purchases": 1712.25,
+      "mean_MSE_difference_none": 0.010676534905562932,
+      "mean_J_difference_none": 0.012199701138201825,
+      "mean_price_component": 0.0015231662326388375
+    }
+  ],
+  "monitor_vs_adaptive_macro_decomposition": {
+    "mse_mean": -0.0006750333334948136,
+    "price_component": -0.00042819552951390904,
+    "total_objective_mse_plus_price": -0.001103228863008697
+  }
+}

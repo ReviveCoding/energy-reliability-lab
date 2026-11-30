@@ -1,0 +1,12 @@
+{
+  "chosen": "separated_ridge_200.0",
+  "criterion": "equal validation seeds x10 cells x3 delays at cap512",
+  "scores": {
+    "separated_ridge_10.0": 1.1168185925209173,
+    "separated_ridge_200.0": 1.1165578185038167,
+    "separated_ridge_50.0": 1.1167527467001965
+  },
+  "selection_seed_count": 16,
+  "test_results_seen": false,
+  "fixed_candidate_learning_targets_zero": true
+}

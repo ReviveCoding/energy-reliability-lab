@@ -1,0 +1,11 @@
+{
+  "frozen_utc": "2026-11-27T07:51:11.007477+00:00",
+  "test_results_seen": false,
+  "source_lock_sha256": "97d6747ece97f8a65700f2b1e39ece95d1c4bc47da1d53d36fe43844fe1a1034",
+  "model_sha256": {
+    "development/models.json": "86e5cf42af06c6b63e29377684af559e582ddcf26501dfb232b4a0516f45fe99",
+    "development/selected_model.json": "0f225a005a0642eadf0590c5158bc7caf8d6e334e7153f8d50ad6bf170486571",
+    "development/refit_v9_models.json": "ee52fa4c91b04d058f9a6926a4e636516459a423f3a4ba5bdfa2367e0e7e579d",
+    "development/selection.json": "77f64b5b7146f39fdbbb79e88a9ca4518fa33723a3417ebca1d5884fd10a1e02"
+  }
+}

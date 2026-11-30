@@ -1,0 +1,25 @@
+test_clipping_only_changes_update (__main__.AggregationContracts.test_clipping_only_changes_update) ... ok
+test_convex_support_floor_and_original_score (__main__.AggregationContracts.test_convex_support_floor_and_original_score) ... ok
+test_future_final_first_affected_clock (__main__.AggregationContracts.test_future_final_first_affected_clock) ... ok
+test_hint_replacement_and_expiry (__main__.AggregationContracts.test_hint_replacement_and_expiry) ... ok
+test_missing_targets_preserve_time (__main__.AggregationContracts.test_missing_targets_preserve_time) ... ok
+test_nonoptimistic_never_reads_provisionals (__main__.AggregationContracts.test_nonoptimistic_never_reads_provisionals) ... ok
+test_unreleased_provisional_first_affected_clock (__main__.AggregationContracts.test_unreleased_provisional_first_affected_clock) ... ok
+test_updates_use_original_issued_intervals (__main__.AggregationContracts.test_updates_use_original_issued_intervals) ... ok
+test_exact_frozen_references_and_source_poisoning (__main__.SourceContracts.test_exact_frozen_references_and_source_poisoning) ... ok
+test_meter_endpoint_mask (__main__.SourceContracts.test_meter_endpoint_mask) ... ok
+test_predictor_lag_availability (__main__.SourceContracts.test_predictor_lag_availability) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.131s
+
+OK
+
+test_deleted_phase_cells_cannot_disappear_from_mean (__main__.MissingEvidenceContracts.test_deleted_phase_cells_cannot_disappear_from_mean) ... ok
+test_empty_phase_fails_without_nan_json (__main__.MissingEvidenceContracts.test_empty_phase_fails_without_nan_json) ... ok
+test_missing_full_cell_blocks_primary_and_tail_claim (__main__.MissingEvidenceContracts.test_missing_full_cell_blocks_primary_and_tail_claim) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.034s
+
+OK

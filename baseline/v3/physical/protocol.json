@@ -1,0 +1,116 @@
+{
+  "version": "3.0",
+  "status": "precommitted pilot; v2 informed hypotheses, new data seeds",
+  "seed_entropy": 2026112403,
+  "seeds": [
+    101,
+    113,
+    127,
+    139,
+    151,
+    163,
+    179,
+    191
+  ],
+  "mechanisms": {
+    "no_order_effect": 0.0,
+    "original_weak": 1.0,
+    "strong_order": 3.0
+  },
+  "teacher_definition": "Scale every SOC-dependent deviation from its SOC=0.5 efficiency, then clip to [0.80,0.98]; strength 1 equals immutable v1. Strength 0 is state-independent, including degraded cells.",
+  "total_budgets": [
+    48,
+    96,
+    144
+  ],
+  "primary_budget": 144,
+  "budget_allocation": "Split arms: diagnostic B/3, ordinary fit B/3, independent admission B/3. Diagnostic labels also fit the new direction. Full-fit controls use B ordinary queries. Frozen baseline uses 0.",
+  "candidate_pairs": 512,
+  "unlabeled_design_pairs": 384,
+  "test_pairs_per_cell": 512,
+  "pair_noise_std_kwh": 0.04,
+  "witness_margin": 0.95,
+  "diagnostic_alpha": 0.025,
+  "admission_family_alpha": 0.025,
+  "practical_mse_margin_kwh2": 1e-05,
+  "new_direction_penalties": [
+    1.0,
+    4.0,
+    16.0
+  ],
+  "default_new_direction_penalty": 4.0,
+  "cells": [
+    "matched",
+    "temperature_only",
+    "degradation_only",
+    "temperature_and_degradation"
+  ],
+  "source_only": "All fitting, diagnostic and admission pairs are nondegraded T in [8,32], diagnostic T=20. No target labels. Test has same mechanism strength with crossed temperature/degradation shifts.",
+  "residualization": "Unlabeled source design bank; Moore-Penrose projection. Transformed penalty preserves raw area ridge at penalty1. Larger area penalties are explicit changed priors.",
+  "admission": "Three candidate penalties fitted without admission labels. Paired squared loss vs old split on independent noisy admission pairs, one-sided t UCB with Bonferroni3. Choose smallest accepted UCB only if UCB < -margin. Diagnostic gate is two-sided known-sigma normal. t gate is approximate, not theorem.",
+  "graybox": "3-parameter anchor-preserving correction: D, C*temperature_centered, D*temperature_centered. Charge constant fixed by hard anchors. Efficiency bounds enforced at T=8,43 with convex linear constraints. Same old-TED queries as old_all_fit, no SOC function copied from teacher.",
+  "known_anchor_exception": "Original pure-charge anchors retained exactly; 0.8kW path ends at 9.464kWh and exceeds 9kWh operating limit. Never treated as safe control evidence.",
+  "methods": [
+    "frozen_base",
+    "old_split",
+    "always_area_split",
+    "detect_only_area",
+    "admit_only_area",
+    "detect_admit_area",
+    "old_all_fit",
+    "area_all_fit",
+    "residual_shrink_all_fit",
+    "graybox_all_fit"
+  ],
+  "paired_contrasts": [
+    [
+      "detect_admit_area",
+      "old_split"
+    ],
+    [
+      "detect_admit_area",
+      "always_area_split"
+    ],
+    [
+      "detect_admit_area",
+      "detect_only_area"
+    ],
+    [
+      "detect_admit_area",
+      "admit_only_area"
+    ],
+    [
+      "detect_admit_area",
+      "old_all_fit"
+    ],
+    [
+      "detect_admit_area",
+      "area_all_fit"
+    ],
+    [
+      "old_split",
+      "old_all_fit"
+    ],
+    [
+      "residual_shrink_all_fit",
+      "area_all_fit"
+    ],
+    [
+      "graybox_all_fit",
+      "old_all_fit"
+    ],
+    [
+      "graybox_all_fit",
+      "area_all_fit"
+    ]
+  ],
+  "evaluation": "All methods/cells/budgets retained. Mean paired-response MAE primary, MSE and trajectory error secondary, raw constraints reported without clipping. Paired t intervals descriptive across8 seeds; no familywise significance claims across all reported comparisons.",
+  "no_post_test_tuning": true,
+  "primary_references": [
+    "https://arxiv.org/abs/2502.05372",
+    "https://arxiv.org/abs/2504.20319",
+    "https://arxiv.org/abs/1603.03788",
+    "https://doi.org/10.1016/j.apenergy.2023.121974",
+    "https://arxiv.org/abs/2110.01052"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "calibration": {
+    "independent_trials_per_noise": 20000,
+    "maximum_family_upper": 0.0013664190174691097,
+    "passed": true,
+    "required_comparisons": 60,
+    "scope": "fixed geometric templates; no continuous-domain or hardware certificate",
+    "status": "complete"
+  },
+  "certificate_harm_count": 0,
+  "complete_baseline_inventory": {
+    "methods_by_contract": {
+      "corr": [
+        "cellwise_observed",
+        "family_audit",
+        "frozen_base",
+        "hierarchical",
+        "legacy_block3",
+        "safe",
+        "stability",
+        "target108_block3",
+        "target108_unchecked",
+        "target144_unchecked",
+        "target36_unchecked",
+        "target72_block3",
+        "target72_unchecked",
+        "v12_gray7",
+        "v12_weighted"
+      ],
+      "iid": [
+        "cellwise_observed",
+        "family_audit",
+        "frozen_base",
+        "hierarchical",
+        "legacy_joint",
+        "safe",
+        "stability",
+        "target108_unchecked",
+        "target144_unchecked",
+        "target36_unchecked",
+        "target72_unchecked",
+        "v12_gray7",
+        "v12_weighted"
+      ]
+    },
+    "passed": true,
+    "supplement_additional_independent_seeds": 0,
+    "supplement_rows": 3360,
+    "total_performance_rows": 13440
+  },
+  "constraints_and_anchors": true,
+  "continuous_MAE_harm_vs_frozen": {
+    "hierarchical": 0,
+    "safe": 0,
+    "v12_gray7": 0
+  },
+  "exact_cost_and_unique_ledger": true,
+  "historical_files_unchanged": 762,
+  "historical_v13_exact_comparator": "NOT_VERIFIED_PENDING_ORIGINAL_SOURCE",
+  "no_covered_event_harm": true,
+  "passed": true,
+  "performance_rows": 10080,
+  "pre_audit_locks": true,
+  "primary": [
+    {
+      "candidate": "safe",
+      "candidate_mean": 0.027876256559824623,
+      "ci95_high": 0.0009326406451177608,
+      "ci95_low": 0.00022796104963511058,
+      "contract": "iid",
+      "difference": 0.0005803008473764357,
+      "family": "physical_v14_two_contracts",
+      "losses": 7,
+      "n": 8,
+      "p_sign": 0.0703125,
+      "p_sign_holm": 0.140625,
+      "p_t": 0.005940695317971599,
+      "p_t_holm": 0.011881390635943198,
+      "performance_gate_passed": false,
+      "phase": "selection",
+      "practical_margin": 0.01,
+      "practical_simultaneous95_high": 0.0012018171597017516,
+      "reference": "v12_gray7",
+      "reference_mean": 0.027295955712448187,
+      "relative_change_percent": 2.1259590742660546,
+      "ties": 0,
+      "wins": 1
+    },
+    {
+      "candidate": "safe",
+      "candidate_mean": 0.02726224312476499,
+      "ci95_high": 0.0009387194136180125,
+      "ci95_low": -0.00030140413899517736,
+      "contract": "corr",
+      "difference": 0.0003186576373114176,
+      "family": "physical_v14_two_contracts",
+      "losses": 7,
+      "n": 8,
+      "p_sign": 0.0703125,
+      "p_sign_holm": 0.140625,
+      "p_t": 0.26367798394966013,
+      "p_t_holm": 0.26367798394966013,
+      "performance_gate_passed": false,
+      "phase": "selection",
+      "practical_margin": 0.01,
+      "practical_simultaneous95_high": 0.0011905841460314705,
+      "reference": "v12_gray7",
+      "reference_mean": 0.02694358548745357,
+      "relative_change_percent": 1.182684603947022,
+      "ties": 0,
+      "wins": 1
+    }
+  ],
+  "promotion": {
+    "corr": false,
+    "iid": false
+  },
+  "promotion_scope": "development_only",
+  "seeds": 8,
+  "support_fallback_rate": 0.0
+}

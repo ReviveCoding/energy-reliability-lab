@@ -1,0 +1,7 @@
+{
+  "issue": "Single-seed diagnostic summary has undefined variance and invalid inferential placeholders",
+  "first_replay_files_preserved": true,
+  "affects_final_n16_statistics": false,
+  "resolution": "All16 seeds independently replayed; every numerical artifact identical. Do not interpret reproduction_first primary statistics.",
+  "algorithm_source_or_final_results_modified": false
+}

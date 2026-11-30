@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Large data and generated artifacts
+data/
+checkpoints/
+artifacts/
+results/
+reproduction_*/
+*.npz
+*.joblib
+*.pt
+*.pth
+*.pkl
+*.csv.gz
+*.parquet
+*.zip
+
+# Preserve small locked comparison and manifest files when explicitly force-added.
+
+!baseline/**/
+!baseline/**/*
+!baseline/data/
+!baseline/data/*

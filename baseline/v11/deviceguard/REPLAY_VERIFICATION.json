@@ -1,0 +1,59 @@
+{
+  "seed": 81103,
+  "independent_full_generator_replay": true,
+  "compared_numeric_csv": 8,
+  "all_identical": true,
+  "files": [
+    {
+      "file": "audit_allocations.csv",
+      "original_sha256": "91c67b982a8772e4ba56468cf459ebcdca82aa8b02687585813fb6ebd45627ab",
+      "replay_sha256": "91c67b982a8772e4ba56468cf459ebcdca82aa8b02687585813fb6ebd45627ab",
+      "byte_identical": true
+    },
+    {
+      "file": "audit_queries.csv",
+      "original_sha256": "5286e21b8f17f2773ee4c6833af3ddb17d9d023bdcd8abcab8a55cfba66cc2da",
+      "replay_sha256": "5286e21b8f17f2773ee4c6833af3ddb17d9d023bdcd8abcab8a55cfba66cc2da",
+      "byte_identical": true
+    },
+    {
+      "file": "model_audits.csv",
+      "original_sha256": "1bab43cb0ee4ffd82f07e9009e33fe7aa75bd2b0aafa737cfd864443f9e56002",
+      "replay_sha256": "1bab43cb0ee4ffd82f07e9009e33fe7aa75bd2b0aafa737cfd864443f9e56002",
+      "byte_identical": true
+    },
+    {
+      "file": "monitor_queries.csv",
+      "original_sha256": "2c6500dd1fbf407eeef30724bf330550104bf9f2ede5c9c3c9b3324a7cb57c41",
+      "replay_sha256": "2c6500dd1fbf407eeef30724bf330550104bf9f2ede5c9c3c9b3324a7cb57c41",
+      "byte_identical": true
+    },
+    {
+      "file": "monitor_updates.csv",
+      "original_sha256": "95a2770f4ff683da2174ed72cb609ca42ca85c774f054ec1525d9ca3290ace57",
+      "replay_sha256": "95a2770f4ff683da2174ed72cb609ca42ca85c774f054ec1525d9ca3290ace57",
+      "byte_identical": true
+    },
+    {
+      "file": "per_seed.csv",
+      "original_sha256": "ce34a5f5ec1bb6b275203cff775d3b0976de43204a5450d1124395169681ee9c",
+      "replay_sha256": "ce34a5f5ec1bb6b275203cff775d3b0976de43204a5450d1124395169681ee9c",
+      "byte_identical": true
+    },
+    {
+      "file": "receipts.csv",
+      "original_sha256": "b8c12ca18939254d8c6f0802bee4727698e582f1f2a2719a66c081fb5ff0495a",
+      "replay_sha256": "b8c12ca18939254d8c6f0802bee4727698e582f1f2a2719a66c081fb5ff0495a",
+      "byte_identical": true
+    },
+    {
+      "file": "stream_trace.csv",
+      "original_sha256": "49a6e9bec04e4e39cc92a62e3157b80ab6fbd596d756f7e408afc08e325d160a",
+      "replay_sha256": "49a6e9bec04e4e39cc92a62e3157b80ab6fbd596d756f7e408afc08e325d160a",
+      "byte_identical": true
+    }
+  ],
+  "scope": "first final seed only, all5conditions3responses4price-budgetsettings8policies; full generated observations and policy decisions rerun",
+  "new_statistical_units": 0,
+  "external_environment": false
+}

@@ -1,0 +1,9 @@
+{
+  "v12/market/methods.py": "ce8b5cd6c5d79254c6d7446c3cd3a4a8a60a3829b4f21d59b79ee80bc27f54b7",
+  "v12/market/run.py": "869289d021bd6c063911ab9f114201a8b28284d6faf1e99f1d705872df5cec2f",
+  "v12/market/verify.py": "a38a42d6331e5f72ba28ba83e65997122a1d89751f4f197966a64125abb86154",
+  "v12/market/protocol.json": "9f5880cf688566a558078411d85affb8e2ff98d1cd69c55bfb6bc1bb3b85f88a",
+  "v11/market/methods.py": "89b53b0720bf4d902038201a60defb66e9678a1a88f88f5274548f194b5f314e",
+  "v11/integration/stats.py": "ed4e0d0676e55c5a1da2e7e0521c548ff4033915d0dd986b71cb5bedd25b3784",
+  "v12/market/selected_parameters.json": "c9488b7bbade83782b4fd2acdf442de6f40fcc2d0e22356bef965c8743504a07"
+}

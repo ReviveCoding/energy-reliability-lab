@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "completed_utc": "2026-11-30T14:49:47.228482+00:00",
+  "environment": {
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.12.14",
+    "threads": 1
+  },
+  "per_seed_sha256": "6ad2fb8d1efd80c97858e75c06bdd9ddaa6ada65ea4d7416cfe3918dd199832a",
+  "phase_per_seed_sha256": "80234b7faaa889b55ffdc0045a39ad643dcf5ab399a6417aac1a0731b87e23c7",
+  "seconds": 379.1033384389957,
+  "seeds": [
+    29300103,
+    29300240,
+    29300377,
+    29300514,
+    29300651,
+    29300788,
+    29300925,
+    29301062,
+    29301199,
+    29301336,
+    29301473,
+    29301610
+  ],
+  "source_sha256": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v15_external_contract.json": "fe8c092ed942cde2a73e94694189f803ed1bf7c8398c7a7cddc11c6aa1c7d756",
+    "config/v15_external_eligibility.json": "700a281b115d2aca4c2a851b0a027411bd8eb4f3cfac4dd6d41232156cff449c",
+    "config/v15_seed_registry.json": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v15-twin-tail-constrained.md": "55238467694d6555b0ee19f966094192e04602392945745fe733f50c3b32311a",
+    "v14/twin/methods.py": "3f03e151215a3b7014f3a84ae1b90248a4f068cde12da856db2c1dde27979026",
+    "v15/twin/external.py": "9e683c3e6aedf66310565387b80efcb00b93963c70e95f2e6edf6c9c22711cb7",
+    "v15/twin/methods.py": "a6d890beb50cf1f59e3deec73465a303a3d2aafac9cd6f58a2da96e5c78adc9e",
+    "v15/twin/run.py": "1bbe2f3ccb963e89fe4461506c1fe1daea0a4b8a1a2d1b63f8a96e7237e82e59",
+    "v15/twin/test_contracts.py": "b2c7b0301b047fdbcff733610712fd8d6cd23cbaad7e9fbf07f4b63c6e66ded0",
+    "v15/twin/test_verifier.py": "8071c10d867932db094bc70f7b0f71fcbed02e1c771986c09c5d8c983aab0846",
+    "v15/twin/verify.py": "4a24b0fbdedf7d600eb7453b00c7b5896e6235544a8cbf0f111abf7b71fd44a5"
+  }
+}

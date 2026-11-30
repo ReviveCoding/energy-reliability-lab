@@ -1,0 +1,173 @@
+{
+  "name": "MarketForge v10 current-evidence eligibility and probability-invariant prior normalization",
+  "version": "10.0",
+  "parent_config_sha256": "62ffab7a6536cb87aeae011699904606789f1080a4d1a2d19de4fce3351d46a6",
+  "final_seeds": [
+    42103,
+    42240,
+    42377,
+    42514,
+    42651,
+    42788,
+    42925,
+    43062,
+    43199,
+    43336,
+    43473,
+    43610,
+    43747,
+    43884,
+    44021,
+    44158
+  ],
+  "debug_seeds": [
+    99961002
+  ],
+  "offsets": {
+    "market": 810000000,
+    "offline": 830000000,
+    "sentinel": 840000000
+  },
+  "market": {
+    "hidden_units": 8,
+    "warmup_checkpoints": [
+      6400,
+      12800,
+      25600,
+      51200
+    ],
+    "candidate_steps": 160,
+    "batch_size": 256,
+    "learning_rate": 0.025,
+    "auxiliary_loss_weight": 0.5,
+    "weight_decay": 0.0001,
+    "path_probabilities": [
+      0.85,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "ridge_penalties": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "moment_prior_origins": 64,
+    "moment_block_size": 48,
+    "moment_se_multiplier": 1.28,
+    "gamma_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "synthetic_rows": 7200,
+    "horizon_steps": 6,
+    "outage_period_steps": 288,
+    "outage_start": 48,
+    "outage_end": 144,
+    "oof_fraction_cuts": [
+      0.4,
+      0.7,
+      1.0
+    ],
+    "horizon_purge": 5,
+    "gate_prior_origins": 64.0,
+    "practical_improvement_fraction": 0.005,
+    "eligibility_tolerance": 1e-12
+  },
+  "datasets": [
+    "development_reused_Tetouan_zones1_2_3",
+    "final_new_UCI235_single_household_rolling2009_2010"
+  ],
+  "external_adapter": {
+    "source": "external_data/SOURCE.json",
+    "features": "past active-power lags/means, calendar, past missing flag,5auxiliary sensors",
+    "source_features": [
+      "Global_reactive_power",
+      "Voltage",
+      "Sub_metering_1",
+      "Sub_metering_2",
+      "Sub_metering_3"
+    ],
+    "horizon_steps": 6
+  },
+  "contracts": {
+    "original_seven_directions": true,
+    "original_selector": true,
+    "original_gamma_grid": true,
+    "original_SE_multiplier": true,
+    "prior_strength64": true,
+    "eligibility": "gamma0 always feasible; nonzero only when raw gate loss difference +1.28blockSE < -1e-12",
+    "prior_normalization": "2x2: original weighted mass or (sum per-origin stateweights)^2/sum squared per-origin stateweights; normalized count not temporal independent ESS",
+    "state_probability_separated_from_origin_information": true,
+    "risk_certificate": false,
+    "all_decisions_before_test": true,
+    "final_labels_for_tuning": 0,
+    "new_dataset_external_to_v1_v9": true,
+    "same_actual_series_across_seeds": true,
+    "chronological_rolling": "2009 outcomes may enter2010development by predetermined rolling schedule; no within-fold future targets; fold averages not independent replications",
+    "target": "next-hour average active power kW; not energy Wh",
+    "weather_data": false,
+    "real_time_archive": false
+  },
+  "primary_families": {
+    "market_factorial_4": [
+      "eligibility_mass",
+      "eligibility_information",
+      "normalization_e0",
+      "normalization_e1"
+    ],
+    "market_deployment_2": [
+      "candidate_vs_legacy",
+      "candidate_vs_old_prior"
+    ]
+  },
+  "statistics": "Paired t and exact sign sensitivity, Holm separately4factorial and2deployment comparisons. Average2rollingfolds within seed;16computational replicates conditional on one actual household series; no population or independent-years inference.",
+  "expansion_gate": "Fixed candidate must improve external2foldmacro at least.5percent vs legacy with deployment-family Holm p<.05, no foldmean worse>1percent and no fold-state conditional MAE worse>2percent. Otherwise retain legacy; final report cannot select another arm.",
+  "freeze_rule": "Debug and Tetouan development only, source/protocol/new-data hashes locked before any final UCI235 model score. Settings fixed, no postfinal selection.",
+  "development_seeds": [
+    40203,
+    40340,
+    40477,
+    40614
+  ],
+  "folds": [
+    {
+      "name": "year2009",
+      "start": "2007-01-01",
+      "train_end": "2008-01-01",
+      "dev_end": "2009-01-01",
+      "test_end": "2010-01-01"
+    },
+    {
+      "name": "year2010",
+      "start": "2007-01-01",
+      "train_end": "2009-01-01",
+      "dev_end": "2010-01-01",
+      "test_end": "2010-11-27"
+    }
+  ],
+  "fixed_candidate": "gate_e1_information",
+  "minimum_practical_fraction": 0.005,
+  "max_fold_harm_fraction": 0.01,
+  "max_state_harm_fraction": 0.02
+}

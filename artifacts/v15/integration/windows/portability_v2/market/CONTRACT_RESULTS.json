@@ -1,0 +1,80 @@
+{
+  "completed_utc": "2026-11-30T15:51:04.418274+00:00",
+  "environment": {
+    "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "machine": "AMD64",
+    "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+    "packages": {
+      "joblib": "1.5.3",
+      "numpy": "2.2.6",
+      "pandas": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.16.3",
+      "threadpoolctl": "3.6.0",
+      "torch": "2.15.0+cpu"
+    },
+    "platform": "Windows-10-10.0.26100-SP0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+    "system": "Windows",
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "errors": [],
+  "expected_contracts": 28,
+  "failures": [],
+  "final_evaluation_rerun": false,
+  "passed": true,
+  "project": "market",
+  "seconds": 3.777765000006184,
+  "skipped": [],
+  "started_utc": "2026-11-30T15:51:00.644423+00:00",
+  "test_ids": [
+    "test_external.ExternalContracts.test_both_cumulative_endpoints_must_be_clean",
+    "test_external.ExternalContracts.test_development_never_parses_2017_values",
+    "test_external.ExternalContracts.test_disconnected_observations_keep_original_clock",
+    "test_external.ExternalContracts.test_final_numeric_read_refused_without_permission",
+    "test_external.ExternalContracts.test_future_meter_values_cannot_change_earlier_features",
+    "test_external.ExternalContracts.test_imputed_values_cannot_enter_features",
+    "test_external.ExternalContracts.test_reset_is_excluded",
+    "test_external.ExternalContracts.test_training_scalers_and_purged_stages",
+    "test_methods.TimeContracts.test_all_variants_anchor_convexity_and_finite_outputs",
+    "test_methods.TimeContracts.test_exact_physical_time_mass_under_resampling",
+    "test_methods.TimeContracts.test_future_forecasts_cannot_change_prefix",
+    "test_methods.TimeContracts.test_future_target_cannot_change_pre_maturity_forecast",
+    "test_methods.TimeContracts.test_gate_must_be_matured",
+    "test_methods.TimeContracts.test_inactive_direct_ablation_exact_zero_weight",
+    "test_methods.TimeContracts.test_invalid_active_expert_exact_legacy_fallback",
+    "test_methods.TimeContracts.test_invalid_weight_state_exact_legacy",
+    "test_methods.TimeContracts.test_long_gap_expires_bias_and_does_not_manufacture_mass",
+    "test_methods.TimeContracts.test_maturity_once_and_native_hour_accounting",
+    "test_methods.TimeContracts.test_recent_age_bound_is_hours",
+    "test_methods.TimeContracts.test_zero_correction_is_raw_endpoint",
+    "test_lock_statistics.LockAndStatistics.test_completed_or_started_final_cannot_be_overwritten",
+    "test_lock_statistics.LockAndStatistics.test_constant_difference_and_exact_sign",
+    "test_lock_statistics.LockAndStatistics.test_final_refuses_missing_lock",
+    "test_lock_statistics.LockAndStatistics.test_final_refuses_source_poison",
+    "test_lock_statistics.LockAndStatistics.test_final_refuses_without_explicit_unlock",
+    "test_lock_statistics.LockAndStatistics.test_holm_order_and_monotonicity",
+    "test_lock_statistics.LockAndStatistics.test_lock_scope_includes_plan_and_data_contract",
+    "test_lock_statistics.LockAndStatistics.test_paired_t_and_seed_count_match_scipy"
+  ],
+  "test_portability_adapters": [
+    {
+      "adapter": "E:\\Project11\\energy-v15\\portability\\v15\\market_test_adapter.py",
+      "adapter_sha256": "2f734c20b32b0c72d0c264a8c7f37f796700c0c65528b4822aca513a7d09f149",
+      "assertions_or_thresholds_relaxed": false,
+      "original_test_sha256": "73c7bd5344cd14cf0f0c311ef17151fccb32299dcf780cc785b3095905664894",
+      "original_test_source": "E:\\Project11\\energy-v15-worktrees\\market\\v15\\market\\test_lock_statistics.py",
+      "overridden_method": "test_lock_scope_includes_plan_and_data_contract",
+      "project": "market",
+      "scientific_source_modified": false,
+      "scope": "Path separator normalization"
+    }
+  ],
+  "tests_run": 28
+}

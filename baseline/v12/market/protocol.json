@@ -1,0 +1,143 @@
+{
+  "market": {
+    "hidden_units": 8,
+    "warmup_checkpoints": [
+      6400,
+      12800,
+      25600,
+      51200
+    ],
+    "candidate_steps": 160,
+    "batch_size": 256,
+    "learning_rate": 0.025,
+    "auxiliary_loss_weight": 0.5,
+    "weight_decay": 0.0001,
+    "path_probabilities": [
+      0.85,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "ridge_penalties": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "moment_prior_origins": 64,
+    "moment_block_size": 48,
+    "moment_se_multiplier": 1.28,
+    "gamma_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "synthetic_rows": 7200,
+    "horizon_steps": 6,
+    "outage_period_steps": 288,
+    "outage_start": 48,
+    "outage_end": 144,
+    "oof_fraction_cuts": [
+      0.4,
+      0.7,
+      1.0
+    ],
+    "horizon_purge": 5,
+    "gate_prior_origins": 64.0,
+    "practical_improvement_fraction": 0.005,
+    "eligibility_tolerance": 1e-12
+  },
+  "folds": [
+    {
+      "name": "year2009",
+      "start": "2007-01-01",
+      "train_end": "2008-01-01",
+      "dev_end": "2009-01-01",
+      "test_end": "2010-01-01"
+    },
+    {
+      "name": "year2010",
+      "start": "2007-01-01",
+      "train_end": "2009-01-01",
+      "dev_end": "2010-01-01",
+      "test_end": "2010-11-27"
+    }
+  ],
+  "version": "MarketForge-QTR-Energy-v12",
+  "offset": 1210000000,
+  "development_seeds": [
+    1230103,
+    1230240,
+    1230377,
+    1230514
+  ],
+  "final_seeds": [
+    1240103,
+    1240240,
+    1240377,
+    1240514,
+    1240651,
+    1240788,
+    1240925,
+    1241062,
+    1241199,
+    1241336,
+    1241473,
+    1241610,
+    1241747,
+    1241884,
+    1242021,
+    1242158
+  ],
+  "primary_pairs": [
+    [
+      "selected_policy",
+      "legacy_full"
+    ],
+    [
+      "selected_policy",
+      "v11_input"
+    ],
+    [
+      "residual_endpoint",
+      "direct_endpoint"
+    ],
+    [
+      "residual_endpoint",
+      "v11_endpoint"
+    ],
+    [
+      "selected_policy",
+      "residual_endpoint"
+    ]
+  ],
+  "selection": "Tetouan3zones x4developmentseeds only. For endpoint/global/recent_guard residual strategies, minimize max(0,maxzone relative loss-1.01,maxzone-state relative loss-1.02), then equal-zone/equal-seed mean ratio vs original full legacy, then simpler strategy. No final retuning.",
+  "chronology": "Frozen v11 early upstream; expanded residual fit concatenates v11 residual and router partitions, preserving their existing purge. Final gate remains untouched until fixed candidate training finishes. Both new HGB models use exactly these same rows/features/weights/hyperparameters. All future test targets evaluation only.",
+  "capacity_control": "Both HGB quantile.5,3leaves,64iterations,random_state11,19features,minleaf128. direct target y vs residual y-early, with invertible target identity and same available early input. Shared upstream51200update bank is charged equally. No claim matching learned functions, only data/parameter budget.",
+  "candidate": "One expanded residual HGB plus a development-selected scalar policy; v11 endpoint and input retained; no new input router.",
+  "metric": "four-path expected absolute error in native kW; paths .85/.05/.05/.05 share target labels",
+  "guards": "For adoption, selected_policy must confirm >=.5percent improvement vs BOTH legacy_full and v11_input with Holm t<.05 and family-Bonferroni simultaneous95 practical upper<0; maxfold mean harm<=1percent,maxfold-state<=2percent vslegacyfull. Otherwise retain v11.",
+  "statistics": "Two folds averaged inside each of16 computational seeds. Five prespecified contrasts, Holm t and separate sign families; pointwise95 CI separate. Reused UCI235 one-household targets; no new household claim.",
+  "information": "Same original availability features only; no unavailable sensor access. Original oldmodels frozen; no target interpolation; exact stage purging and future target poison verification.",
+  "compute": "CPU1 per process. Bank51200updates retained. Frozen v11 study and each new HGB fit/predict timed separately. Full study cost is not pure candidate overhead. Both representations fitted for comparison, but selected deployment needs only one new64-tree HGB.",
+  "data_track": "Existing accessible UCI235 and Tetouan files; no independent new real-household archive available locally. Fresh RNG seeds are not fresh outcomes.",
+  "source_contract": "Only v12/market may be written; v1-v11 immutable."
+}

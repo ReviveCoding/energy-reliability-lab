@@ -1,0 +1,8 @@
+{
+  "observed_utc": "2026-11-30T15:14:04.753558+00:00",
+  "development_process_exit_code": 0,
+  "development_independent_verification_passed": true,
+  "selection_parameters_absent_at_observation": true,
+  "initial_phase_source_hashes_identical": true,
+  "scope": "Two single-thread processes overlapped; timings are shared-host research measurements, not uncontended deployment latency. No process was suspended."
+}

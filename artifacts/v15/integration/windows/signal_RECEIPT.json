@@ -1,0 +1,117 @@
+{
+  "all_old_branch_refs_unchanged": true,
+  "branch": "v15/signal",
+  "completed_utc": "2026-11-30T15:27:01.630804+00:00",
+  "files": {
+    "artifacts/v15/signal/ARTIFACT_MANIFEST.json": {
+      "bytes": 14037,
+      "sha256": "47b0090eea5a56b3958faa906217bc40f4c689042a82bfddbf1ad8390df5642a"
+    },
+    "artifacts/v15/signal/FINAL_COMPLETED.json": {
+      "bytes": 276,
+      "sha256": "ce0f2a4a520ba6ea478937ef78af203c530b320a813762f07c3820d6248c2517"
+    },
+    "artifacts/v15/signal/FINAL_STARTED.json": {
+      "bytes": 485,
+      "sha256": "a34dd19c2f753d5a3e30398d398876938dc6484ee04bacbeed9d38ec17778068"
+    },
+    "artifacts/v15/signal/ROOT_READINESS.json": {
+      "bytes": 1014,
+      "sha256": "76328d29f1759d2b1906e3d8f5c546c0c1d60e859c5debe3191b04f3fe99eea2"
+    },
+    "artifacts/v15/signal/TESTS.json": {
+      "bytes": 1379,
+      "sha256": "d524b6433191dd616f2db6e012c3122e72bd250b2734a66a44a3865b019354f2"
+    },
+    "artifacts/v15/signal/V14_FALLBACK_EQUIVALENCE.json": {
+      "bytes": 912,
+      "sha256": "0e079216af70d5738e15f231b27927ce900a083b913623e05a1191b905be7203"
+    },
+    "artifacts/v15/signal/final/GENERATION.json": {
+      "bytes": 774,
+      "sha256": "14ddadeab0af91e5b9bda03ddb74613238f4de2ef4d9e922e938ef4a2fcb6c59"
+    },
+    "artifacts/v15/signal/final/cell_harms.csv": {
+      "bytes": 1387,
+      "sha256": "ee5ed276eaa802f4883ee9b945d3de5b06fee063ea4bbccb8fc2a0ad2df6522f"
+    },
+    "artifacts/v15/signal/final/comparisons.csv": {
+      "bytes": 2032,
+      "sha256": "6994a6e26622a1a50b87f135ade8ee998728921e062eb6946b8607b1fa286a9e"
+    },
+    "artifacts/v15/signal/final/independent_verification.json": {
+      "bytes": 38062,
+      "sha256": "e6e2f4f35ac6ed477c759b0c89ebf6991a890182fc21534b334bb56005b02057"
+    },
+    "artifacts/v15/signal/final/per_seed.csv": {
+      "bytes": 331817,
+      "sha256": "6a055c21da386395d1b9d2dcf9758ddfe1281dbbe7aae00ebf8c2b851a904644"
+    },
+    "artifacts/v15/signal/selection.json": {
+      "bytes": 1993,
+      "sha256": "b722ed04657e76a8f0513374331943359ccc8cc078704a661a862bb92ea59f3b"
+    },
+    "plans/v15-signal-component-value.md": {
+      "bytes": 4535,
+      "sha256": "4c3c0aba1955e9e6d52231f732a2984b03c85d14d3d3f11e4fd0e72bcc66277c"
+    },
+    "v15/signal/FINAL_SUMMARY.json": {
+      "bytes": 37723,
+      "sha256": "c9f502ed8235fa8f0c14086db126f8073170ec542c6cdc0f5e5af5704bb07de6"
+    },
+    "v15/signal/GENERATOR_CORRECTION.md": {
+      "bytes": 1645,
+      "sha256": "e637ea6ad9449fbe9e2521d1e8b66e44a91fd435e5162912c5d46e2c2e9414a9"
+    },
+    "v15/signal/HANDOFF.md": {
+      "bytes": 4157,
+      "sha256": "59adb38cd96dca9a083ca2f281ad0737d1b91b8ca989fb294fc3d7b3b5fb7f0b"
+    },
+    "v15/signal/LOCK.json": {
+      "bytes": 12395,
+      "sha256": "a0a3c9cb742ae24229069e45fbac1acada3ccb1b08e546a2297fb0e632a95991"
+    },
+    "v15/signal/frozen_v14/PROVENANCE.json": {
+      "bytes": 314,
+      "sha256": "04ae7bd773eb0808104415a9b07f0f18972309bdd080f124eacc565d243bdc84"
+    },
+    "v15/signal/frozen_v14/model.json.gz": {
+      "bytes": 1124823,
+      "sha256": "1cd54be4dbd2b08a12cf99f2f6b7dc27426f8d6de052e5d37fb09797e9566ea5"
+    },
+    "v15/signal/frozen_v14/selection.json": {
+      "bytes": 1059,
+      "sha256": "16090d62c9ac974e39a3efaa39ab36846864e539f1df390afb70961b84c9c664"
+    },
+    "v15/signal/methods.py": {
+      "bytes": 16239,
+      "sha256": "738ad1698c2ce4c518f320d62f33c75090ed70ff8b614b4887fa2af3c367bed2"
+    },
+    "v15/signal/protocol.json": {
+      "bytes": 8017,
+      "sha256": "5c75bd9779cc2164c0edb0ed525928e456dd4ecf8c2d1213acf204ae40d0481d"
+    },
+    "v15/signal/run.py": {
+      "bytes": 15899,
+      "sha256": "72912e7365c9135b3c9371aac019a55846c45c81363a889679c727d87bd5c597"
+    },
+    "v15/signal/test_contracts.py": {
+      "bytes": 11982,
+      "sha256": "21f48a8e8178da52d08988f632336fbaae7902ade1a610bb4ced6199dc46db15"
+    },
+    "v15/signal/verify.py": {
+      "bytes": 8496,
+      "sha256": "c06e1319561a299f19692cf973e2095535558cb1ab1c0392181b54b6e76a71f4"
+    }
+  },
+  "frozen_baseline_files": 762,
+  "local_commit": "cc50c3d316e57338fd1a9a38143d886ea4380386",
+  "old_worktree_files_unchanged": 1167,
+  "packet_sha256": "b8e9fadfd276f96b052b8920f8c18890e681d4ce69a5c9ab73b4f0482f5e71a9",
+  "passed": true,
+  "project": "signal",
+  "raw_evidence_location": "Separate complete v15 result archives",
+  "remote_commit": "9a212ab44a584488dedb289ed9498291c2503e85",
+  "source_and_compact_evidence_only": true,
+  "worktree": "E:\\Project11\\energy-v15-worktrees\\signal"
+}

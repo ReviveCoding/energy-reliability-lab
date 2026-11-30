@@ -1,0 +1,126 @@
+[
+  {
+    "url": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+    "cited_in": [
+      "v12/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://archive.ics.uci.edu/dataset/849/power+consumption+of+tetouan+city",
+    "cited_in": [
+      "v12/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://pandas.pydata.org/docs/user_guide/io.html",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/deviceguard/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://pandas.pydata.org/pandas-docs/version/2.2/reference/api/pandas.read_csv.html",
+    "cited_in": [
+      "v12/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v139/flaspohler21a.html",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/twinresolve/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v238/adachi24b.html",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/signal/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v238/ni24a.html",
+    "cited_in": [
+      "v12/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v267/areces25a.html",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/twinresolve/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v97/laroche19a.html",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/signal/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/market/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/twinresolve/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/market/REPORT_KO.md",
+      "v12/physical/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://www.jmlr.org/papers/v11/cawley10a.html",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/signal/REPORT_KO.md",
+      "v12/twinresolve/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  },
+  {
+    "url": "https://www.stat.cmu.edu/tr/tr830/tr830.pdf",
+    "cited_in": [
+      "v12/REPORT_KO.md",
+      "v12/physical/REPORT_KO.md"
+    ],
+    "accessed_date": "2026-11-27",
+    "performance_numbers": "Internal v12 experiment files, not this source"
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "baseline_after": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "baseline_before": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "command": [
+    "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "E:\\Project11\\energy-v15\\scripts\\verify_v15_windows.py",
+    "--child",
+    "signal",
+    "--root",
+    "E:\\Project11\\energy-v15-worktrees\\signal",
+    "--output",
+    "E:\\Project11\\energy-v15-delivery\\20261130\\portability\\signal"
+  ],
+  "contract_results": {
+    "completed_utc": "2026-11-30T15:42:28.097215+00:00",
+    "environment": {
+      "executable": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "machine": "AMD64",
+      "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+      "packages": {
+        "joblib": "1.5.3",
+        "numpy": "2.2.6",
+        "pandas": "2.3.2",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "torch": "2.15.0+cpu"
+      },
+      "platform": "Windows-10-10.0.26100-SP0",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+      "system": "Windows",
+      "thread_environment": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      }
+    },
+    "errors": [],
+    "expected_contracts": 13,
+    "failures": [],
+    "final_evaluation_rerun": false,
+    "passed": true,
+    "project": "signal",
+    "seconds": 4.246787199983373,
+    "skipped": [],
+    "started_utc": "2026-11-30T15:42:23.849719+00:00",
+    "test_ids": [
+      "signal_portability_contracts.Contracts.test_candidate_value_decomposition",
+      "signal_portability_contracts.Contracts.test_cluster_error_uses_distinct_seeds",
+      "signal_portability_contracts.Contracts.test_effective_rng_streams_are_phase_disjoint",
+      "signal_portability_contracts.Contracts.test_exact_disabled_and_unsupported_fallback",
+      "signal_portability_contracts.Contracts.test_four_components_reconstruct_every_path_difference",
+      "signal_portability_contracts.Contracts.test_frozen_v14_bytes_and_controller_are_preserved",
+      "signal_portability_contracts.Contracts.test_original_fit_audit_independence_and_fixed_candidates",
+      "signal_portability_contracts.Contracts.test_paid_requests_and_immutable_service_snapshots",
+      "signal_portability_contracts.Contracts.test_prefix_whitelist_and_runtime_signature",
+      "signal_portability_contracts.Contracts.test_privileged_risk_and_identity_poisoning",
+      "signal_portability_contracts.Contracts.test_seed_splits_are_disjoint_from_reused_training",
+      "signal_portability_contracts.Contracts.test_unrequested_future_prefix_poisoning",
+      "signal_portability_contracts.Contracts.test_weighted_cvar_and_belief_are_finite"
+    ],
+    "tests_run": 13
+  },
+  "expected_contracts": 13,
+  "passed": true,
+  "returncode": 0,
+  "tracked_bytes_and_git_state_unchanged": true,
+  "worktree": "E:\\Project11\\energy-v15-worktrees\\signal"
+}

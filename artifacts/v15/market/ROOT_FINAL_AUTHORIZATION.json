@@ -1,0 +1,11 @@
+{
+  "root_authorized_utc_recorded": "2026-11-30T15:21:51.919454+00:00",
+  "owner": "implement_market only",
+  "source_lock_sha256": "b0863a2ecd84321c664da36532c07ce41d3626b4084a72258f909904db4b6a47",
+  "root_verified_source_hash_count": 21,
+  "root_verified_selected_parameter_sha256": "267b98245ed54c42f674619a1df30998fbc0615c9880109b086a33daa5c7bd08",
+  "root_verified_final_directory_absent": true,
+  "root_verified_concurrency_and_selection_gates": true,
+  "command": "python -B v15/market/run.py --phase final --confirm-locked-final",
+  "scientific_changes_after_seal_allowed": false
+}

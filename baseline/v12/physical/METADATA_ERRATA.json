@@ -1,0 +1,8 @@
+{
+  "canonical_project_name": "PhysicalTwin-Audit",
+  "inherited_raw_project_tag": "PhysicalTwin",
+  "affected_artifact": "results/primary_comparisons.csv project column",
+  "meaning": "The frozen numerical runner retains its historical project tag. The v12 report and integration use the accepted PhysicalTwin-Audit name.",
+  "raw_artifact_or_scientific_source_modified": false,
+  "numerical_results_affected": false
+}

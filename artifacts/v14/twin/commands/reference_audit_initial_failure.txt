@@ -1,0 +1,4 @@
+The ad hoc external-reference audit first imported `run` after inherited modules modified sys.path. Python resolved the frozen v10 run module instead of v14/twin/run.py.
+The audit stopped before any runtime evaluation or target preparation:
+AttributeError: module 'run' has no attribute 'config'
+Correction: the audit reads the frozen v12 JSON configuration directly. No scientific source, policy, data, or experiment result changed.

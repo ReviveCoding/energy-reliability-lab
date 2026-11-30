@@ -1,0 +1,252 @@
+{
+  "project": "MarketForge-QTR-Energy",
+  "version": "v14",
+  "branch": "v14/market",
+  "decision": "KEEP v11_input",
+  "default_policy": "v11_input",
+  "selected_controller": "exponential_eta0.1",
+  "post_final_selection_or_tuning": false,
+  "source_commit": "7cc855115d6eeb0aefccb87077dabdff8483cf24",
+  "seal_commit": "de184be",
+  "implementation_commit": "e7b1414",
+  "pre_final_lock_sha256": "7625ace3f80ba0985d1fefe065784ca56db7ced46fd94358c48a2336dfdc57d8",
+  "locked_source_hashes": {
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v14_seed_registry.json": "eb8125e2df26921451ccbc0fdf6645efdcbeeae9975c076034c9359e2af638cf",
+    "plans/v14-market-residual-hedge.md": "409819dd83c5705425b28cc4f8c87fbd08de0bf878ea8ce584417aeab9cb2cc3",
+    "v14/market/README.md": "74edc83dbbf7d619092f7b4973475ced180a491b543e6b27ffc92814e4eef123",
+    "v14/market/external_adapter.py": "dad90a2ae001affacab085a4671f2b0cd8ac47d59b666fc30afd7205efb929a5",
+    "v14/market/external_contract.json": "730aba678aeb70d2cc3b8d5e501faf7727c80f58ccf74acc1cb4eef1a72f9cd7",
+    "v14/market/external_eligibility.json": "b4d5a6efdd51bfe03e31c1d2f940ec32afb8a91d5ea0aef858813eb6b15598b0",
+    "v14/market/methods.py": "e95e1bf4b9a6af75723b88560a167719708ae821f948df682be499c87df2a214",
+    "v14/market/protocol.json": "36c4ab8aa256bf25789951baa1141a955e69e19f344ad66afb08091584ecb745",
+    "v14/market/run.py": "a51c460a584cfd30c4265b0043d8495bf76ed32770d61c560fa4f09c6c251689",
+    "v14/market/selected_parameters.json": "6f61e5926f1727dc675af1aac233768811728554e2df8be1a586c327fbd42367",
+    "v14/market/test_external.py": "30be6bb8ae0e4fb989ebe851f6695a468e650dff1f90b9b787fa3f88df078669",
+    "v14/market/test_lock_and_statistics.py": "70d893a833ce8fe0f403aeab79bd02b63c2888d056866d5823732c160150073a",
+    "v14/market/test_methods.py": "9a2ee04039c89493291dc69cef60f3edf44ec966b22ba848d9228d20f42df0f5",
+    "v14/market/verify.py": "81b2f24d4b25e16ab69cade278fc89669a191e3039b8c554cad8601476608001"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.5.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "commands": {
+    "executed_final": "python3 -B v14/market/run.py --phase final --confirm-locked-final --external-source ../external_opsd/household_data_60min_singleindex.csv",
+    "independent_verification": "python3 -B v14/market/verify.py --phase final",
+    "contract_tests": "python3 -B -m unittest discover -s v14/market -p 'test_*.py' -v",
+    "baseline_check": "python3 -B start.py --check"
+  },
+  "run_started_utc": "2026-11-30T11:48:11.030359+00:00",
+  "run_completed_utc": "2026-11-30T11:55:40.205700+00:00",
+  "elapsed_final_wall_seconds": 449.175341,
+  "seed_scope": {
+    "development": [
+      15200103,
+      15200240,
+      15200377,
+      15200514,
+      15200651,
+      15200788,
+      15200925,
+      15201062
+    ],
+    "selection": [
+      15300103,
+      15300240,
+      15300377,
+      15300514,
+      15300651,
+      15300788,
+      15300925,
+      15301062
+    ],
+    "final": [
+      15400103,
+      15400240,
+      15400377,
+      15400514,
+      15400651,
+      15400788,
+      15400925,
+      15401062,
+      15401199,
+      15401336,
+      15401473,
+      15401610,
+      15401747,
+      15401884,
+      15402021,
+      15402158
+    ],
+    "final_n": 16,
+    "aggregation": "equal arithmetic mean of native MAE over the two sites inside each computational seed",
+    "independent_households": 2,
+    "paths_are_independent_samples": false,
+    "population_inference": "conditional on two convenience sites and their eligible 2018 observations",
+    "shared_population_with_TwinResolve_Interval": true
+  },
+  "external_source": {
+    "dataset": "Open Power System Data household_data",
+    "version": "2020-04-15",
+    "url": "https://data.open-power-system-data.org/household_data/2020-04-15/",
+    "license": "CC-BY-4.0",
+    "csv_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "target_units": "kWh per next hour",
+    "periods": {
+      "train": "2016 UTC",
+      "validation": "2017 UTC",
+      "held_out_window": "2018 UTC"
+    },
+    "target_imputation": false,
+    "publisher_imputed_endpoints_excluded": true,
+    "availability_time": "bucket start + one hour",
+    "history": "complete UTC grid; causal input-only fill; original gaps retained",
+    "sites": [
+      {
+        "site": "DE_KN_residential5",
+        "eligible_test_origins": 5962,
+        "first_issue_utc": "2018-01-01 00:00:00+00:00",
+        "last_issue_utc": "2018-09-06 12:00:00+00:00",
+        "retained_clock_gaps": 1,
+        "independent_original_cumulative_increment_match": true,
+        "publisher_imputed_target_endpoints": 0,
+        "selected_mae_kwh": 0.1060542044625331,
+        "v11_input_mae_kwh": 0.1061888213781783,
+        "raw_residual_mae_kwh": 0.10617401879594625,
+        "matched_direct_hgb_mae_kwh": 0.10568042267738673
+      },
+      {
+        "site": "DE_KN_residential6",
+        "eligible_test_origins": 2351,
+        "first_issue_utc": "2018-01-01 00:00:00+00:00",
+        "last_issue_utc": "2018-04-08 22:00:00+00:00",
+        "retained_clock_gaps": 0,
+        "independent_original_cumulative_increment_match": true,
+        "publisher_imputed_target_endpoints": 0,
+        "selected_mae_kwh": 0.13171104671461928,
+        "v11_input_mae_kwh": 0.13133097628693707,
+        "raw_residual_mae_kwh": 0.13054794732309674,
+        "matched_direct_hgb_mae_kwh": 0.12981550970587136
+      }
+    ]
+  },
+  "primary_comparisons": [
+    {
+      "n": 16,
+      "candidate_mean": 0.11888262558857618,
+      "reference_mean": 0.11875989883255769,
+      "mean_difference": 0.00012272675601850396,
+      "ci95_low": -4.2922509026518886e-05,
+      "ci95_high": 0.0002883760210635268,
+      "paired_t_p": 0.13515300550638423,
+      "exact_sign_p": 0.076812744140625,
+      "wins": 4,
+      "ties": 0,
+      "losses": 12,
+      "improvement_fraction": -0.0010334023287736915,
+      "candidate": "selected_policy",
+      "reference": "v11_input",
+      "holm_p": 0.13515300550638423,
+      "holm_pass": false,
+      "practical_threshold_fraction": 0.005,
+      "practical_pass": false
+    },
+    {
+      "n": 16,
+      "candidate_mean": 0.11888262558857618,
+      "reference_mean": 0.1183609830595215,
+      "mean_difference": 0.0005216425290546856,
+      "ci95_low": 0.00034022740272066825,
+      "ci95_high": 0.0007030576553887029,
+      "paired_t_p": 1.9299455415981168e-05,
+      "exact_sign_p": 0.000518798828125,
+      "wins": 1,
+      "ties": 0,
+      "losses": 15,
+      "improvement_fraction": -0.004407216935604197,
+      "candidate": "selected_policy",
+      "reference": "residual_endpoint",
+      "holm_p": 3.8598910831962335e-05,
+      "holm_pass": true,
+      "practical_threshold_fraction": -0.001,
+      "practical_pass": false
+    }
+  ],
+  "promotion_gates": {
+    "practical_vs_v11": false,
+    "raw_residual_harm": false,
+    "both_primary_holm": false,
+    "domain_state_harm": false,
+    "matched_direct_hgb": true,
+    "maturity_checks": true,
+    "fresh_external_population": true,
+    "source_protocol_locked": true
+  },
+  "failed_gates": [
+    "practical_vs_v11",
+    "raw_residual_harm",
+    "both_primary_holm",
+    "domain_state_harm"
+  ],
+  "worst_registered_harm": {
+    "scope": "domain_state",
+    "domain": "DE_KN_residential6",
+    "state": 2.0,
+    "candidate": "selected_policy",
+    "reference": "residual_endpoint",
+    "candidate_loss": 0.1399184821932141,
+    "reference_loss": 0.1378790605028765,
+    "harm_fraction": 0.0147913808151827,
+    "passes": false
+  },
+  "strong_control_means_kwh": {
+    "legacy_full": 0.12131096812466097,
+    "legacy_early": 0.12142319979378864,
+    "v11_input": 0.11875989883255768,
+    "v11_endpoint": 0.11834372204607778,
+    "residual_endpoint": 0.1183609830595215,
+    "residual_global": 0.11845099204311588,
+    "residual_recent_guard": 0.12003797506820837,
+    "direct_endpoint": 0.11774796619162904,
+    "selected_policy": 0.11888262558857618
+  },
+  "validation": {
+    "contract_tests_passed": 21,
+    "frozen_historical_files_verified": 762,
+    "locked_files_unchanged": 15,
+    "final_cases_verified": 32,
+    "methods_per_case": 15,
+    "maturity_events_independently_checked": 797856,
+    "exact_source_target_reconstruction": "Separate post-unlock read-only calculation directly from publisher CSV matched every target for both sites, without importing adapter or experiment runtime.",
+    "independent_source_review": "implement_physical: no blocker; independently reconstructed all14 methods in a complete selection case with zero discrepancy.",
+    "original_v13_exact_replay": "NOT VERIFIED; source archive unavailable"
+  },
+  "runtime_means_seconds": {
+    "baseline_fit_seconds": 7.552502533749703,
+    "selected_candidate_seconds": 1.023353945843155,
+    "residual_hgb_fit_seconds": 0.12161164737585745,
+    "residual_hgb_all_rows_prediction_seconds": 0.11974210825110272,
+    "direct_hgb_fit_seconds": 0.12471516928144406,
+    "direct_hgb_all_rows_prediction_seconds": 0.13118509331275158
+  },
+  "interpretation": "The roughly16% conditional selection improvement did not generalize to these two fresh sites. The registered candidate fails practical, raw-residual harm, primary significance and domain/state harm gates. Keep v11_input. No post-final controller or comparator adoption is made.",
+  "artifact_manifest": "artifacts/v14/market/ARTIFACT_MANIFEST.json",
+  "evidence": [
+    "artifacts/v14/market/final/independent_verification.json",
+    "artifacts/v14/market/final/primary_comparisons.csv",
+    "artifacts/v14/market/final/primary_paired_seed_rows.csv",
+    "artifacts/v14/market/final/domain_state_harm.csv",
+    "artifacts/v14/market/final/runtime_comparisons.csv",
+    "artifacts/v14/market/final/final_run_started.json",
+    "artifacts/v14/market/final/completion.json"
+  ]
+}

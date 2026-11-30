@@ -1,0 +1,42 @@
+{
+  "status": "passed_with_documentation_erratum",
+  "checks": {
+    "all32_checkpoint_native_MAE_and_state_contributions_recomputed": true,
+    "four_shared_label_paths_weighted_not_counted_as_independent": true,
+    "all32_recorded_chronology_and_target_purge_boundaries": true,
+    "full_legacy_exact_frozen_v10_function_identity_first_bank": true,
+    "first_bank_all_six_forecasts_independently_refit_exactly": true,
+    "test_label_perturbation_leaves_all_forecasts_identical": true,
+    "all_four_primary_contrasts_practical_bounds_and_Holm_independently_recomputed": true,
+    "router_native_MAE_identity_including_signed_and_zero_directions": true,
+    "locked_source_unchanged_after_independent_review": true
+  },
+  "n_checks": 9,
+  "checkpoints_checked": 32,
+  "primary_rows_checked": 4,
+  "max_saved_MAE_recalculation_error": 3.885780586188048e-15,
+  "max_state_recalculation_error": 5.551115123125783e-17,
+  "inherited_primary_metric_values": [
+    "standardized_target_MSE"
+  ],
+  "findings": {
+    "metadata_erratum": "Checkpoint data.primary_metric retains inherited standardized_target_MSE; actual saved/computed metric is next-hour mean-power native MAE in kW. Original metadata preserved.",
+    "router_attribution": "Residual input vs residual state does not show t-significant improvement and is slightly worse; state vs global is also slightly worse. The1.87% package gain versus full legacy is not isolated evidence for input routing.",
+    "final_labels": "Test native and standardized labels perturbed at fixed observable features; all six forecast arrays unchanged for independently rebuilt first bank.",
+    "upstream": "Full legacy uses original full gate; early legacy is frozen before residual fit. Null residual gate returns early, not full legacy.",
+    "honesty": "Chronological holdout residuals, not rolling-refit cross-fitting. No universal risk guarantee from block-SE heuristic gate.",
+    "external_validity": "One household, same2009/2010 targets already examined in v10;16 computational seeds conditional on fixed target series, four paths share labels.",
+    "selection": "Tetouan-only variant selection, but selected median3 development max-zone mean ratio1.1572 shows heterogeneous development outcomes; no all-zone robustness claim.",
+    "lock_scope": "Market source lock covers local source/protocol/selected parameters/stats; old dependencies and raw input immutability require the root restored-baseline hash audit.",
+    "review_scope": "All32 saved checkpoint losses and recorded boundaries; one full upstream refit and label-perturbation test, not32 independent retrainings.",
+    "final_changes": "No source, checkpoint or final performance/statistical output modified."
+  },
+  "source_hashes": {
+    "v11/market/methods.py": "89b53b0720bf4d902038201a60defb66e9678a1a88f88f5274548f194b5f314e",
+    "v11/market/run.py": "1679666848d07fcb1087aec13656515aae04f61fbc25036e263f3402178c2a03",
+    "v11/market/test_contracts.py": "627ef7b0bd4638385d05ab6acb704280a74d9fcdbc05506da0d24578e818de5c",
+    "v11/market/protocol.json": "e608d86377fbb975858769263bca97fc7e92209e5426bbc816521463aaf5dfdb",
+    "v11/integration/stats.py": "ed4e0d0676e55c5a1da2e7e0521c548ff4033915d0dd986b71cb5bedd25b3784",
+    "v11/market/selected_parameters.json": "d0b8f765f9d5655332a7667b814e57ff2a96d82834aabd01b330686f9590263a"
+  }
+}

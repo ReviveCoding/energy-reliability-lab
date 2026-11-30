@@ -1,0 +1,269 @@
+{
+  "all_old_branch_refs_unchanged": true,
+  "branch": "v15/twin",
+  "completed_utc": "2026-11-30T15:27:14.540196+00:00",
+  "files": {
+    "artifacts/v15/twin/ARTIFACT_MANIFEST.json": {
+      "bytes": 182481,
+      "sha256": "03e7554ae96a7817636e200a1fab1871f2d01073d7d76824f0b04ebcf5534ed1"
+    },
+    "artifacts/v15/twin/FINAL_COMPONENT_DECOMPOSITION.csv": {
+      "bytes": 7285,
+      "sha256": "ee36031aa083315a9b0f2ee10495461d1d1a9dd6a0cdcfa213b4fecc351976e5"
+    },
+    "artifacts/v15/twin/FINAL_METHOD_METRICS.csv": {
+      "bytes": 6991,
+      "sha256": "6af5b42aee038ea5938a3e7b669b64b922f1630e7d3adf39ac37ed87aa513a27"
+    },
+    "artifacts/v15/twin/FINAL_OPTIMIZER_DIAGNOSTIC.json": {
+      "bytes": 2792,
+      "sha256": "4cada2012beec82fdcaef29954ea43b01a5ebab43eae36fb7a78f88d372cc16f"
+    },
+    "artifacts/v15/twin/FINAL_OPTIMIZER_FAILURE_ROWS.csv": {
+      "bytes": 4991,
+      "sha256": "fbf490e7d0d415b5b7424a146d4193304cb1353fd5a57cb712f9bd9f4cbe24e3"
+    },
+    "artifacts/v15/twin/FINAL_PHASE_METRICS.csv": {
+      "bytes": 24166,
+      "sha256": "946473c133897316965dffb2cb1fac3cec8b773d9acf86887b245e359b96547b"
+    },
+    "artifacts/v15/twin/FINAL_SITE_METRICS.csv": {
+      "bytes": 7362,
+      "sha256": "77654e4229902178a45ea4929cc4c5a4c466300d7ee16fcde95f466c6a09b086"
+    },
+    "artifacts/v15/twin/FINAL_SUMMARY.json": {
+      "bytes": 86004,
+      "sha256": "d3e31e58b99a191d11f73ab19dc74c287d66c13a4fa616aaef22e13baf92f2ab"
+    },
+    "artifacts/v15/twin/INDEPENDENT_EXTERNAL_TARGET_RECONSTRUCTION.json": {
+      "bytes": 2721,
+      "sha256": "afe96ffadc4d8fbe9fb40120255f35910630154fb2c096e47723c3a800aafcdc"
+    },
+    "artifacts/v15/twin/READINESS_MANIFEST.json": {
+      "bytes": 101236,
+      "sha256": "b07c3ed45ee73e2aa393c7ca61ae46727e629c7e09586ac412fa05926002e645"
+    },
+    "artifacts/v15/twin/ROOT_READINESS_REVIEW.json": {
+      "bytes": 514,
+      "sha256": "7ab81104e88e7c1dc624756ef767b085474055b6ecfcc05f09359a10fb1c1346"
+    },
+    "artifacts/v15/twin/development/COMPLETION.json": {
+      "bytes": 2070,
+      "sha256": "f2ff96088617a891f75c688f976fafd20773bb6d10929df5f1a078e9a6a56266"
+    },
+    "artifacts/v15/twin/development/RUN_START.json": {
+      "bytes": 7632,
+      "sha256": "5f745bce9760522af72b5e607f5618a40fd7f8bbca1a5f9e58045f72f4da9498"
+    },
+    "artifacts/v15/twin/development/comparisons.csv": {
+      "bytes": 3436,
+      "sha256": "3d6dcaf0a328673eb389f70d4d4a5e678f886193454c37b781f0e9c8ebed6dd6"
+    },
+    "artifacts/v15/twin/development/harm_checks.csv": {
+      "bytes": 1042,
+      "sha256": "43990e457b1b2e76bf2f47eac73ded9ea748c44caa10ac9c59bad8026185c044"
+    },
+    "artifacts/v15/twin/development/independent_verification.json": {
+      "bytes": 34666,
+      "sha256": "97e22ce722f6daabd6b662fbe54ec74a8186af831ba5963546d7257197543fe7"
+    },
+    "artifacts/v15/twin/development/per_seed.csv": {
+      "bytes": 476006,
+      "sha256": "e6f0d2cea541a3f4c2769dffa4dc33260e6a1a5e236250498600cba49bd400a1"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_development.log": {
+      "bytes": 5893,
+      "sha256": "a0229d2f7363e6133f883c6293c1c5be45336a46861f47ca47b725360e630cb3"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_final.log": {
+      "bytes": 6624,
+      "sha256": "5daee0d578c710ed923916d8077e30ba16c0d45d3a08562a887c0386b6242992"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_lock.log": {
+      "bytes": 94,
+      "sha256": "8caf71d287892195ba70665d26f50f4e91a5cd3a5a388263245046041ae9596a"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_optimizer_audit.log": {
+      "bytes": 2792,
+      "sha256": "4cada2012beec82fdcaef29954ea43b01a5ebab43eae36fb7a78f88d372cc16f"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_selection.log": {
+      "bytes": 3359,
+      "sha256": "d459001104b97ad901b598eba2a01f172c77450acb11ad529b06f0a4409d46a2"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_smoke.log": {
+      "bytes": 135,
+      "sha256": "e2dfb45c3349dbd3b3da9da70f4dec80c75ccf2634ff5f8f4df14614ee6d64fc"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_target_audit.log": {
+      "bytes": 2721,
+      "sha256": "afe96ffadc4d8fbe9fb40120255f35910630154fb2c096e47723c3a800aafcdc"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_verify_development.log": {
+      "bytes": 654,
+      "sha256": "b2c654542109af34f6fe04de007776210eace55c233fc7cf4a56cde1f3494fa2"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_verify_final.log": {
+      "bytes": 648,
+      "sha256": "7bf465d1d79ee893577988f4ebd6665e23587b3afd3cea2076f1ca9aab331eb4"
+    },
+    "artifacts/v15/twin/execution_logs/twin_v15_verify_selection.log": {
+      "bytes": 653,
+      "sha256": "a0c86379d4d750e29ee3db6cb1bcb8370443254630d98b960326efacd9b6a42a"
+    },
+    "artifacts/v15/twin/final/COMPLETION.json": {
+      "bytes": 2237,
+      "sha256": "c12531ca42456d3432d154753e4abf8c8c9377232673209aadaaa309cf3c8521"
+    },
+    "artifacts/v15/twin/final/RUN_START.json": {
+      "bytes": 7817,
+      "sha256": "5af15e30136de6356481b0b11cda1d3135e7412def43abfc4f6b082d04da8e12"
+    },
+    "artifacts/v15/twin/final/comparisons.csv": {
+      "bytes": 3523,
+      "sha256": "374c4dc4f3d55b353f6fdd32c8613c5d698c32e9334eec9be23da16a9d538466"
+    },
+    "artifacts/v15/twin/final/harm_checks.csv": {
+      "bytes": 1048,
+      "sha256": "dfaaf82e4890ed6ab323cc246e30ba08e3ffcb37e950de46069fa6cbdd2ec5f8"
+    },
+    "artifacts/v15/twin/final/independent_verification.json": {
+      "bytes": 56140,
+      "sha256": "39b72e8c477eb87813b18463d3faa1ce3829c8154722508798b51f93d932a438"
+    },
+    "artifacts/v15/twin/final/per_seed.csv": {
+      "bytes": 954102,
+      "sha256": "2a50dd49bec6c6a902ded118d509f7e423728b49cf41229c71bf1dcc4b19daaa"
+    },
+    "artifacts/v15/twin/final/verification_tests.txt": {
+      "bytes": 2805,
+      "sha256": "b9677f7eaa6ef396895d1961a0bb19b48b6d551b8edb6b4317def793da01ea06"
+    },
+    "artifacts/v15/twin/independent_checks/audit_optimizer.py": {
+      "bytes": 3359,
+      "sha256": "45e61546cc90aaa1c2866b2b8e773fd764ceffb59c130610eeeb5974a83c28bf"
+    },
+    "artifacts/v15/twin/independent_checks/reconstruct_external.py": {
+      "bytes": 4191,
+      "sha256": "10aa1374c6646d39c9ec1c92ea3176f072f3933f21024e76d685853ac33f5d9f"
+    },
+    "artifacts/v15/twin/independent_checks/summarize_final.py": {
+      "bytes": 6367,
+      "sha256": "aed9ca65b84a44521f377c2b109862188b1c97dda57a1af3ba0d976c92a44b46"
+    },
+    "artifacts/v15/twin/independent_checks/write_handoff.py": {
+      "bytes": 11755,
+      "sha256": "ca19f08b77c6e1b128a588247a1b1446b20427157ed552542a212d5bf6123934"
+    },
+    "artifacts/v15/twin/prelock_tests.txt": {
+      "bytes": 2805,
+      "sha256": "a894fe7d61be0c13eb695389dafa3057e6cc7852537a87e776bd0205a8db7498"
+    },
+    "artifacts/v15/twin/prepared_development/PREPARATION.json": {
+      "bytes": 3553,
+      "sha256": "96a6658947f1a777a83e559d797d997a9b8bad5ce0c27b112b173e2f6540a1a4"
+    },
+    "artifacts/v15/twin/prepared_final/PREPARATION.json": {
+      "bytes": 3283,
+      "sha256": "9e8dbb919742cc6042afa4a38d73bdfa02e043ab1d221a83cedc83b2c7e9b71d"
+    },
+    "artifacts/v15/twin/protocol_lock.json": {
+      "bytes": 12467,
+      "sha256": "b4ec67f8a219b37ea044a42702cd4fb25812fc7a2734d5ea809e3c91952e6179"
+    },
+    "artifacts/v15/twin/selected_parameters.json": {
+      "bytes": 2509,
+      "sha256": "b3781f6ef286b0622807e97a6df6ac4e2562a5e3336923d98f0a28faef65617b"
+    },
+    "artifacts/v15/twin/selection/COMPLETION.json": {
+      "bytes": 2069,
+      "sha256": "06f10076a1b4c516b8820cc71cbcd243fca00e5241812fd863e8a564035cc859"
+    },
+    "artifacts/v15/twin/selection/RUN_START.json": {
+      "bytes": 7628,
+      "sha256": "af16d74327d3ae485d9c59f38444ffca4c97c111f92cdad522d6dcea9f1a9a72"
+    },
+    "artifacts/v15/twin/selection/comparisons.csv": {
+      "bytes": 3388,
+      "sha256": "7e283adb98f5a2bd33727c454c135ad47a8bfbaaba7a0f80019eb80f93078fb0"
+    },
+    "artifacts/v15/twin/selection/harm_checks.csv": {
+      "bytes": 1038,
+      "sha256": "00e94402d36d369c9cf1655f9f1adb4c1a109b4d42760460b501def8ca7c8d5e"
+    },
+    "artifacts/v15/twin/selection/independent_verification.json": {
+      "bytes": 34621,
+      "sha256": "4c2b10cc11edb4ac4a80dd96838328c4f21a4ee3909d75a95caf7aea0e5db77a"
+    },
+    "artifacts/v15/twin/selection/per_seed.csv": {
+      "bytes": 479232,
+      "sha256": "6ad2fb8d1efd80c97858e75c06bdd9ddaa6ada65ea4d7416cfe3918dd199832a"
+    },
+    "plans/v15-twin-tail-constrained.md": {
+      "bytes": 7263,
+      "sha256": "55238467694d6555b0ee19f966094192e04602392945745fe733f50c3b32311a"
+    },
+    "v15/twin/CLAIMS_FINAL.md": {
+      "bytes": 1644,
+      "sha256": "2221128ea71519b464632532555deb5af6a806499c0af4a1b8213e9e5ff6e259"
+    },
+    "v15/twin/DOC_CORRECTION.md": {
+      "bytes": 1178,
+      "sha256": "67906e291b7e98adef4cc3a7cab5270d2710264cbb8d0d35e04850e9029b7a9e"
+    },
+    "v15/twin/FINAL_HANDOFF.md": {
+      "bytes": 9829,
+      "sha256": "d36a7eef9ab6673837e6879a4a5914e1b54691e2691d7cdaaf597a76739b5506"
+    },
+    "v15/twin/LOCK_SCOPE.md": {
+      "bytes": 1959,
+      "sha256": "c99f1f4af1717277842479c4f67d0b9edaba576ed54845409395f8aabfe75198"
+    },
+    "v15/twin/PEER_REVIEW.md": {
+      "bytes": 1348,
+      "sha256": "60bc7e31363f906d2815ea4fdebfaa5097e1d7acf2417452d6460aa87ec9475d"
+    },
+    "v15/twin/PRE_FINAL_HANDOFF.md": {
+      "bytes": 4030,
+      "sha256": "e741f417f88e8370b2858a849872550e035fbef002bfdaa19a47f1bfaa573c4e"
+    },
+    "v15/twin/README.md": {
+      "bytes": 4197,
+      "sha256": "77a77238b1f5ae74d38fbeb96eaa166cbe4ea20c14d6916573729e55c0aee792"
+    },
+    "v15/twin/external.py": {
+      "bytes": 6473,
+      "sha256": "9e683c3e6aedf66310565387b80efcb00b93963c70e95f2e6edf6c9c22711cb7"
+    },
+    "v15/twin/methods.py": {
+      "bytes": 7192,
+      "sha256": "a6d890beb50cf1f59e3deec73465a303a3d2aafac9cd6f58a2da96e5c78adc9e"
+    },
+    "v15/twin/run.py": {
+      "bytes": 19400,
+      "sha256": "1bbe2f3ccb963e89fe4461506c1fe1daea0a4b8a1a2d1b63f8a96e7237e82e59"
+    },
+    "v15/twin/test_contracts.py": {
+      "bytes": 11430,
+      "sha256": "b2c7b0301b047fdbcff733610712fd8d6cd23cbaad7e9fbf07f4b63c6e66ded0"
+    },
+    "v15/twin/test_verifier.py": {
+      "bytes": 2548,
+      "sha256": "8071c10d867932db094bc70f7b0f71fcbed02e1c771986c09c5d8c983aab0846"
+    },
+    "v15/twin/verify.py": {
+      "bytes": 19628,
+      "sha256": "4a24b0fbdedf7d600eb7453b00c7b5896e6235544a8cbf0f111abf7b71fd44a5"
+    }
+  },
+  "frozen_baseline_files": 762,
+  "local_commit": "8075de1d54665a72eab464d71ecb39db5f36ff32",
+  "old_worktree_files_unchanged": 1167,
+  "packet_sha256": "eceff6f7aa71332e0414ff9cd260a7a38b8f164558bdabba721aa56f0c8affe1",
+  "passed": true,
+  "project": "twin",
+  "raw_evidence_location": "Separate complete v15 result archives",
+  "remote_commit": "6123e4f64d0099edbac96e7e19e8b5f5dd2fd02c",
+  "source_and_compact_evidence_only": true,
+  "worktree": "E:\\Project11\\energy-v15-worktrees\\twin"
+}

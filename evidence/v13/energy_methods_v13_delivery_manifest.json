@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "created_at": "2026-11-27 America/New_York",
+  "zip_test_bad_entry": null,
+  "zip_entries": 920,
+  "files": [
+    {
+      "name": "energy_methods_v13_targeted_experiments_report_ko.md",
+      "size_bytes": 13682,
+      "sha256": "4544d4e7f9a7cea26c52e9b43691d286643ff23b29574cc58b8202c8090e3734"
+    },
+    {
+      "name": "energy_methods_v13_experiment_comparisons.csv",
+      "size_bytes": 6975,
+      "sha256": "5db8602ae10c57eb9caa368fc2f853d878e6de6dd93816ef186169d75c1f7eef"
+    },
+    {
+      "name": "energy_methods_v13_experiment_verification.json",
+      "size_bytes": 122304,
+      "sha256": "7bdfaace52ebe9e4c465b4d7426cdb2b052e71cf68fb1e108482b8c4573acaf5"
+    },
+    {
+      "name": "energy_methods_v13_execution_notes.md",
+      "size_bytes": 1166,
+      "sha256": "6ecd6e11842b1649bf487fc960c8ee6f80700bf4190e1d970892dd99368ca793"
+    },
+    {
+      "name": "REPRODUCE_v13.md",
+      "size_bytes": 908,
+      "sha256": "ef5f77c1fd8b3cfe9450e5a76c4d7e8a1381b9cad19a56fa2e3240b3f8bd8a05"
+    },
+    {
+      "name": "energy_methods_v13_targeted_experiments_code_results.zip",
+      "size_bytes": 499332561,
+      "sha256": "cfede5d7be4969421df491898d5601574a3d47685592e0fea08c8bceb54654d2"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "prespecified_comparisons": 46,
+  "source_defined_primary_comparisons": 36,
+  "signal_preregistered_stress_comparisons": 10,
+  "projects": {
+    "DeviceGuard-Sense": {
+      "passed": true,
+      "raw_rows": 6720,
+      "prespecified_comparisons": 11,
+      "analysis_roles": {
+        "primary": 11
+      },
+      "seed_pairs_each": 16,
+      "maximum_statistic_absolute_error": 1.1102230246251565e-16,
+      "family_sizes": {
+        "DeviceGuard-Sense:deployment_macro": 3,
+        "DeviceGuard-Sense:mechanism_macro": 3,
+        "DeviceGuard-Sense:noquery_control": 5
+      },
+      "inference_recomputed_without_project_runtime": true
+    },
+    "MarketForge-QTR-Energy": {
+      "passed": true,
+      "raw_rows": 384,
+      "prespecified_comparisons": 5,
+      "analysis_roles": {
+        "primary": 5
+      },
+      "seed_pairs_each": 16,
+      "maximum_statistic_absolute_error": 9.584347204771859e-17,
+      "family_sizes": {
+        "MarketForge-QTR-Energy:market_v12_5": 5
+      },
+      "inference_recomputed_without_project_runtime": true
+    },
+    "SignalForge-QX-Acquire": {
+      "passed": true,
+      "raw_rows": 5760,
+      "prespecified_comparisons": 15,
+      "analysis_roles": {
+        "preregistered_stress": 10,
+        "primary": 5
+      },
+      "seed_pairs_each": 16,
+      "maximum_statistic_absolute_error": 1.2878587085651816e-14,
+      "family_sizes": {
+        "SignalForge-QX-Acquire:signal_v12_delay0_5": 5,
+        "SignalForge-QX-Acquire:signal_v12_delay24_5": 5,
+        "SignalForge-QX-Acquire:signal_v12_delay96_5": 5
+      },
+      "inference_recomputed_without_project_runtime": true
+    },
+    "PhysicalTwin-Audit": {
+      "passed": true,
+      "raw_rows": 12480,
+      "prespecified_comparisons": 5,
+      "analysis_roles": {
+        "primary": 5
+      },
+      "seed_pairs_each": 16,
+      "maximum_statistic_absolute_error": 4.440892098500626e-16,
+      "family_sizes": {
+        "PhysicalTwin-Audit:correlated_v12_3": 3,
+        "PhysicalTwin-Audit:iid_v12_2": 2
+      },
+      "inference_recomputed_without_project_runtime": true
+    },
+    "TwinResolve-Interval": {
+      "passed": true,
+      "raw_rows": 1920,
+      "prespecified_comparisons": 10,
+      "analysis_roles": {
+        "primary": 10
+      },
+      "seed_pairs_each": 16,
+      "maximum_statistic_absolute_error": 4.440892098500626e-16,
+      "family_sizes": {
+        "TwinResolve-Interval:controlled_5": 5,
+        "TwinResolve-Interval:external_5": 5
+      },
+      "inference_recomputed_without_project_runtime": true
+    }
+  },
+  "separate_family_correction": true,
+  "pooled_global_success_claim": false,
+  "selection_and_replay_are_not_extra_statistical_units": true
+}

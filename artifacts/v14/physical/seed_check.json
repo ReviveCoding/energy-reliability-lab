@@ -1,0 +1,10 @@
+{
+  "calibration_seed": 17500103,
+  "counts": {
+    "development": 8,
+    "final": 16,
+    "selection": 8
+  },
+  "historical_values_checked": 865,
+  "passed": true
+}

@@ -1,0 +1,69 @@
+/workspace/scratch/ff558324e430/energy_work/worktree-v15-physical/artifacts/v15/physical/FINAL_ANALYSIS_RECIPE.py:25: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for key, group in groups:
+/workspace/scratch/ff558324e430/energy_work/worktree-v15-physical/artifacts/v15/physical/FINAL_ANALYSIS_RECIPE.py:25: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for key, group in groups:
+/workspace/scratch/ff558324e430/energy_work/worktree-v15-physical/artifacts/v15/physical/FINAL_ANALYSIS_RECIPE.py:25: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for key, group in groups:
+/workspace/scratch/ff558324e430/energy_work/worktree-v15-physical/artifacts/v15/physical/FINAL_ANALYSIS_RECIPE.py:25: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for key, group in groups:
+/workspace/scratch/ff558324e430/energy_work/worktree-v15-physical/artifacts/v15/physical/FINAL_ANALYSIS_RECIPE.py:25: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for key, group in groups:
+/workspace/scratch/ff558324e430/energy_work/worktree-v15-physical/artifacts/v15/physical/FINAL_ANALYSIS_RECIPE.py:25: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for key, group in groups:
+{
+  "independent_validity_passed": true,
+  "decision": "retain_v12_gray7_globally",
+  "primary": [
+    {
+      "candidate": "safe_depth1",
+      "candidate_mean": 0.027689035968676737,
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "contract": "iid",
+      "difference": 0.0,
+      "family": "physical_v15_two_contracts",
+      "losses": 0,
+      "n": 24,
+      "p_sign": 1.0,
+      "p_sign_holm": 1.0,
+      "p_t": 1.0,
+      "p_t_holm": 1.0,
+      "performance_gate_passed": false,
+      "phase": "final",
+      "practical_margin": 0.01,
+      "practical_simultaneous95_high": 0.00029213688210172193,
+      "reference": "v12_gray7",
+      "reference_mean": 0.027689035968676737,
+      "relative_change_percent": 0.0,
+      "ties": 24,
+      "wins": 0
+    },
+    {
+      "candidate": "safe_depth1",
+      "candidate_mean": 0.027364220610369628,
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "contract": "corr",
+      "difference": 0.0,
+      "family": "physical_v15_two_contracts",
+      "losses": 0,
+      "n": 24,
+      "p_sign": 1.0,
+      "p_sign_holm": 1.0,
+      "p_t": 1.0,
+      "p_t_holm": 1.0,
+      "performance_gate_passed": false,
+      "phase": "final",
+      "practical_margin": 0.01,
+      "practical_simultaneous95_high": 0.0002903018090090773,
+      "reference": "v12_gray7",
+      "reference_mean": 0.027364220610369628,
+      "relative_change_percent": 0.0,
+      "ties": 24,
+      "wins": 0
+    }
+  ],
+  "final_seconds": 128.4332982670021,
+  "harm_records": 2,
+  "selected_harm_records": 0
+}

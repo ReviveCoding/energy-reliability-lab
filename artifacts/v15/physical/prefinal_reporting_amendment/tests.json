@@ -1,0 +1,23 @@
+{
+  "contract_seed": 28100103,
+  "errors": 0,
+  "failures": 0,
+  "final_seeds_used": false,
+  "passed": true,
+  "source_sha256": {
+    "artifacts/v14/physical/selected_parameters.json": "bca824df382580356765083ce00a224d7f33ca27c33dabc7506933bc5516a29e",
+    "config/frozen_files.json": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "config/v15_seed_registry.json": "06df6623f04c8d405fdcd654b22aed4447ac7355ff996e18e331e860938818c4",
+    "docs/EXPERIMENT_CONTRACT.md": "a2257beda6ad36ca1d456f32910fe1aad65911d7c237d75c5ced74a0575d32e4",
+    "plans/v15-integration.md": "42c3cf634c5ac813a6e50da5fb109f4e12d31ed0dd27c47e2fa63af589cd7330",
+    "plans/v15-physical-observable-routing.md": "748a3c17c40808f4e3e8fa81f0122b76cb65bbd21ed9b92412de7bdd10185919",
+    "v14/physical/methods.py": "721f3a744c8d7d5b199ab6bae7c201204fa785fce61e4554fbf3d82170129fd6",
+    "v15/physical/methods.py": "282629dfb52cb4ef5a50d413c11cb0f66537acc19c69bfc53d89e9de3463ceef",
+    "v15/physical/protocol.json": "4d3a593d7d9913a8dd89a01df6a8bb73d5505260a75d542e3fedce0203a605ef",
+    "v15/physical/run.py": "3565d86db6e8414a9c33a2b889c5779cb2af8a3d5688741195001c2097b80853",
+    "v15/physical/tests.py": "eb1d2de9977b6d36849638e82af7fdb8cba38980d525a4d7f4f5b16cad9d57b0",
+    "v15/physical/verify.py": "f17e62cdd17b1a1958a066cd6a292fb165efb2f01749206436ee3abb9bb6b5c8"
+  },
+  "test_count": 18,
+  "utc": "2026-11-30T14:49:52.677739+00:00"
+}

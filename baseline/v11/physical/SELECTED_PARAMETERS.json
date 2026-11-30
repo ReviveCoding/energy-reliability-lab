@@ -1,0 +1,29 @@
+{
+  "selected_positive_strength": 0.5,
+  "selection_source": "development_only",
+  "development_seeds": [
+    73103,
+    73240,
+    73377,
+    73514
+  ],
+  "final_results_seen": false,
+  "selection_scores": [
+    {
+      "strength": 0.05,
+      "method": "prior_0p05_joint",
+      "mean_response_mae_kwh": 0.02893070457117286
+    },
+    {
+      "strength": 0.2,
+      "method": "prior_0p2_joint",
+      "mean_response_mae_kwh": 0.02863948220524371
+    },
+    {
+      "strength": 0.5,
+      "method": "prior_0p5_joint",
+      "mean_response_mae_kwh": 0.028628143045820464
+    }
+  ],
+  "development_per_seed_sha256": "3124769aa759dcbdb0f234d6345e7493b7fdefa30fa3c9c522c364e4c4a21740"
+}

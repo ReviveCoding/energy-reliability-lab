@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "maximum_independent_arithmetic_error": 4.440892098500626e-16,
+  "checked_non_supervised_paths": 5280,
+  "checked_supervised_rows": 480,
+  "paid_prefix_future_violations": 0,
+  "no_label_indistinguishability_checks": 128,
+  "exact_same_no_label_decisions": true,
+  "uses_policy_runtime_functions": false,
+  "historical_accounting_clarification": "The fixed-supervised terminal predictor needs no historical bank. Its delayed warm-start service uses the common historical baseline. Historical metadata zero denotes terminal fitting requirement only, not an end-to-end cold-start comparison.",
+  "external_validation": false,
+  "utc": "2026-11-27T09:54:26.972614+00:00"
+}

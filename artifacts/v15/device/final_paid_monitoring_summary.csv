@@ -1,0 +1,6 @@
+condition,monitor_requested,monitor_labels,monitor_rows_used,monitor_pending,monitor_query_overlap,monitor_extra_query_cost,monitor_label_cost,supported_decision_points,decision_points,suspension_decisions,gate_flips,monitor_useless_horizon,anchor_forbidden_purchases,late_purchases,decision_cases,n_seeds,status
+after_current_audit_shift,2820,2811,2820,0,2271,549,5622,199,620,19350,19350,0,0,0,884736,24,counts_across_dependent_internal_records_not_sample_size
+ar1,2820,2808,2820,0,2606,214,5616,298,724,3072,3072,0,0,0,884736,24,counts_across_dependent_internal_records_not_sample_size
+post_sentinel_shift,0,0,0,0,0,0,0,0,0,0,0,0,0,0,884736,24,counts_across_dependent_internal_records_not_sample_size
+regime_shift,0,0,0,0,0,0,0,0,0,0,0,0,0,0,884736,24,counts_across_dependent_internal_records_not_sample_size
+seasonal,2880,2874,2880,0,2520,360,5748,413,846,4445,4445,0,0,0,884736,24,counts_across_dependent_internal_records_not_sample_size

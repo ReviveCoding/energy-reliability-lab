@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "n_checks": 10,
+  "checks": {
+    "old_seed_collision_scan": {
+      "no_collision": true,
+      "scanned_old_seed_values": 555,
+      "proposed_seeds": [
+        73103,
+        73240,
+        73377,
+        73514,
+        84103,
+        84240,
+        84377,
+        84514,
+        84651,
+        84788,
+        84925,
+        85062,
+        85199,
+        85336,
+        85473,
+        85610,
+        85747,
+        85884,
+        86021,
+        86158,
+        740001
+      ],
+      "scope": "All integer values in seed-named fields of restored v1-v10 JSON files"
+    },
+    "zero_prior_exact_frozen_target_learner": true,
+    "source_prior_anchors_and_gray_constraints": true,
+    "prior_learner_no_oracle_or_audit_arguments": true,
+    "block_six_vectors_df5_matches_scipy": true,
+    "unpurchased_audit_observations_ignored": true,
+    "retained_joint_t_repeat_and_numerical_budget": true,
+    "all_lambda_menu_mse_bound_algebra": true,
+    "three_primary_budget_policies_exactly_144_pairs": true,
+    "noise_contract_scope_preserved": true
+  },
+  "cpu_only": true,
+  "threads": 1
+}

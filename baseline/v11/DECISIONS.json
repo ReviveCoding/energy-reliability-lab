@@ -1,0 +1,58 @@
+{
+  "status": "implemented_and_evaluated",
+  "production_deployment": false,
+  "final_retuning": false,
+  "decisions": [
+    {
+      "project": "DeviceGuard",
+      "candidate": "conditional_adaptive_monitor",
+      "replace_default": false,
+      "retained": "audit_gate_mean and original no-query/sensitivity controls",
+      "reason": "No superiority to strong v10 gate; prespecified harm limits failed",
+      "scope": "all batch metadata known; simulated sensors, newly observed query/labels remain private and delayed"
+    },
+    {
+      "project": "MarketForge",
+      "candidate": "median3 residual_input",
+      "replace_default_in_research_comparison": true,
+      "baseline_preserved": "legacy_full",
+      "reason": "Prespecified.5percent/fold/state gates passed",
+      "scope": "reused one-household2009/2010 series, computational-seed evidence; input router independent benefit not established"
+    },
+    {
+      "project": "SignalForge",
+      "candidate": "v11_combined",
+      "replace_default": false,
+      "retained": "frozen_v10/refit_v9 and both fixed baselines",
+      "reason": "Improves fixed-certified but fails strongest-policy and fixed-supervised practical comparisons",
+      "component_evidence": "early_only reduces delayed service loss on unchanged purchase schedule"
+    },
+    {
+      "project": "PhysicalTwin",
+      "candidate": "target108_joint",
+      "replace_default_in_contract": true,
+      "scope": "unknown common iid Gaussian audit variance; fixed-menu MSE certificate",
+      "universal_accuracy_superiority": false
+    },
+    {
+      "project": "PhysicalTwin",
+      "candidate": "target72_block6",
+      "replace_default_in_contract": true,
+      "scope": "independent Gaussian replicate vectors with arbitrary within-vector covariance; fixed-menu MSE certificate"
+    },
+    {
+      "project": "PhysicalTwin",
+      "candidate": "source_prior_selected_joint",
+      "replace_default": false,
+      "reason": "positive prior did not pass superiority test"
+    },
+    {
+      "project": "TwinResolve",
+      "candidate": "latent_selected global002",
+      "replace_default": false,
+      "retained": "latent_direct",
+      "reason": "External interval score worsened2.607445percent; all16 release seeds worse",
+      "scope": "reused prepared household targets, simulated releases"
+    }
+  ]
+}

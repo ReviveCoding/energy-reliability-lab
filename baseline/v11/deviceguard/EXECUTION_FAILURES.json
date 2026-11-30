@@ -1,0 +1,12 @@
+{
+  "failures": [
+    {
+      "stage": "post_selection_pre_final_unit_test",
+      "type": "test_fixture_missing_field",
+      "exception": "KeyError: base_score in test_gain_learner_does_not_accept_raw_test after source_score prior selected",
+      "cause": "unit test fixture predates source-score prior and omitted base_score; actual audit data already contains field",
+      "fix": "add base_score=1 to fixture; no scientific methods, selection outcomes or thresholds changed",
+      "initial_source_preserved": "initial_zero_prior_source/test_methods_before_prior_fixture_fix.py"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "reviewer": "root",
+  "utc": "2026-11-30T11:27:49.687471+00:00",
+  "decision": "authorized_once_final_evaluation",
+  "lock_sha256": "85db07f941244b07ef516c211825642b17ed20a6a47027d1f596497a243557b9",
+  "reviewed": [
+    "plan and estimand",
+    "runtime paid/matured information boundary",
+    "eight contract tests rerun",
+    "independent selection recomputation",
+    "source hashes",
+    "strong comparator coverage"
+  ],
+  "development_promotion": false,
+  "exact_v13_replay": "not verified, missing original source",
+  "no_final_results_seen": true
+}

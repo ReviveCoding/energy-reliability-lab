@@ -1,0 +1,9 @@
+{
+  "reused_file": "v10/signal/development/training_cases.json.gz",
+  "reused_sha256": "22706900ac99befffe8ff161943f2a53fbbae095cedcd9409fc98112a70dba7b",
+  "reused_seed_count": 64,
+  "newly_generated_training_seeds": 32,
+  "new_selection_seeds": 16,
+  "training_case_count": 960,
+  "test_results_seen": false
+}

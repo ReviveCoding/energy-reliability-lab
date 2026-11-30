@@ -1,0 +1,19 @@
+{
+  "phase": "selection",
+  "verified": true,
+  "seed_count": 12,
+  "selected_method": "tail_separate",
+  "gates": {
+    "both_tracks_mean_improvement_at_least_0_5_percent": false,
+    "both_tracks_primary_holm_below_0_05": false,
+    "both_tracks_simultaneous_practical_bound_below_zero": false,
+    "every_required_phase_and_tail_cell_observed": true,
+    "lower_upper_tail_harm_within_1_percent": true,
+    "first120_later_harm_within_1_percent": true,
+    "timing_poisoning_original_score_and_valid_support": true,
+    "direct_fallback_available": true,
+    "baseline_preserved": true
+  },
+  "promote": false,
+  "decision": "retain_latent_direct"
+}

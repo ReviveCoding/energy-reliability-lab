@@ -1,0 +1,14 @@
+{
+  "phase": "development",
+  "seed_count": 12,
+  "gates": {
+    "mean_improvement_at_least_0_5_percent": false,
+    "primary_holm_below_0_05": true,
+    "stable_harm_within_1_percent": true,
+    "shift_harm_within_0_5_percent": false,
+    "cost_timing_leakage_tests": true,
+    "baseline_preserved": true
+  },
+  "promote": false,
+  "decision": "development_or_selection_only"
+}

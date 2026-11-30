@@ -1,0 +1,126 @@
+{
+  "version": "9.0",
+  "project": "ENERGY SignalForge",
+  "seeds": [
+    29103,
+    29240,
+    29377,
+    29514,
+    29651,
+    29788,
+    29925,
+    30062,
+    30199,
+    30336,
+    30473,
+    30610,
+    30747,
+    30884,
+    31021,
+    31158
+  ],
+  "debug_seed": 9991103,
+  "offset": 940000000,
+  "sentinel": {
+    "contexts": 4,
+    "target_bins": 4,
+    "release_events": 3,
+    "fit_episodes": 1600,
+    "stream_episodes": 640,
+    "event1_delay": 1,
+    "event2_delay": 4,
+    "target_delay": 24,
+    "forgetting_factor": 0.995,
+    "pseudocount": 1.0,
+    "shift_fraction": 0.5,
+    "projection_tolerance": 1e-10,
+    "pending_prior_count": 64.0,
+    "inverse_ridge": 0.01,
+    "singular_threshold": 0.06,
+    "prior_l1_cap": 0.2,
+    "confidence_global_delta": 0.05,
+    "check_every": 8,
+    "law_window": 1600,
+    "gate_alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "practical_margin": 1e-06,
+    "operators": [
+      "weak_original",
+      "strong_control"
+    ],
+    "historical_per_class": [
+      2048
+    ],
+    "event_budgets": [
+      2048
+    ],
+    "current_label_budgets": [
+      0,
+      32,
+      128,
+      512,
+      2048
+    ],
+    "test_samples": 4096,
+    "risk_delta": 0.05,
+    "identification_delta": 0.05,
+    "candidate_shrinks": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "smoothing": 1.0,
+    "minimum_gain": 1e-06,
+    "forecast_batch_size": 1024,
+    "policy_caps": [
+      512,
+      2048
+    ],
+    "partial_law_fraction": 0.5,
+    "combined_law_fraction": 0.5,
+    "practical_improvement_nats": 0.01
+  },
+  "estimated_p0_labels": 256,
+  "label_service_delays": [
+    0,
+    24,
+    96,
+    240
+  ],
+  "prices": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "primary_family": {
+    "name": "signal_primary_2",
+    "count": 2,
+    "comparisons": [
+      {
+        "condition": "known p0; strong operator; mean of full/partial/combined at n512",
+        "candidate": "independent_betting",
+        "reference": "split_eb",
+        "metric": "expected_log_loss"
+      },
+      {
+        "condition": "known p0; strong operator; equal mean of all five worlds; cap512 delay0",
+        "candidate": "stop_independent_betting",
+        "reference": "stop_split_eb",
+        "metric": "objective_label_price_0_1"
+      }
+    ]
+  },
+  "inference": "16 paired independent seeds. Average prespecified worlds within each seed before inference. Two-sided paired t and separately exact sign, Holm within the two-comparison family. Pointwise 95% intervals are descriptive, not simultaneous. No external-population prevalence assigned to equal synthetic world weights.",
+  "theory": "Each fixed candidate and look conditions on its own fit data and external bank. p0_only and spectral do not use any current labels; use all current labels for their audit. All others use odd audit. Uncondition then union over 8 candidates and 5 planned looks. No data-dependent delta allocation. Candidate refits across looks receive separate allocated error budgets. Ranking remains common odd empirical loss.",
+  "betting": "Uniform mixture of 16 fixed c in (0,1), lambda(m)=-c/(1-m), product[1+lambda(m)(X-m)], whole frozen support scaled to [0,1]. Increasing capital in m permits conservative upper-bracket inversion. No post-audit betting parameter fitting and no claim of universally shorter intervals.",
+  "latency": "Secondary retrospective-label-service stress: fixed current iid episode, requested batch returned after 0/24/96/240 forecast periods. Baseline used while waiting; no retrospective forecast replacement; fixed horizon1024. Not the original energy release process or nonstationary deployment.",
+  "costs": "All requested labels paid including abstentions. Current-label objectives separately at .01/.1/1 normalized per1024 forecasts. Historical channel labels and independent p0 estimation labels recorded separately, not charged as if newly bought by every policy. Fixed supervised requires zero historical labels.",
+  "scope": "No external real-data validation; finite 36-outcome synthetic distribution-shift laboratory. No total-cost certificate or generalized shift guarantee. Estimated p0 is from independent 256-label bank, not audit labels.",
+  "freeze": "Complete debug and invariants then hash own sources, protocol and all inherited Python dependencies before 16 final seeds. Do not tune from final results.",
+  "certificate_family_scope": "risk_delta=.05 applies separately to each policy arm over its8candidate×5look family, conditional on a fixed episode and independent external bank. No joint .05 claim over the four methods, world scenarios, or estimated-p0 experiments."
+}

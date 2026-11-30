@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "execution_owner": "implement_physical",
+  "final_untouched_at_review": true,
+  "portability_scope": "Root reports 18 contracts passed through new Windows-oriented harness on Linux only; native Windows not yet verified.",
+  "protocol_lock_sha256": "9ef28b5a09fffb7f3b1021c18b6ff9b38366415ba171642456acb38201f12c88",
+  "review": "Read-only lock validation, original costs, constraints, audit isolation, calibration, hard loss routing, whole-seed stability and exact physical endpoint equivalence accepted. Exactly one final execution authorized; no candidate or threshold changes.",
+  "reviewer": "root",
+  "utc": "2026-11-30T15:04:55.805320+00:00"
+}

@@ -1,0 +1,1208 @@
+{
+  "status": "complete",
+  "passed": true,
+  "all_prespecified_statistics_recomputed": true,
+  "prespecified_comparisons": 46,
+  "source_defined_primary_comparisons": 36,
+  "signal_preregistered_stress_comparisons": 10,
+  "final_seed_count_per_project": 16,
+  "provenance": {
+    "passed": true,
+    "checked_utc": "2026-11-27T10:10:49.908099+00:00",
+    "baseline_files": 2625,
+    "baseline_bytes": 959993980,
+    "byte_mismatches": [],
+    "fresh_seed_groups": {
+      "DeviceGuard-Sense development": [
+        1210103,
+        1210240,
+        1210377,
+        1210514
+      ],
+      "DeviceGuard-Sense selection": [
+        1215103,
+        1215240,
+        1215377,
+        1215514
+      ],
+      "DeviceGuard-Sense final": [
+        1220103,
+        1220240,
+        1220377,
+        1220514,
+        1220651,
+        1220788,
+        1220925,
+        1221062,
+        1221199,
+        1221336,
+        1221473,
+        1221610,
+        1221747,
+        1221884,
+        1222021,
+        1222158
+      ],
+      "MarketForge-QTR-Energy development": [
+        1230103,
+        1230240,
+        1230377,
+        1230514
+      ],
+      "MarketForge-QTR-Energy final": [
+        1240103,
+        1240240,
+        1240377,
+        1240514,
+        1240651,
+        1240788,
+        1240925,
+        1241062,
+        1241199,
+        1241336,
+        1241473,
+        1241610,
+        1241747,
+        1241884,
+        1242021,
+        1242158
+      ],
+      "SignalForge-QX-Acquire new calibration": [
+        1250103,
+        1250240,
+        1250377,
+        1250514,
+        1250651,
+        1250788,
+        1250925,
+        1251062,
+        1251199,
+        1251336,
+        1251473,
+        1251610,
+        1251747,
+        1251884,
+        1252021,
+        1252158,
+        1252295,
+        1252432,
+        1252569,
+        1252706,
+        1252843,
+        1252980,
+        1253117,
+        1253254,
+        1253391,
+        1253528,
+        1253665,
+        1253802,
+        1253939,
+        1254076,
+        1254213,
+        1254350
+      ],
+      "SignalForge-QX-Acquire selection": [
+        1260103,
+        1260240,
+        1260377,
+        1260514,
+        1260651,
+        1260788,
+        1260925,
+        1261062,
+        1261199,
+        1261336,
+        1261473,
+        1261610,
+        1261747,
+        1261884,
+        1262021,
+        1262158
+      ],
+      "SignalForge-QX-Acquire final": [
+        1270103,
+        1270240,
+        1270377,
+        1270514,
+        1270651,
+        1270788,
+        1270925,
+        1271062,
+        1271199,
+        1271336,
+        1271473,
+        1271610,
+        1271747,
+        1271884,
+        1272021,
+        1272158
+      ],
+      "PhysicalTwin-Audit development": [
+        1280103,
+        1280240,
+        1280377,
+        1280514
+      ],
+      "PhysicalTwin-Audit final": [
+        1290103,
+        1290240,
+        1290377,
+        1290514,
+        1290651,
+        1290788,
+        1290925,
+        1291062,
+        1291199,
+        1291336,
+        1291473,
+        1291610,
+        1291747,
+        1291884,
+        1292021,
+        1292158
+      ],
+      "TwinResolve-Interval development": [
+        1300103,
+        1300240,
+        1300377,
+        1300514
+      ],
+      "TwinResolve-Interval final": [
+        1310103,
+        1310240,
+        1310377,
+        1310514,
+        1310651,
+        1310788,
+        1310925,
+        1311062,
+        1311199,
+        1311336,
+        1311473,
+        1311610,
+        1311747,
+        1311884,
+        1312021,
+        1312158
+      ]
+    },
+    "fresh_seed_count": 148,
+    "text_files_scanned": 2267,
+    "prior_seed_token_hits": [],
+    "scope": "Fresh primary simulation/release seeds only. Historical training banks and fixed external targets are explicitly reused. Not a new-household claim."
+  },
+  "independent_statistics": {
+    "passed": true,
+    "prespecified_comparisons": 46,
+    "source_defined_primary_comparisons": 36,
+    "signal_preregistered_stress_comparisons": 10,
+    "projects": {
+      "DeviceGuard-Sense": {
+        "passed": true,
+        "raw_rows": 6720,
+        "prespecified_comparisons": 11,
+        "analysis_roles": {
+          "primary": 11
+        },
+        "seed_pairs_each": 16,
+        "maximum_statistic_absolute_error": 1.1102230246251565e-16,
+        "family_sizes": {
+          "DeviceGuard-Sense:deployment_macro": 3,
+          "DeviceGuard-Sense:mechanism_macro": 3,
+          "DeviceGuard-Sense:noquery_control": 5
+        },
+        "inference_recomputed_without_project_runtime": true
+      },
+      "MarketForge-QTR-Energy": {
+        "passed": true,
+        "raw_rows": 384,
+        "prespecified_comparisons": 5,
+        "analysis_roles": {
+          "primary": 5
+        },
+        "seed_pairs_each": 16,
+        "maximum_statistic_absolute_error": 9.584347204771859e-17,
+        "family_sizes": {
+          "MarketForge-QTR-Energy:market_v12_5": 5
+        },
+        "inference_recomputed_without_project_runtime": true
+      },
+      "SignalForge-QX-Acquire": {
+        "passed": true,
+        "raw_rows": 5760,
+        "prespecified_comparisons": 15,
+        "analysis_roles": {
+          "preregistered_stress": 10,
+          "primary": 5
+        },
+        "seed_pairs_each": 16,
+        "maximum_statistic_absolute_error": 1.2878587085651816e-14,
+        "family_sizes": {
+          "SignalForge-QX-Acquire:signal_v12_delay0_5": 5,
+          "SignalForge-QX-Acquire:signal_v12_delay24_5": 5,
+          "SignalForge-QX-Acquire:signal_v12_delay96_5": 5
+        },
+        "inference_recomputed_without_project_runtime": true
+      },
+      "PhysicalTwin-Audit": {
+        "passed": true,
+        "raw_rows": 12480,
+        "prespecified_comparisons": 5,
+        "analysis_roles": {
+          "primary": 5
+        },
+        "seed_pairs_each": 16,
+        "maximum_statistic_absolute_error": 4.440892098500626e-16,
+        "family_sizes": {
+          "PhysicalTwin-Audit:correlated_v12_3": 3,
+          "PhysicalTwin-Audit:iid_v12_2": 2
+        },
+        "inference_recomputed_without_project_runtime": true
+      },
+      "TwinResolve-Interval": {
+        "passed": true,
+        "raw_rows": 1920,
+        "prespecified_comparisons": 10,
+        "analysis_roles": {
+          "primary": 10
+        },
+        "seed_pairs_each": 16,
+        "maximum_statistic_absolute_error": 4.440892098500626e-16,
+        "family_sizes": {
+          "TwinResolve-Interval:controlled_5": 5,
+          "TwinResolve-Interval:external_5": 5
+        },
+        "inference_recomputed_without_project_runtime": true
+      }
+    },
+    "separate_family_correction": true,
+    "pooled_global_success_claim": false,
+    "selection_and_replay_are_not_extra_statistical_units": true
+  },
+  "project_verification": {
+    "DeviceGuard-Sense": {
+      "result_verification": {
+        "all_passed": true,
+        "checks": {
+          "full_grid_including_literal_null": true,
+          "complete_prespecified_seed_list": true,
+          "aggregate_grid": true,
+          "cost_ledger": true,
+          "objective": true,
+          "budget_cap": true,
+          "query_deadline": true,
+          "none_zero_cost": true,
+          "anchor_never_reopens": true,
+          "unchanged_updater": true,
+          "no_full_dp_claim": true,
+          "all_audit_receipts_including_null": true,
+          "audit_gain_identity": true,
+          "initial_audit_single_charge": true,
+          "all_price_budget_monitor_receipts": true,
+          "matured_only_updates": true,
+          "horizon_no_unusable_late_labels": true,
+          "stream_ledger_matches": true,
+          "paired_tests_CI_Holm_and_seed_directions": true
+        },
+        "raw_rows": 6720,
+        "aggregate_cells": 420,
+        "audit_groups": 720,
+        "audit_rows": 158824,
+        "monitor_rows": 282024,
+        "all_responses": [
+          "heterogeneous",
+          "homogeneous",
+          "null"
+        ],
+        "max_cost_error": 0.0,
+        "max_primary_numeric_error": 1.1102230246251565e-16,
+        "no_risk_certificate": true,
+        "not_new_real_data": true
+      },
+      "replay": {
+        "seed": 1220103,
+        "all_identical": true,
+        "full_generator_replayed": true,
+        "tables": 8,
+        "files": [
+          {
+            "file": "audit_allocations.csv",
+            "original_sha256": "653b4368711e9cbae8287ffc886ff7debf8e2b5ff9a4ca05ebfa82f5b17612db",
+            "replay_sha256": "653b4368711e9cbae8287ffc886ff7debf8e2b5ff9a4ca05ebfa82f5b17612db",
+            "byte_identical": true
+          },
+          {
+            "file": "audit_queries.csv",
+            "original_sha256": "31a82c42da250b4d33473da3a6a3c0e7cf84739ddc73abc53f134c7e672bee9c",
+            "replay_sha256": "31a82c42da250b4d33473da3a6a3c0e7cf84739ddc73abc53f134c7e672bee9c",
+            "byte_identical": true
+          },
+          {
+            "file": "model_audits.csv",
+            "original_sha256": "57d7db4369a367e9c56ee0ecd31a45a6e6fd1c1d9642e0e2986c9e88d29dffa6",
+            "replay_sha256": "57d7db4369a367e9c56ee0ecd31a45a6e6fd1c1d9642e0e2986c9e88d29dffa6",
+            "byte_identical": true
+          },
+          {
+            "file": "monitor_queries.csv",
+            "original_sha256": "5756fa331652fe121e20fb28c0351b9ebd2d5cab26e3946ad90ec9bb30ba1754",
+            "replay_sha256": "5756fa331652fe121e20fb28c0351b9ebd2d5cab26e3946ad90ec9bb30ba1754",
+            "byte_identical": true
+          },
+          {
+            "file": "monitor_updates.csv",
+            "original_sha256": "87d3146178da705053c028ae85cc0aa39276ba9efcad272e9bf5b4c0657f1961",
+            "replay_sha256": "87d3146178da705053c028ae85cc0aa39276ba9efcad272e9bf5b4c0657f1961",
+            "byte_identical": true
+          },
+          {
+            "file": "per_seed.csv",
+            "original_sha256": "c92403f507742e5db8d48d4fcb1665f2f53aa8c77b17e4690be22bb4e631a16a",
+            "replay_sha256": "c92403f507742e5db8d48d4fcb1665f2f53aa8c77b17e4690be22bb4e631a16a",
+            "byte_identical": true
+          },
+          {
+            "file": "receipts.csv",
+            "original_sha256": "fa4f53afd0a3a2a65390ec4efca28c0ecb3444b992a10d857288386e87b67457",
+            "replay_sha256": "fa4f53afd0a3a2a65390ec4efca28c0ecb3444b992a10d857288386e87b67457",
+            "byte_identical": true
+          },
+          {
+            "file": "stream_trace.csv",
+            "original_sha256": "e3fc19c7aa3ae251892778330abef26fd7a10f17e5388695f653a90f7d3659c5",
+            "replay_sha256": "e3fc19c7aa3ae251892778330abef26fd7a10f17e5388695f653a90f7d3659c5",
+            "byte_identical": true
+          }
+        ],
+        "locked_source_files": 354,
+        "source_lock_unchanged": true,
+        "scope": "One final seed, all five conditions, three responses, two budgets, two prices, seven policies. New generator and acquisition decisions; no extra independent evidence.",
+        "new_statistical_units": 0
+      },
+      "reference_equivalence": {
+        "passed": true,
+        "seed": 1210103,
+        "compared_rows": 240,
+        "policies": [
+          "none",
+          "sensitivity_optional",
+          "audit_gate_mean",
+          "conditional_adaptive_monitor"
+        ],
+        "max_absolute_errors": {
+          "mse_mean": 1.1102230246251565e-16,
+          "purchases": 0.0,
+          "actual_deployment_cost": 0.0,
+          "upfront_total_cost": 0.0,
+          "total_actual_cost": 0.0,
+          "price_component": 9.8879238130678e-17,
+          "total_objective_mse_plus_price": 1.1102230246251565e-16,
+          "monitor_extra_query_cost": 0.0,
+          "monitor_label_cost": 0.0,
+          "monitor_requested": 0.0,
+          "monitor_rows_used": 0.0,
+          "monitor_pending": 0.0,
+          "monitor_query_overlap": 0.0,
+          "deployment_launch_clock": 0.0
+        },
+        "untouched_v11_generator": true,
+        "all5conditions3responses4price_budget_settings": true,
+        "extra_performance_seeds": 0,
+        "purpose": "Verify inherited reference arms were not changed by v12 integration."
+      },
+      "tests_log": "TESTS_FINAL.log",
+      "source_lock_unchanged": true,
+      "errata_inputs_unchanged": true,
+      "final_results_frozen": true,
+      "all_passed": true,
+      "unit_tests_passed": 10,
+      "independent_review": {
+        "passed": true,
+        "checks": 23,
+        "file": "review/INDEPENDENT_REVIEW.json",
+        "sha256": "7be80ecd4395c1a1263484504d5cc8188a171b0a87e1effcc2a925a12d3eef68"
+      },
+      "report_scope_clarifications": "REPORT_CLARIFICATIONS.json"
+    },
+    "MarketForge-QTR-Energy": {
+      "passed": true,
+      "checks": {
+        "all_checkpoints_metrics_model_locks_chronology_matched_information": true,
+        "first_bank_refit_and_future_test_label_poison_all10_forecasts_exact": true,
+        "first_seed_both_folds_reproduced": true,
+        "five_seed_paired_statistics_Holm_practical_bounds_independent": true,
+        "locked_sources_preserved": true
+      },
+      "max_metric_error": 5.551115123125783e-17,
+      "final_seeds": 16,
+      "checkpoints": 32,
+      "limitations": [
+        "reused one-household targets",
+        "no risk guarantee from block-SE gate",
+        "one-seed replay, not all seeds retrained"
+      ]
+    },
+    "SignalForge-QX-Acquire": {
+      "passed": 81,
+      "checks": [
+        "expected_policy_rows",
+        "16_new_final_seeds",
+        "unique_policy_keys",
+        "exact_label_cost",
+        "full_J_ledger",
+        "abstention_labels_charged",
+        "no_future_truth_live",
+        "historical_labels_separate",
+        "not_total_cost_certificate",
+        "supervised_risk_harm_honestly_reported",
+        "audit_original_delta",
+        "audit_fit_independence",
+        "audit_no_fit_for_fixed",
+        "paid_registered_prefix_mature_certified_immutable_versions",
+        "service_partition_coverage_no_gap",
+        "early_anchor_same_purchase_current_label_requests",
+        "early_anchor_same_purchase_response_batches",
+        "early_anchor_same_purchase_expected_log_loss",
+        "early_anchor_same_purchase_forecast_sha256",
+        "early_anchor_delay0_exact_service",
+        "v12_same_purchase_current_label_requests",
+        "v12_same_purchase_response_batches",
+        "v12_same_purchase_expected_log_loss",
+        "v12_same_purchase_forecast_sha256",
+        "v12_delay0_exact_service",
+        "0_frozen_v10_raw_mean",
+        "0_frozen_v10_independent_n",
+        "0_frozen_v10_original_practical_margin",
+        "0_refit_v9_raw_mean",
+        "0_refit_v9_independent_n",
+        "0_refit_v9_original_practical_margin",
+        "0_v11_combined_raw_mean",
+        "0_v11_combined_independent_n",
+        "0_v11_combined_original_practical_margin",
+        "0_fixed_certified_raw_mean",
+        "0_fixed_certified_independent_n",
+        "0_fixed_certified_original_practical_margin",
+        "0_fixed_supervised_raw_mean",
+        "0_fixed_supervised_independent_n",
+        "0_fixed_supervised_original_practical_margin",
+        "0_independent_Holm5",
+        "24_frozen_v10_raw_mean",
+        "24_frozen_v10_independent_n",
+        "24_frozen_v10_original_practical_margin",
+        "24_refit_v9_raw_mean",
+        "24_refit_v9_independent_n",
+        "24_refit_v9_original_practical_margin",
+        "24_v11_combined_raw_mean",
+        "24_v11_combined_independent_n",
+        "24_v11_combined_original_practical_margin",
+        "24_fixed_certified_raw_mean",
+        "24_fixed_certified_independent_n",
+        "24_fixed_certified_original_practical_margin",
+        "24_fixed_supervised_raw_mean",
+        "24_fixed_supervised_independent_n",
+        "24_fixed_supervised_original_practical_margin",
+        "24_independent_Holm5",
+        "96_frozen_v10_raw_mean",
+        "96_frozen_v10_independent_n",
+        "96_frozen_v10_original_practical_margin",
+        "96_refit_v9_raw_mean",
+        "96_refit_v9_independent_n",
+        "96_refit_v9_original_practical_margin",
+        "96_v11_combined_raw_mean",
+        "96_v11_combined_independent_n",
+        "96_v11_combined_original_practical_margin",
+        "96_fixed_certified_raw_mean",
+        "96_fixed_certified_independent_n",
+        "96_fixed_certified_original_practical_margin",
+        "96_fixed_supervised_raw_mean",
+        "96_fixed_supervised_independent_n",
+        "96_fixed_supervised_original_practical_margin",
+        "96_independent_Holm5",
+        "all_value_models_exact_retraining",
+        "all_six_statistical_roles_seed_disjoint",
+        "first_seed_regeneration_numeric",
+        "first_seed_regeneration_metadata",
+        "first_seed_generated_cases_exact",
+        "first_seed_policy_traces_exact",
+        "source_and_dependency_hashes",
+        "model_lock_before_final"
+      ],
+      "utc": "2026-11-27T09:54:25.660504+00:00",
+      "final_seed_count": 16,
+      "actual_new_final_observation_cases": 160,
+      "policy_rows": 5760,
+      "audit_rows": 5120,
+      "nonempty_bounds": 3840,
+      "observed_bound_failures": 0,
+      "observed_certified_final_harm_rows": 0,
+      "observed_certified_service_harm_segments": 0,
+      "independent_actual_regeneration_seeds": [
+        1270103
+      ],
+      "value_models_retrained_exact": true,
+      "external_data_validation": false,
+      "statistical_unit": "16 independent seeds, ten correlated cells per seed"
+    },
+    "PhysicalTwin-Audit": {
+      "passed": true,
+      "checks": {
+        "all16_seed_grain_costs_physical_anchors_constraints_and_unique_purchases": true,
+        "block3_6_exact_same_target72_candidate_menu_predictions": true,
+        "covered_event_menu_bound_and_no_continuous_certificate_claim": true,
+        "development_selection_and_all_models_plans_frozen_before_audit": true,
+        "five_primary_seed_statistics_Holm_and_practical_margins": true,
+        "fresh_selected_method_calibration_20000_trials_all_geometries": true,
+        "one_seed_plus_new_calibration_exact_independent_replay": true,
+        "source_lock_preserved": true
+      },
+      "n_checks": 8,
+      "performance_rows": 12480,
+      "certificate_rows": 7680,
+      "continuous_MAE_harm_vs_frozen_count": {
+        "selected_iid": 0,
+        "selected_corr": 0
+      },
+      "fixed_menu_harm": 0,
+      "scope": "one-seed replay and all fresh calibration; conditional fixed-menu guarantee, no population MAE certificate"
+    },
+    "TwinResolve-Interval": {
+      "passed": true,
+      "source_lock_verified": 41,
+      "development_final_seeds_disjoint": true,
+      "raw": {
+        "rows_recomputed": 1920,
+        "target_observations_in_cases": 95904,
+        "max_absolute_errors": {
+          "mean_interval_score": 1.3322676295501878e-15,
+          "mean_width": 8.881784197001252e-16,
+          "lower_tail_penalty": 2.220446049250313e-16,
+          "upper_tail_penalty": 4.440892098500626e-16,
+          "coverage": 0.0,
+          "lower_miss_rate": 9.71445146547012e-17,
+          "upper_miss_rate": 9.71445146547012e-17,
+          "n_test": 0.0,
+          "n_missing_targets": 0.0,
+          "active_fraction": 8.326672684688674e-17,
+          "mean_strength": 8.326672684688674e-17
+        }
+      },
+      "statistics": {
+        "primary_rows": 10,
+        "seed_pairs_each": 16,
+        "family_sizes": [
+          5,
+          5
+        ],
+        "maximum_statistic_error": 4.440892098500626e-16,
+        "decision_recomputed": true
+      },
+      "clocks": {
+        "optimizer_rows": 16000,
+        "optimizer_failures": 0,
+        "gate_log_rows": 11372,
+        "first_settled_fit": 231,
+        "first_gate_eligible_clock": 302,
+        "matured_outcomes_only": true,
+        "fitted_objective_not_worse_than_zero": true
+      },
+      "replay": {
+        "first_final_seed": 1310103,
+        "arrays_compared": 190,
+        "maximum_absolute_array_error": 0.0,
+        "metrics_optimizer_and_gate_logs_reproduced": true
+      },
+      "limitations": [
+        "fixed external targets reused",
+        "seed uncertainty is not household uncertainty",
+        "no formal coverage, risk, noninferiority or regret guarantee"
+      ]
+    }
+  },
+  "additional_reviews_and_replay": {
+    "signal/INDEPENDENT_REVIEW.json": {
+      "passed": true,
+      "maximum_independent_arithmetic_error": 4.440892098500626e-16,
+      "checked_non_supervised_paths": 5280,
+      "checked_supervised_rows": 480,
+      "paid_prefix_future_violations": 0,
+      "no_label_indistinguishability_checks": 128,
+      "exact_same_no_label_decisions": true,
+      "uses_policy_runtime_functions": false,
+      "historical_accounting_clarification": "The fixed-supervised terminal predictor needs no historical bank. Its delayed warm-start service uses the common historical baseline. Historical metadata zero denotes terminal fitting requirement only, not an end-to-end cold-start comparison.",
+      "external_validation": false,
+      "utc": "2026-11-27T09:54:26.972614+00:00"
+    },
+    "deviceguard/review/INDEPENDENT_REVIEW.json": {
+      "reviewer": "independent sibling SignalForge agent",
+      "passed": true,
+      "checks": [
+        {
+          "name": "scientific_source_matches_frozen_lock",
+          "passed": true
+        },
+        {
+          "name": "reviewed_inherited_monitor_and_anchor_are_frozen",
+          "passed": true
+        },
+        {
+          "name": "price_veto_in_actually_allowed_state",
+          "passed": true,
+          "tested_state": 1,
+          "low_base_score": 0.01,
+          "price": 0.02,
+          "conditional_gain": 100.0,
+          "cases": 100
+        },
+        {
+          "name": "price_fixture_has_nontrivial_positive_actions",
+          "passed": true
+        },
+        {
+          "name": "positive_conditional_gain_cannot_reopen_state",
+          "passed": true
+        },
+        {
+          "name": "closed_state_gets_no_monitoring",
+          "passed": true
+        },
+        {
+          "name": "horizon_strict_maturity_on_metadata",
+          "passed": true
+        },
+        {
+          "name": "literal_null_survives_csv_reader",
+          "passed": true,
+          "literal_null_rows": 2240
+        },
+        {
+          "name": "full_16_seed_grid_and_null_cells",
+          "passed": true,
+          "rows": 6720,
+          "expected": 6720
+        },
+        {
+          "name": "no_missing_response_label",
+          "passed": true
+        },
+        {
+          "name": "total_cost_and_J_independent_arithmetic",
+          "passed": true,
+          "max_J_error": 1.1102230246251565e-16
+        },
+        {
+          "name": "all_budgets_respected",
+          "passed": true
+        },
+        {
+          "name": "none_no_query_no_audit_no_monitor_cost",
+          "passed": true
+        },
+        {
+          "name": "anchor_logged_refusals_preserved",
+          "passed": true
+        },
+        {
+          "name": "independent_initial_audit_deduplicated_and_single_charge",
+          "passed": true,
+          "max_error": 0.0
+        },
+        {
+          "name": "monitor_deployment_overlap_and_labels_charged_once",
+          "passed": true,
+          "max_error": 0,
+          "shared_sensor_query_count": 123902,
+          "duplicate_label_cost_avoided": 1868
+        },
+        {
+          "name": "all_paid_monitor_rows_have_receipts",
+          "passed": true,
+          "monitor_rows": 282024,
+          "policy_groups": 1776
+        },
+        {
+          "name": "monitor_logs_preserve_null",
+          "passed": true,
+          "literal_null_monitor_rows": 48192
+        },
+        {
+          "name": "strict_maturity_and_deadline",
+          "passed": true,
+          "violations": 0
+        },
+        {
+          "name": "unsettled_targets_never_materialized",
+          "passed": true,
+          "unsettled_target_payloads": 0
+        },
+        {
+          "name": "updates_use_only_mature_labels",
+          "passed": true,
+          "violations": 0
+        },
+        {
+          "name": "horizon_filter_excludes_maturity_after_last_potential_use",
+          "passed": true,
+          "violations": 0
+        },
+        {
+          "name": "stream_trace_matches_final_deployment_and_monitor_costs",
+          "passed": true,
+          "max_error": 0
+        }
+      ],
+      "findings": [
+        {
+          "severity": "interpretation",
+          "finding": "The immutable price/state refusal applies to deployment. Monitoring may buy a low base_score position inside an initially approved state to learn about later eligible decisions.",
+          "low_price_score_monitor_rows": 5258,
+          "action": "Do not describe all information queries as a subset of the old deployment purchases."
+        },
+        {
+          "severity": "interpretation",
+          "finding": "Horizon filtering guarantees maturity before a last potentially eligible same-state decision, not positive realized information value or that the conditional learner will later permit a purchase."
+        },
+        {
+          "severity": "test_coverage",
+          "finding": "Existing owner price fixture modifies normal-state positions already excluded for another reason. Independent review explicitly tested100 low-score stale-state positions with conditional gain100; all stayed refused. Scientific implementation needs no change."
+        },
+        {
+          "severity": "scope",
+          "finding": "Known full batch metadata and deferred launch are stipulated; launch opportunity cost is excluded from J. Audit/monitor target labels are not protected by the inherited training-only DP mechanism. No risk certificate."
+        }
+      ],
+      "scientific_source_hashes_and_artifacts": {
+        "methods.py": "a3426145a9d6619250054ea5b56df26f9a38a9b4b1a6baa066c081291684a478",
+        "analysis.py": "11b77d41dfcbf2c23a2b1d1464bdaae81128e8accc88304cb82710434e160401",
+        "run.py": "f890ecb76c5ffa5aaa8a0002bd8ae2b088403e0812dfd51a664603ac6a08ece6",
+        "test_methods.py": "cdb0d6963a6f928635b3054475555e0cf4bab609cf6c3d6118ebbc9756f8356e",
+        "protocol.json": "02678cca50e9d77e9624d4986115caf3bc6ab28a5b96137d923ad948d03e9748",
+        "PREREGISTERED_PLAN.json": "de847bbfcde15211a227ab5267dbd8a7064eaf915fc6c89026e41991b9786fe3",
+        "DEVELOPMENT_SELECTION.json": "29eba8bac72ba7bf6d01080c6b8f3b606de2dc9fb70259851878b704739a8ef9",
+        "CANDIDATE_SELECTION.json": "90e0bcd0258fbf50969c4058e949ac0c642eef1c95750bcfbd3cac94d574a231",
+        "v11/deviceguard/methods.py": "20cb4a16939049620b939e58f85569727f3dc8183c5332a1deddea1233daaebf",
+        "v10/deviceguard/methods.py": "24ab4e3beaf3e8dcde1a6f616b75394b262e8b8f56c769d8d05b788e33845290",
+        "results/per_seed.csv": "9b8aa06346c1ddb71a65a43b8524adf3858511dfad09a97188f7a1289bd1d67b",
+        "results/primary_comparisons.csv": "9d574147ef865562093eb1774e3a89a18fbf37e9676ef9738e6310b329ed5f96",
+        "results/COMPLETION.json": "341099e70bb0d703c72992504d65948654723d6e63acc4a74e3acd2a8eb2bb66",
+        "PROTOCOL_LOCK.json": "6cab8d4d9942b1f0ec6ca376045fcc01eac3f86c58a7551369b93e4234ec78c5",
+        "REFERENCE_EQUIVALENCE.json": "78970c6a91adda0e83fa12019620c88693d7a50ed074f607bc3f6b3c109243a1"
+      },
+      "reviewed_final_seeds": [
+        1220103,
+        1220240,
+        1220377,
+        1220514,
+        1220651,
+        1220788,
+        1220925,
+        1221062,
+        1221199,
+        1221336,
+        1221473,
+        1221610,
+        1221747,
+        1221884,
+        1222021,
+        1222158
+      ],
+      "read_only_scientific_sources": true,
+      "extra_performance_seeds": 0,
+      "new_model_fitting": false,
+      "retuning": false,
+      "unit_fixture_only": true,
+      "full_raw_receipt_review": true,
+      "utc": "2026-11-27T10:02:11.695303+00:00"
+    },
+    "physical/CROSS_REVIEW_TWIN.json": {
+      "review": "independent source and development arithmetic review",
+      "reviewed_project": "TwinResolve-Interval-v12",
+      "reviewed_file_sha256": {
+        "v12/twinresolve/methods.py": "ddb1c5e39ec8fe2ae0e2fa7781d215c1513de7fd36c31722c2adfb9b01554c28",
+        "v12/twinresolve/run.py": "1e592a2f5b3a9497bb2cca5dc12ca2ce267ecc64a161b8e7a346e0cd436ac137",
+        "v12/twinresolve/protocol.json": "63c39d87455e9f75407646c580106a763c480d3bb3cae1afb3507791d635becf",
+        "v12/twinresolve/test_contracts.py": "b5b283a55dc343e99528385a4068b9f19c8c8113845ffe2fd0d33f85c10a15b1",
+        "v12/twinresolve/verify.py": "ba77692b8dbfcd7c39c62ac6a8f0ce286ab847b50edfbd74d1765e4089fb5090",
+        "v12/twinresolve/selected_parameters.json": "c3cf48f57ef72e866f592250071f8a7ba302770093d18710d6e66b66998a7652"
+      },
+      "original_module_modified": false,
+      "experiments_or_retraining_run": false,
+      "source_findings": [
+        {
+          "status": "pass",
+          "finding": "Calibrator inputs use original issue base quantiles/scale/lag2 feature. Outcomes enter only at issue+24; settled history starts at144."
+        },
+        {
+          "status": "pass",
+          "finding": "Gate evaluates stored issue-time candidate and convex mixture pools; historical predictions are not recomputed with current offset coefficients."
+        },
+        {
+          "status": "pass",
+          "finding": "Common multiplier is selected with global development arm, then reused for conditional; stored development objectives/eligibility independently recomputed."
+        },
+        {
+          "status": "pass",
+          "finding": "Native interval score is translation invariant and positively homogeneous in saved scale; both tails plus width included."
+        },
+        {
+          "status": "pass",
+          "finding": "Performance averages conditions/scenarios within each seed;16paired seeds and separate Holm5 per track match protocol; adoption requires .5% practical plus Holm in both tracks."
+        },
+        {
+          "status": "scope",
+          "finding": "Prequential adaptation on matured final labels is part of fixed algorithm; no hyperparameter retuning from final outcomes."
+        },
+        {
+          "status": "scope",
+          "finding": "Phase selection safeguards average conditions and scenarios within each track/phase. They do not bound every condition or scenario separately."
+        },
+        {
+          "status": "scope",
+          "finding": "Block SE is heuristic under temporal dependence; no coverage/risk/regret guarantee inherited."
+        }
+      ],
+      "first_potential_settled_fit_clock": 231,
+      "first_potential_gate_clock": 302,
+      "initial_scored_origins_exact_direct": 278,
+      "controlled_scored_origins": 600,
+      "initial_direct_fraction": 0.4633333333333333,
+      "missing_targets_can_delay_gate_further": true,
+      "selected_method": "guard_conditional_c0p0",
+      "common_gate_multiplier": 0.0,
+      "blocking_defects_found": false,
+      "verification_scope": "Read sources, inheritedv11 online_offsets, and independently recompute stored development choice. Final per_seed/statistics and replay are delegated to root; not falsely marked verified here.",
+      "final_review": {
+        "passed": true,
+        "method": "Independent scalar native interval-score recomputation from all savedNPZ, followed by independent seed macro/t/sign/Holm/practical arithmetic; no root verifier imported",
+        "metric_rows": 1920,
+        "max_interval_score_error": 8.881784197001252e-16,
+        "primary_rows": 10,
+        "decision_recomputed": {
+          "selected": "guard_conditional_c0p0",
+          "promote_all_tracks": false,
+          "retained_default": "latent_direct",
+          "primary_rows": 10,
+          "n_final_seeds": 16,
+          "reused_fixed_household_targets": true,
+          "formal_guarantee": false,
+          "final_retuning": false,
+          "production_deployment": false
+        },
+        "selected_comparisons": [
+          {
+            "scope": "controlled",
+            "declared_reference": "latent_direct",
+            "candidate_mean": 3.1305937972552296,
+            "reference_mean": 3.1433447868910958,
+            "relative_change_percent": -0.4056503661017955,
+            "p_t_holm": 0.0254823978137966,
+            "practical_confirmed": false
+          },
+          {
+            "scope": "controlled",
+            "declared_reference": "v11_global002",
+            "candidate_mean": 3.1305937972552296,
+            "reference_mean": 3.128859437603083,
+            "relative_change_percent": 0.055431050410986,
+            "p_t_holm": 1.0,
+            "practical_confirmed": false
+          },
+          {
+            "scope": "external",
+            "declared_reference": "latent_direct",
+            "candidate_mean": 2.2218707893313705,
+            "reference_mean": 2.219238211056589,
+            "relative_change_percent": 0.1186253130315595,
+            "p_t_holm": 0.0002954735648292,
+            "practical_confirmed": false
+          },
+          {
+            "scope": "external",
+            "declared_reference": "v11_global002",
+            "candidate_mean": 2.2218707893313705,
+            "reference_mean": 2.276429135714466,
+            "relative_change_percent": -2.3966635080855245,
+            "p_t_holm": 3.1832671634974336e-16,
+            "practical_confirmed": true
+          }
+        ],
+        "reviewed_scientific_hashes_unchanged": true,
+        "report_sha256": "1afc4d2b219838c00695fec017a97b6d751c6b106c48222835d9b018954138eb",
+        "report_numeric_tokens": {
+          "0.405650": true,
+          "0.118625": true,
+          "2.396664": false,
+          "direct": true
+        },
+        "limitations": "No extra experiment or retraining. Logical clock and source review above remains the causal check; root replay is separate evidence.",
+        "report_numeric_rounding_checked": {
+          "controlled_vs_direct": {
+            "closest_report_numeric_error": 1.0179551646061213e-10,
+            "consistent_with_rounding": true
+          },
+          "external_vs_direct": {
+            "closest_report_numeric_error": 3.155950500932647e-11,
+            "consistent_with_rounding": true
+          },
+          "external_vs_v11": {
+            "closest_report_numeric_error": 1.9144756890909775e-09,
+            "consistent_with_rounding": true
+          }
+        },
+        "exact_token_check_is_diagnostic_only": "Exact six-decimal token absent for one number because report uses different display precision; numeric values independently match within stated rounding."
+      }
+    },
+    "deviceguard/REPLAY_VERIFICATION.json": {
+      "seed": 1220103,
+      "all_identical": true,
+      "full_generator_replayed": true,
+      "tables": 8,
+      "files": [
+        {
+          "file": "audit_allocations.csv",
+          "original_sha256": "653b4368711e9cbae8287ffc886ff7debf8e2b5ff9a4ca05ebfa82f5b17612db",
+          "replay_sha256": "653b4368711e9cbae8287ffc886ff7debf8e2b5ff9a4ca05ebfa82f5b17612db",
+          "byte_identical": true
+        },
+        {
+          "file": "audit_queries.csv",
+          "original_sha256": "31a82c42da250b4d33473da3a6a3c0e7cf84739ddc73abc53f134c7e672bee9c",
+          "replay_sha256": "31a82c42da250b4d33473da3a6a3c0e7cf84739ddc73abc53f134c7e672bee9c",
+          "byte_identical": true
+        },
+        {
+          "file": "model_audits.csv",
+          "original_sha256": "57d7db4369a367e9c56ee0ecd31a45a6e6fd1c1d9642e0e2986c9e88d29dffa6",
+          "replay_sha256": "57d7db4369a367e9c56ee0ecd31a45a6e6fd1c1d9642e0e2986c9e88d29dffa6",
+          "byte_identical": true
+        },
+        {
+          "file": "monitor_queries.csv",
+          "original_sha256": "5756fa331652fe121e20fb28c0351b9ebd2d5cab26e3946ad90ec9bb30ba1754",
+          "replay_sha256": "5756fa331652fe121e20fb28c0351b9ebd2d5cab26e3946ad90ec9bb30ba1754",
+          "byte_identical": true
+        },
+        {
+          "file": "monitor_updates.csv",
+          "original_sha256": "87d3146178da705053c028ae85cc0aa39276ba9efcad272e9bf5b4c0657f1961",
+          "replay_sha256": "87d3146178da705053c028ae85cc0aa39276ba9efcad272e9bf5b4c0657f1961",
+          "byte_identical": true
+        },
+        {
+          "file": "per_seed.csv",
+          "original_sha256": "c92403f507742e5db8d48d4fcb1665f2f53aa8c77b17e4690be22bb4e631a16a",
+          "replay_sha256": "c92403f507742e5db8d48d4fcb1665f2f53aa8c77b17e4690be22bb4e631a16a",
+          "byte_identical": true
+        },
+        {
+          "file": "receipts.csv",
+          "original_sha256": "fa4f53afd0a3a2a65390ec4efca28c0ecb3444b992a10d857288386e87b67457",
+          "replay_sha256": "fa4f53afd0a3a2a65390ec4efca28c0ecb3444b992a10d857288386e87b67457",
+          "byte_identical": true
+        },
+        {
+          "file": "stream_trace.csv",
+          "original_sha256": "e3fc19c7aa3ae251892778330abef26fd7a10f17e5388695f653a90f7d3659c5",
+          "replay_sha256": "e3fc19c7aa3ae251892778330abef26fd7a10f17e5388695f653a90f7d3659c5",
+          "byte_identical": true
+        }
+      ],
+      "locked_source_files": 354,
+      "source_lock_unchanged": true,
+      "scope": "One final seed, all five conditions, three responses, two budgets, two prices, seven policies. New generator and acquisition decisions; no extra independent evidence.",
+      "new_statistical_units": 0
+    },
+    "integration/REPORT_REVIEW.json": {
+      "reviewer": "/root/interim_physical_twin",
+      "created_utc": "2026-11-27T10:21:12.401607+00:00",
+      "status": "passed_after_report_scope_corrections",
+      "scope": "REPORT_KO.md sections 1-10 before first # 부록 1; RESEARCH_DEFAULTS.json; numeric and inference-scope consistency against frozen project decisions/results. No appendix prose or external-paper re-review.",
+      "read_only_scientific_review": true,
+      "new_experiments": false,
+      "retuning": false,
+      "scientific_source_or_result_edits": false,
+      "report_body_boundary": "Text before first literal # 부록 1, including preceding whitespace",
+      "report_body_sha256": "2ab1be305ea528ddcd6e1d1ad0186c9cfdeb73991a0704d3ad7908148302da5b",
+      "report_full_sha256": "82559e7bf618b17a626f8b0a30b641cd8fc0ca312349bfe650eec15140ec3def",
+      "registry_sha256": "411598c0cf6bf9c901474b2279bdc85d0658adca2848c51d0a2bc85aaa42446e",
+      "resolved_findings": [
+        {
+          "id": "report_model_lock_scope",
+          "severity": "scope",
+          "initial_text": "소스·모델·선택값을 final 전에 잠갔다",
+          "issue": "Model weights are not universally fitted before final. Per-seed Market/Physical fitting and permitted matured-label Device/Twin/Signal updates occur in final under locked scientific specifications.",
+          "resolution": "Section7 now distinguishes pre-final source/rules/settings/development choices, per-seed fitting before evaluation/audit, and declared matured-label or current-prefix updates.",
+          "status": "resolved"
+        },
+        {
+          "id": "report_primary_vs_stress_scope",
+          "severity": "scope",
+          "initial_text": "확증 비교는 총46개다",
+          "issue": "Signal protocol declares 5 delay0 primary contrasts and 10 delay24/96 preregistered stress contrasts. Total46 should not erase the analysis-role distinction.",
+          "resolution": "Section7 now says 46 prespecified comparisons and explicitly identifies Signal5 primary/10 stress. Integrated CSV analysis_role counts36 primary/10 preregistered_stress. Per-family Holm scope is explicit.",
+          "status": "resolved"
+        }
+      ],
+      "open_material_findings": [],
+      "checks": [
+        {
+          "name": "headline_eight_rows_match_reported_rounding",
+          "passed": true,
+          "details": [
+            {
+              "project": "DeviceGuard-Sense",
+              "scope_display": "heterogeneous/.5/.02의 J",
+              "contrast_id": "anchor_monitor_horizon_vs_audit_gate_mean__5conditions",
+              "pass": true
+            },
+            {
+              "project": "MarketForge-QTR-Energy",
+              "scope_display": "재사용 household MAE,kW",
+              "contrast_id": "selected_policy_vs_v11_input__reused_fixed_household",
+              "pass": true
+            },
+            {
+              "project": "SignalForge-QX-Acquire",
+              "scope_display": "지연0의 J",
+              "contrast_id": "v12_vs_frozen_v10__signal__delay0",
+              "pass": true
+            },
+            {
+              "project": "SignalForge-QX-Acquire",
+              "scope_display": "지연96의 J",
+              "contrast_id": "v12_vs_frozen_v10__signal__delay96",
+              "pass": true
+            },
+            {
+              "project": "PhysicalTwin-Audit",
+              "scope_display": "IID,동일144pair MAE,kWh",
+              "contrast_id": "iid_focused_vs_family",
+              "pass": true
+            },
+            {
+              "project": "PhysicalTwin-Audit",
+              "scope_display": "상관Gaussian,동일144pair MAE,kWh",
+              "contrast_id": "corr_focused_vs_family",
+              "pass": true
+            },
+            {
+              "project": "TwinResolve-Interval",
+              "scope_display": "controlled interval score",
+              "contrast_id": "selected_vs_latent_direct__controlled",
+              "pass": true
+            },
+            {
+              "project": "TwinResolve-Interval",
+              "scope_display": "재사용 household interval score",
+              "contrast_id": "selected_vs_latent_direct__external",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "five_default_decisions_match_project_records",
+          "passed": true,
+          "details": "Four retain prior defaults. Only Physical IID/correlated focused tests promoted within the declared Gaussian fixed-menu MSE contracts; no production deployment. Market frozen_v11_input and displayed v11_input are the same retained policy alias."
+        },
+        {
+          "name": "primary_and_stress_roles_preserved",
+          "passed": true,
+          "details": {
+            "prespecified": 46,
+            "primary": 36,
+            "preregistered_stress": 10,
+            "Holm": "within each source-prespecified family, not one global46 family",
+            "final_sampling_unit": "16 seed-level macro averages"
+          }
+        },
+        {
+          "name": "same_household_reuse_and_conditional_scope",
+          "passed": true,
+          "details": "Sections3/6/7 identify reused one-household targets, Tetouan development and fresh-seed conditional replication; no new-household or external generalization claim."
+        },
+        {
+          "name": "physical_budget_certification_and_rare_harm_scope",
+          "passed": true,
+          "details": "Section5 separates same144pair singleton/family comparisons from same-candidate block3/6 total108/144pair comparison; reported correlated event failure.675 to2.310%, nearzero harm.395 to1.380%, adversarial harm.285 to1.095% retained. Fixed12point uniform-menu MSE contract is not promoted to continuous MAE or hardware guarantee. Unchecked72 remains explicitly stronger in MAE."
+        },
+        {
+          "name": "strong_baselines_and_practical_thresholds",
+          "passed": true,
+          "details": "Market retains v11_input despite selected mean gain.285906%; Twin retains latent_direct despite controlled mean gain.405650% and external harm.118625%; thresholds distinguish Device/Signal point means from Market/Twin two-sided family-Bonferroni and Physical one-sided practical bounds. Endpoint result does not replace development-selected Market policy post hoc."
+        },
+        {
+          "name": "signal_weak_prior_subgroup_denominator",
+          "passed": true,
+          "details": [
+            {
+              "method": "v11_combined",
+              "n": 16,
+              "mean_labels": 488.0,
+              "mean_J": 1.1740694159204128,
+              "n32_unadopted": 0
+            },
+            {
+              "method": "v12",
+              "n": 16,
+              "mean_labels": 374.0,
+              "mean_J": 1.1906400883942303,
+              "n32_unadopted": 3
+            }
+          ]
+        },
+        {
+          "name": "new_project_names_and_lineage",
+          "passed": true,
+          "details": "Five canonical ENERGY names match registry; Physical inherited raw tag preserved separately; no direct original finance/ETF/ACN repository inheritance claim."
+        },
+        {
+          "name": "initial_findings_preserved_and_corrections_verified",
+          "passed": true,
+          "details": "Parent preserved initial report/generator/verification and corrected only integration prose/metadata scopes. No science rerun required."
+        }
+      ],
+      "reviewed_files_sha256": {
+        "REPORT_KO.md": "82559e7bf618b17a626f8b0a30b641cd8fc0ca312349bfe650eec15140ec3def",
+        "RESEARCH_DEFAULTS.json": "411598c0cf6bf9c901474b2279bdc85d0658adca2848c51d0a2bc85aaa42446e",
+        "PRIMARY_COMPARISONS.csv": "f986ed4f9c47b8625fdb7718d89dcd377208f71d6fee9102ff37df11068f9027",
+        "INTEGRATED_VERIFICATION.json": "c3bec62bb14db8b5b681aefe4c58bdf7cea26392a9b93cc70ece4f665535559c",
+        "deviceguard/results/SUMMARY.json": "89e19b0e5de9c270ae5ac8b208bf50d867887616cf64d2180d68a359295748bf",
+        "deviceguard/protocol.json": "02678cca50e9d77e9624d4986115caf3bc6ab28a5b96137d923ad948d03e9748",
+        "signal/protocol.json": "df35a2d41aebc032882c01542e972efc4fb86a920148dd9cf5310d5837aea515",
+        "signal/KEY_FINDINGS.json": "f669fb4c81f9a539c09fbe9e087e5ddfc1b03550d2c8a0c1764b55f37988ba16",
+        "signal/results/policy_rows.csv": "87f6c9a233af8f8ab3c52880fd877873c481acf1deb97baaee834b4b47dd43e7",
+        "signal/results/primary_comparisons.csv": "9c5e221b27697b6ecef577e002897ffd14e12e69fe3833a8bdd75650a3875c4b",
+        "market/DECISION.json": "90945031e40acc7d6aa2bd8fcadd98c01e89d99b188397120a5ea53ff4ae7fe7",
+        "market/results/primary_comparisons.csv": "ab022b82c2527fd347a326583277678e4a874ca7aea790361d57044c72121879",
+        "physical/DECISION.json": "32149f8b49dd010e27647c859f5fefbb24fe6e5edcacbce0fc731d3e714d778f",
+        "physical/results/primary_comparisons.csv": "42aed57aea521edd3f92a6cf3fa557b157e69609f66cd7302c96b8c98ad11508",
+        "physical/results/independent_calibration.csv": "a67b72d4218e3689e6ee2e2c8d5f85d4621abd7abb029265655fd06235a87fe6",
+        "twinresolve/results/decision.json": "255c29b0fa3e89b0c63e383bcb468132df1e2e036f67bfadb2acf2e5f1ffe79b",
+        "twinresolve/results/primary_comparisons.csv": "c2970a629211800c67afcdd7c3fc06275f7d731eba012861ab2d490e9d816351"
+      },
+      "limitations": "This final pass checks report/registry consistency, plus focused read-only arithmetic. It does not newly replicate all46 statistics or all scientific experiments; their independent recalculations remain in project and integration verification records. Full-report hash may change if appendix-only packaging/errata changes; body hash isolates reviewed prose."
+    }
+  },
+  "scientific_source_and_policy_choices_locked_before_final": true,
+  "fitting_and_online_updates_respect_declared_information_boundaries": true,
+  "declared_online_updates_use_only_matured_labels": true,
+  "final_results_used_for_retuning": false,
+  "production_deployment": false,
+  "cpu_only": true,
+  "threads_per_process": 1,
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  },
+  "generated_file_preview": false,
+  "interpretation_limits": [
+    "External household targets reused, not new-household evidence",
+    "Holm families corrected separately, not all46 as one global family",
+    "Physical fixed-menu MSE certificate does not guarantee continuous-domain MAE or hardware safety",
+    "Device complete metadata predeclared known; raw MSE monitoring has no formal risk certificate",
+    "Signal J excludes historical and offline development labels; baseline offline training budget is not matched",
+    "Twin gate has no formal coverage or regret guarantee and starts after a long initial direct-only period"
+  ]
+}

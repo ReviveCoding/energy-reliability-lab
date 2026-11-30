@@ -1,0 +1,722 @@
+{
+  "methods": [
+    {
+      "seed": 26402980,
+      "domain": "DE_KN_residential3",
+      "variant": "v14_selected",
+      "candidate_seconds": 1.3084211980021792,
+      "scale_from_gate": 0.2423384399465197,
+      "final_global_weights": [
+        0.20000000000028703,
+        0.5456579177519648,
+        0.2214386490169863,
+        0.03290343323076198
+      ],
+      "minimum_anchor_weight": 0.2000000000002715,
+      "updated_origins": 4343,
+      "pending_origins": 1,
+      "issue_count": 4344,
+      "origin_updates_unique": true,
+      "update_maturity_passed": true,
+      "maximum_state_feature": 2,
+      "fallback_count": 0,
+      "gate_observations": 378,
+      "future_target_uses": 0
+    },
+    {
+      "seed": 26402980,
+      "domain": "DE_KN_residential3",
+      "variant": "time_direct_h24",
+      "candidate_seconds": 0.783760741003789,
+      "scale_from_gate": 0.2423384399465197,
+      "horizon_hours": 1.0,
+      "native_interval_hours": 1.0,
+      "half_life_hours": 24.0,
+      "interval_loss_mass": 0.9856974557142719,
+      "final_accumulated_loss": [
+        28.076985191529044,
+        24.713961041486755,
+        24.249103596709812,
+        26.358036250965228,
+        24.43522650633816
+      ],
+      "final_weights": [
+        0.39209823859104675,
+        0.2688918664983458,
+        0.14084329360138514,
+        0.15208456068466608,
+        0.04608204062455623
+      ],
+      "minimum_anchor_weight": 0.3346725830511873,
+      "updated_origins": 4343,
+      "pending_origins": 1,
+      "observed_feedback_hours": 4343.0,
+      "issue_count": 4344,
+      "origin_updates_unique": true,
+      "update_maturity_passed": true,
+      "maximum_recent_age_hours": 23.0,
+      "fallback_count": 0,
+      "gate_observations": 378,
+      "future_target_uses": 0,
+      "selector_uses_scenario_identity": false
+    },
+    {
+      "seed": 26402980,
+      "domain": "DE_KN_residential3",
+      "variant": "time_direct_h168",
+      "candidate_seconds": 0.8443602140032453,
+      "scale_from_gate": 0.2423384399465197,
+      "horizon_hours": 1.0,
+      "native_interval_hours": 1.0,
+      "half_life_hours": 168.0,
+      "interval_loss_mass": 0.9979398961808389,
+      "final_accumulated_loss": [
+        144.56017668159467,
+        124.71879090056831,
+        125.5423487893547,
+        142.89232108687827,
+        125.83506593395654
+      ],
+      "final_weights": [
+        0.2592879770777048,
+        0.4311883993800503,
+        0.19855023609784272,
+        0.04669919792090994,
+        0.06427418952349227
+      ],
+      "minimum_anchor_weight": 0.22442277024017726,
+      "updated_origins": 4343,
+      "pending_origins": 1,
+      "observed_feedback_hours": 4343.0,
+      "issue_count": 4344,
+      "origin_updates_unique": true,
+      "update_maturity_passed": true,
+      "maximum_recent_age_hours": 23.0,
+      "fallback_count": 0,
+      "gate_observations": 378,
+      "future_target_uses": 0,
+      "selector_uses_scenario_identity": false
+    },
+    {
+      "seed": 26402980,
+      "domain": "DE_KN_residential3",
+      "variant": "origin_direct",
+      "candidate_seconds": 0.8885022329995991,
+      "scale_from_gate": 0.2423384399465197,
+      "horizon_hours": 1.0,
+      "native_interval_hours": 1.0,
+      "half_life_hours": null,
+      "interval_loss_mass": 1.0,
+      "final_accumulated_loss": [
+        3386.2915682423127,
+        3101.043586495618,
+        3101.5890747279623,
+        3299.5027131712995,
+        3109.66863749794
+      ],
+      "final_weights": [
+        0.200000000000212,
+        0.5181995915333716,
+        0.24534477742658367,
+        8.306832385632724e-10,
+        0.03645563020914963
+      ],
+      "minimum_anchor_weight": 0.2000000000002005,
+      "updated_origins": 4343,
+      "pending_origins": 1,
+      "observed_feedback_hours": 4343.0,
+      "issue_count": 4344,
+      "origin_updates_unique": true,
+      "update_maturity_passed": true,
+      "maximum_recent_age_hours": null,
+      "fallback_count": 0,
+      "gate_observations": 378,
+      "future_target_uses": 0,
+      "selector_uses_scenario_identity": false
+    },
+    {
+      "seed": 26402980,
+      "domain": "DE_KN_residential3",
+      "variant": "time_residual_h168",
+      "candidate_seconds": 0.9763163330062525,
+      "scale_from_gate": 0.2423384399465197,
+      "horizon_hours": 1.0,
+      "native_interval_hours": 1.0,
+      "half_life_hours": 168.0,
+      "interval_loss_mass": 0.9979398961808389,
+      "final_accumulated_loss": [
+        144.56017668159467,
+        124.71879090056831,
+        125.5423487893547,
+        142.89232108687827,
+        125.83506593395654
+      ],
+      "final_weights": [
+        0.2832297377466992,
+        0.47079787351507235,
+        0.1858193953703866,
+        0.0,
+        0.060152993367841856
+      ],
+      "minimum_anchor_weight": 0.23804617014670493,
+      "updated_origins": 4343,
+      "pending_origins": 1,
+      "observed_feedback_hours": 4343.0,
+      "issue_count": 4344,
+      "origin_updates_unique": true,
+      "update_maturity_passed": true,
+      "maximum_recent_age_hours": 23.0,
+      "fallback_count": 0,
+      "gate_observations": 378,
+      "future_target_uses": 0,
+      "selector_uses_scenario_identity": false
+    }
+  ],
+  "baseline_receipt": {
+    "inputs": {
+      "seed": 26402980,
+      "domain": "DE_KN_residential3",
+      "phase": "final",
+      "source_data_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+      "baseline_manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+      "market_configuration": {
+        "hidden_units": 8,
+        "warmup_checkpoints": [
+          6400,
+          12800,
+          25600,
+          51200
+        ],
+        "candidate_steps": 160,
+        "batch_size": 256,
+        "learning_rate": 0.025,
+        "auxiliary_loss_weight": 0.5,
+        "weight_decay": 0.0001,
+        "path_probabilities": [
+          0.85,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "ridge_penalties": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "moment_prior_origins": 64,
+        "moment_block_size": 48,
+        "moment_se_multiplier": 1.28,
+        "gamma_grid": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.35,
+          0.4,
+          0.45,
+          0.5,
+          0.55,
+          0.6,
+          0.65,
+          0.7,
+          0.75,
+          0.8,
+          0.85,
+          0.9,
+          0.95,
+          1.0
+        ],
+        "synthetic_rows": 7200,
+        "horizon_steps": 1,
+        "outage_period_steps": 48,
+        "outage_start": 8,
+        "outage_end": 24,
+        "oof_fraction_cuts": [
+          0.4,
+          0.7,
+          1.0
+        ],
+        "horizon_purge": 5,
+        "gate_prior_origins": 64.0,
+        "practical_improvement_fraction": 0.005,
+        "eligibility_tolerance": 1e-12
+      },
+      "upstream_offset": 1210000000,
+      "adapter_sha256": "f9021837c93d97846bf348621cd20d0b1ee5c962e0ec912ea010e333eafce7a1",
+      "external_contract_sha256": "fe8c092ed942cde2a73e94694189f803ed1bf7c8398c7a7cddc11c6aa1c7d756"
+    },
+    "forecasts_sha256": "2c795d24bd8c8ea731078228adadae587f478020d50ce63f72a0ea56423f6cfa",
+    "baseline_fit_seconds": 7.324708735999593,
+    "upstream_bank_seconds": 6.168468417999975,
+    "metadata": {
+      "original_v11": {
+        "selection": {
+          "selected_candidate": 3,
+          "candidate_name": "nn_checkpoint_25600",
+          "old_step": 51200,
+          "aligned_step": 51200,
+          "ridge_penalty": 0.1,
+          "candidate_count": 7,
+          "selection": {
+            "scores": [
+              0.22915483960510397,
+              0.22218919918524394,
+              0.21980732547610032,
+              0.21862883905884653,
+              0.22039241020233846,
+              0.22036717046325768,
+              0.22036717046325768
+            ],
+            "selected": 3,
+            "inner": [
+              [
+                {
+                  "fit_count": 597,
+                  "fit_max": 4695,
+                  "validation_min": 4701,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "fit_count": 1049,
+                  "fit_max": 5147,
+                  "validation_min": 5153,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              [
+                {
+                  "fit_count": 597,
+                  "fit_max": 4695,
+                  "validation_min": 4701,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.6,
+                    1.0,
+                    0.9
+                  ]
+                },
+                {
+                  "fit_count": 1049,
+                  "fit_max": 5147,
+                  "validation_min": 5153,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.9,
+                    1.0,
+                    0.9
+                  ]
+                }
+              ],
+              [
+                {
+                  "fit_count": 597,
+                  "fit_max": 4695,
+                  "validation_min": 4701,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.55,
+                    1.0,
+                    0.85
+                  ]
+                },
+                {
+                  "fit_count": 1049,
+                  "fit_max": 5147,
+                  "validation_min": 5153,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.85,
+                    1.0,
+                    0.9
+                  ]
+                }
+              ],
+              [
+                {
+                  "fit_count": 597,
+                  "fit_max": 4695,
+                  "validation_min": 4701,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.65,
+                    1.0,
+                    0.75
+                  ]
+                },
+                {
+                  "fit_count": 1049,
+                  "fit_max": 5147,
+                  "validation_min": 5153,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.8,
+                    0.95,
+                    0.8
+                  ]
+                }
+              ],
+              [
+                {
+                  "fit_count": 597,
+                  "fit_max": 4695,
+                  "validation_min": 4701,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.7,
+                    0.9,
+                    0.75
+                  ]
+                },
+                {
+                  "fit_count": 1049,
+                  "fit_max": 5147,
+                  "validation_min": 5153,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.6,
+                    0.85,
+                    0.75
+                  ]
+                }
+              ],
+              [
+                {
+                  "fit_count": 597,
+                  "fit_max": 4695,
+                  "validation_min": 4701,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.9,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "fit_count": 1049,
+                  "fit_max": 5147,
+                  "validation_min": 5153,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.8,
+                    1.0,
+                    0.95
+                  ]
+                }
+              ],
+              [
+                {
+                  "fit_count": 597,
+                  "fit_max": 4695,
+                  "validation_min": 4701,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.9,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "fit_count": 1049,
+                  "fit_max": 5147,
+                  "validation_min": 5153,
+                  "validation_count": 452,
+                  "gamma": [
+                    0.8,
+                    1.0,
+                    0.95
+                  ]
+                }
+              ]
+            ],
+            "evaluation_origins": 904,
+            "available_selection_origins": 1506
+          }
+        },
+        "legacy_full_gamma": [
+          0.35,
+          0.5,
+          0.4
+        ],
+        "early_gamma": [
+          0.75,
+          0.95,
+          0.75
+        ],
+        "stage_sizes": {
+          "residual": 674,
+          "router": 449,
+          "final_gate": 378
+        },
+        "stage_origin_ranges": {
+          "residual": [
+            7224,
+            7897
+          ],
+          "router": [
+            7903,
+            8420
+          ],
+          "final_gate": [
+            8426,
+            8803
+          ]
+        },
+        "residual_weekly_difference_correlations": [
+          -0.001251209008023971,
+          0.0020599574979240933,
+          0.014401863927619843,
+          0.005331292123782771
+        ],
+        "constant_alpha": 0.8,
+        "state_alpha": [
+          0.85,
+          0.75,
+          0.0
+        ],
+        "input_alpha_mean_by_path": [
+          0.740669387075971,
+          0.7470215203094529,
+          0.7815672239816489,
+          0.7487723367562157
+        ],
+        "bank_seconds": 9.409995982423425e-07,
+        "additional_candidate_seconds": 0.5877134979964467,
+        "residual_fit_predictions_from_frozen_earlier_model": true,
+        "rolling_refit_oof": false,
+        "test_labels_for_tuning": 0,
+        "original_full_gate_baseline_preserved": true,
+        "source_feature_availability_preserved": true
+      },
+      "original_v11_study_seconds": 0.588152958000137,
+      "new_model_timing": {
+        "residual_fit_seconds": 0.08694809000007808,
+        "residual_prediction_seconds": 0.07494652099558152,
+        "direct_fit_seconds": 0.09685834300034912,
+        "direct_prediction_seconds": 0.070485053001903
+      },
+      "expanded_fit_origins": 1123,
+      "v11_residual_fit_origins": 674,
+      "final_gate_origins": 378,
+      "expanded_fit_origin_range": [
+        7224,
+        8420
+      ],
+      "final_gate_origin_range": [
+        8426,
+        8803
+      ],
+      "matched_information": {
+        "residual": {
+          "feature_sha256": "97a3d32dde671474c1e6f7ed596dac1abecd0c4abe7878f07430d03d0355bcec",
+          "fit_index_sha256": "7f3180374d06e4f499745049ec6b070b54413b9f1ff59f6cff2b93a880eeef2d",
+          "sample_weight_sha256": "2822547e8a6655611bd807cdabe7f54f6f5c7924b8340d64bb03cf7fdab947ec",
+          "target_sha256": "256fe8a8f2ae4ca5764bd593043f718268717b7e5fff04c75263aabe019ff18b",
+          "rows": 4492,
+          "origins": 1123,
+          "features": 19,
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1.0,
+            "learning_rate": 0.05,
+            "loss": "quantile",
+            "max_bins": 127,
+            "max_depth": 3,
+            "max_features": 1.0,
+            "max_iter": 64,
+            "max_leaf_nodes": 3,
+            "min_samples_leaf": 128,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "quantile": 0.5,
+            "random_state": 11,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          }
+        },
+        "direct": {
+          "feature_sha256": "97a3d32dde671474c1e6f7ed596dac1abecd0c4abe7878f07430d03d0355bcec",
+          "fit_index_sha256": "7f3180374d06e4f499745049ec6b070b54413b9f1ff59f6cff2b93a880eeef2d",
+          "sample_weight_sha256": "2822547e8a6655611bd807cdabe7f54f6f5c7924b8340d64bb03cf7fdab947ec",
+          "target_sha256": "50c38d4ae760425e580d498e81cff722bbb3c08d572457c22669aaa5dd6166f8",
+          "rows": 4492,
+          "origins": 1123,
+          "features": 19,
+          "parameters": {
+            "categorical_features": "from_dtype",
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 1.0,
+            "learning_rate": 0.05,
+            "loss": "quantile",
+            "max_bins": 127,
+            "max_depth": 3,
+            "max_features": 1.0,
+            "max_iter": 64,
+            "max_leaf_nodes": 3,
+            "min_samples_leaf": 128,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "quantile": 0.5,
+            "random_state": 11,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          }
+        }
+      },
+      "raw_target_identity_verified": true,
+      "frozen_upstream_unchanged": true,
+      "full_legacy_preserved": true,
+      "test_labels_for_tuning": 0,
+      "deployed_additional_models": 1,
+      "deployed_residual_trees": 64,
+      "v11_additional_models": 2,
+      "scope": "same upstream features, labels, time partitions, weights and HGB hyperparameters; target offset is the intended difference",
+      "study_seconds": 1.1124381439949502
+    },
+    "data_metadata": {
+      "source": "Open Power System Data household_data release 2020-04-15",
+      "site": "DE_KN_residential3",
+      "physical_units": "kWh",
+      "target": "next-hour observed grid-import energy increment",
+      "target_units": "standardized_log1p_next_hour_kWh",
+      "primary_metric": "native_MAE_kWh",
+      "timezone": "UTC",
+      "publication_archive_available": false,
+      "real_release_archive": false,
+      "availability_paths": "imposed experiment, not provider outage observations",
+      "data_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+      "quality": {
+        "site": "DE_KN_residential3",
+        "phase": "final",
+        "train_feature_origins": 2805,
+        "gate_feature_origins": 4321,
+        "evaluation_feature_origins": 4344,
+        "evaluation_valid_targets": 4344,
+        "source_grid_hours": 13153,
+        "native_interval_hours": 1.0
+      },
+      "phase": "final",
+      "train_cutoff_timestamp": "2016-07-01T00:00:00Z",
+      "development_cutoff_timestamp": "2017-01-01T00:00:00Z",
+      "numeric_read_upper_bound_exclusive": "2017-07-01T00:00:00Z",
+      "auxiliary_channels": [
+        "circulation_pump",
+        "dishwasher",
+        "freezer",
+        "pv",
+        "refrigerator"
+      ],
+      "interpolated_targets": 0,
+      "target_fill": false,
+      "causal_history_fill": true,
+      "source_feature_indices": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "input_dimension": 16,
+      "independent_households": 1,
+      "native_interval_hours": 1.0,
+      "split_sizes": {
+        "train": 2800,
+        "development": 4316,
+        "test": 4344
+      },
+      "first_evaluation_timestamp": "2017-01-01 00:00:00+00:00",
+      "last_evaluation_timestamp": "2017-06-30 23:00:00+00:00"
+    },
+    "model_parameters": {
+      "residual": {
+        "feature_sha256": "97a3d32dde671474c1e6f7ed596dac1abecd0c4abe7878f07430d03d0355bcec",
+        "fit_index_sha256": "7f3180374d06e4f499745049ec6b070b54413b9f1ff59f6cff2b93a880eeef2d",
+        "sample_weight_sha256": "2822547e8a6655611bd807cdabe7f54f6f5c7924b8340d64bb03cf7fdab947ec",
+        "target_sha256": "256fe8a8f2ae4ca5764bd593043f718268717b7e5fff04c75263aabe019ff18b",
+        "rows": 4492,
+        "origins": 1123,
+        "features": 19,
+        "parameters": {
+          "categorical_features": "from_dtype",
+          "early_stopping": false,
+          "interaction_cst": null,
+          "l2_regularization": 1.0,
+          "learning_rate": 0.05,
+          "loss": "quantile",
+          "max_bins": 127,
+          "max_depth": 3,
+          "max_features": 1.0,
+          "max_iter": 64,
+          "max_leaf_nodes": 3,
+          "min_samples_leaf": 128,
+          "monotonic_cst": null,
+          "n_iter_no_change": 10,
+          "quantile": 0.5,
+          "random_state": 11,
+          "scoring": "loss",
+          "tol": 1e-07,
+          "validation_fraction": 0.1,
+          "verbose": 0,
+          "warm_start": false
+        }
+      },
+      "direct": {
+        "feature_sha256": "97a3d32dde671474c1e6f7ed596dac1abecd0c4abe7878f07430d03d0355bcec",
+        "fit_index_sha256": "7f3180374d06e4f499745049ec6b070b54413b9f1ff59f6cff2b93a880eeef2d",
+        "sample_weight_sha256": "2822547e8a6655611bd807cdabe7f54f6f5c7924b8340d64bb03cf7fdab947ec",
+        "target_sha256": "50c38d4ae760425e580d498e81cff722bbb3c08d572457c22669aaa5dd6166f8",
+        "rows": 4492,
+        "origins": 1123,
+        "features": 19,
+        "parameters": {
+          "categorical_features": "from_dtype",
+          "early_stopping": false,
+          "interaction_cst": null,
+          "l2_regularization": 1.0,
+          "learning_rate": 0.05,
+          "loss": "quantile",
+          "max_bins": 127,
+          "max_depth": 3,
+          "max_features": 1.0,
+          "max_iter": 64,
+          "max_leaf_nodes": 3,
+          "min_samples_leaf": 128,
+          "monotonic_cst": null,
+          "n_iter_no_change": 10,
+          "quantile": 0.5,
+          "random_state": 11,
+          "scoring": "loss",
+          "tol": 1e-07,
+          "validation_fraction": 0.1,
+          "verbose": 0,
+          "warm_start": false
+        }
+      }
+    },
+    "test_labels_for_training": 0,
+    "original_target_units": "kWh",
+    "total_ensemble_capacity_equal_to_one_hgb": false
+  }
+}

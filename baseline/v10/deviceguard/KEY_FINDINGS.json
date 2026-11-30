@@ -1,0 +1,44 @@
+{
+  "project": "DeviceGuard ENERGY v10",
+  "fixed_candidate": "audit_gate_mean",
+  "audit_households": 32,
+  "primary_filter": {
+    "response_type": "heterogeneous",
+    "budget_per_case": 0.5,
+    "price": 0.02
+  },
+  "independent_seeds": 16,
+  "raw_rows": 5760,
+  "original4_macro_relative_percent": -3.4693411993622423,
+  "macro_ci95": [
+    -0.020347475794901,
+    -0.0163310197392841
+  ],
+  "macro_p": 4.6735483551330255e-12,
+  "stable_max_relative_percent": 0.9134298035123006,
+  "postshift_noquery_relative_percent": 0.5060457969858964,
+  "postshift_harm_decomposition": {
+    "mse": 0.00245163585481515,
+    "audit_cost": 0.0004109022352430556,
+    "deployment_query_cost": 0.0002951388888888889
+  },
+  "postshift_nonabstaining_seeds": [
+    42199
+  ],
+  "postshift_abstaining_seeds": 15,
+  "after_audit_shift_noquery_relative_percent": 13.164515870989655,
+  "prespecified_gates": {
+    "macro": true,
+    "stable_slices": true,
+    "current_shift_noquery": false
+  },
+  "default_promotion": false,
+  "complete_pipeline_DP": false,
+  "risk_certificate": false,
+  "waiting_opportunity_cost_in_J": false,
+  "full_seed_reproduction": true,
+  "raw_csv_byte_reproduction_count": 11,
+  "operational_adapter_test_count": 4,
+  "operational_adapter_is_deployed_service": false,
+  "final_tuning": false
+}

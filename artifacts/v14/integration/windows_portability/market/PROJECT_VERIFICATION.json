@@ -1,0 +1,90 @@
+{
+  "baseline_after": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "baseline_before": {
+    "files_verified": 762,
+    "manifest_sha256": "d43190b2531589a3e314cc62f8f040e90f58616da7566433a821d8e70d0d22b8",
+    "passed": true
+  },
+  "command": [
+    "E:\\Project11\\energy-v14\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "E:\\Project11\\energy-v14-delivery\\20261130\\verify_windows_portability.py",
+    "--child",
+    "market",
+    "--root",
+    "E:\\Project11\\energy-v14-worktrees\\market",
+    "--output",
+    "E:\\Project11\\energy-v14-delivery\\20261130\\portability\\market"
+  ],
+  "contract_results": {
+    "completed_utc": "2026-11-30T12:35:15.418229+00:00",
+    "environment": {
+      "executable": "E:\\Project11\\energy-v14\\.venv\\Scripts\\python.exe",
+      "machine": "AMD64",
+      "native_select_path": "C:\\Users\\bjw-0\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd",
+      "packages": {
+        "joblib": "1.5.3",
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.0",
+        "threadpoolctl": "3.6.0",
+        "torch": null
+      },
+      "platform": "Windows-10-10.0.26100-SP0",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "scope": "Environment for contract tests only; separate from the locked final scientific execution",
+      "system": "Windows",
+      "thread_environment": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      }
+    },
+    "errors": [],
+    "expected_contracts": 21,
+    "failures": [],
+    "final_evaluation_rerun": false,
+    "passed": true,
+    "project": "market",
+    "seconds": 17.53479189996142,
+    "skipped": [],
+    "started_utc": "2026-11-30T12:34:57.883199+00:00",
+    "test_ids": [
+      "test_external.ExternalContracts.test_disconnected_valid_rows_keep_clock",
+      "test_external.ExternalContracts.test_future_value_cannot_change_previous_features",
+      "test_external.ExternalContracts.test_increment_and_endpoint_imputation",
+      "test_external.ExternalContracts.test_only_training_rows_set_scalers",
+      "test_external.ExternalContracts.test_publisher_gap_not_a_forecast_input",
+      "test_external.ExternalContracts.test_reset_is_not_negative_consumption",
+      "test_lock_and_statistics.LockContracts.test_existing_final_receipts_cannot_be_overwritten",
+      "test_lock_and_statistics.LockContracts.test_final_refuses_missing_lock",
+      "test_lock_and_statistics.LockContracts.test_final_refuses_without_explicit_unlock",
+      "test_lock_and_statistics.LockContracts.test_final_sample_cannot_be_reduced",
+      "test_lock_and_statistics.LockContracts.test_final_source_poison_refused",
+      "test_lock_and_statistics.LockContracts.test_holm_order_and_monotonicity",
+      "test_lock_and_statistics.LockContracts.test_seed_pairing_and_exact_sign",
+      "test_methods.Contracts.test_all_variants_anchor_floor",
+      "test_methods.Contracts.test_delayed_boundary",
+      "test_methods.Contracts.test_exact_zero",
+      "test_methods.Contracts.test_future_labels_cannot_change_past_issue",
+      "test_methods.Contracts.test_gate_must_be_matured",
+      "test_methods.Contracts.test_invalid_weights_fall_back",
+      "test_methods.Contracts.test_nonfinite_expert_legacy_fallback",
+      "test_methods.Contracts.test_prediction_prefix_poisoning"
+    ],
+    "tests_run": 21
+  },
+  "expected_contracts": 21,
+  "passed": true,
+  "returncode": 0,
+  "tracked_bytes_and_git_state_unchanged": true,
+  "worktree": "E:\\Project11\\energy-v14-worktrees\\market"
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": {
+    "all_checkpoints_metrics_model_locks_chronology_matched_information": true,
+    "first_bank_refit_and_future_test_label_poison_all10_forecasts_exact": true,
+    "first_seed_both_folds_reproduced": true,
+    "five_seed_paired_statistics_Holm_practical_bounds_independent": true,
+    "locked_sources_preserved": true
+  },
+  "max_metric_error": 5.551115123125783e-17,
+  "final_seeds": 16,
+  "checkpoints": 32,
+  "limitations": [
+    "reused one-household targets",
+    "no risk guarantee from block-SE gate",
+    "one-seed replay, not all seeds retrained"
+  ]
+}

@@ -1,0 +1,869 @@
+{
+  "all_old_branch_refs_unchanged": true,
+  "branch": "v15/market",
+  "completed_utc": "2026-11-30T15:41:24.607414+00:00",
+  "files": {
+    "artifacts/v15/market/ARTIFACT_MANIFEST.json": {
+      "bytes": 544544,
+      "sha256": "28ce43fc313cbaf4cc8311357dcba4ee8bfcf35b8e08ff7a119eba0099907027"
+    },
+    "artifacts/v15/market/ARTIFACT_MANIFEST_PRE_FINAL.json": {
+      "bytes": 393893,
+      "sha256": "8a381a15a9217e887049486427bbb63b3cf1f9f6c488bf8708d09e1960f55c0d"
+    },
+    "artifacts/v15/market/CLAIMS_FINAL.md": {
+      "bytes": 800,
+      "sha256": "9292194b557c6f265ba1934a7666bfa883fc512b48fbf923a77e9175b1b85a71"
+    },
+    "artifacts/v15/market/CONCURRENCY_VERIFICATION.json": {
+      "bytes": 1037,
+      "sha256": "2c96dae89b1541985289085782a91ee3d09ef5b8aed13f3c59c870a94c18c6ce"
+    },
+    "artifacts/v15/market/DEVELOPMENT_DATA_QUALITY.json": {
+      "bytes": 1298,
+      "sha256": "8b03ccca2217e6d1d6243c08043f0773ad4097bf4d0fe7f21ae6ac2690dcde14"
+    },
+    "artifacts/v15/market/DEVELOPMENT_EXIT_OBSERVATION.json": {
+      "bytes": 416,
+      "sha256": "0641ae22e2213c34005a555418e288df913eb3a6236cdf1799df4c198672cf69"
+    },
+    "artifacts/v15/market/FINAL_HANDOFF.md": {
+      "bytes": 3932,
+      "sha256": "b0c82cda74efc3f9de37bbbcea2342ae86553b889953c5f3a7f96cea2bad5730"
+    },
+    "artifacts/v15/market/FINAL_SUMMARY.json": {
+      "bytes": 12194,
+      "sha256": "620081befecf065b1bdf972ebb7d5db3b43c05819ba516a044496100f564a1ce"
+    },
+    "artifacts/v15/market/PRESERVATION_BEFORE.json": {
+      "bytes": 184,
+      "sha256": "a5c6c692293c0039eadcb9b93edf1c7e7aec1bdd053dfb8d5603454e2bad174a"
+    },
+    "artifacts/v15/market/PRE_FINAL_HANDOFF.md": {
+      "bytes": 3941,
+      "sha256": "88ade4c95fdacaf73321617a3e5a7b6e6b8d7a25c2369cef50b3c0c2f3c2593d"
+    },
+    "artifacts/v15/market/PRE_FINAL_SUMMARY.json": {
+      "bytes": 14073,
+      "sha256": "34377ede1a6e78403561fd440495f10b8c98d28d71b08be9cf01f1cbce4aef87"
+    },
+    "artifacts/v15/market/READINESS.json": {
+      "bytes": 1682,
+      "sha256": "330663df5d83ef4b3969da012b3c2767f7c3cc304a53052ca260fa9f145c39fd"
+    },
+    "artifacts/v15/market/ROOT_FINAL_AUTHORIZATION.json": {
+      "bytes": 591,
+      "sha256": "881f6ee4efee3ee545f3123aca01b6b731e41089158298c8cc961618c746def3"
+    },
+    "artifacts/v15/market/RUNTIME_SCOPE.md": {
+      "bytes": 705,
+      "sha256": "51dc186493823f02cc3ff2b516d3b221c6125c37eca33fab8dc455007e90e80d"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400103/receipt.json": {
+      "bytes": 15724,
+      "sha256": "26fae58c4b1e6267a691d562f298b97939e35ede7fecd8297b8d62f5d804456c"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400240/receipt.json": {
+      "bytes": 15742,
+      "sha256": "fa1071c63bc2612064860383120791cdc859de869c4e9db310611fc35d104689"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400377/receipt.json": {
+      "bytes": 15731,
+      "sha256": "94d64024d756fc0caa2a344ebc92663b963d8b1fe1936976bb9488fd6f24d038"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400514/receipt.json": {
+      "bytes": 15738,
+      "sha256": "c0627272b32f5eb07b48e2e1cb57b492c4df8265e47f0fce6d0adcb5b4bfb436"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400651/receipt.json": {
+      "bytes": 15741,
+      "sha256": "0bc713a0f8e7fb93211a02a414da622bc0eb2dadbb3048bd52686d6dda5e1f63"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400788/receipt.json": {
+      "bytes": 15737,
+      "sha256": "cd080d0773b41e1e62da8794b19b6f2b89f59ff453a4bf0256dbd8ff1aac6ea8"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26400925/receipt.json": {
+      "bytes": 15733,
+      "sha256": "c4fd8ee5b08b54989803de65153d7ba35eac2275406971216bfc183a1ede2683"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401062/receipt.json": {
+      "bytes": 15735,
+      "sha256": "bfa165060420eca310b79ac081861d75fc53a2e1c14882edf8e5999892f046db"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401199/receipt.json": {
+      "bytes": 15740,
+      "sha256": "75155fb5e584230b662de435d0af67643c69ba4904d06b689796c392b9f22b9d"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401336/receipt.json": {
+      "bytes": 15736,
+      "sha256": "040bbf961be324e306002e6aa61e08a40501826850bb9ffa75f830db34beca24"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401473/receipt.json": {
+      "bytes": 15733,
+      "sha256": "b791bf03418da943a3b878e789296b9e25259953f70f6aa6aa5ea81cc2ead4de"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401610/receipt.json": {
+      "bytes": 15732,
+      "sha256": "b2262e08d67d14ec73e5c6abacea5982ef2b3c809de29d3b6028d510f4b4e7a1"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401747/receipt.json": {
+      "bytes": 15733,
+      "sha256": "1fd0c3f36dc1a8cfff093050f5ad776acedc306213869f137be233239c4673ca"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26401884/receipt.json": {
+      "bytes": 15728,
+      "sha256": "022d2cbd5467b5c333d34f5339b322492744315952a8b93e7b8ba46f7128a1f5"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402021/receipt.json": {
+      "bytes": 15734,
+      "sha256": "bb0c1fa35d4d649ba4c43e1f4109ea52dbbbe9c576147739ada71754024a3000"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402158/receipt.json": {
+      "bytes": 15737,
+      "sha256": "c5e505ca78831f1e520e7b61453c1099cc1b362dc74059f2add21221a61d2ad9"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402295/receipt.json": {
+      "bytes": 15728,
+      "sha256": "6d2f769b5016f55d7b8af556ed655ec740c4c23e3f503f2593e67e14fea5b923"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402432/receipt.json": {
+      "bytes": 15742,
+      "sha256": "7fbf4d6bb845f3a0504210151fd79a4a64d7c9b044348a1c60f0f7d8d3b518f8"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402569/receipt.json": {
+      "bytes": 15722,
+      "sha256": "51316d5a0679ff7c22c30d4df4480fa4b41c87ed17efbc8517c7b9dc958c6559"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402706/receipt.json": {
+      "bytes": 15727,
+      "sha256": "f5418294a74a4ca6285b3b624135cb4ac39d2df909b000b121f07b9d8a0573e2"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402843/receipt.json": {
+      "bytes": 15727,
+      "sha256": "497ce487f4bc7b1d48183c1c6486c8916c35d4ed9d8189ae766ad215bebe7bac"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26402980/receipt.json": {
+      "bytes": 15735,
+      "sha256": "7c1a698b998563c1ae112e8d9d254961bb08c269f5aee2d47fcd2e8f701e5bb1"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26403117/receipt.json": {
+      "bytes": 15738,
+      "sha256": "09f0346b68c500ba24cf2e8e566cdddc732d2fe1530f7bca2be320911deda9d9"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential3_seed26403254/receipt.json": {
+      "bytes": 15734,
+      "sha256": "6a7877503e8c1b6936f705553e7eaef7eeda8793123cd18fda26c019422ba7bb"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400103/receipt.json": {
+      "bytes": 15712,
+      "sha256": "6d491bf1ccd8ad5a812cf5f268f08031b4a13eac0583527421486b1ead96c80e"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400240/receipt.json": {
+      "bytes": 15708,
+      "sha256": "3fa5c2115a8bc2cf808cd65e3ee5d9b80ad770c19082d49b061e45f3f262b5a0"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400377/receipt.json": {
+      "bytes": 15710,
+      "sha256": "53ff21b388af0a6d40ce5c703fba748e26e8d24060de128fcc98d073432ecea8"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400514/receipt.json": {
+      "bytes": 15706,
+      "sha256": "89ce01abfbfe733721a56e03614b6376250f3bb0b42031051a943fa5e45d2993"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400651/receipt.json": {
+      "bytes": 15709,
+      "sha256": "f3f9e29c7222e939f49477ae2f6afbeca70bf10446dade59f3140e51e0187c26"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400788/receipt.json": {
+      "bytes": 15717,
+      "sha256": "68de9192791261f24b2f0ae162f5ef4cecde06587289753532f0784e3966342f"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26400925/receipt.json": {
+      "bytes": 15703,
+      "sha256": "6a9b6ea2454f445d3fb64a869078cfda653ea01fa4717c7c05b63a3ec0036ee0"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401062/receipt.json": {
+      "bytes": 15712,
+      "sha256": "429f6acc7e137bd071aa45b60f694b72b5dc3bbc39ad190aacdd25ba95092aea"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401199/receipt.json": {
+      "bytes": 15706,
+      "sha256": "c698ee178f9c68a84421e4cdbf2c795c560c0bf296aa26276b7424db2afb5c7b"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401336/receipt.json": {
+      "bytes": 15713,
+      "sha256": "bda253489be933e6b1300b01c6c146e47905f008b2c7c3c778c19d8aec651710"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401473/receipt.json": {
+      "bytes": 15708,
+      "sha256": "12c8f257d28460e54df97d4e4f4e6d8bee4684280773a310dfe3ec5a7c312de6"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401610/receipt.json": {
+      "bytes": 15714,
+      "sha256": "15cd8b63dddbc1d7996e8f3e5e078da80624815f04229595d2eb5501e4476e91"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401747/receipt.json": {
+      "bytes": 15705,
+      "sha256": "ebacc5610313d03d7a4702ca42fc6ad66bc9ddfe6a027582008a1eb2b1a8394e"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26401884/receipt.json": {
+      "bytes": 15703,
+      "sha256": "6c472c707efdf13e6ddd3306e3bbd3dcfdcb0f23433bdfc3266dfe6839dd8cf2"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402021/receipt.json": {
+      "bytes": 15721,
+      "sha256": "0ca51bf4a7a5fe1a110c18dc66e147dee6c5315746dce5d6396ed2437f68af0b"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402158/receipt.json": {
+      "bytes": 15702,
+      "sha256": "f3b0578fbe4d14648e4c50027224ba090aa5ac04b634c6aa58555c000c878f5d"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402295/receipt.json": {
+      "bytes": 15709,
+      "sha256": "d77a5cc03ce509c17c5ee4dd01d832835550491f22c5a662b41bcc19134ccb4e"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402432/receipt.json": {
+      "bytes": 15712,
+      "sha256": "0fbe4fb235ae78585bf058416f2fc2dd88d9e5f9a2e428669319dbc38215a513"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402569/receipt.json": {
+      "bytes": 15711,
+      "sha256": "98eff533a3218e7f3de08bc33e4e328a842ebb621be822558d4703f8e44b18e8"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402706/receipt.json": {
+      "bytes": 15716,
+      "sha256": "e55640107c994e0ee97edbf3297e79fa3b4a30778ed0da5467441e65f4f7478c"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402843/receipt.json": {
+      "bytes": 15702,
+      "sha256": "04b5e0efb56f0c49f0e89b32d7619b137b97ee1047bc765b0c50720c42e3fa81"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26402980/receipt.json": {
+      "bytes": 15703,
+      "sha256": "472973c00c5c77a96f0b6a0a6c0ff22dec06935f4cb6c8169803f3770de78f0b"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26403117/receipt.json": {
+      "bytes": 15718,
+      "sha256": "b5e71888553b725ba615aaea8e04b97c544b5e542fcb118fe161e20a3bb0079f"
+    },
+    "artifacts/v15/market/baseline_cache/final/DE_KN_residential4_seed26403254/receipt.json": {
+      "bytes": 15708,
+      "sha256": "29efd2e42f7dbfdd638b34f8cd4df3931d308b63cb6d17ec0b29462ce9e82bdc"
+    },
+    "artifacts/v15/market/contract_tests_01.txt": {
+      "bytes": 3655,
+      "sha256": "d8e5fc08f1e45c364c393822421a7c16c9d0244f731d69ef64a94241d073a309"
+    },
+    "artifacts/v15/market/debug_execution.log": {
+      "bytes": 449,
+      "sha256": "1c70bedca9853e888c3356ea704479f5cf02016d301ca857164bd7b280aa7023"
+    },
+    "artifacts/v15/market/debug_verification.log": {
+      "bytes": 1315,
+      "sha256": "442bb897769f0febc3ce81a30957e6f65e260b5a985455a9ac52c9fe597f0db8"
+    },
+    "artifacts/v15/market/development/completion.json": {
+      "bytes": 2565,
+      "sha256": "e13503484e74bd2c45000a0418f13f2441cf509b779e7864becd80321fb5c31f"
+    },
+    "artifacts/v15/market/development/execution_lock.json": {
+      "bytes": 2886,
+      "sha256": "b91a5a133c999ddc57e355ca72e8929cdd12ed4950d57c212c00247924d9d3ee"
+    },
+    "artifacts/v15/market/development/harm_checks.csv": {
+      "bytes": 943,
+      "sha256": "54a021832ea2f53be3d6c63e7e2b93baf9fd8552f18e9b113dabee0bb5616fba"
+    },
+    "artifacts/v15/market/development/independent_verification.json": {
+      "bytes": 11888,
+      "sha256": "1a55e016a94365a07f65e7623978f71880cc4ef5d18fa069237eefdf87edc73b"
+    },
+    "artifacts/v15/market/development/paired_primary_rows.csv": {
+      "bytes": 2504,
+      "sha256": "3b2e9ab792466f8e2ad3c73afa69257dcc3ce0b106cb8c9452ad0fa7df3a2854"
+    },
+    "artifacts/v15/market/development/per_seed.csv": {
+      "bytes": 73820,
+      "sha256": "f5b40af2c5e03bc1aa6c849f1bd545c9ada63334e4f7165c8552b8ba007c0554"
+    },
+    "artifacts/v15/market/development/phase_per_seed.csv": {
+      "bytes": 273257,
+      "sha256": "0a4ee0c2c5af96cdc9b462fd0c7080f78995a716a95805d5d9d6df2f12d06186"
+    },
+    "artifacts/v15/market/development/primary_comparisons.csv": {
+      "bytes": 676,
+      "sha256": "cafb02548ff5ceb56201c59e67d262c9b8e20a75b823edd0cc37b271e18c2ed7"
+    },
+    "artifacts/v15/market/development/runtime_comparisons.csv": {
+      "bytes": 47148,
+      "sha256": "f9fc9e52cfb596355c4a76e8ecebac8727640061233b139e2eda76a60f2fd8fb"
+    },
+    "artifacts/v15/market/development/selection.json": {
+      "bytes": 3575,
+      "sha256": "de5ca8ac52dd1da25f2b508077b9475d8ac3a0611a4c64e0007102f288e864fe"
+    },
+    "artifacts/v15/market/development/state_per_seed.csv": {
+      "bytes": 198138,
+      "sha256": "523c2cc5a95e00af8c80efe0054d9a070a79e0bbaa722963e882a3f3911ea639"
+    },
+    "artifacts/v15/market/development_execution.log": {
+      "bytes": 10514,
+      "sha256": "6ab09c81982754d62df58dbff848826792afa9ecc989556062814d68dff5440e"
+    },
+    "artifacts/v15/market/development_verification.log": {
+      "bytes": 2322,
+      "sha256": "78e54583b960de666fd51a7f838b24adeb2c72b31580f57e942b502982bed563"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400103/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "053f6d69348cb320d41b7353a7ff6ca064154d5888ecff5fa710befdcb306a7a"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400103/diagnostics.json": {
+      "bytes": 22054,
+      "sha256": "adcd7f2293eaad9b099822b365a8312b1e08ae21d86feac00608738a86564604"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400240/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "68733e11ade446a6a3c9b75ce6731b96098931b0c199ff7d18a3c15f7cb73057"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400240/diagnostics.json": {
+      "bytes": 22074,
+      "sha256": "bc739d7215a8e79998a849f95f02a0a2a4a3e77bdd576e0a3bc28bbd6900ea4c"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400377/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "416538b37cfb7300c3729c46f88b43adf5a89794a541d06f59c09b2fd45686d6"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400377/diagnostics.json": {
+      "bytes": 22065,
+      "sha256": "77033555b0e6db691f6925abe4fe02876d352f8272e61fa7660bba21a3f5bdd6"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400514/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "a96e9ca9643310bbc7696e7c4c1e0cc18415dabc5410f84f9ff90dcb1f556af4"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400514/diagnostics.json": {
+      "bytes": 22067,
+      "sha256": "ae48d7494135c39ecb79131391c4397761d93c05b71bff5913f21e6e097252f1"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400651/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "706772f47dd7ffe4f80eb17d9cec75477d66db07283eda1ea925de37ce459923"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400651/diagnostics.json": {
+      "bytes": 22076,
+      "sha256": "632837541779be334e309c46dcdd62ea4c8977b8bfdf584ad9b63c75c9272113"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400788/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "e0639b44d8e002b6a6eda2892b8681c81204a91ec3c90f15ff27c47b05e4ed8a"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400788/diagnostics.json": {
+      "bytes": 22081,
+      "sha256": "04bad8463321b6bde38c544abb0597984cbc485c0ddb22af4e30f460fdf370ca"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400925/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "9725f6f0383d3b97221d2a2c5515269f5fb7c283eedb76ab02176116dcc22fed"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26400925/diagnostics.json": {
+      "bytes": 22067,
+      "sha256": "fb5f1b1a5e07f1298dfe39fd4cd0628571645c545bbb3ea501332ef2d0d3c456"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401062/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "4d8877321200da6b67d5556be3f2d4525c49d1e739b8a6f392433e4e75942bda"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401062/diagnostics.json": {
+      "bytes": 22072,
+      "sha256": "71b8c80f54207374b1fd01edd620bd4b33594a3ac7ae2ab31884f05bf0bc182c"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401199/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "57ff742b8d31ce37c666698bf691945de34fee503994a0d8e3e4af03a7c3932a"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401199/diagnostics.json": {
+      "bytes": 22075,
+      "sha256": "38487ce1bbdef2283aacd2b2a22cd74fd23340d0e7cc9cd15540e6f9df35162e"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401336/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "8cb96f681c98b2e7468bdcbba83f03e02e7946bb00fa950adf3053fe9f75da3c"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401336/diagnostics.json": {
+      "bytes": 22074,
+      "sha256": "583c4998955888ec9ae9f355206a079492c37a5530d6f90a56fb6c64b6df66f0"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401473/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "794e569cd680bf418f0e736d414b22384a170ce27143ab702b04da966e269aea"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401473/diagnostics.json": {
+      "bytes": 22069,
+      "sha256": "dcfd84cb403db4905834b0d13d8fbd097d2c4c77ce4e9ab30859f5cac227c244"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401610/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "272f248193e5e4b1ba5838c6fb391fe9d36ad9a938bcaac367c660d8463d8354"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401610/diagnostics.json": {
+      "bytes": 22062,
+      "sha256": "86e28248331cf368a7da6e0e6471220623ef5fcee156bb91073dc1360e00f5c4"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401747/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "3f7e82b29089a765be896a0a16737371b277aa1405b5249457f6dc3fb545b1d8"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401747/diagnostics.json": {
+      "bytes": 22071,
+      "sha256": "90ac33efe84b77e3a0150a565c15748a669a434cc399a80631d68554ce3196f0"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401884/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "9d255ca3023b322d750c870f955071a9ae183ec971db400e18aed263a296085a"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26401884/diagnostics.json": {
+      "bytes": 22056,
+      "sha256": "59bacfa4c491ff0b403d4f8b2b1ac21edc4cf4454d6326f61d9ce89bdb4579dd"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402021/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "2b6b841e5c6181477882e49e9c44b24136180ddb453c68449aeefca648bcd79a"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402021/diagnostics.json": {
+      "bytes": 22074,
+      "sha256": "8c4841c020bd3daabd059ebce51d046152e617d3656095445be21a4dd3f0f9fd"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402158/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "0525b32d6fb05f13db327b51755a331f69e77a3b2ff1d937b8af20984578cd23"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402158/diagnostics.json": {
+      "bytes": 22073,
+      "sha256": "bc6a1bef082d744a29666ba77e1c845fd83bc1cd06e2ce47807fa95cda0f9c4e"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402295/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "4e7bddf0d1d3aba1bf1ea99831bae7b18157550837eeff730c7ca8ea2039ff8f"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402295/diagnostics.json": {
+      "bytes": 22059,
+      "sha256": "c5ff417b8145e6955a2bcf7148e3d794f08bc697efbdde239179a6de51f45516"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402432/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "7791114da53b978873dc4efecd2a75166ff7346db2d28dea6fa4d4f437872dc7"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402432/diagnostics.json": {
+      "bytes": 22087,
+      "sha256": "0b23d6c6118239e61946e1c1e7388ab7e0ab8bea3ea9ada1d904ee4ae94497aa"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402569/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "9a2517ea2ad1d7bb4671a3b4cb99acac326003cb71abee73441fb4b8865294df"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402569/diagnostics.json": {
+      "bytes": 22053,
+      "sha256": "f134ff263350d4b1b578998b1d8b44bfbf6e1d917b2e9b470ed2b7dbcbc644cc"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402706/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "da16281e2ca45526ff2588b2b36d6e865b5c1cbd0c59cc2a73f9cb5ca9a08824"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402706/diagnostics.json": {
+      "bytes": 22062,
+      "sha256": "c43a10b27cc8364b02ce672e215c2ef2778f28efae26ab39e651e327c6c57ac0"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402843/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "7a1db2de785e494bac5bfb4dc2009e13907476c901c41207f59bd0dc4c9a6f20"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402843/diagnostics.json": {
+      "bytes": 22060,
+      "sha256": "f5789cc4345dd425320d1dc8f084649ea9c7be6a1bff746ae56d7b35cedcd634"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402980/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "3556f0c9939f48115736e22d471dd2495598c1f2031a5da4ea210090ac3115e4"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26402980/diagnostics.json": {
+      "bytes": 22068,
+      "sha256": "c0ee43a428b13bb1f7f849de101336592519384892c316a47b0e4213d1427c78"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26403117/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "b85cf7387da54d920b212e080b7373bf5277191b0be0bc71fcfc6f043f3fcecf"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26403117/diagnostics.json": {
+      "bytes": 22077,
+      "sha256": "5808400935ec81d5c17b2fb53aaee27795c578dff3904d3de869b5e571ccc63c"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26403254/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "d97fc34339e4954d3450d25eef7a43ba5d917825a489b26fcc7ef6896ed81234"
+    },
+    "artifacts/v15/market/final/DE_KN_residential3_seed26403254/diagnostics.json": {
+      "bytes": 22070,
+      "sha256": "c0438bea17509cbdb6383ff9a6cdfbf5d1ddd2dcf2fc5067546d28b69e04fbb1"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400103/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "40f09eb3f5e7b98434b978810d6263e7dc61ef4212ede695949739ef360e526f"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400103/diagnostics.json": {
+      "bytes": 22055,
+      "sha256": "81605c02481b2c82e9193214e9865906a5793cd2fcb48f0d617ae982c7f4c59b"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400240/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "05dd26e5624a182515ea8789ec0fac47b015a367f20a499b3cdb337119ac76f2"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400240/diagnostics.json": {
+      "bytes": 22052,
+      "sha256": "79107bea7912e576464a1f467897a9bf3a1d69d47294cc3277957e3e59cad7c2"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400377/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "515125962fc8197a58dd71781cfe0c67a52ce26131f6a8282a81a04969f856e0"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400377/diagnostics.json": {
+      "bytes": 22058,
+      "sha256": "da929bd657ef7a1d42ce833eca851baa31825baa0180f5995e233cb30190c874"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400514/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "536e2c8696c70d9ed9d01e740c97173ef87ad27cdbd58568f8b0b38f47f19318"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400514/diagnostics.json": {
+      "bytes": 22050,
+      "sha256": "6095f40d6cf72e6dcfdeb0945fd093f42ca388ade97a3437f1a46e8bcd9ea1a6"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400651/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "72857b9e2b1eb89adbd48d37a5b9988f569f854948a3f0547dd617a28b2c0020"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400651/diagnostics.json": {
+      "bytes": 22051,
+      "sha256": "654865e91051fb83c19cd3a8c2ba35ce24dcce8a16c860e3ef9a092a01fc6a2c"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400788/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "79f6587abca2f8da447080507c2ca35c53efcdc0a2f8ee03f96e948245831873"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400788/diagnostics.json": {
+      "bytes": 22063,
+      "sha256": "6f1c173dd5b1a02cd204233e51ddb28b512a09a85c1fe8bcb641555870191487"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400925/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "82b0a642893480cf9ef91be858c8e0dca684afc58366fba55c450de49eb5948a"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26400925/diagnostics.json": {
+      "bytes": 22043,
+      "sha256": "cdd0cd362f603ee57f00f0bae63c95d9259710c4d38be3085623e0c454183e29"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401062/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "f5d2672c33967338e16e8bf6a92a6fad019584d4a1ade6b0459663ed78eeb2db"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401062/diagnostics.json": {
+      "bytes": 22045,
+      "sha256": "b711ca24f0d3489abeccf627edd4fe09a598507c9e552daa4153b906564aac2e"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401199/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "bdcd34ed139be51987ce8a3f28661b02b5543d14d0cdacdf699bf543ec027a73"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401199/diagnostics.json": {
+      "bytes": 22047,
+      "sha256": "438fe8144f009e6644004d8c1319f2a493643a6788fb1ebd63e9587d4c50c336"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401336/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "b89585a50e4107ced02b21425f9580f44ce84c4e8ada5707c318ae65e828d203"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401336/diagnostics.json": {
+      "bytes": 22047,
+      "sha256": "7fcbebb677e8be87e98192b8003c879377d47740b808322bd085cc4556233f44"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401473/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "4adaeb11a15bbf6dd003e3ea77530cef052fc5cc74831782ed2c02105e7b0c0a"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401473/diagnostics.json": {
+      "bytes": 22044,
+      "sha256": "3202debe5298b04cb1a83f5e6d281c26bf1fec89da935d50fa983b584a4bd11a"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401610/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "16decd238db30cdf56b4ebee080d31ca86f539d820519a8794c792a6d47e0028"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401610/diagnostics.json": {
+      "bytes": 22050,
+      "sha256": "df9623348ba8d08ded362210246d79ea1041ceb4a32edabf9629079c5831d3ac"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401747/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "0a7bf5deb23d5a7031059c918fd112d7aba847629e13f3fa16e9ee0d6d0acaa2"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401747/diagnostics.json": {
+      "bytes": 22050,
+      "sha256": "ab09a09b4362cdab40382c90089749547ffd1d1f00ab33531bf1447799d42e75"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401884/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "ec4e0656b06ba5bde41a2d971860b25708fa80fc66416190e0ff5bc1600e2380"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26401884/diagnostics.json": {
+      "bytes": 22052,
+      "sha256": "95870ac3302bdc2772d7addbebbd5db9406958f124d0bb1dfa01dcebf9e7a2b1"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402021/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "b4c9e3d0792d7577d72d09776b5117410fbbbadb508ecbb03e59becbbfc691c8"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402021/diagnostics.json": {
+      "bytes": 22064,
+      "sha256": "fbe7226e68cfd178a5da91fc80afe153277598799f251ac8b1f34a26dfe58a83"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402158/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "6ccd1d6b8e119121107392f3f2cf6da677d2effdff97b1835d1b981169632486"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402158/diagnostics.json": {
+      "bytes": 22048,
+      "sha256": "a3140d8e04d2c750b080617e0f16abc5ce997285ce6b0eb8228bf2b7fb86de7e"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402295/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "716861f310e73ff0153d87a0247da465abd5db677782474f03b633db85fa2add"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402295/diagnostics.json": {
+      "bytes": 22055,
+      "sha256": "b4801d99d36d25676a0f0390260d93095738aa07e6d7308c5d752e2cd78093f7"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402432/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "9c427fe53e97a227bbba45cfcdab9f2669f8d4602c8e557572750f79553f43b1"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402432/diagnostics.json": {
+      "bytes": 22061,
+      "sha256": "5ccab8184d6752f49fde540ef47a51dcfb65b0bce285241b39e16de64b2f1f9b"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402569/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "e0a224a96a55ca77c0965386dd26748e722b750d1f6e2ece02d32115e7c1dc42"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402569/diagnostics.json": {
+      "bytes": 22062,
+      "sha256": "108dbc86eb9b05541f931cd36fc99a863810fd483f72ab01f769a0bdcdf061dc"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402706/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "460b7b6b26cd3b379d3c85b48034043db14ddceb3cb712d6ee7c3ecd958a9b27"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402706/diagnostics.json": {
+      "bytes": 22067,
+      "sha256": "a33fadb345175210c4f1c8d2da1d0cd1396186041534190ffccbe674ac870dc7"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402843/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "9beccc6ebcdd64853a97a4ed8cfbf6eabc04825a47525789134fa0f139f9994f"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402843/diagnostics.json": {
+      "bytes": 22052,
+      "sha256": "47bf96b50d8f20ed5176069686ed4a55359a8fd87831c5c528ad82f4acd2fec6"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402980/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "03032994549459268c54fad95d3fcc10558fd4eb37f0b7a3d16b20c5ae099be5"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26402980/diagnostics.json": {
+      "bytes": 22047,
+      "sha256": "5ec2a8aeff9d86d1eeddc43e26c1170910e494890c80e1d888c04697204ff141"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26403117/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "08723fa2d168b800d1d82b5a86c6d6e71c68b4cd7a82d152df28c9162b7194a7"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26403117/diagnostics.json": {
+      "bytes": 22065,
+      "sha256": "e112aabd6696ca690d3149d7f43bd0abaa1cf7865204d160e3e8c1476401279f"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26403254/case_complete.json": {
+      "bytes": 3137,
+      "sha256": "59e04fdc2760dbfc0b9433317b22e41783eb0f44a934868c9ab168cb5c782abc"
+    },
+    "artifacts/v15/market/final/DE_KN_residential4_seed26403254/diagnostics.json": {
+      "bytes": 22042,
+      "sha256": "28fb87469603564e4d68e28b834e3a1a2bffa54ece7d5459a7909fad06f2709a"
+    },
+    "artifacts/v15/market/final/completion.json": {
+      "bytes": 2843,
+      "sha256": "e8fcdffec7d3523c38cbafa7ea6193709e9eef53bd68da21081113b62ad0e6a4"
+    },
+    "artifacts/v15/market/final/execution_lock.json": {
+      "bytes": 3120,
+      "sha256": "e89ba5c8d0440a368081f4f25bdfc38179d97f203aa52d55d29b2c54978e5be5"
+    },
+    "artifacts/v15/market/final/final_run_started.json": {
+      "bytes": 189,
+      "sha256": "1ed61449563eea710615403096da345ec4b39f9a87118d8ec9d1fdb2190f0698"
+    },
+    "artifacts/v15/market/final/harm_checks.csv": {
+      "bytes": 950,
+      "sha256": "2016d06139c7f54ee7574869dbc91c26bf60d6e9caf0f841cb147da9e32ff376"
+    },
+    "artifacts/v15/market/final/independent_verification.json": {
+      "bytes": 10175,
+      "sha256": "dceb6623797e04a3777f3409fe34f7e6b8be4e5da4845c537007cd8f653d0413"
+    },
+    "artifacts/v15/market/final/paired_primary_rows.csv": {
+      "bytes": 4886,
+      "sha256": "01f97a357e69e0413c10389461fdca0fdb429310fba383f9f92c515b3ce75914"
+    },
+    "artifacts/v15/market/final/per_seed.csv": {
+      "bytes": 53975,
+      "sha256": "63c09ec844006ce796c85c77e554b77988e80c391dd36e10b10da438883e0542"
+    },
+    "artifacts/v15/market/final/phase_per_seed.csv": {
+      "bytes": 241985,
+      "sha256": "08bddd43a5c7d985a080cc8aa6ee3f2943c923ba04d13878a9309c9469cf8ab6"
+    },
+    "artifacts/v15/market/final/primary_comparisons.csv": {
+      "bytes": 699,
+      "sha256": "790b6305971b463824b99d4fb8d8789d0feb0618eb1e16f0055270bd31f1f018"
+    },
+    "artifacts/v15/market/final/runtime_comparisons.csv": {
+      "bytes": 38622,
+      "sha256": "5569fbc6426f6dcff209e9efbcffd64529d70e22929b3aaa94cd1131c573d5e6"
+    },
+    "artifacts/v15/market/final/state_per_seed.csv": {
+      "bytes": 161145,
+      "sha256": "5b80607c40d6e08f66e378e45f3762dbece7d4a250d71b4c4e558a394fa140c0"
+    },
+    "artifacts/v15/market/final_execution.log": {
+      "bytes": 7204,
+      "sha256": "7d5e7bdb59fe33d21b2126dab6515e6fec35dcd03bfd50482e315b5102577d38"
+    },
+    "artifacts/v15/market/final_verification.log": {
+      "bytes": 2337,
+      "sha256": "d54468cd6a33e89f7a734968f7f5cad15c064e81605cba1fb7b5bb8ee02c4725"
+    },
+    "artifacts/v15/market/selection/completion.json": {
+      "bytes": 2565,
+      "sha256": "903d8c6e8c2230394b1bd2c7eb7bc6e31b7851735f53f574fe991a5b88f6a5af"
+    },
+    "artifacts/v15/market/selection/execution_lock.json": {
+      "bytes": 2882,
+      "sha256": "81b221f4297d0f41a79214f695a82f8272d921366819ca59f65e8c30b4fd7929"
+    },
+    "artifacts/v15/market/selection/harm_checks.csv": {
+      "bytes": 950,
+      "sha256": "9889cf5a221db89cd04ba8b08740ce246867b5b84b5784c43fd07b9e93903ef2"
+    },
+    "artifacts/v15/market/selection/independent_verification.json": {
+      "bytes": 11881,
+      "sha256": "d533f4f8b47b3853c95b18ca81dbd043fdd57a76e3ab740525fae1b3f225839f"
+    },
+    "artifacts/v15/market/selection/paired_primary_rows.csv": {
+      "bytes": 2499,
+      "sha256": "8f7ead4f88dbc9305bad5e22ec34789fe696cdc835da8b43f01dcd98c62acb2c"
+    },
+    "artifacts/v15/market/selection/per_seed.csv": {
+      "bytes": 73815,
+      "sha256": "903881638d3d21ad2e33f8c379c0c714c7e92b598dc81a529b8591988f756aaa"
+    },
+    "artifacts/v15/market/selection/phase_per_seed.csv": {
+      "bytes": 273218,
+      "sha256": "e7d33d57af8769634d6f013200a6382c4521540b4c7256ca1482a98e9ded6bc8"
+    },
+    "artifacts/v15/market/selection/primary_comparisons.csv": {
+      "bytes": 671,
+      "sha256": "b00af2a0941a22775a1cdb4b0e8e960a0270de3a921ba87d893454fd91a56009"
+    },
+    "artifacts/v15/market/selection/runtime_comparisons.csv": {
+      "bytes": 47239,
+      "sha256": "c776a804584d3e8fac769fe62bb08aa1e74286fde0b232924bb0ebb506671721"
+    },
+    "artifacts/v15/market/selection/selection.json": {
+      "bytes": 3576,
+      "sha256": "267b98245ed54c42f674619a1df30998fbc0615c9880109b086a33daa5c7bd08"
+    },
+    "artifacts/v15/market/selection/state_per_seed.csv": {
+      "bytes": 198240,
+      "sha256": "e490b267eac877b6adf2bfa05fed21c81a577c3119def058b490078de2acf640"
+    },
+    "artifacts/v15/market/selection_execution.log": {
+      "bytes": 10383,
+      "sha256": "ef27ae3e3ff515b6626b3309c79ebab29c8ac0fbda074b8d6c498731818090d3"
+    },
+    "artifacts/v15/market/selection_verification.log": {
+      "bytes": 2315,
+      "sha256": "20857eb6bd10cc119ab9f3b4de7ded933a63e714b00c529c35a564bb8440219f"
+    },
+    "plans/v15-market-time-aware-direct.md": {
+      "bytes": 11959,
+      "sha256": "7012580e044ae84262d0339ff014b146b7e631261ebeb5b5eddf90c227b279a2"
+    },
+    "v15/market/README.md": {
+      "bytes": 2931,
+      "sha256": "ed947ed252765e6bfa0a1143eadedc0acb5d5fea9bc52f8ad72493bfcd7b13ea"
+    },
+    "v15/market/external_adapter.py": {
+      "bytes": 8551,
+      "sha256": "f9021837c93d97846bf348621cd20d0b1ee5c962e0ec912ea010e333eafce7a1"
+    },
+    "v15/market/handoff.py": {
+      "bytes": 8958,
+      "sha256": "0eb9d2e7d04b580949d595a55c03a2f757cfba445be265f12c1de148e385ccd5"
+    },
+    "v15/market/methods.py": {
+      "bytes": 10142,
+      "sha256": "0deee91be08523f0edde963a60b38e9238f75015e246f6c363e137827cdee7e6"
+    },
+    "v15/market/pre_final_lock.json": {
+      "bytes": 5665,
+      "sha256": "b0863a2ecd84321c664da36532c07ce41d3626b4084a72258f909904db4b6a47"
+    },
+    "v15/market/protocol.json": {
+      "bytes": 3098,
+      "sha256": "114d0f3efe4799862eb47ae393085b00fc2f273191b79631431f30b575d181cc"
+    },
+    "v15/market/run.py": {
+      "bytes": 19691,
+      "sha256": "1fde682992551f849afe05b93d230bb1331ac5dc6e22905433e35f98ebff451d"
+    },
+    "v15/market/selected_parameters.json": {
+      "bytes": 3576,
+      "sha256": "267b98245ed54c42f674619a1df30998fbc0615c9880109b086a33daa5c7bd08"
+    },
+    "v15/market/test_external.py": {
+      "bytes": 4759,
+      "sha256": "cee960ed79af527c03a5d2fb5e920858e1449326eb55c9a327a0d341cc64bf3b"
+    },
+    "v15/market/test_lock_statistics.py": {
+      "bytes": 3880,
+      "sha256": "73c7bd5344cd14cf0f0c311ef17151fccb32299dcf780cc785b3095905664894"
+    },
+    "v15/market/test_methods.py": {
+      "bytes": 5383,
+      "sha256": "a8378f5afd8a7a530cbd5497a8eadc6ac901464e0a6e76040a6252938c9a8018"
+    },
+    "v15/market/verify.py": {
+      "bytes": 15850,
+      "sha256": "3315e544805230e6d89072a06227e34bb032da7a45060afa13810d5d85c18300"
+    }
+  },
+  "frozen_baseline_files": 762,
+  "local_commit": "c3f98a013a27333801cb541987dfc7feb99ce592",
+  "old_worktree_files_unchanged": 1167,
+  "packet_sha256": "927f357f2c69df29271a887e8e80e80cc24afb6220cbcc3b174db42c6c24e9b7",
+  "passed": true,
+  "project": "market",
+  "raw_evidence_location": "Separate complete v15 result archives",
+  "remote_commit": "b944f3104558abbfd59f3f802281c6cf94289317",
+  "source_and_compact_evidence_only": true,
+  "worktree": "E:\\Project11\\energy-v15-worktrees\\market"
+}

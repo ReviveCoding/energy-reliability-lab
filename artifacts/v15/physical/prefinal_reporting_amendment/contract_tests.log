@@ -1,0 +1,23 @@
+test_actual_observable_partition_minimizes_routed_loss (__main__.Contracts.test_actual_observable_partition_minimizes_routed_loss) ... ok
+test_all_allowed_paths_preserve_vertices_and_exact_anchors (__main__.Contracts.test_all_allowed_paths_preserve_vertices_and_exact_anchors) ... ok
+test_api_excludes_latent_labels_and_audit_truth (__main__.Contracts.test_api_excludes_latent_labels_and_audit_truth) ... ok
+test_confidence_guard_rejects_unconvincing_shrinkage (__main__.Contracts.test_confidence_guard_rejects_unconvincing_shrinkage) ... ok
+test_determinism_and_router_immutability (__main__.Contracts.test_determinism_and_router_immutability) ... ok
+test_exact_endpoint_is_not_diluted_by_other_leaves (__main__.Contracts.test_exact_endpoint_is_not_diluted_by_other_leaves) ... ok
+test_exact_gray7_on_numerical_ties (__main__.Contracts.test_exact_gray7_on_numerical_ties) ... ok
+test_exclusive_final_refuses_missing_review_and_repeat (__main__.Contracts.test_exclusive_final_refuses_missing_review_and_repeat) ... ok
+test_foreign_and_missing_training_seeds_are_rejected (__main__.Contracts.test_foreign_and_missing_training_seeds_are_rejected) ... ok
+test_invalid_and_unsupported_observations_use_gray7 (__main__.Contracts.test_invalid_and_unsupported_observations_use_gray7) ... ok
+test_original_noise_contract_scope (__main__.Contracts.test_original_noise_contract_scope) ... ok
+test_original_singleton_counts_critical_and_exact_fallback (__main__.Contracts.test_original_singleton_counts_critical_and_exact_fallback) ... ok
+test_registered_namespaces_and_raw_rng_streams_are_distinct (__main__.Contracts.test_registered_namespaces_and_raw_rng_streams_are_distinct) ... ok
+test_seed_holdout_removes_all_rows_of_that_seed (__main__.Contracts.test_seed_holdout_removes_all_rows_of_that_seed) ... ok
+test_stability_fallback_is_exact (__main__.Contracts.test_stability_fallback_is_exact) ... ok
+test_teacher_saved_postaudit_loss_and_distinct_streams (__main__.Contracts.test_teacher_saved_postaudit_loss_and_distinct_streams) ... ok
+test_unpurchased_audit_response_poison_invariance (__main__.Contracts.test_unpurchased_audit_response_poison_invariance) ... ok
+test_v14_historical_registry_and_primitive_are_unchanged (__main__.Contracts.test_v14_historical_registry_and_primitive_are_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.531s
+
+OK

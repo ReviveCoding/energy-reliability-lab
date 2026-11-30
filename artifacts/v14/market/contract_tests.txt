@@ -1,0 +1,26 @@
+test_disconnected_valid_rows_keep_clock (test_external.ExternalContracts.test_disconnected_valid_rows_keep_clock) ... ok
+test_future_value_cannot_change_previous_features (test_external.ExternalContracts.test_future_value_cannot_change_previous_features) ... ok
+test_increment_and_endpoint_imputation (test_external.ExternalContracts.test_increment_and_endpoint_imputation) ... ok
+test_only_training_rows_set_scalers (test_external.ExternalContracts.test_only_training_rows_set_scalers) ... ok
+test_publisher_gap_not_a_forecast_input (test_external.ExternalContracts.test_publisher_gap_not_a_forecast_input) ... ok
+test_reset_is_not_negative_consumption (test_external.ExternalContracts.test_reset_is_not_negative_consumption) ... ok
+test_existing_final_receipts_cannot_be_overwritten (test_lock_and_statistics.LockContracts.test_existing_final_receipts_cannot_be_overwritten) ... ok
+test_final_refuses_missing_lock (test_lock_and_statistics.LockContracts.test_final_refuses_missing_lock) ... ok
+test_final_refuses_without_explicit_unlock (test_lock_and_statistics.LockContracts.test_final_refuses_without_explicit_unlock) ... ok
+test_final_sample_cannot_be_reduced (test_lock_and_statistics.LockContracts.test_final_sample_cannot_be_reduced) ... ok
+test_final_source_poison_refused (test_lock_and_statistics.LockContracts.test_final_source_poison_refused) ... ok
+test_holm_order_and_monotonicity (test_lock_and_statistics.LockContracts.test_holm_order_and_monotonicity) ... ok
+test_seed_pairing_and_exact_sign (test_lock_and_statistics.LockContracts.test_seed_pairing_and_exact_sign) ... ok
+test_all_variants_anchor_floor (test_methods.Contracts.test_all_variants_anchor_floor) ... ok
+test_delayed_boundary (test_methods.Contracts.test_delayed_boundary) ... ok
+test_exact_zero (test_methods.Contracts.test_exact_zero) ... ok
+test_future_labels_cannot_change_past_issue (test_methods.Contracts.test_future_labels_cannot_change_past_issue) ... ok
+test_gate_must_be_matured (test_methods.Contracts.test_gate_must_be_matured) ... ok
+test_invalid_weights_fall_back (test_methods.Contracts.test_invalid_weights_fall_back) ... ok
+test_nonfinite_expert_legacy_fallback (test_methods.Contracts.test_nonfinite_expert_legacy_fallback) ... ok
+test_prediction_prefix_poisoning (test_methods.Contracts.test_prediction_prefix_poisoning) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.542s
+
+OK
