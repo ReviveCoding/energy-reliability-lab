@@ -13,8 +13,8 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "40b801d76be80994f8601c6fda9d8b6b81b35dae9b4990f1fdcd18ed9b26a092",
-      "size_bytes": 1806
+      "sha256": "41d1ac028ff0e475d9dcad0e91eaf4b770a04c4618ba778d0ea7d278da5ed272",
+      "size_bytes": 1968
     },
     {
       "path": ".gitignore",
@@ -33,8 +33,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "b8d1fb750928d0082f714760de49a99a6739c61920732fed238e5807d0e3d95f",
-      "size_bytes": 8508
+      "sha256": "aa0db1464594abdb625e1b403d37894c6248aa263cf0c0da6759a026b2cb44ad",
+      "size_bytes": 8713
     },
     {
       "path": "artifacts/v14/device/ARTIFACT_MANIFEST.json",
@@ -7503,8 +7503,8 @@
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
-      "sha256": "8cbed8a9260ff7081f5cb2cef87fff5b2646a03315724f56e7437b948b1489f7",
-      "size_bytes": 6957
+      "sha256": "846506d1642fb8270d5134db30f089acb8fc1a517b55a329f1e812a768ea3fdd",
+      "size_bytes": 7311
     },
     {
       "path": "docs/V14_FINAL_REPORT_KO.md",
@@ -7528,8 +7528,8 @@
     },
     {
       "path": "docs/releases/v15.0.0.md",
-      "sha256": "8f6649dcbee8126ed1ad4230583531a829b908f833389381e6e7c7742f1d6331",
-      "size_bytes": 3845
+      "sha256": "baa0765627846aa0c3d2ddd96ef12125dc3f1dddb005eb5ef54ad91f3996b044",
+      "size_bytes": 3971
     },
     {
       "path": "evidence/v13/REPRODUCE_v13.md",
@@ -7563,7 +7563,7 @@
     },
     {
       "path": "manifests/release_derivation.json",
-      "sha256": "092beb4a9c236d2af73d62d9896e81b49b0bc8a316b473b7f6ddd4beb0252b9b",
+      "sha256": "7a63ebf6744a233eda246c60916b392336046e3efcd5dabf7347b5755f638faf",
       "size_bytes": 4486
     },
     {

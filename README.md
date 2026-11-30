@@ -47,7 +47,7 @@ Device, Signal, and Physical use synthetic environments. Market's historical hou
 
 ## Install and verify
 
-The recorded scientific runtime is Python 3.12.14 with pinned NumPy, SciPy, pandas, scikit-learn, joblib, and threadpoolctl versions. No GPU framework is required.
+The recorded scientific runtime is Linux with Python 3.12.14 and pinned NumPy, SciPy, pandas, scikit-learn, joblib, and threadpoolctl versions. No GPU framework is required.
 
 ```bash
 python3.12 -m venv .venv
@@ -57,7 +57,7 @@ python -B scripts/verify_release.py
 python -B scripts/ci.py --output ../energy-ci-results
 ```
 
-On Windows, create the environment with `py -3.12 -m venv .venv` and use `.venv\Scripts\python.exe` for the Python commands. Use a new output directory outside the checkout for CI evidence. The runner executes bounded contract checks and audits the distributed compact statistical evidence. It does not rerun final performance experiments or claim to validate raw artifacts absent from the checkout.
+CI uses Python 3.12.14 on Linux and Python 3.12.10 on Windows, with the same dependency pins. The Windows job checks contract portability; it does not change the recorded scientific environment. On Windows, create the environment with `py -3.12 -m venv .venv` and use `.venv\Scripts\python.exe` for the Python commands. Use a new output directory outside the checkout for CI evidence. The runner executes bounded contract checks and audits the distributed compact statistical evidence. It does not rerun final performance experiments or claim to validate raw artifacts absent from the checkout.
 
 See [reproducibility](docs/REPRODUCIBILITY.md) for environment settings, verification scopes, full-archive requirements, and replay precautions. The release manifest identifies the distributed files; historical experiment locks identify the original experiment inputs.
 

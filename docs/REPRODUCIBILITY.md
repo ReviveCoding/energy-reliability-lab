@@ -7,7 +7,7 @@ This repository distributes scientific source and compact evidence. Different ve
 | Task | Required inputs | What it establishes |
 |---|---|---|
 | Release integrity | Git checkout or source release, including `manifests/release_files.json` | The distributed file set and recorded digests are consistent |
-| Bounded CI | Source checkout, pinned scientific environment, included fixtures and compact results | Contract behavior and arithmetic/statistical consistency of distributed evidence |
+| Bounded CI | Source checkout, declared CI interpreter, pinned scientific dependencies, included fixtures and compact results | Contract behavior and arithmetic/statistical consistency of distributed evidence |
 | Complete archived-evidence audit | Original source package, every raw archive part, model/prediction/ledger files, complete prior-version snapshot | File completeness and the full recorded evidence chain |
 | Scientific replay | A separate copy of the authenticated original experiment package, required inputs, registered seeds, recorded runtime | Reproduction under the original protocol |
 
@@ -42,7 +42,7 @@ python -B scripts/verify_release.py
 python -B scripts/ci.py --output ../energy-ci-results
 ```
 
-The interpreter used for exact scientific replay must match the archived environment. Using a different Python 3.12 patch release for contract checks is a separate compatibility check. Do not run with `-O` or `-OO`; assertions participate in information-boundary and lock validation.
+The interpreter used for exact scientific replay must match the archived environment. Hosted CI pins Linux to Python 3.12.14 and Windows to Python 3.12.10, both x64, with the same scientific package versions. The Windows interpreter is the available pinned binary used for contract portability checks; it does not replace the original Linux scientific runtime. CI accepts Python 3.12 and records the full interpreter version. Using a different patch release for contract checks is a separate compatibility check. Do not run with `-O` or `-OO`; assertions participate in information-boundary and lock validation.
 
 On Windows, use `py -3.12 -m venv .venv` and `.venv\Scripts\python.exe`. Historical Windows contract checks do not establish that a Linux scientific lock can be resumed natively on Windows. Paths and environment fingerprints remain part of the original lock contract.
 
