@@ -193,7 +193,7 @@ paid prefix 0·32의 완성된 계획을 인증·선택, fitting, 대기, 라벨
 
 초기 결과는 `initial_arithmetic_rng_diagnostic`에 보존하고 학습·선택·추론에서 제외했다. 최종 전 수정이며 초기 실행을 추가 표본으로 합치지 않았다. source lock도 수정 이후다.
 
-근거: [RNG 수정 기록](../v15/signal/GENERATOR_CORRECTION.md), [보존된 초기 진단](../artifacts/v15/signal/initial_arithmetic_rng_diagnostic/), [Signal 최종 검증](../artifacts/v15/signal/final/independent_verification.json).
+근거: [RNG 수정 기록](../v15/signal/GENERATOR_CORRECTION.md), [Signal 최종 검증](../artifacts/v15/signal/final/independent_verification.json). 초기 진단 `artifacts/v15/signal/initial_arithmetic_rng_diagnostic/`는 별도 원본 아카이브 `ENERGY_v15_Device_Signal_Physical_Raw.zip`에 보존되어 있으며 GitHub의 소스·요약 증거 배포본에는 포함되지 않는다. 전체 증거 복원 범위는 [재현 안내](REPRODUCIBILITY.md)를 따른다.
 
 ### 6.3 최종 9개 주 비교
 

@@ -2,6 +2,16 @@
 
 This changelog distinguishes research checkpoints from changes to the repository distribution. A new distribution does not add independent experimental samples or change a frozen result.
 
+## Unreleased - 2026-12-01
+
+### Distribution maintenance
+
+- Added the scoped v15 outcomes to the claims ledger while retaining historical findings and unchanged default decisions.
+- Corrected the Signal diagnostic reference to identify its separate raw archive.
+- Documented cross-computer restoration of source, raw evidence, inputs, Git history, and fresh environments.
+- Made historical v14 worktree helpers resolve their own repository, require an explicit base ref, and check all branch and path conflicts before creation.
+- Refreshed the publication inventory. Scientific source, results, seeds, thresholds, and experiment locks remain unchanged.
+
 ## v15.0.0 - 2026-11-30
 
 ### Research implementations

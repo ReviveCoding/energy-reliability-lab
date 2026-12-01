@@ -1,8 +1,26 @@
 # Claims Ledger
 
-This ledger separates current supported statements from rejected or unverified claims.
+This ledger separates supported statements and claim boundaries by research checkpoint.
 
-## DeviceGuard-Sense
+## v15 final evaluation, 2026-11-30
+
+All five implementations completed their locked final evaluation with 12 development seeds, 12 selection seeds, and 24 final seeds per project. The primary analysis contains 18 paired contrasts in seven prespecified Holm families. No v15 candidate met every registered requirement for replacing its research default.
+
+| Project | Supported v15 finding | Retained default and claim boundary | Evidence |
+|---|---|---|---|
+| DeviceGuard-Sense | `fresh_recent` reduced the cost-adjusted objective J by 0.0835624% versus v12 over the five declared synthetic conditions. | Retain v12: the 0.5% practical improvement was not met, and after-audit J remained 11.105540% worse than no-query. This is not a general safe-monitoring claim. | [Final verification](../artifacts/v15/device/final/independent_verification.json) |
+| MarketForge-QTR-Energy | `time_direct_h168` reduced mean native-unit MAE by 0.5705233% versus v11 on the two fixed OPSD household series. | Retain `v11_input`: res3 fresh-state MAE was 1.8071941% worse than raw residual, above the 1% household/state limit. The mean gain is not a gain in every household or state. | [Final verification](../artifacts/v15/market/final/independent_verification.json) |
+| SignalForge-QX-Acquire | `component_safe` selected the exact frozen v14 policy at every delay; absolute J reductions versus v12 were 0.0005078125 at delay 0 and 0.0008333333 at delay 96. | Retain v12: neither result met the required absolute 0.01 improvement, and the strict wrong-stop improvement was absent. Do not attribute the inherited v14 gains to a changed v15 policy. | [Final verification](../artifacts/v15/signal/final/independent_verification.json) |
+| PhysicalTwin-Audit | The selected `safe_depth1` routes used Gray7 exclusively, giving exactly the Gray7 MAE under both registered Gaussian contracts. | Retain `v12_gray7`: the selected routing policy did not improve MAE. Physical constraints and audit validity do not establish a new performance gain. | [Final verification](../artifacts/v15/physical/final/INDEPENDENT_VERIFICATION.json) |
+| TwinResolve-Interval | `tail_separate` reduced external interval score by 5.9634405% versus latent direct; mean lower and upper tail penalties fell 42.0328% and 4.2699%. The controlled score reduction was 0.0713660%. | Retain `latent_direct`: the controlled 0.5% practical-effect requirement and simultaneous practical-effect condition were not met. The external score gain does not establish nominal coverage or a tail-risk guarantee. | [Final verification](../artifacts/v15/twin/final/independent_verification.json) |
+
+Market and Twin share the same two OPSD households, use each household's historical data for fitting, and simulate release timing. The 24 seeds are conditional algorithmic or release repetitions, not 24 households. Device, Signal, and Physical use the declared synthetic environments. These results do not establish production energy savings, trading profit, universal superiority, or new safety or coverage guarantees.
+
+See the [v15 final report](V15_FINAL_REPORT_KO.md), [primary comparisons](../artifacts/v15/integration/primary_comparisons.csv), and [reproducibility scope](REPRODUCIBILITY.md). The historical findings below retain their own version, comparator, seed bank, and evidence limits.
+
+## Historical v12 and v13 findings
+
+### DeviceGuard-Sense
 
 Supported:
 
@@ -16,7 +34,7 @@ Do not claim:
 - production sensor cost savings;
 - protection against changes occurring after the latest audit.
 
-## MarketForge-QTR-Energy
+### MarketForge-QTR-Energy
 
 Supported:
 
@@ -30,7 +48,7 @@ Do not claim:
 - the guard has a formal risk certificate;
 - energy savings or trading profit.
 
-## SignalForge-QX-Acquire
+### SignalForge-QX-Acquire
 
 Supported:
 
@@ -44,7 +62,7 @@ Do not claim:
 - uniform superiority across delay, operator, and shift worlds;
 - real-service label cost savings.
 
-## PhysicalTwin-Audit
+### PhysicalTwin-Audit
 
 Supported:
 
@@ -58,7 +76,7 @@ Do not claim:
 - harmful adoption probability is zero;
 - the t or weighted testing principles are new.
 
-## TwinResolve-Interval
+### TwinResolve-Interval
 
 Supported:
 
@@ -69,7 +87,7 @@ Do not claim:
 
 - coverage or regret guarantees;
 - real provisional/final publication-history validation;
-- correction improves the direct interval baseline;
+- the v12 or v13 correction improves the direct interval baseline;
 - 16 seeds represent 16 independent households.
 
 ## v14 final evaluation, 2026-11-30

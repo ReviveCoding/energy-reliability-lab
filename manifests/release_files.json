@@ -23,8 +23,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "ab1645827c4afe262a6817a057211a0d22ec9a6c2781fbbde51895d0460a2b0e",
-      "size_bytes": 3453
+      "sha256": "bb36a82211bed3813a5cbe397b0d0423cee05b286925c3eb16516d579a64ceef",
+      "size_bytes": 4107
     },
     {
       "path": "CONTRIBUTING.md",
@@ -7473,8 +7473,8 @@
     },
     {
       "path": "docs/CLAIMS_LEDGER.md",
-      "sha256": "0f5d28c12566fed140c50ff794ee802c4c696dfb0ae3a62ce0947486033873fc",
-      "size_bytes": 6047
+      "sha256": "c8bc583cf161076877c2bcf0bae0fe7b6443047e7abbe05501d88a7d2a9c3bca",
+      "size_bytes": 9436
     },
     {
       "path": "docs/DATA_AND_ARTIFACT_POLICY.md",
@@ -7493,8 +7493,8 @@
     },
     {
       "path": "docs/E_DRIVE_AND_WSL_LAYOUT.md",
-      "sha256": "4401bf6061815c2ebefd9d0a49111ed21fc77da0ede3329da7a4febba4c140f0",
-      "size_bytes": 1320
+      "sha256": "ec5305c046dcfbec0f6f93db1d7803c4c9d37d8a4a8bca7686b0be51a2e1ba6f",
+      "size_bytes": 3877
     },
     {
       "path": "docs/PROJECT_LINEAGE.md",
@@ -7518,8 +7518,8 @@
     },
     {
       "path": "docs/V15_FINAL_REPORT_KO.md",
-      "sha256": "10beb05d7265a13569e7828a5e630b60f00ce88769512ff040afc91e2608ae2d",
-      "size_bytes": 51982
+      "sha256": "15c9793569fe0ef46d38817a86380e3adac3475f0d1daab39345d70984df2850",
+      "size_bytes": 52220
     },
     {
       "path": "docs/V15_REPORT_CORRECTIONS.md",
@@ -7678,13 +7678,13 @@
     },
     {
       "path": "scripts/create_worktrees.ps1",
-      "sha256": "1a648d8cbe5dfb7b908fd6171ff29907e57ce51ab887ea22883488e34f956ac2",
-      "size_bytes": 558
+      "sha256": "8b5caed4562f12289714132c6fd63083398c9fc207cad16157d72bd02d833681",
+      "size_bytes": 1680
     },
     {
       "path": "scripts/create_worktrees.sh",
-      "sha256": "f3b5184ad0662868a39b2551ac713c9c58f473a41139d2acfdb7819f79910974",
-      "size_bytes": 507
+      "sha256": "4183a0e8d37d62ed50399632a22756d3f6978b6c951a2a2a1a7723c6f544c52f",
+      "size_bytes": 1211
     },
     {
       "path": "scripts/finalize_v15_windows_delivery.py",
