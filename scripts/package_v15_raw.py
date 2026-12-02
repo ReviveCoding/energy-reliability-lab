@@ -65,8 +65,14 @@ def main():
         if group=='device_signal_physical':
             package(sum([files(p) for p in ['device','signal','physical']],[]),'ENERGY_v15_Device_Signal_Physical_Raw',out)
         elif group=='twin':
-            paths=files('twin');final=[p for p in paths if p.is_relative_to(ROOT/'artifacts/v15/twin/final')]
-            context=[p for p in paths if p not in set(final)]
+            final_root = ROOT / 'artifacts/v15/twin/final'
+            final = []
+            context = []
+            for path in files('twin'):
+                if path.is_relative_to(final_root):
+                    final.append(path)
+                else:
+                    context.append(path)
             package(context,'ENERGY_v15_Twin_Development_Selection_Context',out)
             package(final,'ENERGY_v15_Twin_Final_Raw',out)
         else:
