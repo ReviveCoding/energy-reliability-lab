@@ -31,8 +31,11 @@ def sha256(path):
 def inventory(root=ROOT):
     """Return validated publication paths and their expected bytes."""
     root = Path(root).resolve()
-    manifest = root / MANIFEST
-    data = json.loads(manifest.read_text(encoding="utf-8"))
+    return _inventory(root, (root / MANIFEST).read_bytes())
+
+
+def _inventory(root, manifest_bytes):
+    data = json.loads(manifest_bytes.decode("utf-8"))
     require(data.get("schema_version") == 1, "Unsupported release inventory schema")
     require(isinstance(data.get("files"), list) and data["files"], "Empty release inventory")
     entries = {}
@@ -68,7 +71,15 @@ def snapshot(root=ROOT):
 
 def verify(root=ROOT):
     root = Path(root).resolve()
-    entries = inventory(root)
+    return verify_and_snapshot(root)[0]
+
+
+def verify_and_snapshot(root=ROOT):
+    root = Path(root).resolve()
+    manifest_bytes = (root / MANIFEST).read_bytes()
+    entries = _inventory(root, manifest_bytes)
+    measured = {MANIFEST: {"size_bytes": len(manifest_bytes),
+                           "sha256": hashlib.sha256(manifest_bytes).hexdigest()}}
     failures = []
     total_bytes = 0
     for name, entry in entries.items():
@@ -78,7 +89,9 @@ def verify(root=ROOT):
             continue
         size = path.stat().st_size
         total_bytes += size
-        if size != entry["size_bytes"] or sha256(path) != entry["sha256"]:
+        digest = sha256(path) if size == entry["size_bytes"] else None
+        measured[name] = {"size_bytes": size, "sha256": digest}
+        if size != entry["size_bytes"] or digest != entry["sha256"]:
             failures.append("changed: " + name)
     require(not failures, "Publication inventory mismatch:\n" + "\n".join(failures))
 
@@ -96,9 +109,9 @@ def verify(root=ROOT):
                     + "; untracked=" + repr(sorted(declared - tracked)))
             checked_tracked_inventory = True
     return {"passed": True, "schema_version": 1, "files_verified": len(entries),
-            "size_bytes_verified": total_bytes, "manifest_sha256": sha256(root / MANIFEST),
+            "size_bytes_verified": total_bytes, "manifest_sha256": measured[MANIFEST]["sha256"],
             "tracked_inventory_verified": checked_tracked_inventory,
-            "scope": "Current publication bytes; original scientific locks are not rewritten"}
+            "scope": "Current publication bytes; original scientific locks are not rewritten"}, measured
 
 
 def main():
