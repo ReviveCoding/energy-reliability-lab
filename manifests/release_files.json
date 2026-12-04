@@ -7668,8 +7668,8 @@
     },
     {
       "path": "scripts/ci.py",
-      "sha256": "3d81c30e5f3d0160e12069ba3c699355b3450939d3b865d5e75d08450f2902d3",
-      "size_bytes": 15579
+      "sha256": "dfd7648c15c8071269daff5a2e9818148bbcce7192791a3ed3a6e0dba647da44",
+      "size_bytes": 15549
     },
     {
       "path": "scripts/collect_v15_windows.py",
@@ -7713,8 +7713,8 @@
     },
     {
       "path": "scripts/verify_release.py",
-      "sha256": "ce8e43953f3180eb0ff2d4cc78c570463d87075a720531281fc736fbd8dcdb8c",
-      "size_bytes": 4847
+      "sha256": "07d6e277a93e5e1762e64c7bdd6c63395d3d1fb4c5c5c9fde6d2de50c3e1e069",
+      "size_bytes": 5377
     },
     {
       "path": "scripts/verify_v14_integrated.py",

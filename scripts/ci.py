@@ -261,8 +261,7 @@ def main():
     before = None
     try:
         result["environment"] = environment()
-        result["release_inventory"] = verify_release.verify(ROOT)
-        before = verify_release.snapshot(ROOT)
+        result["release_inventory"], before = verify_release.verify_and_snapshot(ROOT)
         result["statistics"] = audit_statistics()
         dump(output / "SUMMARY_ARITHMETIC.json", result["statistics"])
         result["contracts"] = run_contracts(output)
@@ -277,8 +276,8 @@ def main():
     finally:
         if before is not None:
             try:
-                result["release_inventory_after"] = verify_release.verify(ROOT)
-                unchanged = before == verify_release.snapshot(ROOT)
+                result["release_inventory_after"], after = verify_release.verify_and_snapshot(ROOT)
+                unchanged = before == after
                 result["scientific_inputs_modified"] = not unchanged
                 require(unchanged, "Publication bytes changed during CI")
                 result["input_files_verified_unchanged"] = len(before)
