@@ -30,6 +30,16 @@ Each project used 12 development seeds, 12 selection seeds, and 24 final seeds. 
 
 All five implementations and final evaluations are complete. None of the v15 candidates satisfied every requirement for replacing its research default. This checkpoint preserves successful component results, unchanged baselines, and unsuccessful comparisons together. The full analysis is in the [v15 final report](docs/V15_FINAL_REPORT_KO.md), with [primary comparison data](artifacts/v15/integration/primary_comparisons.csv).
 
+### Interpreting the v15 comparisons
+
+The [report corrections](docs/V15_REPORT_CORRECTIONS.md) clarify three details that affect interpretation.
+
+- An hourly target becomes available at the end of its bucket.
+- The TwinResolve endpoint margin equals 0.00125 times the mean direct score in each window.
+- PhysicalTwin trained the routing tree against continuous validation loss. The final test data were held out.
+
+The [initial Windows checks](artifacts/v15/integration/windows/portability/) passed 92 of 94 cases. The [repeat checks](artifacts/v15/integration/windows/portability_v2/) passed all 94 after two test adapters changed. These are software checks, separate from the 18 primary contrasts.
+
 ## Selected cumulative results
 
 The following results come from separate registered experiments. Their percentages are not additive and should not be treated as a single combined benchmark.
