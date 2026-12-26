@@ -32,9 +32,14 @@
       "size_bytes": 3972
     },
     {
+      "path": "OPSD_WEIGHTS.md",
+      "sha256": "614257c286e12aae46df86e2d35bddf3cdb32e3025d169818fe43753ad4128e2",
+      "size_bytes": 4333
+    },
+    {
       "path": "README.md",
-      "sha256": "c2c3e47db892625b050413220970a3d67c991f2add61736ac80cb601f58c19e9",
-      "size_bytes": 9871
+      "sha256": "5103a0c98edb941743c79ef45ce155c1baca36ae3be0b10c6c2cc312280265f3",
+      "size_bytes": 10318
     },
     {
       "path": "WEIGHTS.md",
@@ -7570,6 +7575,11 @@
       "path": "infer_household.py",
       "sha256": "cf78326a47abaf13bad2de9da64c0fb7d79daea5176eebaf6ce500ae47eef93a",
       "size_bytes": 5412
+    },
+    {
+      "path": "infer_opsd.py",
+      "sha256": "ab1be6752499136f969fbe0b20f37a25fab0261023e69b07ffee3975ac24f26c",
+      "size_bytes": 4777
     },
     {
       "path": "manifests/release_derivation.json",

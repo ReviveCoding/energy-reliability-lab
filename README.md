@@ -97,3 +97,9 @@ For method or experiment changes, follow [contributing](CONTRIBUTING.md). Releas
 Run the two base forecasts used in the final household evaluation for TwinResolve v10. Each model predicts mean active power in the coming hour. The scorer also applies the original median residual correction.
 
 [Download the weights](https://github.com/ReviveCoding/energy-reliability-lab/releases/tag/household-weights-v1) · [Run inference and reproduce the checks](WEIGHTS.md) · [Inference code](infer_household.py)
+
+## TwinResolve v14 and v15 forecasts
+
+Run the frozen hourly grid-import forecasts used by the TwinResolve interval experiments. Sites 5 and 6 belong to v14, sites 3 and 4 to v15. Each site has its own fitted model and calibration constants.
+
+[Download the weights](https://github.com/ReviveCoding/energy-reliability-lab/releases/tag/opsd-weights-v1) · [Run inference and reproduce the checks](OPSD_WEIGHTS.md) · [Inference code](infer_opsd.py)
