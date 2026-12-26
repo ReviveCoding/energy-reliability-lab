@@ -91,3 +91,9 @@ External sources include UCI Appliances Energy Prediction, UCI Individual Househ
 A Git checkout contains source and compact evidence. Full model, prediction, acquisition-ledger, and calibration archives are separate research artifacts. Exact v13 replay remains unverified because the authenticated original v13 source/results archive was unavailable. Missing evidence is not replaced with reconstructed results.
 
 For method or experiment changes, follow [contributing](CONTRIBUTING.md). Release changes are recorded in the [changelog](CHANGELOG.md).
+
+## Pretrained weights and inference
+
+Run the two base forecasts used in the final household evaluation for TwinResolve v10. Each model predicts mean active power in the coming hour. The scorer also applies the original median residual correction.
+
+[Download the weights](https://github.com/ReviveCoding/energy-reliability-lab/releases/tag/household-weights-v1) · [Run inference and reproduce the checks](WEIGHTS.md) · [Inference code](infer_household.py)
