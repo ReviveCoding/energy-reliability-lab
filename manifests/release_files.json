@@ -33,8 +33,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "7a2c7a5a3bdce2cae5af1d6bb6d9c46ecc075f0b18f93085edb4783d8bc13223",
-      "size_bytes": 9413
+      "sha256": "c2c3e47db892625b050413220970a3d67c991f2add61736ac80cb601f58c19e9",
+      "size_bytes": 9871
+    },
+    {
+      "path": "WEIGHTS.md",
+      "sha256": "04659f7172130ad41f9daf660022fbd95526eff9e09a89ea586b4ef02660e779",
+      "size_bytes": 3857
     },
     {
       "path": "artifacts/v14/device/ARTIFACT_MANIFEST.json",
@@ -7560,6 +7565,11 @@
       "path": "evidence/v13/energy_methods_v13_targeted_experiments_report_ko.md",
       "sha256": "4544d4e7f9a7cea26c52e9b43691d286643ff23b29574cc58b8202c8090e3734",
       "size_bytes": 13682
+    },
+    {
+      "path": "infer_household.py",
+      "sha256": "cf78326a47abaf13bad2de9da64c0fb7d79daea5176eebaf6ce500ae47eef93a",
+      "size_bytes": 5412
     },
     {
       "path": "manifests/release_derivation.json",
