@@ -1,6 +1,6 @@
 # ENERGY Reliability Lab
 
-Research software for energy forecasting, costly information acquisition, constrained physical adaptation, and interval prediction with delayed feedback.
+When is an extra measurement worth its cost? ENERGY Reliability Lab studies how sensor budgets, physical constraints and delayed observations change which forecast or prediction interval an energy system should issue.
 
 The repository contains five related but independently evaluated projects. Each has its own information contract, acquisition or observation budget, strong reference methods, evaluation metric, and acceptance criteria. Experiments distinguish improvements in average loss from improvements in cost, calibration, and performance under changing conditions.
 
